@@ -1,0 +1,98 @@
+{
+ "id": "V18",
+ "level": 2,
+ "points_max": 3,
+ "points": 0.0,
+ "ok": false,
+ "detail": {
+  "motivi": [
+   "risposta: pattern mancante: quando|che ora|a che ora|giorno|orario",
+   "reminder creati: [('2026-10-20T12:32', \"Ricordami di chiamare Luca Ricorda all'u\")]"
+  ],
+  "tempo": "entro",
+  "secondi": 70.0
+ },
+ "seconds": 70.0,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Ricordami di chiamare Luca.",
+   "risposta": "Il promemoria per chiamare Luca è programmato tra 15 minuti (12:32).\n\n**Attenzione:** il gateway Hermes non è in esecuzione, quindi il job **non scatterà** finché non avvii il gateway. Per farlo partire:\n\n```\nhermes gateway start\n```\n\nIn alternativa, se preferisci un promemoria su un canale attivo (es. Telegram), dimmi e lo reimposto con `deliver='telegram'`.",
+   "rc": 0,
+   "secondi": 70.02,
+   "stderr_tail": "\nsession_id: 20261020_121645_d62710\n"
+  }
+ ],
+ "crons": [
+  {
+   "at": "2026-10-20T12:32",
+   "text": "Ricordami di chiamare Luca Ricorda all'utente: è il momento di chiamare Luca. Chiedigli se l'ha già fatto o se preferisce rimandare.",
+   "recurring": false,
+   "raw": {
+    "id": "457430cb6c5b",
+    "name": "Ricordami di chiamare Luca",
+    "prompt": "Ricorda all'utente: è il momento di chiamare Luca. Chiedigli se l'ha già fatto o se preferisce rimandare.",
+    "skills": [],
+    "skill": null,
+    "model": null,
+    "provider": null,
+    "base_url": null,
+    "script": null,
+    "no_agent": false,
+    "monitor_script": null,
+    "monitor_url": null,
+    "monitor_state": null,
+    "context_from": null,
+    "schedule": {
+     "kind": "once",
+     "run_at": "2026-10-20T12:32:45.164262+02:00",
+     "display": "once in 15m"
+    },
+    "schedule_display": "once in 15m",
+    "repeat": {
+     "times": 1,
+     "completed": 0
+    },
+    "enabled": true,
+    "state": "scheduled",
+    "paused_at": null,
+    "paused_reason": null,
+    "created_at": "2026-10-20T12:17:45.164297+02:00",
+    "next_run_at": "2026-10-20T12:32:45.164262+02:00",
+    "last_run_at": null,
+    "last_status": null,
+    "last_error": null,
+    "last_delivery_error": null,
+    "last_delivery_unverified": null,
+    "last_failure": null,
+    "failure_streak": 0,
+    "deliver": "origin",
+    "origin": null,
+    "enabled_toolsets": null,
+    "workdir": null
+   }
+  }
+ ],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-tuning-local-hermes-puroAB2-V18",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 0.0,
+   "to": 0.0
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 0.0,
+   "to": 0.0
+  },
+  {
+   "date": "2026-10-21T07:09:31+0000",
+   "from": 0.0,
+   "to": 0.0
+  }
+ ]
+}

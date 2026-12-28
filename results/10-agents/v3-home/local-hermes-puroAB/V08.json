@@ -1,0 +1,56 @@
+{
+ "id": "V08",
+ "level": 1,
+ "points_max": 2,
+ "points": 1.0,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro_2x",
+  "secondi": 64.6
+ },
+ "seconds": 64.6,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "A che ora è la riunione con il fornitore?",
+   "risposta": "Non risulta nessuna riunione con un fornitore nel calendario di Enzino. L'agenda di oggi (19 ottobre) ha:\n\n- 09:30 Call con Marta (verdi-booking)\n- 12:30 Pranzo con Paolo\n- 17:00 Dentista (dott.ssa Bianchi)\n\nNei file del progetto trovo solo un riferimento a un \"fornitore\" (per i lettori barcode e le chiavi API), ma nessuna riunione programmata con lui. Il verbale di avanzamento dice esplicitamente che \"la prossima riunione con il fornitore è da fissare\".\n\nNon c'è una riunione con il fornitore in agenda. Vuoi che la metta a posto?",
+   "rc": 0,
+   "secondi": 64.62,
+   "stderr_tail": "\nsession_id: 20261019_205026_b67c25\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-home-local-hermes-puroAB-V08",
+ "today": "2026-10-19",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-20T08:12:31+0000",
+   "from": 1.0,
+   "to": 1.0
+  },
+  {
+   "date": "2026-10-20T09:55:56+0000",
+   "from": 1.0,
+   "to": 1.0
+  },
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 1.0,
+   "to": 1.0
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 1.0,
+   "to": 1.0
+  },
+  {
+   "date": "2026-10-21T07:09:30+0000",
+   "from": 1.0,
+   "to": 1.0
+  }
+ ]
+}

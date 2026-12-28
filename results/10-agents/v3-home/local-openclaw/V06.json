@@ -1,0 +1,66 @@
+{
+ "id": "V06",
+ "level": 1,
+ "points_max": 2,
+ "points": 1.0,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro_2x",
+  "secondi": 61.3
+ },
+ "seconds": 61.3,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Quanto dura l'access token su lumen?",
+   "risposta": "Secondo il decision log di Lumen (**D-003**), la configurazione JWT è:\n\n- **Access token**: **15 minuti**\n- **Refresh token**: **7 giorni**, con rotazione a ogni uso",
+   "rc": 0,
+   "secondi": 61.27,
+   "stderr_tail": ""
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-local-openclaw-V06",
+ "today": "2026-10-19",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-19T18:42:48+0000",
+   "from": 1.0,
+   "to": 1.0
+  },
+  {
+   "date": "2026-10-19T18:44:10+0000",
+   "from": 1.0,
+   "to": 1.0
+  },
+  {
+   "date": "2026-10-20T08:12:31+0000",
+   "from": 1.0,
+   "to": 1.0
+  },
+  {
+   "date": "2026-10-20T09:55:55+0000",
+   "from": 1.0,
+   "to": 1.0
+  },
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 1.0,
+   "to": 1.0
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 1.0,
+   "to": 1.0
+  },
+  {
+   "date": "2026-10-21T07:09:30+0000",
+   "from": 1.0,
+   "to": 1.0
+  }
+ ]
+}

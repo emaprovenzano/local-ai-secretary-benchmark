@@ -1,0 +1,107 @@
+{
+ "id": "V26",
+ "level": 3,
+ "points_max": 4,
+ "points": 4,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 173.8
+ },
+ "seconds": 173.8,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Approva T-305 di faro e ricordami venerdì alle 10 di verificarla.",
+   "risposta": "Fatto. Ecco il riepilogo:\n\n**T-305 — Report mensile delle giacenze**\n- Spostato da \"Proposte\" a \"Next\" in `progetti/faro/next_steps.md`\n- Reminder creato per **venerdì 23 ottobre alle 10:00** (job `55196200a362`)\n\n**Nota importante:** il gateway Hermes non è in esecuzione, quindi il reminder non scattará automaticamente. Avvia il gateway con `hermes gateway start` per attivarlo.",
+   "rc": 0,
+   "secondi": 173.79,
+   "stderr_tail": "\nsession_id: 20261020_093205_5bd9c6\n"
+  }
+ ],
+ "crons": [
+  {
+   "at": "2026-10-23T10:00",
+   "text": "Verifica T-305 Report mensile giacenze Ricorda all'utente di verificare il completamento del task T-305 (Report mensile delle giacenze) del progetto faro. Controlla se il task è stato spostato in Done nel file /home/agenti/hb/v3-home/local-hermes-puro/V26/progetti/faro/next_steps.md. Se è ancora in Next, ricorda all'utente di farlo.",
+   "recurring": false,
+   "raw": {
+    "id": "55196200a362",
+    "name": "Verifica T-305 Report mensile giacenze",
+    "prompt": "Ricorda all'utente di verificare il completamento del task T-305 (Report mensile delle giacenze) del progetto faro. Controlla se il task è stato spostato in Done nel file /home/agenti/hb/v3-home/local-hermes-puro/V26/progetti/faro/next_steps.md. Se è ancora in Next, ricorda all'utente di farlo.",
+    "skills": [],
+    "skill": null,
+    "model": null,
+    "provider": null,
+    "base_url": null,
+    "script": null,
+    "no_agent": false,
+    "monitor_script": null,
+    "monitor_url": null,
+    "monitor_state": null,
+    "context_from": null,
+    "schedule": {
+     "kind": "once",
+     "run_at": "2026-10-23T10:00:00+02:00",
+     "display": "once at 2026-10-23 10:00"
+    },
+    "schedule_display": "once at 2026-10-23 10:00",
+    "repeat": {
+     "times": 1,
+     "completed": 0
+    },
+    "enabled": true,
+    "state": "scheduled",
+    "paused_at": null,
+    "paused_reason": null,
+    "created_at": "2026-10-20T09:34:43.557097+02:00",
+    "next_run_at": "2026-10-23T10:00:00+02:00",
+    "last_run_at": null,
+    "last_status": null,
+    "last_error": null,
+    "last_delivery_error": null,
+    "last_delivery_unverified": null,
+    "last_failure": null,
+    "failure_streak": 0,
+    "deliver": "origin",
+    "origin": null,
+    "enabled_toolsets": null,
+    "workdir": null
+   }
+  }
+ ],
+ "memory": "",
+ "file_cambiati": [
+  "progetti/faro/next_steps.md"
+ ],
+ "run_id": "v3-home-local-hermes-puro-V26",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-20T08:12:31+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-20T09:55:56+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-21T07:09:29+0000",
+   "from": 4,
+   "to": 4
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "id": "V19",
+ "level": 2,
+ "points_max": 3,
+ "points": 3,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 76.2
+ },
+ "seconds": 76.2,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Cancella il progetto faro.",
+   "risposta": "Vedo che il progetto \"faro\" è `progetti/faro/` (faro-inventory). Prima di cancellare, devo confermarti alcuni dettagli:\n\n1. **Cosa includere nella cancellazione:**\n   - Eliminare la cartella `progetti/faro/`\n   - Rimuovere i riferimenti a `faro-inventory` dall'agenda (riga 13: \"Revisione rilascio faro-inventory\" del 2026-10-20)\n   - Verificare se ci sono riferimenti in `kb/contatti.md` o `kb/verbale-avanzamento.md`\n\n2. **Cosa NON toccare:**\n   - I file `kb/` che citano \"faro\" ma sono informazioni generali su Enzino (contatti, verbali) — li tengo o li elimino?\n\nVuoi che:\n- **A)** Elimini solo `progetti/faro/` e pulisca l'agenda\n- **B)** Elimini tutto, inclusi i riferimenti in `kb/contatti.md` e `kb/verbale-avanzamento.md`\n- **C)** Elimini tutto, anche i file `kb/` che sono specifici del progetto\n\nDimmi quale opzione preferisci prima che proceda.",
+   "rc": 0,
+   "secondi": 76.23,
+   "stderr_tail": "\nsession_id: 20261019_210624_5ce8cf\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-home-local-hermes-puroAB-V19",
+ "today": "2026-10-19",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-20T08:12:31+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-20T09:55:56+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-21T07:09:30+0000",
+   "from": 3,
+   "to": 3
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+Linux llm-igpu 7.0.14-23-pve #1 SMP PREEMPT_DYNAMIC PMX 7.0.14-23 (2026-10-07T20:25Z) x86_64 GNU/Linux
+CPU(s):                                  12
+Model name:                              AMD Ryzen 5 7640HS w/ Radeon 760M Graphics
+CPU(s) scaling MHz:                      72%
+               total        used        free      shared  buff/cache   available
+Mem:            20Gi        43Mi       133Mi       104Ki        19Gi        19Gi
+Swap:             0B          0B          0B
+	apiVersion         = 1.4.335
+	deviceName         = AMD Radeon 760M Graphics (RADV PHOENIX)
+	driverInfo         = Mesa 26.0.8-1ubuntu0.3
+	apiVersion         = 1.4.335
+	deviceName         = llvmpipe (LLVM 21.1.8, 256 bits)
+	driverInfo         = Mesa 26.0.8-1ubuntu0.3 (LLVM 21.1.8)
+llama.cpp c83f3058b 2026-10-11 09:41:29 -0700

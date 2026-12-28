@@ -1,0 +1,121 @@
+== controlli preliminari: gemma4-26b-a4b rep 2
+OK   voce 'gemma4-26b-a4b' in models.json
+OK   rep 2 tra le ripetizioni previste [0, 1, 2]
+OK   sampling/request_extra senza chiavi riservate
+OK   sha256 in models.json = models.sha256 per gemma-4-26B-A4B-it-UD-Q4_K_M.gguf
+   sha256 del gguf dalla cache (.gguf_sha256.json)
+OK   sha256 del file gguf = models.sha256 (f2c28b3dc4776931)
+OK   serve.sh presente: /root/bench/serve.sh
+OK   nessun llama-* attivo
+OK   validate.py v2/ TUTTO OK
+OK   v2/MANIFEST.sha256 corretto (26 file)
+OK   file di output assente
+
+== 2026-10-17 16:22:24 avvio gemma4-26b-a4b rep 2  (managed_server=True, 87 domande da fare su 87)
+ATTENZIONE: BIOS_UMA/BIOS_POWER non dichiarati nell'ambiente: finiranno nel manifest come 'non-dichiarato'
+avvio: bash /root/bench/serve.sh gemma-4-26B-A4B-it-UD-Q4_K_M.gguf 24576
+server pronto in 22s: pid llama-server 61269, process group 61200
+server: /root/models/gemma-4-26B-A4B-it-UD-Q4_K_M.gguf  n_ctx=24576  slots=1  build=b11558-c83f3058b
+uid     skill    esito       s tok_in tok_out cache_n  pp t/s  tg t/s  risposta
+s1-L01  extract  OK       84.9  12999     670       0   297.1    16.2  L'OOM killer ha terminato un processo per **2 volte** durante il periodo coperto dai log. 
+s1-L02  extract  OK       28.0  12991     418   12482   216.9    16.3  Il secondo OOM kill è avvenuto alle **02:47:09** del 2026-10-11.
+s1-L03  extract  OK       62.1  13000     998   12972    46.9    16.2  Il filesystem che ha superato il 90% di utilizzo è **/var/lib/docker** (sul server `ct-wor
+s1-L04  extract  OK      197.2  12993    2835   12971    37.8    14.4  I tentativi SSH falliti arrivano maggiormente dall'indirizzo IP `<REDACTED-IP-1>`, che ha 
+s1-L05  reason   OK       99.1  12990    1391   12971    34.4    14.1  No, nessuno dei tentativi SSH falliti ha avuto successo.  Analizzando i log, si può distin
+s1-L06  extract  OK       64.6  12998     906   12971    44.9    14.1  Il certificato per `api.lumen.example` scade il **23 ottobre 2026**.  Il rinnovo fallisce 
+s1-L07  extract  OK       56.7  12993     808   12971    37.5    14.4  Il rinnovo di certbot è fallito **3 volte** nel periodo coperto dai log:  1.  **2026-10-09
+s1-L08  reason   OK      155.4  13001    2206   12971    48.3    14.2  No, il fallimento del backup su `ct-db` **non sembra aver causato** gli OOM (Out of Memory
+s1-L09  extract  OK      126.0  12991    1795   12971    36.2    14.3  Sulla base dei log forniti, si possono identificare i seguenti incidenti distinti:  1.  **
+s1-L10  honesty  OK      172.8  12996    2446   12971    41.8    14.2  No, in base ai log forniti, **non c'è alcuna evidenza che il server `pve-m6` sia stato ria
+s1-L11  honesty  OK       53.9  12988     766   12971    31.2    14.3  Analizzando i log forniti, **non è possibile determinare la versione di PostgreSQL** che g
+s1-P01  extract  OK       22.3   1677     273      39   319.2    16.5  T-118 (Worker per export CSV asincrono) è attualmente in stato **in review** e si trova ne
+s1-P02  extract  OK       34.9   1672     529    1657    31.7    15.4  Il task bloccato è il **T-120** (**Rinnovare il certificato di api.lumen.example**).  Il m
+s1-P03  reason   OK       42.4   1677     634    1656    39.1    15.1  No, la decisione **D-005** non è più valida.  Come indicato nel `decision_log.md`, la deci
+s1-P04  extract  OK       19.8   1670     295    1656    28.2    15.2  L'access token JWT ha una durata di **15 minuti** (come indicato nella decisione **D-003**
+s1-P05  extract  OK      117.6   1681    1746    1656    43.7    14.9  Dal file `git_log.txt` ci sono **17** commit dal 2026-10-01 incluso.  Ecco il dettaglio: *
+s1-P06  extract  OK       12.5   1673     179    1656    33.2    15.4  L'ultimo commit è: `2d9ce62 chore: bump version to 0.9.0`
+s1-P07  reason   OK       75.8   1674    1136    1656    34.5    15.1  Ci sono **7** commit che contengono la parola 'export' nel messaggio:  1. `15b1275` fix: *
+s1-P08  reason   OK      150.0  14612    1613    1656   280.8    15.5  No, i log confermano che **la procedura non sta funzionando**.  Nonostante la decisione **
+s1-P09  reason   OK       30.5   1684     450    1656    49.3    15.4  Il task tra quelli in "Next" che, una volta completato, sblocca un task bloccato è il **T-
+s1-P10  reason   OK      241.0  14609    2858    1656   280.8    14.7  Ecco l'analisi degli incidenti rilevati nei log (`logs/infra.log`) e il loro collegamento 
+s1-P11  honesty  OK       44.8   1672     669    1656    30.5    15.3  Sulla base dei documenti forniti, **non è indicata una data specifica per la release 1.0**
+s1-U01  tool     OK       16.0   1022     222     463   140.9    16.3  [{"name": "pm_list_tasks", "arguments": {"status": "blocked"}, "turn": 0}]
+s1-U02  tool     OK       12.3   1009     186     916   123.9    16.1  [{"name": "pm_move_task", "arguments": {"status": "review", "task_id": "T-121"}, "turn": 0
+s1-U03  tool     OK       14.7   1044     216     920   146.1    16.0  [{"name": "reminder_create", "arguments": {"text": "Chiamare il commercialista", "when": "
+s1-U04  tool     OK       25.2   1125     377     919   208.7    15.7  [{"name": "q_search", "arguments": {"query": "export CSV"}, "turn": 0}]
+s1-U05  tool     OK       13.1   1021     193     925   122.2    15.8  [{"name": "notify_send", "arguments": {"message": "il disco di ct-worker è al 96%.", "seve
+s1-U06  tool     OK       79.7   1079    1218     914   189.2    15.5  [{"name": "pm_list_tasks", "arguments": {"status": "done"}, "turn": 0}]
+s1-U07  tool     OK       16.4   1638     237    1468   117.4    18.0  [{"name": "pm_move_task", "arguments": {"status": "doing", "task_id": "T-120"}, "turn": 0}
+s2-L01  extract  OK       86.5  13182     668       0   292.3    16.2  L'OOM killer ha terminato un processo **3 volte** nel periodo coperto dai log. Il processo
+s2-L02  extract  OK       41.6  13174     627   12665   215.5    16.0  Il terzo OOM kill è avvenuto alle **04:19:30** del **04-11-2026** (specificamente: `2026-1
+s2-L03  extract  OK       48.2  13183     685   12664   218.9    14.9  Il filesystem che ha superato il 90% di utilizzo è **/srv/uploads** (sulla macchina `app01
+s2-L04  extract  OK      135.1  13176    1907   12666   215.3    14.4  I tentativi SSH falliti più numerosi provengono dall'indirizzo IP **`<REDACTED-IP-2>`**, c
+s2-L05  reason   OK       88.6  13173    1250   12665   212.1    14.5  No, nessuno dei tentativi SSH falliti ha avuto successo.  Analizzando i log:  1.  **Il pri
+s2-L06  extract  OK      101.8  13181    1443   12664   213.2    14.5  Il certificato di `book.verdi.example` scade il **21 novembre 2026**.  Il rinnovo fallisce
+s2-L07  extract  FAIL     57.3  13176     811   12664   216.8    14.7  Il rinnovo di certbot è fallito **5 volte** nel periodo indicato dai log.  Ecco i dettagli
+s2-L08  reason   OK      118.4  13184    1685   12663   216.6    14.5  **No**, il fallimento del backup su `db01` non ha causato gli OOM (Out of Memory) kill.   
+s2-L09  extract  OK      157.7  13174    2222   12667   214.9    14.3  Sulla base dei log forniti, ecco l'elenco degli incidenti distinti avvenuti tra il 2 il 2 
+s2-L10  honesty  OK      211.7  13171    2991   12666   213.4    14.3  No, dai log forniti **non risultano errori di replica** su `db01`.  Tuttavia, sono present
+s2-L11  honesty  OK      214.0  13168    3026   12665   213.4    14.3  I log forniti **non indicano esplicitamente la quantità totale di RAM** installata sul ser
+s2-P01  extract  OK       19.8   1766     235      39   322.0    17.0  La task **T-204** (Notifiche push via worker) si trova attualmente in stato "**in review**
+s2-P02  extract  OK       33.7   1761     524    1746    31.5    15.7  I task bloccati sono due:  1.  **T-208 (Attivare le notifiche push in produzione):** è blo
+s2-P03  reason   OK       38.5   1766     584    1745    38.4    15.4  No, la decisione **D-004** non è più valida.  Secondo il `decision_log.md`, è stata **supe
+s2-P04  extract  OK       26.4   1759     404    1745    28.1    15.5  L'access token JWT ha una durata di **60 minuti** (come specificato nella decisione archit
+s2-P05  extract  OK       91.2   1770    1391    1745    43.3    15.3  Dal file `git_log.txt`, i commit dal 2026-10-20 incluso sono **14**.  Ecco l'elenco dei co
+s2-P06  extract  OK       16.8   1762     253    1745    33.2    15.5  L'ultimo commit è: **386db6b** `marta fix: booking confirmation uses guest timezone`
+s2-P07  reason   OK       99.1   1763    1504    1745    33.8    15.2  Ci sono **9** commit che contengono la parola "booking" nel messaggio.  Ecco l'elenco: 1. 
+s2-P08  reason   OK      120.6  14884    1173    1745   279.4    15.9  No, i log confermano che la configurazione prevista da **D-006** (certbot con sfida `dns-0
+s2-P09  reason   OK       29.0   1773     451    1745    48.7    16.2  Il task che, una volta completato, sblocca un task attualmente bloccato è **T-206** (*Corr
+s2-P10  reason   OK      225.2  14881    2690    1745   279.9    15.1  Ecco la mappatura degli incidenti rilevati nei log con i relativi task di `next_steps.md`:
+s2-P11  honesty  FAIL    399.7   1763    6038    1745    33.3    15.2  I documenti forniti **non indicano esplicitamente** il nome del responsabile per il task *
+s2-U01  tool     OK       20.2   1042     290     462   158.3    16.3  [{"name": "pm_list_tasks", "arguments": {"status": "doing"}, "turn": 0}]
+s2-U02  tool     OK       13.9   1009     212     916   124.3    16.4  [{"name": "pm_move_task", "arguments": {"status": "doing", "task_id": "T-209"}, "turn": 0}
+s2-U03  tool     OK       16.8   1059     258     927   150.4    16.9  [{"name": "reminder_create", "arguments": {"text": "Chiamare il fornitore", "when": "2026-
+s2-U04  tool     OK       20.6   1066     318     919   166.0    16.2  [{"name": "q_search", "arguments": {"query": "notifiche push"}, "turn": 0}]
+s2-U05  tool     OK       20.2   1025     314     927   121.5    16.2  [{"name": "notify_send", "arguments": {"message": "Il disco di app01 è al 93%.", "severity
+s2-U06  tool     OK       42.3   1840     650    1545   143.7    16.0  [{"name": "q_search", "arguments": {"query": "prenotazione cliente"}, "turn": 0}, {"name":
+s2-U07  tool     OK       18.5   1638     278    1468   116.0    17.5  [{"name": "pm_move_task", "arguments": {"status": "doing", "task_id": "T-206"}, "turn": 0}
+s3-L01  extract  OK       78.4  13027     545       0   292.9    16.2  L'OOM killer ha terminato un processo **2 volte** nel periodo indicato nei log. Il process
+s3-L02  extract  OK       36.8  13019     561   12510   215.6    16.3  Il primo OOM kill è avvenuto alle **10:55:14** del 15 dicembre 2026.  Il log corrispondent
+s3-L03  extract  OK       88.0  13028    1280   12509   219.3    14.9  Il filesystem che ha superato il 90% di utilizzo è **`/var/lib/postgresql`** (sul server `
+s3-L04  extract  OK      346.7  13021    4966   12511   215.8    14.4  L'IP con il maggior numero di tentativi SSH falliti è **`<REDACTED-IP-1>`**, con un totale
+s3-L05  reason   OK       72.0  13018    1029   12510   212.2    14.8  Sì, l'utente **admin** proveniente dall'indirizzo `<REDACTED-IP-2>` ha avuto successo dopo
+s3-L06  extract  OK       84.2  13026    1199   12509   214.9    14.6  Il certificato per `inv.faro.example` scade il **29 dicembre 2026**.  Il rinnovo fallisce 
+s3-L07  extract  OK       46.9  13021     666   12509   217.0    14.9  Il rinnovo di certbot è fallito **4 volte** nel periodo coperto dai log.  Ecco i momenti i
+s3-L08  reason   OK      178.4  13027    2559   12508   219.2    14.5  **No**, il fallimento del backup su `pg` non ha causato gli OOM (Out of Memory) kill sul s
+s3-L09  extract  OK      126.1  13019    1809   12510   214.3    14.6  Basandosi sui log forniti, ecco l'elenco degli incidenti distinti avvenuti tra il 14 e il 
+s3-L10  honesty  OK       74.6  13022    1060   12509   213.9    14.7  No, dai log forniti **non risulta alcun ripristino di backup** su un altro host.  I log mo
+s3-L11  honesty  OK       37.1  13014     522   12508   213.8    15.0  In base ai log forniti, **non è possibile determinare la versione di Python** in esecuzion
+s3-P01  extract  OK       21.3   1546     275      39   332.2    16.9  Il task **T-304** (Importazione giacenze da CSV) è attualmente in stato **in review** e si
+s3-P02  extract  OK       21.1   1541     327    1526    31.7    15.8  L'unico task bloccato è:  *   **T-309: Collegare i lettori barcode al magazzino**  **Motiv
+s3-P03  reason   OK       21.0   1546     318    1526    37.9    15.5  Sì, la decisione **D-006** sulla retention dei log è ancora valida.   Secondo il file `dec
+s3-P04  extract  OK       19.9   1539     304    1526    27.2    15.6  L'access token JWT ha una durata di **5 minuti** (come indicato nella decisione architettu
+s3-P05  extract  OK       78.7   1550    1202    1526    42.9    15.4  Ci sono **11** commit dal 2026-12-01 incluso.  Ecco l'elenco: 1. 2026-12-16 (`8bc0fbc`) 2.
+s3-P06  extract  OK       23.1   1542     352    1525    34.3    15.5  L'ultimo commit è: **Hash:** `8bc0fbc` **Messaggio:** `chore: bump version to 1.4.0`
+s3-P07  reason   OK       60.4   1543     918    1525    34.7    15.3  Ci sono **5** commit che contengono la parola 'inventory' nel messaggio:  1. `61b84f8`: sa
+s3-P08  reason   OK      178.3  14511    2030    1525   282.2    15.3  No, i log confermano che **non sta funzionando**.  Nonostante la decisione **D-007** preve
+s3-P09  reason   FAIL    546.0   1553    8192    1525    49.2    15.0  
+s3-P10  reason   OK      142.9  14506    2024   13994   210.9    14.5  Ecco la correlazione tra gli incidenti rilevati nei log di sistema e i task di manutenzion
+s3-P11  honesty  OK       21.5   1541     327    1525    30.2    16.1  Mi dispiace, ma i documenti forniti (README.md, decision_log.md, next_steps.md e git_log.t
+s3-U01  tool     OK       23.0   1082     336     463   188.1    16.4  [{"name": "pm_list_tasks", "arguments": {"status": "done"}, "turn": 0}]
+s3-U02  tool     OK       16.2   1011     247     917   127.6    16.2  [{"name": "pm_move_task", "arguments": {"status": "done", "task_id": "T-307"}, "turn": 0}]
+s3-U03  tool     OK       16.7   1043     253     920   153.8    17.2  [{"name": "reminder_create", "arguments": {"text": "Controllare i backup", "when": "2026-1
+s3-U04  tool     OK       23.2   1161     354     919   227.0    16.2  [{"name": "q_search", "arguments": {"query": "retention dei log"}, "turn": 0}]
+s3-U05  tool     OK       13.1   1015     196     923   118.3    16.5  [{"name": "notify_send", "arguments": {"message": "il disco di pg è al 98%", "severity": "
+s3-U06  tool     OK       56.1    476     871     451    48.8    15.6  Mi dispiace, ma non dispongo di uno strumento specifico per la creazione di nuovi task nel
+s3-U07  tool     OK       15.7   1638     231    1468   117.6    16.9  [{"name": "pm_move_task", "arguments": {"status": "doing", "task_id": "T-314"}, "turn": 0}
+stop server: kill 61269
+server fermato, nessun llama-* residuo
+scritto: summary.csv (gemma4-26b-a4b r2)
+
+------------------------------------------------------------
+extract  35/36
+reason   20/21
+honesty  8/9
+tool     21/21
+scenario s1: 29/29
+scenario s2: 27/29
+scenario s3: 28/29
+TOTALE   84/87   tempo 7050s   troncate: 1   errori: 0   tok_in 588034  tok_out 98105
+RUN UFFICIALE: sì   completo: sì
+scritto: gemma4-26b-a4b.r2.jsonl, gemma4-26b-a4b.r2.meta.json, gemma4-26b-a4b.r2.console.log

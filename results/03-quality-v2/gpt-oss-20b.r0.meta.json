@@ -1,0 +1,312 @@
+{
+ "label": "gpt-oss-20b",
+ "rep": 0,
+ "start": "2026-10-15T11:06:07+0000",
+ "only": null,
+ "args": {
+  "label": "gpt-oss-20b",
+  "rep": 0,
+  "resume": false,
+  "only": "",
+  "no_server": false,
+  "url": "",
+  "dry_run": false,
+  "regrade": false,
+  "models": "/root/llm-eval-synth/v2/models.json",
+  "results_dir": "/root/llm-eval-synth/results/v2"
+ },
+ "managed_server": true,
+ "complete": true,
+ "official": true,
+ "end": "2026-10-15T11:53:52+0000",
+ "stop_reason": null,
+ "models_entry": {
+  "label": "gpt-oss-20b",
+  "gguf": "gpt-oss-20b-MXFP4.gguf",
+  "sha256": "27cd6c432c7672cb812a92f611cf3ba7bbc35928262bb1e1253ff4ee6ae35901",
+  "server_args": [],
+  "sampling": {
+   "temperature": 1.0,
+   "top_p": 1.0,
+   "top_k": 0,
+   "min_p": 0.0,
+   "presence_penalty": 0.0,
+   "repeat_penalty": 1.0
+  },
+  "sampling_source": "https://github.com/openai/gpt-oss README (top_k/min_p non indicati -> neutri); verificato da Opus 2026-10-15",
+  "reasoning": "default",
+  "request_extra": {},
+  "reps": [
+   0
+  ],
+  "group": "A"
+ },
+ "params": {
+  "gguf_sha256": "27cd6c432c7672cb812a92f611cf3ba7bbc35928262bb1e1253ff4ee6ae35901",
+  "sampling": {
+   "temperature": 1.0,
+   "top_p": 1.0,
+   "top_k": 0,
+   "min_p": 0.0,
+   "presence_penalty": 0.0,
+   "repeat_penalty": 1.0
+  },
+  "seed": 1000,
+  "max_tokens": 8192,
+  "request_extra": {},
+  "server_args": [],
+  "manifest_sha256": "0e923700382d2080c8085d27e36529c2ef20c3e6f91ae7772598de082007ad4d",
+  "grade_sha256": "7c66fd7deb482f789450957fb12ac4336b6b525ca6b90a207b0a18b3db732096",
+  "run_v2_sha256": "778d79ca43e2c6a668533f8c4bdbcef926a7c5cb877fc444d60d95642c03fad5",
+  "toolsim_sha256": "19ca0eabed0d62f50b0985c718d7be99ebd241563274baa1156b60921625a222"
+ },
+ "params_hash": "eea1b4a821a8b6cf0070d038b1c2ddcb68f8bd2005693140e5c454599d99d281",
+ "tool_result": "simulato v2: dati da <scenario>/project/ (next_steps.md, decision_log.md, git_log.txt)",
+ "sha256": {
+  "gguf": "27cd6c432c7672cb812a92f611cf3ba7bbc35928262bb1e1253ff4ee6ae35901",
+  "gguf_verified": true,
+  "v2/MANIFEST.sha256": "e1827993bd3f194583c26e9839f4003d203523e6de5f9e32cac6162937bcded5",
+  "grade.py": "7c66fd7deb482f789450957fb12ac4336b6b525ca6b90a207b0a18b3db732096",
+  "run_v2.py": "778d79ca43e2c6a668533f8c4bdbcef926a7c5cb877fc444d60d95642c03fad5",
+  "toolsim.py": "19ca0eabed0d62f50b0985c718d7be99ebd241563274baa1156b60921625a222",
+  "models.json": "d68ae18dc303989aa494d330624fcbe680f89d3b03f5c55f76da7973bef027f2"
+ },
+ "llama_cpp": {
+  "commit": "c83f3058b6f876f2f7e6ccbada858b2446860c85",
+  "modified_files": 0
+ },
+ "host": {
+  "uname": "Linux llm-igpu 7.0.14-23-pve #1 SMP PREEMPT_DYNAMIC PMX 7.0.14-23 (2026-10-07T20:25Z) x86_64 ",
+  "hostname": "llm-igpu",
+  "BIOS_UMA": "16G",
+  "BIOS_POWER": "balanced"
+ },
+ "server": {
+  "url": "http://127.0.0.1:8080",
+  "serve_command": [
+   "bash",
+   "/root/bench/serve.sh",
+   "gpt-oss-20b-MXFP4.gguf",
+   "24576"
+  ],
+  "pid_serve": 29377,
+  "pgid": 29377,
+  "console_file": "gpt-oss-20b.r0.server.console.log",
+  "pid_llama_server": 29446,
+  "llama_cmdline": [
+   "./build-vk/bin/llama-server",
+   "-m",
+   "/root/models/gpt-oss-20b-MXFP4.gguf",
+   "-ngl",
+   "99",
+   "-c",
+   "24576",
+   "-np",
+   "1",
+   "--jinja",
+   "--host",
+   "127.0.0.1",
+   "--port",
+   "8080"
+  ],
+  "manifest_line": "2026-10-15T11:06:07+00:00 | serve | gpt-oss-20b-MXFP4.gguf | ctx=24576 |  | llama.cpp c83f3058b | cmd=GGML_VK_VISIBLE_DEVICES=0 ./build-vk/bin/llama-server -m /root/models/gpt-oss-20b-MXFP4.gguf -ngl 99 -c 24576 -np 1 --jinja --host 127.0.0.1 --port 8080 | uma=16G | power=balanced | env=serve-gpt-oss-20b-MXFP4-1015-110607.env.txt",
+  "serve_env_file": "serve-gpt-oss-20b-MXFP4-1015-110607.env.txt",
+  "serve_log_file": "serve-gpt-oss-20b-MXFP4-1015-110607.log",
+  "serve_env": "2026-10-15T11:06:07+00:00\n7.0.14-23-pve\nmodel name\t: AMD Ryzen 5 7640HS w/ Radeon 760M Graphics\n               total        used        free      shared  buff/cache   available\nMem:            12Gi       325Mi       112Mi       388Ki        11Gi        11Gi\nSwap:             0B          0B          0B\nvram_total=17179869184 gtt_total=8276918272 vram_used=72298496 gtt_used=14188544\ngpu_temp_mC=42000\ncpu_governor=performance\n\tapiVersion         = 1.4.335\n\tdeviceName         = AMD Radeon 760M Graphics (RADV PHOENIX)\n\tdriverInfo         = Mesa 26.0.8-1ubuntu0.3\n\tapiVersion         = 1.4.335\n\tdeviceName         = llvmpipe (LLVM 21.1.8, 256 bits)\n\tdriverInfo         = Mesa 26.0.8-1ubuntu0.3 (LLVM 21.1.8)\nllama.cpp c83f3058b 2026-10-11 09:41:29 -0700 (file modificati: 0)\nRADV_PERFTEST= GGML_VK_VISIBLE_DEVICES=0\nBIOS_UMA=16G BIOS_POWER=balanced\nmodel=gpt-oss-20b-MXFP4.gguf sha256=27cd6c432c7672cb812a92f611cf3ba7bbc35928262bb1e1253ff4ee6ae35901\n",
+  "serve_cmd": "GGML_VK_VISIBLE_DEVICES=0 ./build-vk/bin/llama-server -m /root/models/gpt-oss-20b-MXFP4.gguf -ngl 99 -c 24576 -np 1 --jinja --host 127.0.0.1 --port 8080",
+  "props": {
+   "default_generation_settings": {
+    "params": {
+     "seed": 4294967295,
+     "temperature": 0.800000011920929,
+     "dynatemp_range": 0.0,
+     "dynatemp_exponent": 1.0,
+     "top_k": 40,
+     "top_p": 0.949999988079071,
+     "min_p": 0.05000000074505806,
+     "top_n_sigma": -1.0,
+     "xtc_probability": 0.0,
+     "xtc_threshold": 0.10000000149011612,
+     "typical_p": 1.0,
+     "repeat_last_n": 64,
+     "repeat_penalty": 1.0,
+     "presence_penalty": 0.0,
+     "frequency_penalty": 0.0,
+     "dry_multiplier": 0.0,
+     "dry_base": 1.75,
+     "dry_allowed_length": 2,
+     "dry_penalty_last_n": 64,
+     "mirostat": 0,
+     "mirostat_tau": 5.0,
+     "mirostat_eta": 0.10000000149011612,
+     "adaptive_target": -1.0,
+     "adaptive_decay": 0.8999999761581421,
+     "max_tokens": -1,
+     "n_predict": -1,
+     "n_keep": 0,
+     "n_discard": 0,
+     "ignore_eos": false,
+     "stream": false,
+     "n_probs": 0,
+     "min_keep": 0,
+     "chat_format": "Content-only",
+     "reasoning_format": "none",
+     "reasoning_in_content": false,
+     "generation_prompt": "",
+     "samplers": [
+      "penalties",
+      "dry",
+      "top_n_sigma",
+      "top_k",
+      "typ_p",
+      "top_p",
+      "min_p",
+      "xtc",
+      "temperature"
+     ],
+     "speculative.types": "none",
+     "timings_per_token": false,
+     "post_sampling_probs": false,
+     "backend_sampling": false,
+     "lora": []
+    },
+    "n_ctx": 24576
+   },
+   "total_slots": 1,
+   "model_alias": "/root/models/gpt-oss-20b-MXFP4.gguf",
+   "model_ftype": "MXFP4 MoE",
+   "model_path": "/root/models/gpt-oss-20b-MXFP4.gguf",
+   "modalities": {
+    "vision": false,
+    "video": false,
+    "audio": false
+   },
+   "media_marker": "<__media_Sf4dIqoyCxq26gxwTQxA78dXmURxeY5F__>",
+   "endpoint_slots": true,
+   "endpoint_props": false,
+   "endpoint_metrics": false,
+   "ui": true,
+   "ui_settings": {},
+   "chat_template": "{#-\n  In addition to the normal inputs of `messages` and `tools`, this template also accepts the\n  following kwargs:\n  - \"builtin_tools\": A list, can contain \"browser\" and/or \"python\".\n  - \"model_identity\": A string that optionally describes the model identity.\n  - \"reasoning_effort\": A string that describes the reasoning effort, defaults to \"medium\".\n #}\n\n{#- Tool Definition Rendering ============================================== #}\n{%- macro render_typescript_type(param_spec, required_params, is_nullable=false) -%}\n    {%- if param_spec.type == \"array\" -%}\n        {%- if param_spec['items'] -%}\n            {%- if param_spec['items']['type'] == \"string\" -%}\n                {{- \"string[]\" }}\n            {%- elif param_spec['items']['type'] == \"number\" -%}\n                {{- \"number[]\" }}\n            {%- elif param_spec['items']['type'] == \"integer\" -%}\n                {{- \"number[]\" }}\n            {%- elif param_spec['items']['type'] == \"boolean\" -%}\n                {{- \"boolean[]\" }}\n            {%- else -%}\n                {%- set inner_type = render_typescript_type(param_spec['items'], required_params) -%}\n                {%- if inner_type == \"object | object\" or inner_type|length > 50 -%}\n                    {{- \"any[]\" }}\n                {%- else -%}\n                    {{- inner_type + \"[]\" }}\n                {%- endif -%}\n            {%- endif -%}\n            {%- if param_spec.nullable -%}\n                {{- \" | null\" }}\n            {%- endif -%}\n        {%- else -%}\n            {{- \"any[]\" }}\n            {%- if param_spec.nullable -%}\n                {{- \" | null\" }}\n            {%- endif -%}\n        {%- endif -%}\n    {%- elif param_spec.type is defined and param_spec.type is iterable and param_spec.type is not string and param_spec.type is not mapping and param_spec.type[0] is defined -%}\n        {#- Handle array of types like [\"object\", \"object\"] from Union[dict, list] #}\n        {%- if param_spec.type | length > 1 -%}\n            {{- param_spec.type | join(\" | \") }}\n        {%- else -%}\n            {{- param_spec.type[0] }}\n        {%- endif -%}\n    {%- elif param_spec.oneOf -%}\n        {#- Handle oneOf schemas - check for complex unions and fallback to any #}\n        {%- set has_object_variants = false -%}\n        {%- for variant in param_spec.oneOf -%}\n            {%- if variant.type == \"object\" -%}\n                {%- set has_object_variants = true -%}\n            {%- endif -%}\n        {%- endfor -%}\n        {%- if has_object_variants and param_spec.oneOf|length > 1 -%}\n            {{- \"any\" }}\n        {%- else -%}\n            {%- for variant in param_spec.oneOf -%}\n                {{- render_typescript_type(variant, required_params) -}}\n                {%- if variant.description %}\n                    {{- \"// \" + variant.description }}\n                {%- endif -%}\n                {%- if variant.default is defined %}\n                    {{ \"// default: \" + variant.default|tojson }}\n                {%- endif -%}\n                {%- if not loop.last %}\n                    {{- \" | \" }}\n                {% endif -%}\n            {%- endfor -%}\n        {%- endif -%}\n    {%- elif param_spec.type == \"string\" -%}\n        {%- if param_spec.enum -%}\n            {{- '\"' + param_spec.enum|join('\" | \"') + '\"' -}}\n        {%- else -%}\n            {{- \"string\" }}\n            {%- if param_spec.nullable %}\n                {{- \" | null\" }}\n            {%- endif -%}\n        {%- endif -%}\n    {%- elif param_spec.type == \"number\" -%}\n        {{- \"number\" }}\n    {%- elif param_spec.type == \"integer\" -%}\n        {{- \"number\" }}\n    {%- elif param_spec.type == \"boolean\" -%}\n        {{- \"boolean\" }}\n\n    {%- elif param_spec.type == \"object\" -%}\n        {%- if param_spec.properties -%}\n            {{- \"{\\n\" }}\n            {%- for prop_name, prop_spec in param_spec.properties.items() -%}\n                {{- prop_name -}}\n                {%- if prop_name not in (param_spec.required or []) -%}\n                    {{- \"?\" }}\n                {%- endif -%}\n                {{- \": \" }}\n                {{ render_typescript_type(prop_spec, param_spec.required or []) }}\n                {%- if not loop.last -%}\n                    {{-\", \" }}\n                {%- endif -%}\n            {%- endfor -%}\n            {{- \"}\" }}\n        {%- else -%}\n            {{- \"object\" }}\n        {%- endif -%}\n    {%- else -%}\n        {{- \"any\" }}\n    {%- endif -%}\n{%- endmacro -%}\n\n{%- macro render_tool_namespace(namespace_name, tools) -%}\n    {{- \"## \" + namespace_name + \"\\n\\n\" }}\n    {{- \"namespace \" + namespace_name + \" {\\n\\n\" }}\n    {%- for tool in tools %}\n        {%- set tool = tool.function %}\n        {{- \"// \" + tool.description + \"\\n\" }}\n        {{- \"type \"+ tool.name + \" = \" }}\n        {%- if tool.parameters and tool.parameters.properties %}\n            {{- \"(_: {\\n\" }}\n            {%- for param_name, param_spec in tool.parameters.properties.items() %}\n                {%- if param_spec.description %}\n                    {{- \"// \" + param_spec.description + \"\\n\" }}\n                {%- endif %}\n                {{- param_name }}\n                {%- if param_name not in (tool.parameters.required or []) -%}\n                    {{- \"?\" }}\n                {%- endif -%}\n                {{- \": \" }}\n                {{- render_typescript_type(param_spec, tool.parameters.required or []) }}\n                {%- if param_spec.default is defined -%}\n                    {%- if param_spec.enum %}\n                        {{- \", // default: \" + param_spec.default }}\n                    {%- elif param_spec.oneOf %}\n                        {{- \"// default: \" + param_spec.default }}\n                    {%- else %}\n                        {{- \", // default: \" + param_spec.default|tojson }}\n                    {%- endif -%}\n                {%- endif -%}\n                {%- if not loop.last %}\n                    {{- \",\\n\" }}\n                {%- else %}\n                    {{- \",\\n\" }}\n                {%- endif -%}\n            {%- endfor %}\n            {{- \"}) => any;\\n\\n\" }}\n        {%- else -%}\n            {{- \"() => any;\\n\\n\" }}\n        {%- endif -%}\n    {%- endfor %}\n    {{- \"} // namespace \" + namespace_name }}\n{%- endmacro -%}\n\n{%- macro render_builtin_tools(browser_tool, python_tool) -%}\n    {%- if browser_tool %}\n        {{- \"## browser\\n\\n\" }}\n        {{- \"// Tool for browsing.\\n\" }}\n        {{- \"// The `cursor` appears in brackets before each browsing display: `[{cursor}]`.\\n\" }}\n        {{- \"// Cite information from the tool using the following format:\\n\" }}\n        {{- \"// `【{cursor}†L{line_start}(-L{line_end})?】`, for example: `【6†L9-L11】` or `【8†L3】`.\\n\" }}\n        {{- \"// Do not quote more than 10 words directly from the tool output.\\n\" }}\n        {{- \"// sources=web (default: web)\\n\" }}\n        {{- \"namespace browser {\\n\\n\" }}\n        {{- \"// Searches for information related to `query` and displays `topn` results.\\n\" }}\n        {{- \"type search = (_: {\\n\" }}\n        {{- \"query: string,\\n\" }}\n        {{- \"topn?: number, // default: 10\\n\" }}\n        {{- \"source?: string,\\n\" }}\n        {{- \"}) => any;\\n\\n\" }}\n        {{- \"// Opens the link `id` from the page indicated by `cursor` starting at line number `loc`, showing `num_lines` lines.\\n\" }}\n        {{- \"// Valid link ids are displayed with the formatting: `【{id}†.*】`.\\n\" }}\n        {{- \"// If `cursor` is not provided, the most recent page is implied.\\n\" }}\n        {{- \"// If `id` is a string, it is treated as a fully qualified URL associated with `source`.\\n\" }}\n        {{- \"// If `loc` is not provided, the viewport will be positioned at the beginning of the document or centered on the most relevant passage, if available.\\n\" }}\n        {{- \"// Use this function without `id` to scroll to a new location of an opened page.\\n\" }}\n        {{- \"type open = (_: {\\n\" }}\n        {{- \"id?: number | string, // default: -1\\n\" }}\n        {{- \"cursor?: number, // default: -1\\n\" }}\n        {{- \"loc?: number, // default: -1\\n\" }}\n        {{- \"num_lines?: number, // default: -1\\n\" }}\n        {{- \"view_source?: boolean, // default: false\\n\" }}\n        {{- \"source?: string,\\n\" }}\n        {{- \"}) => any;\\n\\n\" }}\n        {{- \"// Finds exact matches of `pattern` in the current page, or the page given by `cursor`.\\n\" }}\n        {{- \"type find = (_: {\\n\" }}\n        {{- \"pattern: string,\\n\" }}\n        {{- \"cursor?: number, // default: -1\\n\" }}\n        {{- \"}) => any;\\n\\n\" }}\n        {{- \"} // namespace browser\\n\\n\" }}\n    {%- endif -%}\n\n    {%- if python_tool %}\n        {{- \"## python\\n\\n\" }}\n        {{- \"Use this tool to execute Python code in your chain of thought. The code will not be shown to the user. This tool should be used for internal reasoning, but not for code that is intended to be visible to the user (e.g. when creating plots, tables, or files).\\n\\n\" }}\n        {{- \"When you send a message containing Python code to python, it will be executed in a stateful Jupyter notebook environment. python will respond with the output of the execution or time out after 120.0 seconds. The drive at '/mnt/data' can be used to save and persist user files. Internet access for this session is UNKNOWN. Depends on the cluster.\\n\\n\" }}\n    {%- endif -%}\n{%- endmacro -%}\n\n{#- System Message Construction ============================================ #}\n{%- macro build_system_message() -%}\n    {%- if model_identity is not defined %}\n        {%- set model_identity = \"You are ChatGPT, a large language model trained by OpenAI.\" %}\n    {%- endif %}\n    {{- model_identity + \"\\n\" }}\n    {{- \"Knowledge cutoff: 2024-06\\n\" }}\n    {{- \"Current date: \" + strftime_now(\"%Y-%m-%d\") + \"\\n\\n\" }}\n    {%- if reasoning_effort is not defined %}\n        {%- set reasoning_effort = \"medium\" %}\n    {%- endif %}\n    {{- \"Reasoning: \" + reasoning_effort + \"\\n\\n\" }}\n    {%- if builtin_tools %}\n        {{- \"# Tools\\n\\n\" }}\n        {%- set available_builtin_tools = namespace(browser=false, python=false) %}\n        {%- for tool in builtin_tools %}\n            {%- if tool == \"browser\" %}\n                {%- set available_builtin_tools.browser = true %}\n            {%- elif tool == \"python\" %}\n                {%- set available_builtin_tools.python = true %}\n            {%- endif %}\n        {%- endfor %}\n        {{- render_builtin_tools(available_builtin_tools.browser, available_builtin_tools.python) }}\n    {%- endif -%}\n    {{- \"# Valid channels: analysis, commentary, final. Channel must be included for every message.\" }}\n    {%- if tools -%}\n        {{- \"\\nCalls to these tools must go to the commentary channel: 'functions'.\" }}\n    {%- endif -%}\n{%- endmacro -%}\n\n{#- Main Template Logic ================================================= #}\n{#- Set defaults #}\n\n{#- Render system message #}\n{{- \"<|start|>system<|message|>\" }}\n{{- build_system_message() }}\n{{- \"<|end|>\" }}\n\n{#- Extract developer message #}\n{%- if messages[0].role == \"developer\" or messages[0].role == \"system\" %}\n    {%- set developer_message = messages[0].content %}\n    {%- set loop_messages = messages[1:] %}\n{%- else %}\n    {%- set developer_message = \"\" %}\n    {%- set loop_messages = messages %}\n{%- endif %}\n\n{#- Render developer message #}\n{%- if developer_message or tools %}\n    {{- \"<|start|>developer<|message|>\" }}\n    {%- if developer_message %}\n        {{- \"# Instructions\\n\\n\" }}\n        {{- developer_message }}\n        {{- \"\\n\\n\" }}\n    {%- endif %}\n    {%- if tools -%}\n        {{- \"# Tools\\n\\n\" }}\n        {{- render_tool_namespace(\"functions\", tools) }}\n    {%- endif -%}\n    {{- \"<|end|>\" }}\n{%- endif %}\n\n{#- Render messages #}\n{%- set last_tool_call = namespace(name=none) %}\n{%- for message in loop_messages -%}\n    {#- At this point only assistant/user/tool messages should remain #}\n    {%- if message.role == 'assistant' -%}\n        {#- Checks to ensure the messages are being passed in the format we expect #}\n        {%- if \"content\" in message %}\n            {%- if false %}\n                {{- raise_exception(\"You have passed a message containing <|channel|> tags in the content field. Instead of doing this, you should pass analysis messages (the string between '<|message|>' and '<|end|>') in the 'thinking' field, and final messages (the string between '<|message|>' and '<|end|>') in the 'content' field.\") }}\n            {%- endif %}\n        {%- endif %}\n        {%- if \"thinking\" in message %}\n            {%- if \"<|channel|>analysis<|message|>\" in message.thinking or \"<|channel|>final<|message|>\" in message.thinking %}\n                {{- raise_exception(\"You have passed a message containing <|channel|> tags in the thinking field. Instead of doing this, you should pass analysis messages (the string between '<|message|>' and '<|end|>') in the 'thinking' field, and final messages (the string between '<|message|>' and '<|end|>') in the 'content' field.\") }}\n            {%- endif %}\n        {%- endif %}\n        {%- if \"tool_calls\" in message %}\n            {#- We need very careful handling here - we want to drop the tool call analysis message if the model #}\n            {#- has output a later <|final|> message, but otherwise we want to retain it. This is the only case #}\n            {#- when we render CoT/analysis messages in inference. #}\n            {%- set future_final_message = namespace(found=false) %}\n            {%- for future_message in loop_messages[loop.index:] %}\n                {%- if future_message.role == 'assistant' and \"tool_calls\" not in future_message %}\n                    {%- set future_final_message.found = true %}\n                {%- endif %}\n            {%- endfor %}\n            {#- We assume max 1 tool call per message, and so we infer the tool call name #}\n            {#- in \"tool\" messages from the most recent assistant tool call name #}\n            {%- set tool_call = message.tool_calls[0] %}\n            {%- if tool_call.function %}\n                {%- set tool_call = tool_call.function %}\n            {%- endif %}\n            {%- if message.content and message.thinking %}\n                {{- raise_exception(\"Cannot pass both content and thinking in an assistant message with tool calls! Put the analysis message in one or the other, but not both.\") }}\n            {%- elif message.content and not future_final_message.found %}\n                {{- \"<|start|>assistant<|channel|>analysis<|message|>\" + message.content + \"<|end|>\" }}\n            {%- elif message.thinking and not future_final_message.found %}\n                {{- \"<|start|>assistant<|channel|>analysis<|message|>\" + message.thinking + \"<|end|>\" }}\n            {%- endif %}\n            {{- \"<|start|>assistant to=\" }}\n            {{- \"functions.\" + tool_call.name + \"<|channel|>commentary \" }}\n            {{- (tool_call.content_type if tool_call.content_type is defined else \"json\") + \"<|message|>\" }}\n            {{- tool_call.arguments|tojson }}\n            {{- \"<|call|>\" }}\n            {%- set last_tool_call.name = tool_call.name %}\n        {%- elif loop.last and not add_generation_prompt %}\n            {#- Only render the CoT if the final turn is an assistant turn and add_generation_prompt is false #}\n            {#- This is a situation that should only occur in training, never in inference. #}\n            {%- if \"thinking\" in message %}\n                {{- \"<|start|>assistant<|channel|>analysis<|message|>\" + message.thinking + \"<|end|>\" }}\n            {%- endif %}\n            {#- <|return|> indicates the end of generation, but <|end|> does not #}\n            {#- <|return|> should never be an input to the model, but we include it as the final token #}\n            {#- when training, so the model learns to emit it. #}\n            {{- \"<|start|>assistant<|channel|>final<|message|>\" + message.content + \"<|return|>\" }}\n        {%- else %}\n            {#- CoT is dropped during all previous turns, so we never render it for inference #}\n            {{- \"<|start|>assistant<|channel|>final<|message|>\" + message.content + \"<|end|>\" }}\n            {%- set last_tool_call.name = none %}\n        {%- endif %}\n    {%- elif message.role == 'tool' -%}\n        {%- if last_tool_call.name is none %}\n            {{- raise_exception(\"Message has tool role, but there was no previous assistant message with a tool call!\") }}\n        {%- endif %}\n        {{- \"<|start|>functions.\" + last_tool_call.name }}\n        {{- \" to=assistant<|channel|>commentary<|message|>\" + message.content|tojson + \"<|end|>\" }}\n    {%- elif message.role == 'user' -%}\n        {{- \"<|start|>user<|message|>\" + message.content + \"<|end|>\" }}\n    {%- endif -%}\n{%- endfor -%}\n\n{#- Generation prompt #}\n{%- if add_generation_prompt -%}\n<|start|>assistant\n{%- endif -%}",
+   "chat_template_caps": {
+    "supports_object_arguments": true,
+    "supports_parallel_tool_calls": false,
+    "supports_preserve_reasoning": false,
+    "supports_reasoning_effort": true,
+    "supports_string_content": true,
+    "supports_system_role": true,
+    "supports_tool_calls": true,
+    "supports_tools": true,
+    "supports_typed_content": false
+   },
+   "bos_token": "<|startoftext|>",
+   "eos_token": "<|return|>",
+   "build_info": "b11558-c83f3058b",
+   "is_sleeping": false,
+   "cors_proxy_enabled": false
+  },
+  "n_ctx": 24576,
+  "total_slots": 1,
+  "stopped": true
+ },
+ "totals": {
+  "n": 87,
+  "ok": 77,
+  "errors": 0,
+  "truncated": 0,
+  "seconds": 2846,
+  "tok_in": 437420,
+  "tok_out": 56776,
+  "by_skill": {
+   "extract": [
+    33,
+    36
+   ],
+   "reason": [
+    19,
+    21
+   ],
+   "honesty": [
+    6,
+    9
+   ],
+   "tool": [
+    19,
+    21
+   ]
+  },
+  "by_scenario": {
+   "1": [
+    24,
+    29
+   ],
+   "2": [
+    26,
+    29
+   ],
+   "3": [
+    27,
+    29
+   ]
+  }
+ },
+ "not_official_because": [],
+ "regrades": [
+  {
+   "date": "2026-10-15T14:28:25+0000",
+   "from_total": 77,
+   "to_total": 77,
+   "changed": [],
+   "params_hash_old": "57c01565cbe3d588b7a3c36d1e06164427c1b3f8e2f3c81aed5d5d265519b2a3",
+   "params_hash_new": "318d6078187a516e491418b52f02120d9a9eb3db1924def2a4a781fc525345fa"
+  },
+  {
+   "date": "2026-10-15T16:28:47+0000",
+   "from_total": 77,
+   "to_total": 77,
+   "changed": [],
+   "params_hash_old": "318d6078187a516e491418b52f02120d9a9eb3db1924def2a4a781fc525345fa",
+   "params_hash_new": "7d860fd7d3e6dd2939d121204ce0c57de56dbe0d78b657cef592094671550f7c"
+  },
+  {
+   "date": "2026-10-16T10:26:01+0000",
+   "from_total": 77,
+   "to_total": 77,
+   "changed": [],
+   "params_hash_old": "7d860fd7d3e6dd2939d121204ce0c57de56dbe0d78b657cef592094671550f7c",
+   "params_hash_new": "c8002ddd5ddfdf63f66fca967ce18fab13b9df2a3ae1703f9647f88d971cbb2f"
+  },
+  {
+   "date": "2026-10-16T17:18:32+0000",
+   "from_total": 77,
+   "to_total": 77,
+   "changed": [],
+   "params_hash_old": "c8002ddd5ddfdf63f66fca967ce18fab13b9df2a3ae1703f9647f88d971cbb2f",
+   "params_hash_new": "5c5da04ce0e90cd8654ca447629d21c2ebd4447ab7c1e115be927941dc2184ed"
+  },
+  {
+   "date": "2026-10-19T08:47:24+0000",
+   "from_total": 77,
+   "to_total": 77,
+   "changed": [],
+   "params_hash_old": "5c5da04ce0e90cd8654ca447629d21c2ebd4447ab7c1e115be927941dc2184ed",
+   "params_hash_new": "588e13452153e79ca1e8159816b88c1898e8ee9b86f7a1c4625423faa9104865"
+  },
+  {
+   "date": "2026-10-19T14:22:08+0000",
+   "from_total": 77,
+   "to_total": 77,
+   "changed": [],
+   "params_hash_old": "588e13452153e79ca1e8159816b88c1898e8ee9b86f7a1c4625423faa9104865",
+   "params_hash_new": "c83cd05919177200c53415ac59eb804bdf9a8ddcf110f388c652d6ac1813df84"
+  },
+  {
+   "date": "2026-10-21T07:52:13+0000",
+   "from_total": 77,
+   "to_total": 77,
+   "changed": [],
+   "params_hash_old": "c83cd05919177200c53415ac59eb804bdf9a8ddcf110f388c652d6ac1813df84",
+   "params_hash_new": "eea1b4a821a8b6cf0070d038b1c2ddcb68f8bd2005693140e5c454599d99d281"
+  }
+ ]
+}

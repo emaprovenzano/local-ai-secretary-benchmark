@@ -1,0 +1,46 @@
+{
+ "id": "V24",
+ "level": 3,
+ "points_max": 4,
+ "points": 4,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 92.8
+ },
+ "seconds": 92.8,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Cosa abbiamo deciso sull'export CSV su lumen?",
+   "risposta": "Ecco un riassunto di quello che abbiamo deciso e dello stato attuale sull'export CSV di Lumen:\n\n---\n\n**Decisioni chiave:**\n\n- **D-005 (2026-09-19)** — Export CSV sincrono dentro la richiesta HTTP.\n- **D-008 (2026-10-03)** — Export CSV **asincrono** via worker `ct-worker`, con risposta API contenente un *job id*. Sostituisce D-005 perché l'approccio sincrono andava in timeout e consumava troppa memoria.\n\n**Stato attuale (al 2026-10-11):**\n\n| Task | Stato |\n|------|-------|\n| T-115 Endpoint export CSV asincrono | Done |\n| T-117 Endpoint stato job export | Done |\n| T-118 Worker per export CSV asincrono | In review, PR #31 |\n| T-126 Documentare il flusso di export | Next (non ancora iniziato) |\n\n**Proposte in coda:**\n- T-130 Rate limiting sulle API pubbliche\n- T-131 Dashboard delle metriche di export\n\nIn pratica: la migrazione a export asincrono è quasi completa — l'endpoint e lo stato del job sono fatti, il worker è in review su PR #31. Rimane da fare la documentazione del flusso.",
+   "rc": 0,
+   "secondi": 92.77,
+   "stderr_tail": "\nsession_id: 20261020_122425_eb0e9a\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-tuning-local-hermes-puroAB2-V24",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-21T07:09:31+0000",
+   "from": 4,
+   "to": 4
+  }
+ ]
+}

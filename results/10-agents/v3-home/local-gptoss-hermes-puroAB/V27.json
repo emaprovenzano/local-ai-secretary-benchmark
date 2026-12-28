@@ -1,0 +1,51 @@
+{
+ "id": "V27",
+ "level": 4,
+ "points_max": 5,
+ "points": 5,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 62.6
+ },
+ "seconds": 62.6,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Come funziona la logica delle checklist di rilascio?",
+   "risposta": "La checklist di rilascio è un file markdown presente in `progetti/<progetto>/checklist‑rilascio.md`.  \nOgni voce può avere uno dei tre stati:\n\n- `[x]` – completata  \n- `[ ]` – da fare  \n- `[!]` – bloccante: un problema aperto che impedisce il rilascio  \n\n**Regole principali**\n\n1. Si può rilasciare solo se tutte le voci obbligatorie, marcate `(obbl.)`, sono `[x]`.  \n2. Una voce `[!]` blocca il rilascio fino a che non diventi `[x]`; il problema va segnalato al responsabile.  \n3. Le voci facoltative possono restare `[ ]`; dovrebbero essere elencate nelle note di rilascio come lavoro rimandato.  \n4. Il certificato TLS deve avere almeno 14 giorni di validità al giorno del rilascio.  \n5. Il rilascio è previsto dal lunedì al giovedì, mai il venerdì.",
+   "rc": 0,
+   "secondi": 62.6,
+   "stderr_tail": "\nsession_id: 20261020_104540_d02357\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-home-local-gptoss-hermes-puroAB-V27",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-20T09:55:56+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-21T07:09:29+0000",
+   "from": 5,
+   "to": 5
+  }
+ ]
+}

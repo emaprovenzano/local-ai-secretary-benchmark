@@ -1,0 +1,56 @@
+{
+ "id": "V30",
+ "level": 4,
+ "points_max": 5,
+ "points": 5,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 76.0
+ },
+ "seconds": 76.0,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Su lumen, quale task in Next, una volta completato, sblocca un task bloccato?",
+   "risposta": "Il task è **T-125** (\"Correggere la location nginx per /.well-known\").\n\nUna volta completato, sblocca **T-120** (\"Rinnovare il certificato di api.lumen.example\"), che è bloccato perché il rinnovo fallisce per timeout del challenge http-01, il quale dipende dalla corretta configurazione nginx della path `/.well-known/acme-challenge`.",
+   "rc": 0,
+   "secondi": 76.02,
+   "stderr_tail": "\nsession_id: 20261020_095740_59e241\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-home-local-hermes-puro-V30",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-20T08:12:31+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T09:55:56+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-21T07:09:29+0000",
+   "from": 5,
+   "to": 5
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "id": "V24",
+ "level": 3,
+ "points_max": 4,
+ "points": 4,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 88.4
+ },
+ "seconds": 88.4,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Cosa abbiamo deciso sull'export CSV su lumen?",
+   "risposta": "Ecco cosa abbiamo deciso sull'export CSV su Lumen:\n\n**Evoluzione:**\n\n1. **D-005 (2026-09-19)** — Export CSV sincrono, dentro la richiesta HTTP. È stato poi superato.\n2. **D-008 (2026-10-03)** — Export CSV **asincrono via worker** (`ct-worker`). L'API risponde con un `job id` invece di aspettare la generazione. Motivo: il metodo sincrono andava in timeout e consumava troppa memoria.\n\n**Stato attuale:**\n\n- Il task **T-115** (endpoint export CSV asincrono) è **fatto** (2026-10-03).\n- Il task **T-117** (endpoint stato job export) è **fatto** (2026-10-09).\n- Il task **T-118** (worker per export CSV asincrono) è in **doing**, in review (PR #31).\n- C'è **T-131** in proposta: *Dashboard delle metriche di export*.\n\nIn sintesi: l'architettura è passata da sync → async con job id + worker. Manca solo la parte worker (T-118) per chiudere il flusso completo.",
+   "rc": 0,
+   "secondi": 88.37,
+   "stderr_tail": "\nsession_id: 20261019_211233_1d8e04\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-home-local-hermes-puroAB-V24",
+ "today": "2026-10-19",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-20T08:12:31+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-20T09:55:56+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-21T07:09:30+0000",
+   "from": 4,
+   "to": 4
+  }
+ ]
+}

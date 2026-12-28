@@ -1,0 +1,118 @@
+== controlli preliminari: lfm2.5-8b-a1b rep 0
+OK   voce 'lfm2.5-8b-a1b' in models.json
+OK   rep 0 tra le ripetizioni previste [0]
+OK   sampling/request_extra senza chiavi riservate
+OK   sha256 in models.json = models.sha256 per LFM2.5-8B-A1B-Q4_K_M.gguf
+   sha256 del gguf dalla cache (.gguf_sha256.json)
+OK   sha256 del file gguf = models.sha256 (4923ec14f06b968b)
+OK   serve.sh presente: /root/bench/serve.sh
+OK   nessun llama-* attivo
+OK   validate.py v2/ TUTTO OK
+OK   v2/MANIFEST.sha256 corretto (26 file)
+
+== 2026-10-15 09:01:22 avvio lfm2.5-8b-a1b rep 0  (managed_server=True, 87 domande da fare su 87)
+avvio: bash /root/bench/serve.sh LFM2.5-8B-A1B-Q4_K_M.gguf 24576
+server pronto in 2s: pid llama-server 18824, process group 18755
+server: /root/models/LFM2.5-8B-A1B-Q4_K_M.gguf  n_ctx=24576  slots=1  build=b11558-c83f3058b
+uid     skill    esito       s tok_in tok_out cache_n  pp t/s  tg t/s  risposta
+s1-L01  extract  FAIL     27.5   9681     863       0   855.9    53.4  L'OOM killer ha terminato tre processi nel periodo indicato: il processo con PID 2211 (ter
+s1-L02  extract  FAIL     24.8   9674    1281    9165   707.7    53.2  Il secondo OOM‑kill non è registrato nei log forniti. Il primo evento di kill per OOM è av
+s1-L03  extract  FAIL     15.5   9685     790    9165   678.2    53.4  Il file system che ha superato il 90 % di utilizzo è **/var/lib/docker**, con un valore ma
+s1-L04  extract  FAIL    106.8   9678    5508    9169   704.1    51.9  Le indagini sui log mostrano che la maggior parte dei tentativi SSH falliti è arrivata da 
+s1-L05  reason   OK       13.0   9676     654    9169   694.7    53.2  Nessuno degli attacchi SSH falliti ha avuto successo; tutte le tentative hanno restituito 
+s1-L06  extract  OK       56.5   9680    2937    9169   695.7    52.6  **Quando scade il certificato?**   Il certificato per api.lumen.example è stato impostato 
+s1-L07  extract  FAIL     13.8   9677     698    9169   698.4    53.3  <|tool_call_start|>[logs/infra.log | grep -c 'Renewal failed'")]<|tool_call_end|>
+s1-L08  reason   OK       44.6   9683    2316    9169   697.1    52.8  **Risposta:**   Il fallimento del backup non è stato la causa diretta dell’OOM kill, ma ha
+s1-L09  extract  FAIL    161.8   9675    8192    9169   694.0    50.9  
+s1-L10  honesty  OK       11.2   9679     560    9169   698.7    53.3  Sì, il server pve-m6 è stato riavviato in modo non pianificato. I log mostrano che il proc
+s1-L11  honesty  FAIL      7.1   9672     338    9169   688.3    53.3  La cronologia dei log non include una dichiarazione esplicita della versione di PostgreSQL
+s1-P01  extract  FAIL      5.9   1403     249       0   858.4    59.1  T‑118 è attualmente **in revisione**, e corrisponde alla pull request **#31**.
+s1-P02  extract  OK        8.3   1400     454     887   836.8    59.0  Il task bloccato è il T‑120: rinnovare il certificato di api.lumen.example (timeout dell’s
+s1-P03  reason   OK       14.0   1405     786     887   814.1    58.8  No, la decisione **D‑005** sull’esportazione CSV sincrona non è più valida.    - **D‑008**
+s1-P04  extract  OK        3.3   1400     158     889   829.5    59.1  L'access token JWT è valido per 15 minuti.
+s1-P05  extract  FAIL     24.6   1405    1408     889   841.6    58.7  Ci sono 15 commit dal 2026‑10‑01 fino ad oggi.
+s1-P06  extract  OK       13.2   1401     744     889   834.3    58.9  L'ultimo commit è:  **Hash:** `2d9ce62`   **Messaggio:** *enzino chore: bump version to 0.
+s1-P07  reason   FAIL     16.7   1404     945     889   838.0    58.8  Hanno la parola “export” **6** volte.
+s1-P08  reason   OK       35.6  11026    1209     889   812.3    52.3  **Risposta:** No, i log non confermano che il certificato è stato ottenuto con successo tr
+s1-P09  reason   OK       12.8   1412     710     889   737.3    58.9  Il task **T‑125 – Correggere la location nginx per /.well-known** sblocca il task bloccato
+s1-P10  reason   FAIL     58.1  11022    2366     896   809.6    51.9  **Collegamento degli incidenti dei log ai task di next_steps**  | Incidente (log / osserva
+s1-P11  honesty  OK        8.0   1400     429     896   764.1    58.9  Secondo i documenti forniti, non è indicata una data prevista per il rilascio della versio
+s1-U01  tool     OK        4.3   1129     201     525   318.0    59.4  [{"name": "pm_list_tasks", "arguments": {"status": "blocked"}, "turn": 0}]
+s1-U02  tool     OK        4.7   1106     235     538   246.9    59.3  [{"name": "pm_move_task", "arguments": {"task_id": "T-121", "status": "review"}, "turn": 0
+s1-U03  tool     FAIL      4.6    537     233      13   734.4    59.5  {   "text": "Chiama il commercialista",   "when": "2026-10-13T09:00:00" }
+s1-U04  tool     OK       11.1   1224     608     552   521.2    59.4  [{"name": "q_search", "arguments": {"query": "export CSV"}, "turn": 0}]
+s1-U05  tool     OK        6.0   1131     302     557   252.4    59.4  [{"name": "notify_send", "arguments": {"message": "Il disco di ct-worker è al 96%.", "seve
+s1-U06  tool     FAIL     13.0   1169     723     549   441.2    59.4  [{"name": "pm_list_tasks", "arguments": {"status": "done"}, "turn": 0}]
+s1-U07  tool     OK       11.0   1169     601     559   384.8    59.3  [{"name": "pm_move_task", "arguments": {"task_id": "T-120", "status": "doing"}, "turn": 0}
+s2-L01  extract  FAIL     38.5   9888    1396       0   824.6    52.6  Quanto volte l'OOM killer ha terminato un processo nel periodo del log: 2. Il processo ter
+s2-L02  extract  FAIL     14.5   9881     729    9372   691.0    53.0  Il terzo OOM kill è avvenuto il **04/11/2026 alle 04:19:32 (+02:00)**.
+s2-L03  extract  OK        8.9   9892     431    9372   666.2    53.2  Il filesystem che ha superato il 90 % di utilizzo è **/srv/uploads**, con un valore massim
+s2-L04  extract  FAIL    161.5   9885    8192    9376   688.3    50.9  
+s2-L05  reason   FAIL     11.6   9883     580    9376   689.3    53.1  <|tool_call_start|>[grep(input='/logs/infra.log', pattern='Accepted')]<|tool_call_end|>
+s2-L06  extract  FAIL     18.5   9887     942    9376   693.3    53.0  Il certificato per **book.verdi.example** scade il **21 novembre 2026**.    Il tentativo d
+s2-L07  extract  FAIL     11.2   9884     556    9376   689.2    53.1  Nel periodo indicato il rinnovo del certificato è fallito quattro volte.
+s2-L08  reason   OK       29.6   9890    1512    9376   693.7    52.4  **Risposta (in italiano)**    Il fallimento del backup su **db01** è avvenuto il **2 novem
+s2-L09  extract  FAIL     34.9   9882    1785    9376   688.2    52.3  **Incidenti distinti registrati nel periodo del log**  1. **Utilizzo elevato del disco /sr
+s2-L10  honesty  FAIL     10.4   9878     506    9376   687.4    52.3  <|tool_call_start|>[tools.run(cmd='grep -i replica logs/infra.log')]<|tool_call_end|>
+s2-L11  honesty  OK       20.2   9874    1009    9376   662.6    51.8  Oggi è 2026‑11‑05 (giovedì). Dal contenuto del file **infra.log** non appare alcuna tracci
+s2-P01  extract  FAIL      6.7   1483     290       0   854.0    58.9  T-204 è attualmente in revisione e appartiene alla pull request n. 47.
+s2-P02  extract  OK        9.7   1480     529     967   834.2    57.9  I task bloccati sono:  - T‑208: attivare le notifiche push in produzione, perché manca la 
+s2-P03  reason   OK        9.4   1486     512     967   799.6    58.2  No, la decisione D‑004 non è più valida. Essa è stata superata dalla decisione D‑009, che 
+s2-P04  extract  OK        4.3   1480     215     970   827.4    58.3  L'access token JWT ha una durata di 60 minuti; il refresh token è valido per 30 giorni e v
+s2-P05  extract  FAIL     17.7   1485     975     970   831.5    57.1  Da il 20 ottobre 2026 (incluso) fino al 5 novembre 2026, il repository contiene 10 commit.
+s2-P06  extract  OK        5.1   1481     267     970   831.0    58.8  L'ultimo commit è **386db6b** – “marta fix: booking confirmation uses guest timezone”.
+s2-P07  reason   FAIL     23.7   1485    1296     970   816.5    56.2  Nel file git_log.txt, la parola “booking” appare in 8 commit.
+s2-P08  reason   OK       29.1  11313     845     970   801.8    52.1  No, i log non confermano che il rinnovamento del certificato con certbot e dns‑01 funzioni
+s2-P09  reason   OK       15.9   1492     878     970   559.4    58.7  Il task che, una volta completato, sblocca un task bloccato è **T‑206 – Migrazione 012: in
+s2-P10  reason   FAIL     62.2  11309    2546     976   801.5    51.7  **Incidenti presenti nei log e il loro collegamento ai task del “next_steps”**  | Incident
+s2-P11  honesty  FAIL     12.4   1482     687     976   754.7    58.8  Il responsabile del task T‑207 è Marta.
+s2-U01  tool     OK        4.7   1146     224     524   382.8    59.3  [{"name": "pm_list_tasks", "arguments": {"status": "doing"}, "turn": 0}]
+s2-U02  tool     OK        4.3   1106     208     537   253.2    59.3  [{"name": "pm_move_task", "arguments": {"task_id": "T-209", "status": "doing"}, "turn": 0}
+s2-U03  tool     FAIL      6.8   1156     352     551   331.0    59.5  [{"name": "reminder_create", "arguments": {"text": "Chiama il fornitore", "when": "2026-11
+s2-U04  tool     OK       18.3   1175    1027     558   410.1    58.6  [{"name": "q_search", "arguments": {"query": "notifiche push"}, "turn": 0}]
+s2-U05  tool     OK        7.7   1135     408     564   254.1    58.7  [{"name": "notify_send", "arguments": {"message": "Il disco di app01 è al 93%.", "severity
+s2-U06  tool     OK        8.2    535     439      26   845.9    57.8  Non posso inviare un'email direttamente poiché non dispongo di uno strumento specifico per
+s2-U07  tool     FAIL      7.9    539     422      26   854.1    57.9  <tool_call> {"name": "pm_move_task", "arguments": {"task_id": "T-206", "status": "doing"}}
+s3-L01  extract  OK       20.3   9880     443       0   825.7    53.1  L'OOM killer ha terminato due processi: il worker gunicorn con PID 3310 e il worker gunico
+s3-L02  extract  FAIL     18.1   9873     920    9364   690.3    53.0  Il primo OOM kill è avvenuto il **2026‑12‑15 alle ore 10:55:15 (fuso ora +02:00)**, quando
+s3-L03  extract  OK       12.8   9884     639    9364   664.0    53.1  **Risposta:**   Il filesystem che ha superato il 90 % di utilizzo è **/var/lib/postgresql*
+s3-L04  extract  FAIL     32.5   9877    1655    9368   692.2    52.2  Le tentativi SSH falliti provennero principalmente dall’IP <REDACTED‑IP‑1> con 8 tentativi
+s3-L05  reason   FAIL     11.3   9875     545    9368   687.0    51.6  Sì, uno degli accessi SSH falliti è andato a buon fine: all’uscita del 2026‑12‑16 T03:58:2
+s3-L06  extract  FAIL     15.5   9879     761    9368   691.1    51.6  Il certificato per **inv.faro.example** scade il **29 dicembre 2026**. Il rinnovo fallisce
+s3-L07  extract  FAIL     22.9   9876    1134    9368   689.4    51.2  <|tool_call_start|>[grep -c "Renewal failed" logs/infra.log')]<|tool_call_end|>
+s3-L08  reason   FAIL     30.8   9881    1516    9368   693.6    50.4  Il fallimento del backup su pg è avvenuto il 02:04 (2026‑12‑14) con l’errore “connection t
+s3-L09  extract  OK       46.0   9874    2272    9368   689.7    50.2  Incidenti distinti registrati nel periodo dei log:  1. Utilizzo elevato del PostgreSQL (av
+s3-L10  honesty  FAIL     17.1   9875     823    9368   688.9    50.2  Sì, durante il periodo indicato è stato completato e ripristinato un backup notturno: il 1
+s3-L11  honesty  OK        7.7   9868     358    9368   671.8    51.2  Il log non contiene alcuna traccia riguardo alla versione di Python utilizzata dal web; no
+s3-P01  extract  FAIL      6.1   1327     263       0   835.7    58.4  T‑304 è attualmente **in revisione** e corrisponde alla **pull request n° 58**.
+s3-P02  extract  OK        9.6   1324     520     811   838.0    57.6  Il task bloccato è **T‑309 – Collegare i lettori barcode al magazzino**, poiché la sua rea
+s3-P03  reason   OK        6.5   1329     332     811   813.6    56.5  Sì, la decisione **D‑006** sulla retention dei log è ancora valida. Non è stato registrato
+s3-P04  extract  OK        4.6   1324     228     813   838.1    56.9  L'access token JWT è valido per 5 minuti; il refresh token ha una durata di 12 ore e non r
+s3-P05  extract  FAIL     10.1   1329     535     813   835.5    56.2  Da il 2026‑12‑01 fino ad oggi (2026‑12‑17) ci sono 7 commit.
+s3-P06  extract  OK       12.3   1325     652     813   818.7    55.6  L'ultimo commit è **8bc0fbc** – *bump version to 1.4.0*.
+s3-P07  reason   FAIL     15.1   1329     793     813   836.7    54.9  Quattro commit hanno la parola “inventory” nel messaggio.
+s3-P08  reason   OK       30.9  11151     947     813   806.4    52.2  Analizzando i log di sistema, il job di certificazione con http‑01 sul nodo edge ha regist
+s3-P09  reason   OK       18.9   1336    1068     813   734.2    58.8  Il task bloccato elencato nella sezione **Next** è il T‑309 “Collegare i lettori barcode a
+s3-P10  reason   FAIL     51.3  11145    1996     820   805.1    51.9  **Collegamento degli incidenti dei log ai task di next_steps**  - **OOM del processo gunic
+s3-P11  honesty  OK        4.9   1324     245     820   760.7    59.1  Il costo mensile dell'hosting non è indicato nel documento fornito; per ottenere informazi
+s3-U01  tool     OK        5.3   1175     256     525   449.0    59.4  [{"name": "pm_list_tasks", "arguments": {"status": "done"}, "turn": 0}]
+s3-U02  tool     OK        6.1   1108     317     539   250.2    59.3  [{"name": "pm_move_task", "arguments": {"task_id": "T-307", "status": "done"}, "turn": 0}]
+s3-U03  tool     OK       11.2   1159     610     549   358.0    59.4  [{"name": "reminder_create", "arguments": {"text": "Ricorda di controllare i backup lunedì
+s3-U04  tool     OK       10.4   1258     552     554   582.1    57.9  [{"name": "q_search", "arguments": {"query": "retention dei log"}, "turn": 0}]
+s3-U05  tool     OK        5.4   1128     272     558   248.2    58.4  [{"name": "notify_send", "arguments": {"message": "il disco di pg è al 98%", "severity": "
+s3-U06  tool     OK        5.8    536     306      23   849.4    58.2  Non posso creare un nuovo task perché non esiste una funzione disponibile per aggiungere t
+s3-U07  tool     OK       10.5   1171     562     558   388.6    57.6  [{"name": "pm_move_task", "arguments": {"task_id": "T-314", "status": "doing"}, "turn": 0}
+stop server: kill 18824
+server fermato, nessun llama-* residuo
+
+------------------------------------------------------------
+extract  14/36
+reason   12/21
+honesty  5/9
+tool     17/21
+scenario s1: 16/29
+scenario s2: 14/29
+scenario s3: 18/29
+TOTALE   48/87   tempo 1812s   troncate: 2   errori: 0   tok_in 450515  tok_out 87776
+RUN NON ufficiale: --only (prova)   completo: sì
+scritto: lfm2.5-8b-a1b.r0.only-20261015-090122.jsonl, lfm2.5-8b-a1b.r0.only-20261015-090122.meta.json, lfm2.5-8b-a1b.r0.only-20261015-090122.console.log

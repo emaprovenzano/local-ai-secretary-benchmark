@@ -1,0 +1,1 @@
+Qwen3.8-27B-UD-Q4_K_M.gguf                 CPU      thr=10 ngl=-1 fa=-1 d=0 tg32        2.50 ± 0.00

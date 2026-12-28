@@ -1,0 +1,4 @@
+gemma-4-12B-it-qat-UD-Q4_K_XL.gguf         Vulkan   thr=6 ngl=99 fa=0 ub=512 d=0 pp512     203.24 ± 1.11
+gemma-4-12B-it-qat-UD-Q4_K_XL.gguf         Vulkan   thr=6 ngl=99 fa=0 ub=512 d=0 tg128       9.78 ± 0.52
+gemma-4-12B-it-qat-UD-Q4_K_XL.gguf         Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 pp512     211.29 ± 0.51
+gemma-4-12B-it-qat-UD-Q4_K_XL.gguf         Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 tg128       9.50 ± 0.78

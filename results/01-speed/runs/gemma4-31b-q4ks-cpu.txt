@@ -1,0 +1,1 @@
+gemma-4-31B-it-Q4_K_S.gguf                 CPU      thr=10 ngl=-1 fa=-1 d=0 tg32        2.84 ± 0.00

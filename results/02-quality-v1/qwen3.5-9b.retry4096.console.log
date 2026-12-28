@@ -1,0 +1,16 @@
+server: /root/models/Qwen3.5-9B-Q4_K_M.gguf  n_ctx=20480  build=b11558-c83f3058b
+id   skill    esito      s tok_in tok_out  pp t/s  tg t/s  risposta
+L04  extract  OK     162.4  12583    1753   182.3    11.0  Analizzando i log di `infra.log`, ho identificato i tentativi SSH falliti.  ## Risultato  
+L08  reason   FAIL   413.3  12591    4096   185.1    10.0  
+L09  extract  FAIL   415.3  12584    4096   182.6     9.9  Ecco l'elenco degli incidenti distinti rilevati nei log dal **9 ottobre al 11 ottobre 2026
+P05  extract  FAIL   391.1   1650    4096   217.9    10.5  
+P07  reason   OK     350.9   1643    3641   216.5    10.5  Analizzando il file `project/git_log.txt`, ci sono **7** commit che contengono la parola '
+merge: sostituite 5 righe in qwen3.5-9b.jsonl, totali ricalcolati su 29 righe
+
+------------------------------------------------------------
+extract  10/12
+reason   6/7
+honesty  3/3
+tool     6/7
+TOTALE   25/29   tempo totale 3963s   troncate (finish=length): 3   errori: 0
+scritto: results/qwen3.5-9b.csv, .jsonl, .meta.json, summary.csv

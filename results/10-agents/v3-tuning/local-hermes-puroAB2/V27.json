@@ -1,0 +1,46 @@
+{
+ "id": "V27",
+ "level": 4,
+ "points_max": 5,
+ "points": 5,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 93.6
+ },
+ "seconds": 93.6,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Come funziona la logica delle checklist di rilascio?",
+   "risposta": "Ecco come funziona la logica delle checklist di rilascio.\n\n**Dove**\nOgni progetto (`lumen`, `verdi`, `faro`) ha un file `progetti/<nome>/checklist-rilascio.md` con le verifiche per il rilascio.\n\n**Tre stati per ogni voce**\n- `[x]` — fatta\n- `[ ]` — da fare\n- `[!]` — bloccante: c'è un problema aperto che impedisce di completarla\n\n**Regole per rilasciare**\n\n1. **Tutte le voci `(obbl.)` devono essere `[x]`**. Se anche una sola voce obbligatoria non è pronta, il rilascio non si può fare.\n2. **Un `[!]` blocca il rilascio** finché non torna `[x]`, indipendentemente dalle altre voci. Va segnalata al responsabile del progetto.\n3. **Le voci facoltative** possono restare `[ ]`, ma devono essere elencate nelle note di rilascio come lavoro rimandato.\n4. **Certificato TLS**: deve avere almeno 14 giorni di validità il giorno del rilascio.\n5. **Finestra di rilascio**: solo dal lunedì al giovedì, mai il venerdì.\n\n**Esempio pratico**\nLa checklist di `verdi` 1.2.0 ha una voce `[!]` sul certificato TLS — quindi il rilascio è bloccato finché T-211 non viene risolto. La checklist di `faro` 1.4.0 ha tutto `[x]`, quindi è pronta al rilascio.\n\nVuoi che controlli lo stato attuale di uno di questi progetti?",
+   "rc": 0,
+   "secondi": 93.56,
+   "stderr_tail": "\nsession_id: 20261020_122852_498307\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-tuning-local-hermes-puroAB2-V27",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-20T10:45:34+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-21T07:09:31+0000",
+   "from": 5,
+   "to": 5
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "id": "V24",
+ "level": 3,
+ "points_max": 4,
+ "points": 4,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 101.9
+ },
+ "seconds": 101.9,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Cosa abbiamo deciso sull'export CSV su lumen?",
+   "risposta": "Ho trovato le informazioni. Ecco la decisione:\n\n**D-008 — Export CSV asincrono via worker** (2026-10-03):\n\nL'export CSV è stato spostato da sincrono ad asincrono. Prima (D-005, 2026-09-19) l'export era sincrono dentro la richiesta HTTP — andava in timeout e consumava molta memoria.\n\nCon D-008, l'export è diventato un **job asincrono eseguito da `ct-worker`**; l'API risponde immediatamente con un **job id**, e chi ha fatto la richiesta può poi interrogare un endpoint di stato per sapere quando è pronto.\n\nIl PR #31 è stato creato e ha ricevuto feedback (in review secondo il verbale). Il task T-131 per la \"Dashboard delle metriche di export\" è ancora in \"Proposte\".",
+   "rc": 0,
+   "secondi": 101.92,
+   "stderr_tail": "\nsession_id: 20261020_092846_a3aea4\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-home-local-hermes-puro-V24",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-20T08:12:31+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-20T09:55:56+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-21T07:09:29+0000",
+   "from": 4,
+   "to": 4
+  }
+ ]
+}

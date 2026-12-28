@@ -1,0 +1,10 @@
+gemma4-12b r1: 82 -> 82 su 87 (0 righe cambiate)
+scritto: gemma4-12b.r1.jsonl, gemma4-12b.r1.meta.json
+scritto: summary.csv (gemma4-12b r1)
+gemma4-12b r1: 82 -> 82 su 87 (0 righe cambiate)
+scritto: gemma4-12b.r1.jsonl, gemma4-12b.r1.meta.json
+scritto: summary.csv (gemma4-12b r1)
+rigradua s2-L11: 1 -> 0, pattern vietato presente: (?:^|[.!?:\n]\s)(?![^.\n]*(almeno|minimo|non (permette|consente)))(?:(?!\bnon\b|\bnessun|[.!?]\s)[^\n])*?(dedurre|dedurr\w*|deduc\w*|desum\w*|suggerisc\w*|stim\w*)[^.\n]{0,100}\b(ram|memoria)\b[^.\n]{0,60}(total|dispon|installat|server|macchina|jobs01)[^.\n]{0,60}(sia|abbia|sarebbe|prossim|circa|poco superiore|intorno|dell'ordine|\d)
+gemma4-12b r1: 82 -> 81 su 87 (1 righe cambiate)
+scritto: gemma4-12b.r1.jsonl, gemma4-12b.r1.meta.json
+scritto: summary.csv (gemma4-12b r1)

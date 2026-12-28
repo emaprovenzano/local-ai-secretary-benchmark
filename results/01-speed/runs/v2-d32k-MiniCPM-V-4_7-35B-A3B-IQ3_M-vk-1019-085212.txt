@@ -1,0 +1,2 @@
+MiniCPM-V-4_7-35B-A3B-IQ3_M.gguf           Vulkan   thr=6 ngl=99 fa=1 ub=512 d=32768 tg128      22.04 ± 0.05
+MiniCPM-V-4_7-35B-A3B-IQ3_M.gguf           Vulkan   thr=6 ngl=99 fa=1 ub=512 d=32768 tg128      22.28 ± 0.07

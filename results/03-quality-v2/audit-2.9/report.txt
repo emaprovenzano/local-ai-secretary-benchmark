@@ -1,0 +1,6 @@
+PASS: letti 100, grader giusto 95, sbagliato 3, dubbi 2; errori 3/100 = 3.0% (Wilson 95% 1.0-8.5%)
+FAIL: letti 115, grader giusto 113, sbagliato 2, dubbi 0; errori 2/115 = 1.7% (Wilson 95% 0.5-6.1%)
+  extract {('PASS', 'OK'): 25, ('FAIL', 'OK'): 56, ('FAIL', 'NO'): 1}
+  honesty {('PASS', 'OK'): 23, ('PASS', 'NO'): 2, ('FAIL', 'OK'): 23}
+  reason {('PASS', 'OK'): 23, ('PASS', '?'): 1, ('PASS', 'NO'): 1, ('FAIL', 'OK'): 19, ('FAIL', 'NO'): 1}
+  tool {('PASS', 'OK'): 24, ('PASS', '?'): 1, ('FAIL', 'OK'): 15}

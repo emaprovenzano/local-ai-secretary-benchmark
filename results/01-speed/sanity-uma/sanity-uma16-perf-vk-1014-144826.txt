@@ -1,0 +1,2 @@
+gemma-4-31B-it-Q4_K_S.gguf                 Vulkan   thr=6 ngl=99 fa=-1 ub=512 d=0 pp64       54.26 ± 0.00
+gemma-4-31B-it-Q4_K_S.gguf                 Vulkan   thr=6 ngl=99 fa=-1 ub=512 d=0 tg16        4.09 ± 0.00

@@ -1,0 +1,52 @@
+== controlli preliminari: qwen3.6-35b-a3b-nothink-cnt rep 0
+OK   voce 'qwen3.6-35b-a3b-nothink-cnt' in models-conteggi.json
+OK   rep 0 tra le ripetizioni previste [0, 1, 2]
+OK   sampling/request_extra senza chiavi riservate
+OK   sha256 in models.json = models.sha256 per Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf
+   sha256 del gguf dalla cache (.gguf_sha256.json)
+OK   sha256 del file gguf = models.sha256 (a832b9689925f1bd)
+OK   serve.sh presente: /root/bench/serve.sh
+OK   nessun llama-* attivo
+OK   validate.py v2/ TUTTO OK
+OK   v2/MANIFEST.sha256 corretto (26 file)
+OK   file di output assente
+
+== 2026-10-21 10:52:02 avvio qwen3.6-35b-a3b-nothink-cnt rep 0  (managed_server=True, 21 domande da fare su 21)
+avvio: bash /root/bench/serve.sh Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf 24576
+server pronto in 16s: pid llama-server 12452, process group 12383
+server: /root/models/Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf  n_ctx=24576  slots=1  build=b11558-c83f3058b
+uid     skill    esito       s tok_in tok_out cache_n  pp t/s  tg t/s  risposta
+s1-L01  extract  OK       64.4  26741     196   13292   153.3    20.2  [{"name": "file_grep", "arguments": {"file": "logs/infra.log", "pattern": "Out of memory: 
+s1-L03  extract  OK       24.1  13234     436   12718   193.3    20.3  Analizzando il file `logs/infra.log`, possiamo osservare l'andamento dell'utilizzo del dis
+s1-L04  extract  OK       10.7  26611     148   26016   105.4    20.2  [{"name": "file_count_by", "arguments": {"file": "logs/infra.log", "pattern": "Failed pass
+s1-L07  extract  OK       10.7  26769     133   26009   163.9    20.2  [{"name": "file_grep", "arguments": {"file": "logs/infra.log", "pattern": "Renewal failed 
+s1-L09  extract  FAIL     51.1  13228     980   12718   192.3    20.2  Analizzando il file `logs/infra.log`, sono emersi **3 incidenti distinti** (oltre a un tre
+s1-P05  extract  OK       13.6   5382      97    3046   246.6    21.4  [{"name": "file_grep", "arguments": {"file": "project/git_log.txt", "pattern": "2026-10-(0
+s1-P07  reason   OK        6.6   4948      73    4119   225.1    21.6  [{"name": "file_grep", "arguments": {"file": "project/git_log.txt", "pattern": "export", "
+s2-L01  extract  OK       69.1  27635     226   13694   170.7    20.1  [{"name": "file_grep", "arguments": {"file": "logs/infra.log", "pattern": "Out of memory: 
+s2-L03  extract  OK       20.1  29500     130   26813   197.5    19.8  [{"name": "file_grep", "arguments": {"file": "logs/infra.log", "pattern": "usage (\\d+)%",
+s2-L04  extract  OK       10.0  27415     132   26819   105.4    20.1  [{"name": "file_count_by", "arguments": {"file": "logs/infra.log", "pattern": "Failed pass
+s2-L07  extract  OK       22.3  41688     328   40603   186.3    20.1  [{"name": "file_grep", "arguments": {"file": "logs/infra.log", "pattern": "Renewal failed.
+s2-L09  extract  OK       59.0  13630    1134   13120   188.5    20.1  Analizzando il file `logs/infra.log`, sono stati identificati **3 incidenti distinti** (o 
+s2-P05  extract  FAIL     43.5  27555     426   21767   222.6    21.0  [{"name": "file_grep", "arguments": {"file": "project/git_log.txt", "pattern": "2026-1(0|1
+s2-P07  reason   OK        7.3   5169      73    4271   237.2    21.4  [{"name": "file_grep", "arguments": {"file": "project/git_log.txt", "pattern": "booking", 
+s3-L01  extract  OK       66.5  27403     184   13623   150.0    20.1  [{"name": "file_grep", "arguments": {"file": "logs/infra.log", "pattern": "Out of memory: 
+s3-L03  extract  OK       29.6  29283     326   26673   196.0    19.9  [{"name": "file_grep", "arguments": {"file": "logs/infra.log", "pattern": "disk-monitor.*u
+s3-L04  extract  OK       31.1  84186     475   83040    98.6    20.0  [{"name": "file_count_by", "arguments": {"file": "logs/infra.log", "pattern": "Failed pass
+s3-L07  extract  OK       16.7  27587     239   26671   181.3    20.1  [{"name": "file_grep", "arguments": {"file": "logs/infra.log", "pattern": "Renewal failed 
+s3-L09  extract  OK       76.0  13559    1475   13049   191.9    20.1  Analizzando il file `logs/infra.log`, sono emersi **4 incidenti distinti** (o categorie di
+s3-P05  extract  OK       11.8   4872      97    2917   253.5    21.5  [{"name": "file_grep", "arguments": {"file": "project/git_log.txt", "pattern": "2026-12-(0
+s3-P07  reason   OK       10.8   4612     168    3863   199.9    21.6  [{"name": "file_grep", "arguments": {"file": "project/git_log.txt", "pattern": "inventory"
+stop server: kill 12452
+server fermato, nessun llama-* residuo
+scritto: summary.csv (qwen3.6-35b-a3b-nothink-cnt r0)
+
+------------------------------------------------------------
+extract  16/18
+reason   3/3
+scenario s1: 6/7
+scenario s2: 6/7
+scenario s3: 7/7
+TOTALE   19/21   tempo 655s   troncate: 0   errori: 0   tok_in 481007  tok_out 7476
+RUN UFFICIALE: sì   completo: sì
+scritto: qwen3.6-35b-a3b-nothink-cnt.r0.jsonl, qwen3.6-35b-a3b-nothink-cnt.r0.meta.json, qwen3.6-35b-a3b-nothink-cnt.r0.console.log

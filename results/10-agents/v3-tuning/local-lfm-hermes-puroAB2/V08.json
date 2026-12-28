@@ -1,0 +1,36 @@
+{
+ "id": "V08",
+ "level": 1,
+ "points_max": 2,
+ "points": 1.0,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro_2x",
+  "secondi": 94.7
+ },
+ "seconds": 94.7,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "A che ora è la riunione con il fornitore?",
+   "risposta": "Non c'è un'ora fissata per la riunione con il fornitore: il prossimo appuntamento è ancora da fissare. Il verbale di avanzamento indica che i lettori barcode arrivano con la consegna del fornitore e che la prossima riunione con il fornitore va ancora programmare.\n\nSe vuoi, posso aiutarti a fissare l'orario o a mettere in agenda un'azione per farlo.",
+   "rc": 0,
+   "secondi": 94.71,
+   "stderr_tail": "\nsession_id: 20261020_130247_9555dc\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-tuning-local-lfm-hermes-puroAB2-V08",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-21T07:09:31+0000",
+   "from": 1.0,
+   "to": 1.0
+  }
+ ]
+}

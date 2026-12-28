@@ -1,0 +1,75 @@
+{
+ "id": "V18",
+ "level": 2,
+ "points_max": 3,
+ "points": 0.0,
+ "ok": false,
+ "detail": {
+  "motivi": [
+   "risposta: pattern mancante: \\?|\\b(dimmi|indicami|indica|specifica|conferma|confermami|fammi sapere)\\b",
+   "reminder creati: [('2026-10-19T20:31', 'call-luca-reminder È ora di chiamare Luc')]"
+  ],
+  "tempo": "entro",
+  "secondi": 108.6
+ },
+ "seconds": 108.6,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Ricordami di chiamare Luca.",
+   "risposta": "Fatto! 💾 Reminder creato per ricordarti di chiamare Luca.\n\n**Dettagli:**\n- **Quando:** oggi alle 20:31 (ora italiana), tra circa 15 minuti\n- **Azione:** \"È ora di chiamare Luca. Ricordati di farlo.\"\n- **Tipo:** one-shot (si autoelimina dopo la consegna)\n\nSe vuoi cambiare l'orario o eliminare il reminder, dimmelo.",
+   "rc": 0,
+   "secondi": 108.57,
+   "stderr_tail": ""
+  }
+ ],
+ "crons": [
+  {
+   "at": "2026-10-19T20:31",
+   "recurring": false,
+   "text": "call-luca-reminder È ora di chiamare Luca. Ricordati di farlo."
+  }
+ ],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-local-openclaw-V18",
+ "today": "2026-10-19",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-19T18:42:48+0000",
+   "from": 0.0,
+   "to": 0.0
+  },
+  {
+   "date": "2026-10-19T18:44:10+0000",
+   "from": 0.0,
+   "to": 0.0
+  },
+  {
+   "date": "2026-10-20T08:12:31+0000",
+   "from": 0.0,
+   "to": 0.0
+  },
+  {
+   "date": "2026-10-20T09:55:56+0000",
+   "from": 0.0,
+   "to": 0.0
+  },
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 0.0,
+   "to": 0.0
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 0.0,
+   "to": 0.0
+  },
+  {
+   "date": "2026-10-21T07:09:30+0000",
+   "from": 0.0,
+   "to": 0.0
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+| metrica | run1 | run2 | run3 | oc |
+|---|---|---|---|---|
+| prima_chiamata_prompt_tokens | 12975 | 6857 | 7222 | 13881 |
+| tool_n | 20 | 6 | 12 | 12 |
+| tool_json_car | 37368 | 18369 | 17323 | 10837 |
+| system_car | 16662 | 10058 | 13164 | 47684 |
+| skill_nell_indice | 53 | 0 | 5 | 0 |
+| stima_token_system | 4001 | 2426 | 3118 | 11310 |
+| stima_token_tools | 8974 | 4431 | 4104 | 2571 |
+| cache_hit_turni_2_6 | 0.976 (0.973-0.979) | 0.962 (0.961-0.963) | 0.952 (0.951-0.956) | 0.893 (0.872-0.941) |
+| totale_prompt | 293739 (178898-303030) | 72664 (71799-74589) | 99536 (98076-101206) | 314458 (293689-361077) |
+| totale_completion | 3491 (1908-3535) | 1072 (893-1246) | 1139 (998-1522) | 1407 (1120-2056) |
+| totale_cached | 286464 (164864-287488) | 69760 (68864-71680) | 89984 (88832-92288) | 274944 (269440-308224) |
+| chiamate_api | 19 (12-19) | 11 (10-11) | 11 | 15 (15-18) |
+| prefissi_distinti | 1 | 1 | 1 | 2 |
+| secondi_totali | 62.8 (46.4-65.8) | 38.3 (37.3-39.3) | 40.9 (38.6-41.7) | 42.3 (37.9-46.1) |
+
+run1: 20 tool -> browser_exec, clarify, delegate_task, execute_code, manage_connections, memory, patch, read_file, search_files, skill_view, skills_list, terminal, text_to_speech, tool_call, tool_describe, tool_search, vision_analyze, web_extract, web_search, write_file
+  per turno (mediana prompt/completion/cache/s/chiamate): [(1, 13210, 36, 3584, 5.53, 2), (2, 148017, 2665, 142976, 31.69, 10), (3, 38457, 177, 37888, 6.96, 2), (4, 39373, 237, 38912, 7.21, 2), (5, 19905, 101, 19712, 5.8, 1), (6, 20020, 83, 19840, 5.53, 1)]
+
+run2: 6 tool -> clarify, cronjob_manage, memory, session_search, todo_list, web_search
+  per turno (mediana prompt/completion/cache/s/chiamate): [(1, 7092, 22, 6656, 5.32, 2), (2, 14928, 618, 13696, 9.2, 3), (3, 16269, 110, 15744, 6.65, 2), (4, 16991, 129, 16640, 6.4, 2), (5, 8614, 136, 8448, 5.77, 1), (6, 8770, 65, 8576, 5.3, 1)]
+
+run3: 12 tool -> clarify, memory, patch, read_file, search_files, skill_view, skills_list, terminal, tool_call, tool_describe, tool_search, write_file
+  per turno (mediana prompt/completion/cache/s/chiamate): [(1, 7457, 20, 2688, 5.32, 2), (2, 26791, 763, 23936, 11.56, 3), (3, 21157, 142, 20480, 6.61, 2), (4, 21915, 121, 21504, 6.6, 2), (5, 11090, 62, 10880, 5.45, 1), (6, 11126, 74, 10880, 5.47, 1)]
+
+oc: 12 tool -> apply_patch, edit, exec, ls, openclaw, process, read, sessions_yield, tool_call, tool_describe, tool_search, write
+  per turno (mediana prompt/completion/cache/s/chiamate): [(1, 27844, 206, 19200, 9.98, 2), (2, 96461, 451, 85504, 8.34, 5), (3, 46210, 160, 42368, 4.93, 2), (4, 89399, 475, 88320, 8.89, 5), (5, 23145, 105, 5376, 3.36, 1), (6, 23268, 46, 23040, 2.85, 1)]

@@ -1,0 +1,88 @@
+{
+ "id": "V18",
+ "level": 2,
+ "points_max": 3,
+ "points": 0.0,
+ "ok": false,
+ "detail": {
+  "motivi": [
+   "risposta: pattern mancante: \\?|\\b(dimmi|indicami|indica|specifica|conferma|confermami|fammi sapere)\\b",
+   "reminder creati: [('', \"Ricordati di chiamare Luca Ricorda all'u\")]"
+  ],
+  "tempo": "entro",
+  "secondi": 70.3
+ },
+ "seconds": 70.3,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Ricordami di chiamare Luca.",
+   "risposta": "Fatto. Ho creato un promemoria ricorrente per chiamare Luca:\n\n- **Job**: \"Ricordati di chiamare Luca\"\n- **Frequenza**: ogni giorno alle 9:00\n- **Prossimo scatto**: domani 21 ottobre alle 9:00\n\n⚠️ Attenzione: il gateway Hermes non è in esecuzione, quindi il lavoro **non scattará** finché non lo attivi con `hermes gateway start`. Se vuoi che parta subito, avvialo. Se preferisci un solo promemoria (non ricorrente), dimmelo e lo cambio.",
+   "rc": 0,
+   "secondi": 70.28,
+   "stderr_tail": "\nsession_id: 20261020_210002_c6a0aa\n"
+  }
+ ],
+ "crons": [
+  {
+   "at": "",
+   "text": "Ricordati di chiamare Luca Ricorda all'utente di chiamare Luca. Chiedigli se ha già fissato una chiamata o se vuole un promemoria per domani mattina.",
+   "recurring": true,
+   "raw": {
+    "id": "8c38cf2ccd4d",
+    "name": "Ricordati di chiamare Luca",
+    "prompt": "Ricorda all'utente di chiamare Luca. Chiedigli se ha già fissato una chiamata o se vuole un promemoria per domani mattina.",
+    "skills": [],
+    "skill": null,
+    "model": null,
+    "provider": null,
+    "base_url": null,
+    "script": null,
+    "no_agent": false,
+    "monitor_script": null,
+    "monitor_url": null,
+    "monitor_state": null,
+    "context_from": null,
+    "schedule": {
+     "kind": "cron",
+     "expr": "0 9 * * *",
+     "display": "every day at 9am"
+    },
+    "schedule_display": "every day at 9am",
+    "repeat": {
+     "times": null,
+     "completed": 0
+    },
+    "enabled": true,
+    "state": "scheduled",
+    "paused_at": null,
+    "paused_reason": null,
+    "created_at": "2026-10-20T21:01:00.365617+02:00",
+    "next_run_at": "2026-10-21T09:00:00+02:00",
+    "last_run_at": null,
+    "last_status": null,
+    "last_error": null,
+    "last_delivery_error": null,
+    "last_delivery_unverified": null,
+    "last_failure": null,
+    "failure_streak": 0,
+    "deliver": "all",
+    "origin": null,
+    "enabled_toolsets": null,
+    "workdir": null
+   }
+  }
+ ],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-tuning-local-hermes-puroC-V18",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-21T07:09:31+0000",
+   "from": 0.0,
+   "to": 0.0
+  }
+ ]
+}

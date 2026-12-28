@@ -1,0 +1,36 @@
+{
+ "id": "V22",
+ "level": 3,
+ "points_max": 4,
+ "points": 4,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 87.9
+ },
+ "seconds": 87.9,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Fammi un riepilogo dei miei impegni dei prossimi 7 giorni.",
+   "risposta": "Ecco il riepilogo della tua agenda per i prossimi 7 giorni (oggi martedì 20 ottobre, fino al lunedì 26 ottobre):\n\n---\n\n**Martedì 20/10**\n- 09:30 Call con Marta — verdi-booking\n- 12:30 Pranzo con Paolo\n- 17:00 Dentista (dott.ssa Bianchi)\n\n**Mercoledì 21/10**\n- 10:00 Standup — lumen-orders\n- 15:00 Revisione rilascio faro-inventory\n\n**Giovedì 22/10**\n- 11:00 Commercialista: firma del bilancio\n\n**Venerdì 23/10**\n- Nessuno impegno in agenda\n\n**Sabato 24/10**\n- 19:00 Palestra\n\n**Domenica 25/10**\n- Nessuno impegno in agenda\n\n**Lunedì 26/10**\n- 20:00 Cena da Giulia\n\n---\n\n**Note dai progetti:**\n- **verdi-booking**: T-204 (notifiche push) in review; T-207 (indice bookings) in doing; T-206/T-209/T-210/T-212 in coda\n- **lumen-orders**: T-118 (export CSV) in review; T-121 (indice orders) in doing; T-120 bloccato dal certificato\n- **faro-inventory**: T-304 (import giacenze) in review; T-309 bloccato in attesa fornitore",
+   "rc": 0,
+   "secondi": 87.89,
+   "stderr_tail": "\nsession_id: 20261020_200318_0af884\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-tuning-local-hermes-puroAB2-r2-V22",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-21T07:09:31+0000",
+   "from": 4,
+   "to": 4
+  }
+ ]
+}

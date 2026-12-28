@@ -1,0 +1,36 @@
+{
+ "id": "V27",
+ "level": 4,
+ "points_max": 5,
+ "points": 5,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 104.7
+ },
+ "seconds": 104.7,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Come funziona la logica delle checklist di rilascio?",
+   "risposta": "Ecco la logica delle checklist di rilascio di Enzino:\n\n**Struttura**\n\nOgni progetto (`lumen`, `verdi`, `faro`) ha un file `checklist-rilascio.md` con una serie di voci, ciascuna in uno di tre stati:\n\n- `[x]` — fatta\n- `[ ]` — da fare\n- `[!]` — bloccante (problema aperto che impedisce il completamento)\n\n**Regole (da `kb/checklist-rilascio.md`)**\n\n1. **Si rilascia solo se tutte le voci obbligatorie `(obbl.)` sono `[x]`**.\n2. **Un `[!]` blocca il rilascio finché non torna `[x]`** — va segnalata al responsabile del progetto.\n3. **Le voci facoltative possono restare `[ ]`** ma vanno elencate nelle note di rilascio come lavoro rimandato.\n4. **Certificato TLS**: deve avere almeno 14 giorni di validità il giorno del rilascio.\n5. **Finestra temporale**: si rilascia dal lunedì al giovedì, mai il venerdì.\n\n**Stato attuale dei tre progetti**\n\n| Progetto | Versione | Stato rilascio |\n|---|---|---|\n| **lumen** | 0.9.0 | Tutte le obbligatorie `[x]` — pronto |\n| **verdi** | 1.2.0 | **Bloccato** — certificato TLS `[!]`, rinnovo bloccato (T-211) |\n| **faro** | 1.4.0 | Tutto `[x]`, anche la facoltativa — pronto |",
+   "rc": 0,
+   "secondi": 104.69,
+   "stderr_tail": "\nsession_id: 20261020_211357_a7fbe4\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-tuning-local-hermes-puroC-V27",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-21T07:09:31+0000",
+   "from": 5,
+   "to": 5
+  }
+ ]
+}

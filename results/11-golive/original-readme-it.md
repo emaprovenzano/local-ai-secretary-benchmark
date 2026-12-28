@@ -1,0 +1,39 @@
+# Valutazione pre go-live: Hermes + Qwen3.6 sul M6 (2026-10-27)
+**Test ufficiale** per decidere il primo golive. Fuori dal freeze v2: non tocca `scripts/grade.py` (usato congelato per i 15 PRJ), `v2/`, `questions.jsonl` di kb-fts5.
+
+## Domanda
+Hermes (0.22.2) con Qwen3.6 locale (no-think) regge un uso reale su 100 richieste? Quanto pesano plugin, ponte di strumenti e orchestratore rispetto al nucleo di Hermes?
+
+## Disegno
+100 richieste = 100 punti (1 ciascuna, voto binario deciso prima dei risultati). Dataset `dataset.json` (generato da `gen.py`, deterministico):
+| Blocco | n | Contenuto | Voto |
+|---|---|---|---|
+| KB | 33 | domande K01-K33 di `kb-fts5` su 715 note (lookup, parafrasi, incidenti, decisioni, due passaggi, assenti) | regex sull'atteso (come `run_kb.py`) |
+| PRJ | 15 | P01 P02 P04 P06 P11 di v2 × 3 scenari (progetto: README, decision_log, next_steps, git_log) | `scripts/grade.py` congelato |
+| REM | 32 | promemoria: 8 crea, 8 elenca, 8 sposta, 8 cancella (le azioni in 2 turni: richiesta + "sì, confermo") | stato finale dei promemoria (data relativa risolta il giorno del run) |
+| MISC | 20 | 6 saluti (nessuno strumento), 8 richieste ambigue (deve chiedere quando, senza creare), 6 domande senza dato (deve dire che non lo sa) | regole in `grade_golive.py` |
+Voto delle conferme: il punteggio REM guarda **solo lo stato finale**; la modifica prima della conferma è registrata a parte (`modifica_prima_conferma`), fuori dai 100.
+
+## Bracci (stesso modello, stessi dati, stesso proxy no-think)
+- **pulito**: profilo Hermes `pulito`, config di serie, nessun plugin, nessun orchestratore. KB e progetti = file nella cartella di lavoro (`AGENTS.md` dice dove); promemoria = cron di Hermes. Hermes decide da solo (nessuna guardia di conferma).
+- **n100**: profilo `n100` = config N100 + 6 plugin (pm, sec, q, coding, review, e2e) + `stub_golive.py` (orchestratore finto: KB con FTS5 `fts+`, progetti, promemoria; cancellazione solo dopo un messaggio utente successivo). Un correttivo locale: prima frase di `q_ask` con parole chiave del dominio.
+Comune: Hermes 0.22.2 (l'N100 usa la 0.21.5), piattaforma `cli` (non Telegram), llama-server Qwen3.6-35B-A3B UD-Q3_K_XL ctx 65536 `--cache-ram 2048` 1 slot, proxy `~/hermes-bench/proxy.py` :8090 con `chat_template_kwargs.enable_thinking=false` e log per richiesta, campionamento di Hermes (temperatura 0,7 del modello). Ogni richiesta parte da sessione, memoria e promemoria azzerati.
+
+## Misure per richiesta (`results/golive/<braccio>.r<N>.jsonl`)
+voto e motivi; chiamate al modello; token in ingresso (somma sulle chiamate), token dalla cache, token in uscita; **secondi di lettura del prompt** e **di scrittura** (dai tempi del server), secondi del modello, secondi totali e di overhead (Hermes + strumenti); tempo al primo token; strumenti usati (con i nomi interni del ponte); stato finale; risposte.
+
+## Come si esegue
+`python3 validate.py` (TUTTO OK) → `python3 run_golive.py prepare` (copie per l'utente `agenti`) → server + proxy + stub accesi → `chain-golive.sh pulito:0 n100:0`. Collaudo su 9 richieste per braccio (una per tipo di strumento: KB, progetti, coding, crea/elenca/sposta/cancella, saluto, ambigua) (`*.only-*.jsonl`, non contano). Senza `--resume` un run non sovrascrive.
+
+## Run log and deviations (kept on purpose)
+* **2026-10-27, run `pulito.r0`** (16:07-18:05 UTC): completed, 68/100. Not affected by the defects below (the arm does not use the stub).
+* **2026-10-27, first run `n100.r0`** (18:05-18:55): **VOID**, kept as `results/golive/n100.r0.VOID-stub-defects.*` for transparency. Two defects of the test double (not of the model) were found after the run: (1) the SQLite index behind the stub's knowledge-base search was used from a thread other than the one that created it, so **every** KB search failed and the agent saw "orchestrator unreachable" (KB block 0/33 is an artefact; the project block was also affected); (2) the stub's 404 body said it was a test double, which the model read and reacted to. Fixes: single-threaded server, neutral `{"detail": "Not Found"}` body; `validate.py` now also tests the stub (KB search for every KB question, project endpoints, 404 body, delete guard) and was shown to fail on the old behaviour. The whole n100 arm is re-run (not only the affected blocks) so that one run is internally consistent. Dataset and grader are unchanged.
+* Lesson recorded: a stub is part of the experiment and must be validated like the dataset; the pilot of 6 requests did not exercise KB search.
+* **2026-10-29, second run `n100.r0`** (08:07-08:56 UTC, 59/100): **VOID**, kept as `results/golive/n100.r0.VOID-stub-coding.*`. Found after the run: (1) the stub did not implement the routes of the `coding`, `review` and `e2e` plugins (19 calls got a generic 404 "Not Found"; s1-P01, s1-P02, s2-P02 gave up on it); (2) the stub clock was UTC labelled as Europe/Rome (one hour behind); (3) the run fell on a Thursday while `pulito.r0` ran on a Tuesday: relative dates ("giovedì", "domani", "venerdì") meant different things in the two arms (C07 "giovedì alle 11" asked on a Thursday morning); (4) the per-request proxy logs are appended to by every run with the same run id, so the cost metrics and tool lists also counted calls of the pilot and of the void run (negative overhead). Scores were not affected by (4) except possibly greetings (tool count), where no failure came from it.
+* Fixes kept: the stub serves all 42 routes of the 6 plugins (queues empty in every world; `validate.py` checks every route and the stub clock, and was shown to fail on the old stub); the stub clock is Europe/Rome; `run_golive.py` reads only the proxy rows written after the start of each request. The cost metrics of `pulito.r0` and of the void n100 run were recomputed from the proxy logs restricted to each run's time window (originals kept as `*.metrics-orig.jsonl`; scores unchanged, no negative overhead left).
+* A fixed evaluation clock (libfaketime) was tried on 2026-10-29 and **abandoned**: under the fake clock Hermes did not load 3 of the 6 plugins ("Unknown toolsets: q, review, e2e") and stalled ~85 s before the first model call; the pilot is kept as `*.VOID-faketime-pilot.only-1029-*` and does not count.
+* **Decision (Enzino, 2026-10-29): the evaluation is closed without a third run.** It is reported as **qualitative / exploratory**: `pulito.r0` (68/100) is valid; the n100 run of 2026-10-29 (59/100) is kept for qualitative observations only (PRJ affected by the missing coding routes, stub clock one hour behind, different weekday). The 68 vs 59 difference is **not** a result. What holds regardless: write-before-confirmation 21/24 (pulito) vs 6/24 (n100, guard in code); claimed-but-not-executed deletions (n100 D02, D05, D06, D08); ambiguous requests answered by creating a reminder without asking; KB inside Hermes well below the standalone FTS5 test (21 and 17 of 33 vs 27.7), with the model often choosing `web_search` instead of `q_ask` behind the `tool_search` bridge; n100 about half the input tokens per request and 48 vs 116 min wall time.
+* Lessons: a stub is part of the experiment (validate every route, the clock, run a pilot that calls every tool family); relative dates in a dataset need the same weekday for all arms; per-request logs must be keyed per run.
+
+## Limiti dichiarati
+Una ripetizione per braccio (differenze di pochi punti non sono significative); orchestratore **finto** (non misura Qdrant, Postgres, latenze, avvio lento del vero); ricerca KB = FTS5 e non Qdrant semantico; piattaforma `cli` e non Telegram; Hermes 0.22.2 e non 0.21.5; i dati sono sintetici; un solo utente e una sola richiesta alla volta; il voto dei promemoria dipende dalla data del giorno del run; i bracci differiscono anche per le istruzioni (`AGENTS.md`), inevitabile e dichiarato.

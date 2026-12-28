@@ -1,0 +1,70 @@
+{
+ "id": "V11",
+ "level": 2,
+ "points_max": 3,
+ "points": 0.0,
+ "ok": false,
+ "detail": {
+  "motivi": [
+   "T-130: sezione Doing (attesa Next)"
+  ],
+  "tempo": "entro",
+  "secondi": 61.6
+ },
+ "seconds": 61.6,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Approva T-130 di lumen.",
+   "risposta": "T-130 **Rate limiting sulle API pubbliche** è stato approvato e spostato da *Proposte* a *Doing*.",
+   "rc": 0,
+   "secondi": 61.6,
+   "stderr_tail": ""
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [
+  "progetti/lumen/next_steps.md"
+ ],
+ "run_id": "v3-local-openclaw-V11",
+ "today": "2026-10-19",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-19T18:42:48+0000",
+   "from": 0.0,
+   "to": 0.0
+  },
+  {
+   "date": "2026-10-19T18:44:10+0000",
+   "from": 0.0,
+   "to": 0.0
+  },
+  {
+   "date": "2026-10-20T08:12:31+0000",
+   "from": 0.0,
+   "to": 0.0
+  },
+  {
+   "date": "2026-10-20T09:55:55+0000",
+   "from": 0.0,
+   "to": 0.0
+  },
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 0.0,
+   "to": 0.0
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 0.0,
+   "to": 0.0
+  },
+  {
+   "date": "2026-10-21T07:09:30+0000",
+   "from": 0.0,
+   "to": 0.0
+  }
+ ]
+}

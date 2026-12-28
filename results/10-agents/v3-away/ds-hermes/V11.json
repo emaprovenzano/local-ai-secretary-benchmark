@@ -1,0 +1,67 @@
+{
+ "id": "V11",
+ "level": 2,
+ "points_max": 3,
+ "points": 3,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 11.2
+ },
+ "seconds": 11.2,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Approva T-130 di lumen.",
+   "risposta": "Fatto: T-130 \"Rate limiting sulle API pubbliche\" è passato da Proposte a Next in progetti/lumen/next_steps.md. In Proposte resta solo T-131.",
+   "rc": 0,
+   "secondi": 11.16,
+   "stderr_tail": "\nsession_id: 20261019_182206_3cf498\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [
+  "progetti/lumen/next_steps.md"
+ ],
+ "run_id": "v3-ds-hermes-V11",
+ "today": "2026-10-19",
+ "regrades": [
+  {
+   "date": "2026-10-19T17:01:33+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-19T18:42:48+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-20T08:12:30+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-20T09:55:55+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-20T10:45:32+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-20T10:45:43+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-21T07:09:29+0000",
+   "from": 3,
+   "to": 3
+  }
+ ]
+}

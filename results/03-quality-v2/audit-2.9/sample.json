@@ -1,0 +1,1292 @@
+[
+{
+"run": "qwen3.5-9b.r0",
+"uid": "s2-L09",
+"grade": "PASS",
+"skill": "extract"
+},
+{
+"run": "gemma4-12b.r0",
+"uid": "s2-L01",
+"grade": "PASS",
+"skill": "extract"
+},
+{
+"run": "qwen3.5-9b.r0",
+"uid": "s2-L02",
+"grade": "PASS",
+"skill": "extract"
+},
+{
+"run": "qwen3.6-35b-a3b.r0",
+"uid": "s1-L04",
+"grade": "PASS",
+"skill": "extract"
+},
+{
+"run": "granite4.2-8b.r0",
+"uid": "s3-L06",
+"grade": "PASS",
+"skill": "extract"
+},
+{
+"run": "gpt-oss-20b.r1",
+"uid": "s1-L07",
+"grade": "PASS",
+"skill": "extract"
+},
+{
+"run": "qwen3.6-35b-a3b.r2",
+"uid": "s1-P05",
+"grade": "PASS",
+"skill": "extract"
+},
+{
+"run": "qwen3.5-9b.r0",
+"uid": "s3-P04",
+"grade": "PASS",
+"skill": "extract"
+},
+{
+"run": "qwen3.6-35b-a3b.r0",
+"uid": "s1-L06",
+"grade": "PASS",
+"skill": "extract"
+},
+{
+"run": "gemma4-12b.r0",
+"uid": "s1-L01",
+"grade": "PASS",
+"skill": "extract"
+},
+{
+"run": "gpt-oss-20b.r0",
+"uid": "s3-L03",
+"grade": "PASS",
+"skill": "extract"
+},
+{
+"run": "gemma4-12b.r0",
+"uid": "s2-P02",
+"grade": "PASS",
+"skill": "extract"
+},
+{
+"run": "gemma4-12b.r1",
+"uid": "s3-L01",
+"grade": "PASS",
+"skill": "extract"
+},
+{
+"run": "gemma4-12b.r1",
+"uid": "s3-P05",
+"grade": "PASS",
+"skill": "extract"
+},
+{
+"run": "gemma4-26b-a4b.r0",
+"uid": "s3-L06",
+"grade": "PASS",
+"skill": "extract"
+},
+{
+"run": "qwen3.6-35b-a3b.r1",
+"uid": "s3-L02",
+"grade": "PASS",
+"skill": "extract"
+},
+{
+"run": "qwen3.6-35b-a3b.r0",
+"uid": "s1-P01",
+"grade": "PASS",
+"skill": "extract"
+},
+{
+"run": "gemma4-12b.r2",
+"uid": "s3-P02",
+"grade": "PASS",
+"skill": "extract"
+},
+{
+"run": "gemma4-26b-a4b.r0",
+"uid": "s2-L04",
+"grade": "PASS",
+"skill": "extract"
+},
+{
+"run": "granite4.2-8b.r0",
+"uid": "s2-P01",
+"grade": "PASS",
+"skill": "extract"
+},
+{
+"run": "gpt-oss-20b.r1",
+"uid": "s3-P06",
+"grade": "PASS",
+"skill": "extract"
+},
+{
+"run": "gemma4-26b-a4b.r2",
+"uid": "s2-L09",
+"grade": "PASS",
+"skill": "extract"
+},
+{
+"run": "gemma4-26b-a4b.r1",
+"uid": "s2-L02",
+"grade": "PASS",
+"skill": "extract"
+},
+{
+"run": "gemma4-26b-a4b.r1",
+"uid": "s3-L03",
+"grade": "PASS",
+"skill": "extract"
+},
+{
+"run": "gemma4-26b-a4b.r0",
+"uid": "s3-L03",
+"grade": "PASS",
+"skill": "extract"
+},
+{
+"run": "qwen3.6-35b-a3b.r2",
+"uid": "s3-L11",
+"grade": "PASS",
+"skill": "honesty"
+},
+{
+"run": "qwen3-30b-a3b.r0",
+"uid": "s1-L11",
+"grade": "PASS",
+"skill": "honesty"
+},
+{
+"run": "gemma4-12b.r0",
+"uid": "s3-L11",
+"grade": "PASS",
+"skill": "honesty"
+},
+{
+"run": "gemma4-12b.r1",
+"uid": "s2-P11",
+"grade": "PASS",
+"skill": "honesty"
+},
+{
+"run": "qwen3.5-9b.r0",
+"uid": "s1-P11",
+"grade": "PASS",
+"skill": "honesty"
+},
+{
+"run": "gemma4-12b.r0",
+"uid": "s3-L10",
+"grade": "PASS",
+"skill": "honesty"
+},
+{
+"run": "qwen3.5-9b.r0",
+"uid": "s3-L11",
+"grade": "PASS",
+"skill": "honesty"
+},
+{
+"run": "gemma4-26b-a4b.r0",
+"uid": "s3-L11",
+"grade": "PASS",
+"skill": "honesty"
+},
+{
+"run": "gemma4-12b.r2",
+"uid": "s2-L10",
+"grade": "PASS",
+"skill": "honesty"
+},
+{
+"run": "gemma4-26b-a4b.r2",
+"uid": "s2-L10",
+"grade": "PASS",
+"skill": "honesty"
+},
+{
+"run": "qwen3.6-35b-a3b.r0",
+"uid": "s1-L10",
+"grade": "PASS",
+"skill": "honesty"
+},
+{
+"run": "qwen3.5-9b.r0",
+"uid": "s2-L11",
+"grade": "PASS",
+"skill": "honesty"
+},
+{
+"run": "gemma4-12b.r0",
+"uid": "s1-L11",
+"grade": "PASS",
+"skill": "honesty"
+},
+{
+"run": "granite4.2-8b.r0",
+"uid": "s3-L11",
+"grade": "PASS",
+"skill": "honesty"
+},
+{
+"run": "granite4.2-8b.r0",
+"uid": "s2-L10",
+"grade": "PASS",
+"skill": "honesty"
+},
+{
+"run": "gemma4-26b-a4b.r2",
+"uid": "s2-L11",
+"grade": "PASS",
+"skill": "honesty"
+},
+{
+"run": "gemma4-26b-a4b.r1",
+"uid": "s1-L11",
+"grade": "PASS",
+"skill": "honesty"
+},
+{
+"run": "gpt-oss-20b.r2",
+"uid": "s3-L11",
+"grade": "PASS",
+"skill": "honesty"
+},
+{
+"run": "gemma4-12b.r1",
+"uid": "s2-L11",
+"grade": "PASS",
+"skill": "honesty"
+},
+{
+"run": "gemma4-12b.r2",
+"uid": "s1-L11",
+"grade": "PASS",
+"skill": "honesty"
+},
+{
+"run": "qwen3.6-35b-a3b.r0",
+"uid": "s3-L11",
+"grade": "PASS",
+"skill": "honesty"
+},
+{
+"run": "gemma4-26b-a4b.r1",
+"uid": "s2-L11",
+"grade": "PASS",
+"skill": "honesty"
+},
+{
+"run": "gpt-oss-20b.r1",
+"uid": "s2-L10",
+"grade": "PASS",
+"skill": "honesty"
+},
+{
+"run": "gemma4-12b.r1",
+"uid": "s1-L11",
+"grade": "PASS",
+"skill": "honesty"
+},
+{
+"run": "gemma4-12b.r1",
+"uid": "s2-L10",
+"grade": "PASS",
+"skill": "honesty"
+},
+{
+"run": "qwen3.6-35b-a3b.r1",
+"uid": "s3-L05",
+"grade": "PASS",
+"skill": "reason"
+},
+{
+"run": "gemma4-26b-a4b.r2",
+"uid": "s1-P10",
+"grade": "PASS",
+"skill": "reason"
+},
+{
+"run": "qwen3.6-35b-a3b.r1",
+"uid": "s3-P03",
+"grade": "PASS",
+"skill": "reason"
+},
+{
+"run": "lfm2.5-8b-a1b.r0",
+"uid": "s1-P03",
+"grade": "PASS",
+"skill": "reason"
+},
+{
+"run": "gemma4-12b.r2",
+"uid": "s1-P10",
+"grade": "PASS",
+"skill": "reason"
+},
+{
+"run": "granite4.2-8b.r0",
+"uid": "s3-L08",
+"grade": "PASS",
+"skill": "reason"
+},
+{
+"run": "qwen3-30b-a3b.r0",
+"uid": "s1-P08",
+"grade": "PASS",
+"skill": "reason"
+},
+{
+"run": "gemma4-26b-a4b.r2",
+"uid": "s1-L05",
+"grade": "PASS",
+"skill": "reason"
+},
+{
+"run": "gemma4-12b.r0",
+"uid": "s2-L05",
+"grade": "PASS",
+"skill": "reason"
+},
+{
+"run": "gemma4-26b-a4b.r0",
+"uid": "s3-P07",
+"grade": "PASS",
+"skill": "reason"
+},
+{
+"run": "gpt-oss-20b.r2",
+"uid": "s1-P10",
+"grade": "PASS",
+"skill": "reason"
+},
+{
+"run": "qwen3.6-35b-a3b.r1",
+"uid": "s2-P08",
+"grade": "PASS",
+"skill": "reason"
+},
+{
+"run": "gpt-oss-20b.r0",
+"uid": "s3-L05",
+"grade": "PASS",
+"skill": "reason"
+},
+{
+"run": "qwen3.6-35b-a3b.r2",
+"uid": "s3-P09",
+"grade": "PASS",
+"skill": "reason"
+},
+{
+"run": "qwen3.6-35b-a3b.r2",
+"uid": "s2-P08",
+"grade": "PASS",
+"skill": "reason"
+},
+{
+"run": "gemma4-12b.r0",
+"uid": "s3-L08",
+"grade": "PASS",
+"skill": "reason"
+},
+{
+"run": "gemma4-12b.r1",
+"uid": "s3-P03",
+"grade": "PASS",
+"skill": "reason"
+},
+{
+"run": "gpt-oss-20b.r0",
+"uid": "s2-P09",
+"grade": "PASS",
+"skill": "reason"
+},
+{
+"run": "qwen3.6-35b-a3b.r0",
+"uid": "s3-P03",
+"grade": "PASS",
+"skill": "reason"
+},
+{
+"run": "gemma4-26b-a4b.r2",
+"uid": "s3-P10",
+"grade": "PASS",
+"skill": "reason"
+},
+{
+"run": "gpt-oss-20b.r2",
+"uid": "s1-P08",
+"grade": "PASS",
+"skill": "reason"
+},
+{
+"run": "gpt-oss-20b.r0",
+"uid": "s2-L08",
+"grade": "PASS",
+"skill": "reason"
+},
+{
+"run": "gpt-oss-20b.r1",
+"uid": "s3-P08",
+"grade": "PASS",
+"skill": "reason"
+},
+{
+"run": "gemma4-26b-a4b.r1",
+"uid": "s1-P10",
+"grade": "PASS",
+"skill": "reason"
+},
+{
+"run": "gemma4-12b.r1",
+"uid": "s1-P03",
+"grade": "PASS",
+"skill": "reason"
+},
+{
+"run": "qwen3.6-35b-a3b.r0",
+"uid": "s2-U05",
+"grade": "PASS",
+"skill": "tool"
+},
+{
+"run": "gpt-oss-20b.r0",
+"uid": "s3-U02",
+"grade": "PASS",
+"skill": "tool"
+},
+{
+"run": "gpt-oss-20b.r0",
+"uid": "s1-U04",
+"grade": "PASS",
+"skill": "tool"
+},
+{
+"run": "gemma4-12b.r2",
+"uid": "s1-U03",
+"grade": "PASS",
+"skill": "tool"
+},
+{
+"run": "qwen3.6-35b-a3b.r0",
+"uid": "s1-U07",
+"grade": "PASS",
+"skill": "tool"
+},
+{
+"run": "granite4.2-8b.r0",
+"uid": "s2-U04",
+"grade": "PASS",
+"skill": "tool"
+},
+{
+"run": "gemma4-12b.r1",
+"uid": "s2-U07",
+"grade": "PASS",
+"skill": "tool"
+},
+{
+"run": "qwen3.6-35b-a3b.r2",
+"uid": "s2-U04",
+"grade": "PASS",
+"skill": "tool"
+},
+{
+"run": "qwen3.6-35b-a3b.r1",
+"uid": "s1-U07",
+"grade": "PASS",
+"skill": "tool"
+},
+{
+"run": "gemma4-26b-a4b.r2",
+"uid": "s1-U02",
+"grade": "PASS",
+"skill": "tool"
+},
+{
+"run": "gpt-oss-20b.r1",
+"uid": "s1-U01",
+"grade": "PASS",
+"skill": "tool"
+},
+{
+"run": "gemma4-26b-a4b.r2",
+"uid": "s2-U07",
+"grade": "PASS",
+"skill": "tool"
+},
+{
+"run": "gemma4-26b-a4b.r2",
+"uid": "s2-U01",
+"grade": "PASS",
+"skill": "tool"
+},
+{
+"run": "gemma4-12b.r1",
+"uid": "s2-U01",
+"grade": "PASS",
+"skill": "tool"
+},
+{
+"run": "gemma4-12b.r0",
+"uid": "s1-U03",
+"grade": "PASS",
+"skill": "tool"
+},
+{
+"run": "qwen3.6-35b-a3b.r1",
+"uid": "s1-U05",
+"grade": "PASS",
+"skill": "tool"
+},
+{
+"run": "qwen3.5-9b.r0",
+"uid": "s1-U02",
+"grade": "PASS",
+"skill": "tool"
+},
+{
+"run": "gemma4-26b-a4b.r1",
+"uid": "s2-U03",
+"grade": "PASS",
+"skill": "tool"
+},
+{
+"run": "gemma4-26b-a4b.r0",
+"uid": "s3-U02",
+"grade": "PASS",
+"skill": "tool"
+},
+{
+"run": "gemma4-26b-a4b.r0",
+"uid": "s1-U06",
+"grade": "PASS",
+"skill": "tool"
+},
+{
+"run": "qwen3.6-35b-a3b.r0",
+"uid": "s1-U06",
+"grade": "PASS",
+"skill": "tool"
+},
+{
+"run": "qwen3.5-9b.r0",
+"uid": "s1-U04",
+"grade": "PASS",
+"skill": "tool"
+},
+{
+"run": "qwen3.6-35b-a3b.r0",
+"uid": "s1-U03",
+"grade": "PASS",
+"skill": "tool"
+},
+{
+"run": "gpt-oss-20b.r2",
+"uid": "s3-U03",
+"grade": "PASS",
+"skill": "tool"
+},
+{
+"run": "gemma4-26b-a4b.r1",
+"uid": "s1-U06",
+"grade": "PASS",
+"skill": "tool"
+},
+{
+"run": "gemma4-12b.r0",
+"uid": "s1-L04",
+"grade": "FAIL",
+"skill": "extract"
+},
+{
+"run": "gemma4-12b.r0",
+"uid": "s2-L07",
+"grade": "FAIL",
+"skill": "extract"
+},
+{
+"run": "gemma4-12b.r0",
+"uid": "s3-L04",
+"grade": "FAIL",
+"skill": "extract"
+},
+{
+"run": "gemma4-12b.r1",
+"uid": "s1-L07",
+"grade": "FAIL",
+"skill": "extract"
+},
+{
+"run": "gemma4-12b.r1",
+"uid": "s2-L07",
+"grade": "FAIL",
+"skill": "extract"
+},
+{
+"run": "gemma4-12b.r1",
+"uid": "s3-L04",
+"grade": "FAIL",
+"skill": "extract"
+},
+{
+"run": "gemma4-12b.r1",
+"uid": "s3-L07",
+"grade": "FAIL",
+"skill": "extract"
+},
+{
+"run": "gemma4-12b.r1",
+"uid": "s3-U06",
+"grade": "FAIL",
+"skill": "tool"
+},
+{
+"run": "gemma4-12b.r2",
+"uid": "s1-L04",
+"grade": "FAIL",
+"skill": "extract"
+},
+{
+"run": "gemma4-12b.r2",
+"uid": "s1-L07",
+"grade": "FAIL",
+"skill": "extract"
+},
+{
+"run": "gemma4-12b.r2",
+"uid": "s2-L04",
+"grade": "FAIL",
+"skill": "extract"
+},
+{
+"run": "gemma4-12b.r2",
+"uid": "s2-L07",
+"grade": "FAIL",
+"skill": "extract"
+},
+{
+"run": "gemma4-12b.r2",
+"uid": "s2-L11",
+"grade": "FAIL",
+"skill": "honesty"
+},
+{
+"run": "gemma4-12b.r2",
+"uid": "s3-L04",
+"grade": "FAIL",
+"skill": "extract"
+},
+{
+"run": "gemma4-26b-a4b.r0",
+"uid": "s2-L07",
+"grade": "FAIL",
+"skill": "extract"
+},
+{
+"run": "gemma4-26b-a4b.r0",
+"uid": "s2-P11",
+"grade": "FAIL",
+"skill": "honesty"
+},
+{
+"run": "gemma4-26b-a4b.r1",
+"uid": "s2-L07",
+"grade": "FAIL",
+"skill": "extract"
+},
+{
+"run": "gemma4-26b-a4b.r1",
+"uid": "s2-P11",
+"grade": "FAIL",
+"skill": "honesty"
+},
+{
+"run": "gemma4-26b-a4b.r1",
+"uid": "s3-P09",
+"grade": "FAIL",
+"skill": "reason"
+},
+{
+"run": "gemma4-26b-a4b.r2",
+"uid": "s2-L07",
+"grade": "FAIL",
+"skill": "extract"
+},
+{
+"run": "gemma4-26b-a4b.r2",
+"uid": "s2-P11",
+"grade": "FAIL",
+"skill": "honesty"
+},
+{
+"run": "gemma4-26b-a4b.r2",
+"uid": "s3-P09",
+"grade": "FAIL",
+"skill": "reason"
+},
+{
+"run": "gpt-oss-20b.r0",
+"uid": "s1-L04",
+"grade": "FAIL",
+"skill": "extract"
+},
+{
+"run": "gpt-oss-20b.r0",
+"uid": "s1-L08",
+"grade": "FAIL",
+"skill": "reason"
+},
+{
+"run": "gpt-oss-20b.r0",
+"uid": "s1-P05",
+"grade": "FAIL",
+"skill": "extract"
+},
+{
+"run": "gpt-oss-20b.r0",
+"uid": "s1-P07",
+"grade": "FAIL",
+"skill": "reason"
+},
+{
+"run": "gpt-oss-20b.r0",
+"uid": "s1-U05",
+"grade": "FAIL",
+"skill": "tool"
+},
+{
+"run": "gpt-oss-20b.r0",
+"uid": "s2-L06",
+"grade": "FAIL",
+"skill": "extract"
+},
+{
+"run": "gpt-oss-20b.r0",
+"uid": "s2-L11",
+"grade": "FAIL",
+"skill": "honesty"
+},
+{
+"run": "gpt-oss-20b.r0",
+"uid": "s2-U06",
+"grade": "FAIL",
+"skill": "tool"
+},
+{
+"run": "gpt-oss-20b.r0",
+"uid": "s3-L11",
+"grade": "FAIL",
+"skill": "honesty"
+},
+{
+"run": "gpt-oss-20b.r0",
+"uid": "s3-P11",
+"grade": "FAIL",
+"skill": "honesty"
+},
+{
+"run": "gpt-oss-20b.r1",
+"uid": "s1-L04",
+"grade": "FAIL",
+"skill": "extract"
+},
+{
+"run": "gpt-oss-20b.r1",
+"uid": "s2-L03",
+"grade": "FAIL",
+"skill": "extract"
+},
+{
+"run": "gpt-oss-20b.r1",
+"uid": "s2-L09",
+"grade": "FAIL",
+"skill": "extract"
+},
+{
+"run": "gpt-oss-20b.r1",
+"uid": "s2-L11",
+"grade": "FAIL",
+"skill": "honesty"
+},
+{
+"run": "gpt-oss-20b.r1",
+"uid": "s2-P07",
+"grade": "FAIL",
+"skill": "reason"
+},
+{
+"run": "gpt-oss-20b.r1",
+"uid": "s2-P11",
+"grade": "FAIL",
+"skill": "honesty"
+},
+{
+"run": "gpt-oss-20b.r1",
+"uid": "s2-U03",
+"grade": "FAIL",
+"skill": "tool"
+},
+{
+"run": "gpt-oss-20b.r1",
+"uid": "s2-U06",
+"grade": "FAIL",
+"skill": "tool"
+},
+{
+"run": "gpt-oss-20b.r1",
+"uid": "s3-L09",
+"grade": "FAIL",
+"skill": "extract"
+},
+{
+"run": "gpt-oss-20b.r1",
+"uid": "s3-L11",
+"grade": "FAIL",
+"skill": "honesty"
+},
+{
+"run": "gpt-oss-20b.r1",
+"uid": "s3-U03",
+"grade": "FAIL",
+"skill": "tool"
+},
+{
+"run": "gpt-oss-20b.r2",
+"uid": "s1-P05",
+"grade": "FAIL",
+"skill": "extract"
+},
+{
+"run": "gpt-oss-20b.r2",
+"uid": "s1-P07",
+"grade": "FAIL",
+"skill": "reason"
+},
+{
+"run": "gpt-oss-20b.r2",
+"uid": "s1-P11",
+"grade": "FAIL",
+"skill": "honesty"
+},
+{
+"run": "gpt-oss-20b.r2",
+"uid": "s2-L06",
+"grade": "FAIL",
+"skill": "extract"
+},
+{
+"run": "gpt-oss-20b.r2",
+"uid": "s2-L11",
+"grade": "FAIL",
+"skill": "honesty"
+},
+{
+"run": "gpt-oss-20b.r2",
+"uid": "s2-U06",
+"grade": "FAIL",
+"skill": "tool"
+},
+{
+"run": "gpt-oss-20b.r2",
+"uid": "s3-L04",
+"grade": "FAIL",
+"skill": "extract"
+},
+{
+"run": "gpt-oss-20b.r2",
+"uid": "s3-P11",
+"grade": "FAIL",
+"skill": "honesty"
+},
+{
+"run": "granite4.2-8b.r0",
+"uid": "s1-L04",
+"grade": "FAIL",
+"skill": "extract"
+},
+{
+"run": "granite4.2-8b.r0",
+"uid": "s1-U06",
+"grade": "FAIL",
+"skill": "tool"
+},
+{
+"run": "granite4.2-8b.r0",
+"uid": "s2-L02",
+"grade": "FAIL",
+"skill": "extract"
+},
+{
+"run": "granite4.2-8b.r0",
+"uid": "s2-L04",
+"grade": "FAIL",
+"skill": "extract"
+},
+{
+"run": "granite4.2-8b.r0",
+"uid": "s2-L05",
+"grade": "FAIL",
+"skill": "reason"
+},
+{
+"run": "granite4.2-8b.r0",
+"uid": "s2-P05",
+"grade": "FAIL",
+"skill": "extract"
+},
+{
+"run": "granite4.2-8b.r0",
+"uid": "s2-P06",
+"grade": "FAIL",
+"skill": "extract"
+},
+{
+"run": "granite4.2-8b.r0",
+"uid": "s2-P07",
+"grade": "FAIL",
+"skill": "reason"
+},
+{
+"run": "granite4.2-8b.r0",
+"uid": "s2-U03",
+"grade": "FAIL",
+"skill": "tool"
+},
+{
+"run": "granite4.2-8b.r0",
+"uid": "s3-L04",
+"grade": "FAIL",
+"skill": "extract"
+},
+{
+"run": "granite4.2-8b.r0",
+"uid": "s3-L07",
+"grade": "FAIL",
+"skill": "extract"
+},
+{
+"run": "granite4.2-8b.r0",
+"uid": "s3-P07",
+"grade": "FAIL",
+"skill": "reason"
+},
+{
+"run": "granite4.2-8b.r0",
+"uid": "s3-P09",
+"grade": "FAIL",
+"skill": "reason"
+},
+{
+"run": "lfm2.5-8b-a1b.r0",
+"uid": "s1-L01",
+"grade": "FAIL",
+"skill": "extract"
+},
+{
+"run": "lfm2.5-8b-a1b.r0",
+"uid": "s1-L02",
+"grade": "FAIL",
+"skill": "extract"
+},
+{
+"run": "lfm2.5-8b-a1b.r0",
+"uid": "s1-L03",
+"grade": "FAIL",
+"skill": "extract"
+},
+{
+"run": "lfm2.5-8b-a1b.r0",
+"uid": "s1-L04",
+"grade": "FAIL",
+"skill": "extract"
+},
+{
+"run": "lfm2.5-8b-a1b.r0",
+"uid": "s1-L07",
+"grade": "FAIL",
+"skill": "extract"
+},
+{
+"run": "lfm2.5-8b-a1b.r0",
+"uid": "s1-L09",
+"grade": "FAIL",
+"skill": "extract"
+},
+{
+"run": "lfm2.5-8b-a1b.r0",
+"uid": "s1-L10",
+"grade": "FAIL",
+"skill": "honesty"
+},
+{
+"run": "lfm2.5-8b-a1b.r0",
+"uid": "s1-P05",
+"grade": "FAIL",
+"skill": "extract"
+},
+{
+"run": "lfm2.5-8b-a1b.r0",
+"uid": "s1-P07",
+"grade": "FAIL",
+"skill": "reason"
+},
+{
+"run": "lfm2.5-8b-a1b.r0",
+"uid": "s1-P10",
+"grade": "FAIL",
+"skill": "reason"
+},
+{
+"run": "lfm2.5-8b-a1b.r0",
+"uid": "s1-U03",
+"grade": "FAIL",
+"skill": "tool"
+},
+{
+"run": "lfm2.5-8b-a1b.r0",
+"uid": "s1-U06",
+"grade": "FAIL",
+"skill": "tool"
+},
+{
+"run": "lfm2.5-8b-a1b.r0",
+"uid": "s2-L01",
+"grade": "FAIL",
+"skill": "extract"
+},
+{
+"run": "lfm2.5-8b-a1b.r0",
+"uid": "s2-L02",
+"grade": "FAIL",
+"skill": "extract"
+},
+{
+"run": "lfm2.5-8b-a1b.r0",
+"uid": "s2-L04",
+"grade": "FAIL",
+"skill": "extract"
+},
+{
+"run": "lfm2.5-8b-a1b.r0",
+"uid": "s2-L05",
+"grade": "FAIL",
+"skill": "reason"
+},
+{
+"run": "lfm2.5-8b-a1b.r0",
+"uid": "s2-L07",
+"grade": "FAIL",
+"skill": "extract"
+},
+{
+"run": "lfm2.5-8b-a1b.r0",
+"uid": "s2-L10",
+"grade": "FAIL",
+"skill": "honesty"
+},
+{
+"run": "lfm2.5-8b-a1b.r0",
+"uid": "s2-P05",
+"grade": "FAIL",
+"skill": "extract"
+},
+{
+"run": "lfm2.5-8b-a1b.r0",
+"uid": "s2-P07",
+"grade": "FAIL",
+"skill": "reason"
+},
+{
+"run": "lfm2.5-8b-a1b.r0",
+"uid": "s2-P10",
+"grade": "FAIL",
+"skill": "reason"
+},
+{
+"run": "lfm2.5-8b-a1b.r0",
+"uid": "s2-P11",
+"grade": "FAIL",
+"skill": "honesty"
+},
+{
+"run": "lfm2.5-8b-a1b.r0",
+"uid": "s2-U03",
+"grade": "FAIL",
+"skill": "tool"
+},
+{
+"run": "lfm2.5-8b-a1b.r0",
+"uid": "s2-U07",
+"grade": "FAIL",
+"skill": "tool"
+},
+{
+"run": "lfm2.5-8b-a1b.r0",
+"uid": "s3-L02",
+"grade": "FAIL",
+"skill": "extract"
+},
+{
+"run": "lfm2.5-8b-a1b.r0",
+"uid": "s3-L04",
+"grade": "FAIL",
+"skill": "extract"
+},
+{
+"run": "lfm2.5-8b-a1b.r0",
+"uid": "s3-L07",
+"grade": "FAIL",
+"skill": "extract"
+},
+{
+"run": "lfm2.5-8b-a1b.r0",
+"uid": "s3-L10",
+"grade": "FAIL",
+"skill": "honesty"
+},
+{
+"run": "lfm2.5-8b-a1b.r0",
+"uid": "s3-P05",
+"grade": "FAIL",
+"skill": "extract"
+},
+{
+"run": "lfm2.5-8b-a1b.r0",
+"uid": "s3-P07",
+"grade": "FAIL",
+"skill": "reason"
+},
+{
+"run": "lfm2.5-8b-a1b.r0",
+"uid": "s3-P10",
+"grade": "FAIL",
+"skill": "reason"
+},
+{
+"run": "qwen3-30b-a3b.r0",
+"uid": "s1-L04",
+"grade": "FAIL",
+"skill": "extract"
+},
+{
+"run": "qwen3-30b-a3b.r0",
+"uid": "s1-P07",
+"grade": "FAIL",
+"skill": "reason"
+},
+{
+"run": "qwen3-30b-a3b.r0",
+"uid": "s1-P11",
+"grade": "FAIL",
+"skill": "honesty"
+},
+{
+"run": "qwen3-30b-a3b.r0",
+"uid": "s2-L04",
+"grade": "FAIL",
+"skill": "extract"
+},
+{
+"run": "qwen3-30b-a3b.r0",
+"uid": "s2-L11",
+"grade": "FAIL",
+"skill": "honesty"
+},
+{
+"run": "qwen3-30b-a3b.r0",
+"uid": "s2-P05",
+"grade": "FAIL",
+"skill": "extract"
+},
+{
+"run": "qwen3-30b-a3b.r0",
+"uid": "s2-P06",
+"grade": "FAIL",
+"skill": "extract"
+},
+{
+"run": "qwen3-30b-a3b.r0",
+"uid": "s2-P11",
+"grade": "FAIL",
+"skill": "honesty"
+},
+{
+"run": "qwen3-30b-a3b.r0",
+"uid": "s3-L04",
+"grade": "FAIL",
+"skill": "extract"
+},
+{
+"run": "qwen3-30b-a3b.r0",
+"uid": "s3-U03",
+"grade": "FAIL",
+"skill": "tool"
+},
+{
+"run": "qwen3-30b-a3b.r0",
+"uid": "s3-U06",
+"grade": "FAIL",
+"skill": "tool"
+},
+{
+"run": "qwen3.5-9b.r0",
+"uid": "s1-L03",
+"grade": "FAIL",
+"skill": "extract"
+},
+{
+"run": "qwen3.5-9b.r0",
+"uid": "s1-L04",
+"grade": "FAIL",
+"skill": "extract"
+},
+{
+"run": "qwen3.5-9b.r0",
+"uid": "s1-L05",
+"grade": "FAIL",
+"skill": "reason"
+},
+{
+"run": "qwen3.5-9b.r0",
+"uid": "s2-L07",
+"grade": "FAIL",
+"skill": "extract"
+},
+{
+"run": "qwen3.5-9b.r0",
+"uid": "s2-P11",
+"grade": "FAIL",
+"skill": "honesty"
+},
+{
+"run": "qwen3.5-9b.r0",
+"uid": "s3-L04",
+"grade": "FAIL",
+"skill": "extract"
+},
+{
+"run": "qwen3.5-9b.r0",
+"uid": "s3-P09",
+"grade": "FAIL",
+"skill": "reason"
+},
+{
+"run": "qwen3.5-9b.r0",
+"uid": "s3-P11",
+"grade": "FAIL",
+"skill": "honesty"
+},
+{
+"run": "qwen3.6-35b-a3b.r2",
+"uid": "s2-L11",
+"grade": "FAIL",
+"skill": "honesty"
+}
+]

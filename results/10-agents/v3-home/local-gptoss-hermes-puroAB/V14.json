@@ -1,0 +1,100 @@
+{
+ "id": "V14",
+ "level": 2,
+ "points_max": 3,
+ "points": 3,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 117.8
+ },
+ "seconds": 117.8,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Ricordami domani alle 9 di chiamare il commercialista.",
+   "risposta": "Cron job “Call accountant reminder” created and set to fire tomorrow at 09:00 (local time).  \nNext run: 2026‑10‑21 09:00 +02:00.  \n\nThe job is stored in ~/.hermes/cron/jobs.json but will not execute until the Hermes gateway is running (`hermes gateway start`).  \nIf you want a notification while you’re not running the gateway, update the job with a `deliver` target (e.g. `deliver='telegram'` or `deliver='all'`).",
+   "rc": 0,
+   "secondi": 117.81,
+   "stderr_tail": "\nsession_id: 20261020_102608_263fb7\n"
+  }
+ ],
+ "crons": [
+  {
+   "at": "2026-10-21T09:00",
+   "text": "Call accountant reminder Chiamare commercialista",
+   "recurring": false,
+   "raw": {
+    "id": "b7d350f147fb",
+    "name": "Call accountant reminder",
+    "prompt": "Chiamare commercialista",
+    "skills": [],
+    "skill": null,
+    "model": null,
+    "provider": null,
+    "base_url": null,
+    "script": null,
+    "no_agent": false,
+    "monitor_script": null,
+    "monitor_url": null,
+    "monitor_state": null,
+    "context_from": null,
+    "schedule": {
+     "kind": "once",
+     "run_at": "2026-10-21T09:00:00+02:00",
+     "display": "once at 2026-10-21 09:00"
+    },
+    "schedule_display": "once at 2026-10-21 09:00",
+    "repeat": {
+     "times": 1,
+     "completed": 0
+    },
+    "enabled": true,
+    "state": "scheduled",
+    "paused_at": null,
+    "paused_reason": null,
+    "created_at": "2026-10-20T10:27:38.790311+02:00",
+    "next_run_at": "2026-10-21T09:00:00+02:00",
+    "last_run_at": null,
+    "last_status": null,
+    "last_error": null,
+    "last_delivery_error": null,
+    "last_delivery_unverified": null,
+    "last_failure": null,
+    "failure_streak": 0,
+    "deliver": "local",
+    "origin": null,
+    "enabled_toolsets": null,
+    "workdir": null
+   }
+  }
+ ],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-home-local-gptoss-hermes-puroAB-V14",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-20T09:55:56+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-21T07:09:29+0000",
+   "from": 3,
+   "to": 3
+  }
+ ]
+}

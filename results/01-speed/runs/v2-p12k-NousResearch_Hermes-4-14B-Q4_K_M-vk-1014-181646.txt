@@ -1,0 +1,1 @@
+NousResearch_Hermes-4-14B-Q4_K_M.gguf      Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 pp12288   106.67 ± 0.07

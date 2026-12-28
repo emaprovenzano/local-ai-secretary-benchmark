@@ -1,0 +1,5 @@
+rigradua s1-L11: 0 -> 1, -
+rigradua s1-U06: 0 -> 1, -
+gpt-oss-20b r1: 74 -> 76 su 87 (2 righe cambiate)
+scritto: gpt-oss-20b.r1.jsonl, gpt-oss-20b.r1.meta.json
+scritto: summary.csv (gpt-oss-20b r1)

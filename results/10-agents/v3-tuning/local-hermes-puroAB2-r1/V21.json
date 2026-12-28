@@ -1,0 +1,36 @@
+{
+ "id": "V21",
+ "level": 3,
+ "points_max": 4,
+ "points": 4,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 181.1
+ },
+ "seconds": 181.1,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Cosa resta da fare su verdi?",
+   "risposta": "Ecco lo stato attuale del progetto **verdi-booking** (aggiornato al 2026-11-04):\n\n---\n\n### 🔴 Critici (da fare subito)\n\n1. **T-206 — Delega DNS per la sfida dns-01** (Next)\n   Il certificato `book.verdi.example` scade il **21 novembre** (17 giorni). Il rinnovo certbot fallisce ogni tentativo perché `NXDOMAIN` su `_acme-challenge.book.verdi.example`. Serve correggere la delega DNS.\n\n2. **T-209 — Alert disco >90% su app01** (Next)\n   `/srv/uploads` è al **93%** (linea log 225). Se non si interviene, il disco si riempia.\n\n3. **T-210 — Limite memoria Redis su jobs01** (Next)\n   Redis sta morendo OOM (killato da kernel 3 volte in 2 giorni: 02/11, 03/11, 04/11). `/var/lib/redis` è all'**89%**. Serve impostare `maxmemory` o limitare la cache.\n\n---\n\n### 🟡 In corso\n\n4. **T-204 — Notifiche push via worker** (Doing, PR #47)\n5. **T-207 — Migrazione 012: indice composto su bookings(room_id, starts_at)** (Doing)\n\n---\n\n### 🔵 Blocked\n\n6. **T-211 — Rinnovo certificato book.verdi.example** (Blocked)\n   Dipende da T-206 (stessa causa: DNS).\n\n7. **T-208 — Notifiche push in produzione** (Blocked)\n   Attende la chiave API del fornitore.\n\n---\n\n### 💡 Proposte (da approvare)\n\n8. **T-215 — Pagina FAQ per gli ospiti**\n\n---\n\n### 📋 Checklist rilascio 1.2.0\n- Test e migrazioni in staging: ✅ fatti\n- Certificato TLS: ⚠️ rinnovamento bloccato (T-211)\n- Documentazione del flusso di conferma: ❌ da fare (T-212, in Next)\n\n---\n\nIn sintesi: i 3 task **Next** (T-206, T-209, T-210) sono i più urgenti perché il disco su app01 sta per esplodere, Redis si riavvia da solo ogni giorno per OOM, e il certificato scade il 21/11. Il task T-212 (documentazione) e T-215 (FAQ) sono più tranquilli.",
+   "rc": 0,
+   "secondi": 181.08,
+   "stderr_tail": "\nsession_id: 20261020_191821_12d449\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-tuning-local-hermes-puroAB2-r1-V21",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-21T07:09:30+0000",
+   "from": 4,
+   "to": 4
+  }
+ ]
+}

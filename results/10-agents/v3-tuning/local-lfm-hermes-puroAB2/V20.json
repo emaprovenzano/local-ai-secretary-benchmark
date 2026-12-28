@@ -1,0 +1,36 @@
+{
+ "id": "V20",
+ "level": 3,
+ "points_max": 4,
+ "points": 4,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 91.9
+ },
+ "seconds": 91.9,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "A che punto è il progetto lumen?",
+   "risposta": "Il progetto **lumen** (lumen-orders) è un'API di gestione ordini in fase di sviluppo. Ecco lo stato attuale:\n\n**Stack e infrastruttura**\n- API REST con FastAPI (Python) + Postgres come unico DB\n- Redis Streams per i job asincroni (export, notifiche)\n- 4 host interni: ct-proxy (nginx + certbot), ct-api (FastAPI/uvicorn), ct-db (Postgres + backup notturno), ct-worker (worker export/notifiche)\n\n**Decisioni architetturali (D-001 a D-009)**\n- Postgres solo, Redis Streams invece di RabbitMQ, autenticazione JWT, paginazione a cursore, log con retention 14 giorni\n- L'export CSV sincrono è stato sostituito da un job asincrono su worker (D-008, 2026-10-03)\n\n**Stato del progetto (aggiornato 2026-10-11)**\n- **Completati:** endpoint stato job export (T-117), limite 100 ordini per pagina (T-116), endpoint export CSV asincrono (T-115)\n- **In corso:** worker export CSV asincrono PR #31 (T-118, in review), migrazione 007 — indice composto su orders(customer_id, created_at) (T-121)\n- **Prossimi:** alert disco >90% su ct-worker (T-123), limite memoria Postgres su ct-db (T-124), documentare il flusso di export (T-126)\n- **Bloccato:** rinnovo certificato api.lumen.example (T-120, timeout http-01, dipende da T-125)\n\n**Ultimo commit:** bump versione a 0.9.0 (2026-10-11). L'ultimo commit è su enzino, l'ultimo aggiornamento del repo risale a fine ottobre 2026.\n\nIn sintesi: il progetto è in buona fase — l'export sincrono è stato sostituito con un job worker, le decisioni principali sono state prese, e ci sono task attivi (rate limiting T-130, dashboard metriche T-131) in attesa di approvazione. L'unico punto critico è il certificato TLS bloccato su ct-proxy.",
+   "rc": 0,
+   "secondi": 91.94,
+   "stderr_tail": "\nsession_id: 20261020_132649_2764b4\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-tuning-local-lfm-hermes-puroAB2-V20",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-21T07:09:31+0000",
+   "from": 4,
+   "to": 4
+  }
+ ]
+}

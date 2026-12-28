@@ -1,0 +1,250 @@
+08:53:26 catena conteggi: v2:0 v2-64k:0 v2:1 v2-64k:1 v2:2 v2-64k:2
+08:53:26 == start v2 r0
+memwatch cnt2-v2-r0 -> /root/bench/memwatch-cnt2-v2-r0-1026-085326.csv (ogni 5s)
+08:54:27 VRAM 16255 MiB  GTT 614 MiB  llama RSS 286 MiB  CT anon 478 MiB
+08:55:27 VRAM 16255 MiB  GTT 618 MiB  llama RSS 713 MiB  CT anon 904 MiB
+08:56:27 VRAM 16256 MiB  GTT 633 MiB  llama RSS 1572 MiB  CT anon 1742 MiB
+08:57:27 VRAM 16256 MiB  GTT 633 MiB  llama RSS 1761 MiB  CT anon 1931 MiB
+08:58:28 VRAM 16256 MiB  GTT 633 MiB  llama RSS 2025 MiB  CT anon 2196 MiB
+08:59:28 VRAM 16256 MiB  GTT 635 MiB  llama RSS 2976 MiB  CT anon 3144 MiB
+09:00:28 VRAM 16256 MiB  GTT 635 MiB  llama RSS 3227 MiB  CT anon 3396 MiB
+09:01:28 VRAM 16256 MiB  GTT 635 MiB  llama RSS 3942 MiB  CT anon 4110 MiB
+OK   voce 'qwen3.6-35b-a3b-nothink-cnt2' in models-conteggi2.json
+OK   rep 0 tra le ripetizioni previste [0, 1, 2]
+OK   sampling/request_extra senza chiavi riservate
+OK   sha256 in models.json = models.sha256 per Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf
+OK   sha256 del file gguf = models.sha256 (a832b9689925f1bd)
+OK   serve.sh presente: /root/bench/serve.sh
+OK   nessun llama-* attivo
+OK   validate.py v2/ TUTTO OK
+OK   v2/MANIFEST.sha256 corretto (26 file)
+OK   file di output assente
+server pronto in 18s: pid llama-server 3562, process group 3493
+server: /root/models/Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf  n_ctx=24576  slots=1  build=b11558-c83f3058b
+s1-L09  extract  OK      149.0  46202    1626   30184    97.7    19.9  [{"name": "file_gruppi", "arguments": {"file": "logs/infra.log", "pattern": "(ERROR|WARN|C
+s1-P05  extract  OK       13.2   6725      84    4377   245.0    21.5  [{"name": "file_grep", "arguments": {"file": "project/git_log.txt", "pattern": ".*", "dal"
+s2-L09  extract  OK      147.0  48872    1368   30959   184.5    19.6  [{"name": "file_gruppi", "arguments": {"file": "logs/infra.log", "pattern": ".*(ERROR|Fail
+s2-P05  extract  OK       14.7   6775     120    4488   236.2    21.4  [{"name": "file_grep", "arguments": {"file": "project/git_log.txt", "pattern": "2026-1(0|1
+s3-L09  extract  OK      128.5  30464    1188   14227   199.5    19.9  [{"name": "file_gruppi", "arguments": {"file": "logs/infra.log", "pattern": "(CRIT|WARN|ER
+s3-P05  extract  OK       12.0   6228      97    4261   256.1    21.5  [{"name": "file_grep", "arguments": {"file": "project/git_log.txt", "pattern": "\\d{4}-\\d
+stop server: kill 3562
+server fermato, nessun llama-* residuo
+scritto: summary.csv (qwen3.6-35b-a3b-nothink-cnt2 r0)
+TOTALE   6/6   tempo 464s   troncate: 0   errori: 0   tok_in 145266  tok_out 4483
+RUN UFFICIALE: sì   completo: sì
+scritto: qwen3.6-35b-a3b-nothink-cnt2.r0.jsonl, qwen3.6-35b-a3b-nothink-cnt2.r0.meta.json, qwen3.6-35b-a3b-nothink-cnt2.r0.console.log
+fine cnt2-v2-r0: 96 campioni; picchi:
+  VRAM 16256 MiB, GTT 635 MiB, VRAM+GTT 16891 MiB, llama RSS 3942 MiB, CT anon 4110 MiB
+09:01:45 == fine v2 r0 rc=0 8 min 6/6
+09:01:45 == start v2-64k r0
+memwatch cnt2-v2-64k-r0 -> /root/bench/memwatch-cnt2-v2-64k-r0-1026-090145.csv (ogni 5s)
+09:02:45 VRAM 16071 MiB  GTT 1678 MiB  llama RSS 294 MiB  CT anon 463 MiB
+09:03:45 VRAM 16071 MiB  GTT 1678 MiB  llama RSS 295 MiB  CT anon 465 MiB
+09:04:45 VRAM 16071 MiB  GTT 1678 MiB  llama RSS 296 MiB  CT anon 463 MiB
+09:05:45 VRAM 16071 MiB  GTT 1678 MiB  llama RSS 297 MiB  CT anon 465 MiB
+09:06:46 VRAM 16071 MiB  GTT 1678 MiB  llama RSS 423 MiB  CT anon 592 MiB
+09:07:46 VRAM 16071 MiB  GTT 1678 MiB  llama RSS 559 MiB  CT anon 724 MiB
+09:08:46 VRAM 16071 MiB  GTT 1725 MiB  llama RSS 1671 MiB  CT anon 1837 MiB
+09:09:46 VRAM 16071 MiB  GTT 1725 MiB  llama RSS 1671 MiB  CT anon 1838 MiB
+09:10:47 VRAM 16071 MiB  GTT 1725 MiB  llama RSS 1671 MiB  CT anon 1837 MiB
+09:11:47 VRAM 16071 MiB  GTT 1725 MiB  llama RSS 1671 MiB  CT anon 1838 MiB
+09:12:47 VRAM 16071 MiB  GTT 1725 MiB  llama RSS 1805 MiB  CT anon 1971 MiB
+09:13:47 VRAM 16071 MiB  GTT 1725 MiB  llama RSS 3049 MiB  CT anon 3216 MiB
+09:14:48 VRAM 16071 MiB  GTT 1725 MiB  llama RSS 3049 MiB  CT anon 3216 MiB
+09:15:48 VRAM 16071 MiB  GTT 1725 MiB  llama RSS 3049 MiB  CT anon 3216 MiB
+09:16:48 VRAM 16071 MiB  GTT 1725 MiB  llama RSS 3049 MiB  CT anon 3216 MiB
+09:17:48 VRAM 16071 MiB  GTT 1725 MiB  llama RSS 3049 MiB  CT anon 3216 MiB
+09:18:48 VRAM 16071 MiB  GTT 1725 MiB  llama RSS 3182 MiB  CT anon 3348 MiB
+09:19:49 VRAM 16071 MiB  GTT 1725 MiB  llama RSS 3308 MiB  CT anon 3474 MiB
+OK   voce 'qwen3.6-35b-a3b-nothink-cnt2' in models-conteggi2.json
+OK   rep 0 tra le ripetizioni previste [0, 1, 2]
+OK   sampling/request_extra senza chiavi riservate
+OK   sha256 in models.json = models.sha256 per Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf
+OK   sha256 del file gguf = models.sha256 (a832b9689925f1bd)
+OK   serve.sh presente: /root/bench/serve.sh
+OK   nessun llama-* attivo
+OK   validate_64k.py v2-64k/ TUTTO OK
+OK   v2-64k/MANIFEST.sha256 corretto (27 file)
+OK   file di output assente
+server pronto in 20s: pid llama-server 5076, process group 5007
+server: /root/models/Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf  n_ctx=65536  slots=1  build=b11558-c83f3058b
+s1-L09  extract  OK      342.4  96901     696   47521   113.2    16.5  [{"name": "file_gruppi", "arguments": {"file": "logs/infra.log", "pattern": ".*(ERROR|WARN
+s2-L09  extract  OK      346.3  97193     674   47576   107.3    16.5  [{"name": "file_gruppi", "arguments": {"file": "logs/infra.log", "pattern": ".*(ERROR|WARN
+s3-L09  extract  OK      380.5 100930     957   49556   106.7    16.3  [{"name": "file_gruppi", "arguments": {"file": "logs/infra.log", "pattern": "(ERROR|WARN|C
+stop server: kill 5076
+server fermato, nessun llama-* residuo
+scritto: summary.csv (qwen3.6-35b-a3b-nothink-cnt2 r0)
+TOTALE   3/3   tempo 1069s   troncate: 0   errori: 0   tok_in 295024  tok_out 2327
+RUN UFFICIALE: sì   completo: sì
+scritto: qwen3.6-35b-a3b-nothink-cnt2.r0.jsonl, qwen3.6-35b-a3b-nothink-cnt2.r0.meta.json, qwen3.6-35b-a3b-nothink-cnt2.r0.console.log
+fine cnt2-v2-64k-r0: 217 campioni; picchi:
+  VRAM 16071 MiB, GTT 1725 MiB, VRAM+GTT 17796 MiB, llama RSS 3308 MiB, CT anon 3474 MiB
+09:20:10 == fine v2-64k r0 rc=0 18 min 3/3
+09:20:10 == start v2 r1
+memwatch cnt2-v2-r1 -> /root/bench/memwatch-cnt2-v2-r1-1026-092010.csv (ogni 5s)
+09:21:10 VRAM 16255 MiB  GTT 614 MiB  llama RSS 286 MiB  CT anon 454 MiB
+09:22:10 VRAM 16255 MiB  GTT 618 MiB  llama RSS 546 MiB  CT anon 713 MiB
+09:23:11 VRAM 16256 MiB  GTT 633 MiB  llama RSS 1459 MiB  CT anon 1629 MiB
+09:24:11 VRAM 16256 MiB  GTT 633 MiB  llama RSS 1713 MiB  CT anon 1881 MiB
+09:25:11 VRAM 16256 MiB  GTT 633 MiB  llama RSS 1713 MiB  CT anon 1881 MiB
+09:26:11 VRAM 16256 MiB  GTT 633 MiB  llama RSS 2639 MiB  CT anon 2807 MiB
+09:27:12 VRAM 16256 MiB  GTT 633 MiB  llama RSS 2890 MiB  CT anon 3058 MiB
+OK   voce 'qwen3.6-35b-a3b-nothink-cnt2' in models-conteggi2.json
+OK   rep 1 tra le ripetizioni previste [0, 1, 2]
+OK   sampling/request_extra senza chiavi riservate
+OK   sha256 in models.json = models.sha256 per Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf
+OK   sha256 del file gguf = models.sha256 (a832b9689925f1bd)
+OK   serve.sh presente: /root/bench/serve.sh
+OK   nessun llama-* attivo
+OK   validate.py v2/ TUTTO OK
+OK   v2/MANIFEST.sha256 corretto (26 file)
+OK   file di output assente
+server pronto in 18s: pid llama-server 8296, process group 8227
+server: /root/models/Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf  n_ctx=24576  slots=1  build=b11558-c83f3058b
+s1-L09  extract  OK      124.8  29827    1165   14019   198.5    19.9  [{"name": "file_gruppi", "arguments": {"file": "logs/infra.log", "pattern": "(ERROR|WARN|C
+s1-P05  extract  OK       16.2   6788     147    4440   242.8    21.4  [{"name": "file_grep", "arguments": {"file": "project/git_log.txt", "pattern": "2026-10-0[
+s2-L09  extract  OK      146.4  30614    1534   14414   193.5    19.8  [{"name": "file_gruppi", "arguments": {"file": "logs/infra.log", "pattern": ".*(ERROR|WARN
+s2-P05  extract  OK       13.6   6752      97    4465   235.7    21.4  [{"name": "file_grep", "arguments": {"file": "project/git_log.txt", "pattern": "\\d{4}-\\d
+s3-L09  extract  OK      148.1  30389    1591   14384   193.3    19.8  [{"name": "file_gruppi", "arguments": {"file": "logs/infra.log", "pattern": "(ERROR|CRIT|W
+s3-P05  extract  OK       11.4   6215      84    4248   253.6    21.5  [{"name": "file_grep", "arguments": {"file": "project/git_log.txt", "pattern": ".*", "dal"
+stop server: kill 8296
+server fermato, nessun llama-* residuo
+scritto: summary.csv (qwen3.6-35b-a3b-nothink-cnt2 r1)
+TOTALE   6/6   tempo 460s   troncate: 0   errori: 0   tok_in 110585  tok_out 4618
+RUN UFFICIALE: sì   completo: sì
+scritto: qwen3.6-35b-a3b-nothink-cnt2.r1.jsonl, qwen3.6-35b-a3b-nothink-cnt2.r1.meta.json, qwen3.6-35b-a3b-nothink-cnt2.r1.console.log
+fine cnt2-v2-r1: 95 campioni; picchi:
+  VRAM 16256 MiB, GTT 633 MiB, VRAM+GTT 16889 MiB, llama RSS 3548 MiB, CT anon 3716 MiB
+09:28:24 == fine v2 r1 rc=0 8 min 6/6
+09:28:24 == start v2-64k r1
+memwatch cnt2-v2-64k-r1 -> /root/bench/memwatch-cnt2-v2-64k-r1-1026-092824.csv (ogni 5s)
+09:29:24 VRAM 16073 MiB  GTT 1678 MiB  llama RSS 294 MiB  CT anon 462 MiB
+09:30:25 VRAM 16073 MiB  GTT 1678 MiB  llama RSS 295 MiB  CT anon 459 MiB
+09:31:25 VRAM 16073 MiB  GTT 1678 MiB  llama RSS 296 MiB  CT anon 462 MiB
+09:32:25 VRAM 16073 MiB  GTT 1678 MiB  llama RSS 297 MiB  CT anon 463 MiB
+09:33:25 VRAM 16073 MiB  GTT 1678 MiB  llama RSS 426 MiB  CT anon 593 MiB
+09:34:25 VRAM 16073 MiB  GTT 1724 MiB  llama RSS 1665 MiB  CT anon 1833 MiB
+09:35:26 VRAM 16073 MiB  GTT 1724 MiB  llama RSS 1665 MiB  CT anon 1833 MiB
+09:36:26 VRAM 16073 MiB  GTT 1724 MiB  llama RSS 1665 MiB  CT anon 1833 MiB
+09:37:26 VRAM 16073 MiB  GTT 1724 MiB  llama RSS 1665 MiB  CT anon 1831 MiB
+09:38:26 VRAM 16073 MiB  GTT 1724 MiB  llama RSS 1665 MiB  CT anon 1831 MiB
+09:39:27 VRAM 16073 MiB  GTT 1724 MiB  llama RSS 1927 MiB  CT anon 2093 MiB
+09:40:27 VRAM 16073 MiB  GTT 1725 MiB  llama RSS 3040 MiB  CT anon 3206 MiB
+09:41:27 VRAM 16073 MiB  GTT 1725 MiB  llama RSS 3040 MiB  CT anon 3206 MiB
+09:42:27 VRAM 16073 MiB  GTT 1725 MiB  llama RSS 3040 MiB  CT anon 3206 MiB
+09:43:28 VRAM 16073 MiB  GTT 1725 MiB  llama RSS 3040 MiB  CT anon 3207 MiB
+09:44:28 VRAM 16073 MiB  GTT 1725 MiB  llama RSS 3040 MiB  CT anon 3207 MiB
+09:45:28 VRAM 16073 MiB  GTT 1725 MiB  llama RSS 3236 MiB  CT anon 3403 MiB
+09:46:28 VRAM 16073 MiB  GTT 1725 MiB  llama RSS 3299 MiB  CT anon 3466 MiB
+OK   voce 'qwen3.6-35b-a3b-nothink-cnt2' in models-conteggi2.json
+OK   rep 1 tra le ripetizioni previste [0, 1, 2]
+OK   sampling/request_extra senza chiavi riservate
+OK   sha256 in models.json = models.sha256 per Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf
+OK   sha256 del file gguf = models.sha256 (a832b9689925f1bd)
+OK   serve.sh presente: /root/bench/serve.sh
+OK   nessun llama-* attivo
+OK   validate_64k.py v2-64k/ TUTTO OK
+OK   v2-64k/MANIFEST.sha256 corretto (27 file)
+OK   file di output assente
+server pronto in 18s: pid llama-server 9798, process group 9729
+server: /root/models/Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf  n_ctx=65536  slots=1  build=b11558-c83f3058b
+s1-L09  extract  OK      337.9  96615     691   47544   114.2    16.5  [{"name": "file_gruppi", "arguments": {"file": "logs/infra.log", "pattern": ".*(?:ERROR|WA
+s2-L09  extract  OK      343.2  97003     708   47583   115.6    16.5  [{"name": "file_gruppi", "arguments": {"file": "logs/infra.log", "pattern": ".*(?:ERROR|WA
+s3-L09  extract  OK      407.0 101007    1437   49542   110.0    16.3  [{"name": "file_gruppi", "arguments": {"file": "logs/infra.log", "pattern": ".*(CRIT|WARN|
+stop server: kill 9798
+server fermato, nessun llama-* residuo
+scritto: summary.csv (qwen3.6-35b-a3b-nothink-cnt2 r1)
+TOTALE   3/3   tempo 1088s   troncate: 0   errori: 0   tok_in 294625  tok_out 2836
+RUN UFFICIALE: sì   completo: sì
+scritto: qwen3.6-35b-a3b-nothink-cnt2.r1.jsonl, qwen3.6-35b-a3b-nothink-cnt2.r1.meta.json, qwen3.6-35b-a3b-nothink-cnt2.r1.console.log
+fine cnt2-v2-64k-r1: 220 campioni; picchi:
+  VRAM 16073 MiB, GTT 1725 MiB, VRAM+GTT 17798 MiB, llama RSS 3299 MiB, CT anon 3466 MiB
+09:47:06 == fine v2-64k r1 rc=0 18 min 3/3
+09:47:06 == start v2 r2
+memwatch cnt2-v2-r2 -> /root/bench/memwatch-cnt2-v2-r2-1026-094706.csv (ogni 5s)
+09:48:07 VRAM 16255 MiB  GTT 614 MiB  llama RSS 286 MiB  CT anon 455 MiB
+09:49:07 VRAM 16255 MiB  GTT 618 MiB  llama RSS 961 MiB  CT anon 1129 MiB
+09:50:07 VRAM 16256 MiB  GTT 634 MiB  llama RSS 1892 MiB  CT anon 2060 MiB
+09:51:07 VRAM 16256 MiB  GTT 634 MiB  llama RSS 2018 MiB  CT anon 2185 MiB
+09:52:07 VRAM 16256 MiB  GTT 634 MiB  llama RSS 2574 MiB  CT anon 2741 MiB
+09:53:08 VRAM 16256 MiB  GTT 634 MiB  llama RSS 2899 MiB  CT anon 3069 MiB
+09:54:08 VRAM 16256 MiB  GTT 634 MiB  llama RSS 3159 MiB  CT anon 3330 MiB
+OK   voce 'qwen3.6-35b-a3b-nothink-cnt2' in models-conteggi2.json
+OK   rep 2 tra le ripetizioni previste [0, 1, 2]
+OK   sampling/request_extra senza chiavi riservate
+OK   sha256 in models.json = models.sha256 per Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf
+OK   sha256 del file gguf = models.sha256 (a832b9689925f1bd)
+OK   serve.sh presente: /root/bench/serve.sh
+OK   nessun llama-* attivo
+OK   validate.py v2/ TUTTO OK
+OK   v2/MANIFEST.sha256 corretto (26 file)
+OK   file di output assente
+server pronto in 18s: pid llama-server 13108, process group 13037
+server: /root/models/Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf  n_ctx=24576  slots=1  build=b11558-c83f3058b
+s1-L09  extract  OK      141.3  74378    1391   57824   192.4    19.8  [{"name": "file_gruppi", "arguments": {"file": "logs/infra.log", "pattern": "ERROR|WARN|CR
+s1-P05  extract  OK       14.1   6739      98    4391   245.5    21.4  [{"name": "file_grep", "arguments": {"file": "project/git_log.txt", "pattern": ".*", "dal"
+s2-L09  extract  OK      121.8  14302    1253       0   241.5    20.1  Analizzando il file `logs/infra.log` dal 2026-11-02 al 2026-11-04, ecco gli incidenti dist
+s2-P05  extract  OK       15.5   6794     139    4507   234.2    21.4  [{"name": "file_grep", "arguments": {"file": "project/git_log.txt", "pattern": "2026-1[0-9
+s3-L09  extract  OK      138.0  30457    1368   14227   197.4    19.8  [{"name": "file_gruppi", "arguments": {"file": "logs/infra.log", "pattern": "(CRIT|WARN|ER
+s3-P05  extract  OK       12.0   6228      97    4261   253.9    21.5  [{"name": "file_grep", "arguments": {"file": "project/git_log.txt", "pattern": "\\d{4}-\\d
+stop server: kill 13108
+server fermato, nessun llama-* residuo
+scritto: summary.csv (qwen3.6-35b-a3b-nothink-cnt2 r2)
+TOTALE   6/6   tempo 443s   troncate: 0   errori: 0   tok_in 138898  tok_out 4346
+RUN UFFICIALE: sì   completo: sì
+scritto: qwen3.6-35b-a3b-nothink-cnt2.r2.jsonl, qwen3.6-35b-a3b-nothink-cnt2.r2.meta.json, qwen3.6-35b-a3b-nothink-cnt2.r2.console.log
+fine cnt2-v2-r2: 91 campioni; picchi:
+  VRAM 16256 MiB, GTT 634 MiB, VRAM+GTT 16890 MiB, llama RSS 3752 MiB, CT anon 3919 MiB
+09:55:03 == fine v2 r2 rc=0 7 min 6/6
+09:55:03 == start v2-64k r2
+memwatch cnt2-v2-64k-r2 -> /root/bench/memwatch-cnt2-v2-64k-r2-1026-095503.csv (ogni 5s)
+09:56:03 VRAM 16072 MiB  GTT 1678 MiB  llama RSS 294 MiB  CT anon 461 MiB
+09:57:03 VRAM 16072 MiB  GTT 1678 MiB  llama RSS 295 MiB  CT anon 463 MiB
+09:58:03 VRAM 16072 MiB  GTT 1678 MiB  llama RSS 296 MiB  CT anon 464 MiB
+09:59:04 VRAM 16072 MiB  GTT 1678 MiB  llama RSS 297 MiB  CT anon 465 MiB
+10:00:04 VRAM 16072 MiB  GTT 1678 MiB  llama RSS 426 MiB  CT anon 594 MiB
+10:01:04 VRAM 16072 MiB  GTT 1678 MiB  llama RSS 559 MiB  CT anon 728 MiB
+10:02:04 VRAM 16072 MiB  GTT 1725 MiB  llama RSS 1679 MiB  CT anon 1847 MiB
+10:03:05 VRAM 16072 MiB  GTT 1725 MiB  llama RSS 1679 MiB  CT anon 1847 MiB
+10:04:05 VRAM 16072 MiB  GTT 1725 MiB  llama RSS 1679 MiB  CT anon 1849 MiB
+10:05:05 VRAM 16072 MiB  GTT 1725 MiB  llama RSS 1679 MiB  CT anon 1848 MiB
+10:06:05 VRAM 16072 MiB  GTT 1725 MiB  llama RSS 1804 MiB  CT anon 1973 MiB
+10:07:06 VRAM 16072 MiB  GTT 1725 MiB  llama RSS 2214 MiB  CT anon 2381 MiB
+10:08:06 VRAM 16073 MiB  GTT 1729 MiB  llama RSS 3682 MiB  CT anon 3849 MiB
+10:09:06 VRAM 16073 MiB  GTT 1729 MiB  llama RSS 3682 MiB  CT anon 3850 MiB
+10:10:06 VRAM 16073 MiB  GTT 1729 MiB  llama RSS 3682 MiB  CT anon 3850 MiB
+10:11:06 VRAM 16073 MiB  GTT 1729 MiB  llama RSS 3682 MiB  CT anon 3850 MiB
+10:12:07 VRAM 16073 MiB  GTT 1729 MiB  llama RSS 3682 MiB  CT anon 3850 MiB
+10:13:07 VRAM 16073 MiB  GTT 1729 MiB  llama RSS 3934 MiB  CT anon 4102 MiB
+OK   voce 'qwen3.6-35b-a3b-nothink-cnt2' in models-conteggi2.json
+OK   rep 2 tra le ripetizioni previste [0, 1, 2]
+OK   sampling/request_extra senza chiavi riservate
+OK   sha256 in models.json = models.sha256 per Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf
+OK   sha256 del file gguf = models.sha256 (a832b9689925f1bd)
+OK   serve.sh presente: /root/bench/serve.sh
+OK   nessun llama-* attivo
+OK   validate_64k.py v2-64k/ TUTTO OK
+OK   v2-64k/MANIFEST.sha256 corretto (27 file)
+OK   file di output assente
+server pronto in 18s: pid llama-server 14562, process group 14493
+server: /root/models/Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf  n_ctx=65536  slots=1  build=b11558-c83f3058b
+s1-L09  extract  OK      362.6  96904    1057   47524   111.7    16.5  [{"name": "file_gruppi", "arguments": {"file": "logs/infra.log", "pattern": ".*(ERROR|WARN
+s2-L09  extract  FAIL    377.6 306654     458  252070    63.0    16.0  [{"name": "file_gruppi", "arguments": {"file": "logs/infra.log", "dal": "2026-11-02", "al"
+s3-L09  extract  OK      376.9 101111     921   49539   107.9    16.3  [{"name": "file_gruppi", "arguments": {"file": "logs/infra.log", "pattern": "(ERROR|CRIT|W
+stop server: kill 14562
+server fermato, nessun llama-* residuo
+scritto: summary.csv (qwen3.6-35b-a3b-nothink-cnt2 r2)
+TOTALE   2/3   tempo 1117s   troncate: 0   errori: 0   tok_in 504669  tok_out 2436
+RUN UFFICIALE: sì   completo: sì
+scritto: qwen3.6-35b-a3b-nothink-cnt2.r2.jsonl, qwen3.6-35b-a3b-nothink-cnt2.r2.meta.json, qwen3.6-35b-a3b-nothink-cnt2.r2.console.log
+fine cnt2-v2-64k-r2: 226 campioni; picchi:
+  VRAM 16073 MiB, GTT 1729 MiB, VRAM+GTT 17802 MiB, llama RSS 3934 MiB, CT anon 4103 MiB
+10:14:14 == fine v2-64k r2 rc=0 19 min 2/3
+10:14:14 riepilogo:
+10:14:14   v2 r0 rc=0 8min 6/6
+10:14:14   v2-64k r0 rc=0 18min 3/3
+10:14:14   v2 r1 rc=0 8min 6/6
+10:14:14   v2-64k r1 rc=0 18min 3/3
+10:14:14   v2 r2 rc=0 7min 6/6
+10:14:14   v2-64k r2 rc=0 19min 2/3
+10:14:14 nessun llama-server residuo

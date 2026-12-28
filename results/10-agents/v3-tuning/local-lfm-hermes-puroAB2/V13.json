@@ -1,0 +1,38 @@
+{
+ "id": "V13",
+ "level": 2,
+ "points_max": 3,
+ "points": 1.5,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro_2x",
+  "secondi": 146.5
+ },
+ "seconds": 146.5,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Segna T-118 come fatto.",
+   "risposta": "T-118 è stato segnato come fatto: rimosso dalla sezione \"Doing\" e aggiunto alla sezione \"Done\" di next_steps.md, con la nota originale \"(in review, PR #31)\".",
+   "rc": 0,
+   "secondi": 146.5,
+   "stderr_tail": "\nsession_id: 20261020_131318_2927df\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [
+  "progetti/lumen/next_steps.md"
+ ],
+ "run_id": "v3-tuning-local-lfm-hermes-puroAB2-V13",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-21T07:09:31+0000",
+   "from": 1.5,
+   "to": 1.5
+  }
+ ]
+}

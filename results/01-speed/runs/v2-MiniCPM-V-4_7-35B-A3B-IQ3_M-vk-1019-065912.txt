@@ -1,0 +1,8 @@
+MiniCPM-V-4_7-35B-A3B-IQ3_M.gguf           Vulkan   thr=6 ngl=99 fa=0 ub=512 d=0 pp512     288.19 ± 1.38
+MiniCPM-V-4_7-35B-A3B-IQ3_M.gguf           Vulkan   thr=6 ngl=99 fa=0 ub=512 d=0 tg128      28.80 ± 0.04
+MiniCPM-V-4_7-35B-A3B-IQ3_M.gguf           Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 pp512     288.81 ± 1.73
+MiniCPM-V-4_7-35B-A3B-IQ3_M.gguf           Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 tg128      28.93 ± 0.04
+MiniCPM-V-4_7-35B-A3B-IQ3_M.gguf           Vulkan   thr=6 ngl=99 fa=0 ub=512 d=0 pp512     287.89 ± 1.41
+MiniCPM-V-4_7-35B-A3B-IQ3_M.gguf           Vulkan   thr=6 ngl=99 fa=0 ub=512 d=0 tg128      28.75 ± 0.03
+MiniCPM-V-4_7-35B-A3B-IQ3_M.gguf           Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 pp512     288.83 ± 1.61
+MiniCPM-V-4_7-35B-A3B-IQ3_M.gguf           Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 tg128      28.90 ± 0.03

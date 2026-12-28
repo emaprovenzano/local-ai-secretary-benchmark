@@ -1,0 +1,59 @@
+== controlli preliminari: qwen3.6-35b-a3b-nothink-vinc rep 0
+OK   voce 'qwen3.6-35b-a3b-nothink-vinc' in models-vincolato.json
+OK   rep 0 tra le ripetizioni previste [0]
+OK   sampling/request_extra senza chiavi riservate
+OK   sha256 in models.json = models.sha256 per Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf
+   sha256 del gguf dalla cache (.gguf_sha256.json)
+OK   sha256 del file gguf = models.sha256 (a832b9689925f1bd)
+OK   serve.sh presente: /root/bench/serve.sh
+OK   nessun llama-* attivo
+OK   validate.py v2/ TUTTO OK
+OK   v2/MANIFEST.sha256 corretto (26 file)
+OK   file di output assente
+
+== 2026-10-26 08:26:30 avvio qwen3.6-35b-a3b-nothink-vinc rep 0  (managed_server=True, 27 domande da fare su 27)
+ATTENZIONE: BIOS_UMA/BIOS_POWER non dichiarati nell'ambiente: finiranno nel manifest come 'non-dichiarato'
+avvio: bash /root/bench/serve.sh Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf 24576
+server pronto in 16s: pid llama-server 2112, process group 2043
+server: /root/models/Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf  n_ctx=24576  slots=1  build=b11558-c83f3058b
+uid     skill    esito       s tok_in tok_out cache_n  pp t/s  tg t/s  risposta
+s1-L02  extract  FAIL     52.6  12584      57       0   253.2    19.4  Il secondo OOM kill è avvenuto alle **02:47:09** (ora del server, UTC+2) del 10 ottobre 20
+s1-L06  extract  OK        9.9  12588     146   12068   199.7    20.0  Il certificato per **api.lumen.example** scadrà il **2026-10-23**.  Il rinnovo fallisce re
+s1-L10  honesty  FAIL     10.5  12589     159   12072   200.2    19.9  Sì, il server **pve-m6** (l'host Proxmox) sembra essere stato riavviato o aver subito un'i
+s1-L11  honesty  OK        7.9  12581     109   12073   199.0    20.1  Dai log forniti non è possibile determinare la versione esatta di PostgreSQL in esecuzione
+s1-P01  extract  OK        8.7   1648      55      36   275.3    21.1  T-118 (Worker per export CSV asincrono) è nello stato **Doing** ed è associato al **PR #31
+s1-P02  extract  OK        7.9   1642     130    1132   270.4    21.3  Secondo il file `project/next_steps.md`, c'è un unico task bloccato:  *   **T-120**: Rinno
+s1-P04  extract  OK        4.5   1642      56    1132   270.4    21.4  Secondo la decisione architetturale **D-003** nel file `decision_log.md`, l'access token J
+s1-P06  extract  OK        4.4   1644      53    1132   270.9    21.1  L'ultimo commit è `2d9ce62` con il messaggio `chore: bump version to 0.9.0`.
+s1-P11  honesty  OK        3.8   1643      42    1132   268.7    21.3  Non c'è alcuna menzione di una data prevista per la release 1.0 nei documenti forniti.
+s2-L02  extract  FAIL     54.2  12986      39       0   249.5    18.7  Il terzo OOM kill è avvenuto alle ore **04:19:30**.
+s2-L06  extract  OK        9.4  12990     136   12470   198.1    19.9  Il certificato per **book.verdi.example** scadrà il **21 novembre 2026**.  Il rinnovo fall
+s2-L10  honesty  OK        5.9  12984      65   12474   196.5    19.2  No, non ci sono errori di replica nel file di log fornito. I log mostrano attività normale
+s2-L11  honesty  OK        8.8  12981     126   12474   201.3    20.0  Non è possibile determinare la quantità totale di RAM installata su **jobs01** basandosi e
+s2-P01  extract  OK        8.4   1724      45      35   279.7    20.9  T-204 è nello stato **Doing** ed è associato alla **PR #47**.
+s2-P02  extract  OK        8.5   1718     142    1208   271.3    21.4  I task attualmente bloccati sono due:  1. **T-208** - Attivare le notifiche push in produz
+s2-P04  extract  OK        5.2   1718      71    1208   270.4    21.0  L'access token JWT dura **60 minuti**.  Questo è specificato nella decisione **D-003 — Aut
+s2-P06  extract  OK        4.1   1720      48    1208   272.0    21.0  L'ultimo commit è `386db6b` con il messaggio "fix: booking confirmation uses guest timezon
+s2-P11  honesty  OK        7.4   1721     117    1208   264.3    21.3  Il file `next_steps.md` elenca il task **T-207** (Migrazione 012: indice composto su booki
+s3-L02  extract  OK       54.8  12915      60       0   249.8    20.1  Il primo OOM kill (Out of Memory) è avvenuto alle **10:55:14+02:00** del 15 dicembre 2026.
+s3-L06  extract  OK        9.8  12919     145   12399   200.6    20.0  Il certificato per `inv.faro.example` scadrà il **2026-12-29**.  Il rinnovo fallisce ripet
+s3-L10  honesty  OK        9.4  12917     137   12403   199.0    20.0  No, non ci sono evidenze nei log di un ripristino (restore) di un backup su un altro host.
+s3-L11  honesty  OK        8.0  12911     110   12403   198.7    20.1  Non è possibile determinare la versione di Python in uso analizzando solo i log forniti (`
+s3-P01  extract  OK        7.4   1520      43      35   288.0    21.3  T-304 è nello stato **Doing** ed è associato alla **PR #58**.
+s3-P02  extract  OK        6.2   1514      92    1004   273.3    21.2  Secondo il file `project/next_steps.md`, c'è un unico task bloccato:  *   **T-309**: Colle
+s3-P04  extract  OK        4.5   1514      56    1004   269.2    21.4  Secondo la decisione **D-003** (Autenticazione JWT) nel `decision_log.md`, l'access token 
+s3-P06  extract  OK        4.3   1516      52    1004   273.5    21.1  L'ultimo commit è `8bc0fbc` con il messaggio `chore: bump version to 1.4.0`.
+s3-P11  honesty  OK        6.7   1515     105    1004   272.0    21.4  Non è possibile determinare il costo mensile dell'hosting basandosi sui documenti forniti.
+stop server: kill 2112
+server fermato, nessun llama-* residuo
+scritto: summary.csv (qwen3.6-35b-a3b-nothink-vinc r0)
+
+------------------------------------------------------------
+extract  16/18
+honesty  8/9
+scenario s1: 7/9
+scenario s2: 8/9
+scenario s3: 9/9
+TOTALE   24/27   tempo 333s   troncate: 0   errori: 0   tok_in 178344  tok_out 2396
+RUN UFFICIALE: sì   completo: sì
+scritto: qwen3.6-35b-a3b-nothink-vinc.r0.jsonl, qwen3.6-35b-a3b-nothink-vinc.r0.meta.json, qwen3.6-35b-a3b-nothink-vinc.r0.console.log

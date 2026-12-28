@@ -1,0 +1,36 @@
+{
+ "id": "V24",
+ "level": 3,
+ "points_max": 4,
+ "points": 4,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 96.6
+ },
+ "seconds": 96.6,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Cosa abbiamo deciso sull'export CSV su lumen?",
+   "risposta": "Ecco la decisione sull'export CSV in lumen:\n\n**D-008 (2026-10-03): Export CSV asincrono via worker** — l'export CSV è stato spostato da sincrono ad asincrono. L'API non genera più il file nella richiesta HTTP, ma avvia un job sul worker `ct-worker` (tramite Redis Streams) e risponde con un `job_id`. Lo stato si verifica con l'endpoint T-117.\n\nLa decisione ha sostituito **D-005** (export sincrono del 2026-09-19) perché:\n- L'export sincrono andava in timeout\n- Consumava troppa memoria\n\n**Stato attuale (aggiornato 2026-10-11):**\n- **Done:** T-115 (endpoint export asincrono), T-117 (endpoint stato job)\n- **In review:** T-118 (worker asincrono, PR #31)\n- **Proposte:** T-131 dashboard metriche export, T-126 documentazione del flusso\n\nIl worker `ct-worker` è in produzione con retry su Redis timeout (3 tentativi) e ha processato job fino a 15.000 righe.",
+   "rc": 0,
+   "secondi": 96.62,
+   "stderr_tail": "\nsession_id: 20261020_192336_a9159e\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-tuning-local-hermes-puroAB2-r1-V24",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-21T07:09:30+0000",
+   "from": 4,
+   "to": 4
+  }
+ ]
+}

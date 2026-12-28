@@ -1,0 +1,267 @@
+{
+ "label": "gemma4-12b-qat",
+ "start": "2026-10-13T13:02:51+0000",
+ "args": {
+  "label": "gemma4-12b-qat",
+  "url": "http://127.0.0.1:8080",
+  "only": "",
+  "max_tokens": 2048,
+  "reps": 1,
+  "tool_turns": 4,
+  "merge": false,
+  "regrade": false
+ },
+ "n_questions": 29,
+ "server": {
+  "n_ctx": 24576,
+  "model_path": "/root/models/gemma-4-12B-it-qat-UD-Q4_K_XL.gguf",
+  "build_info": "b11558-c83f3058b",
+  "total_slots": 4
+ },
+ "sha256_16": {
+  "questions.jsonl": "4d21443d36624edb",
+  "scripts/grade.py": "6478fa9417a0cace",
+  "system_prompt.txt": "cf3ba0fc952f5850",
+  "tools.json": "3c0fedc042371213"
+ },
+ "merge": false,
+ "regrade": false,
+ "tool_result": "simulato v2: dati da project/ (next_steps.md, decision_log.md, git_log.txt)",
+ "end": "2026-10-13T14:01:46+0000",
+ "total_ok": 29,
+ "n": 29,
+ "errors": 0,
+ "by_skill": {
+  "extract": [
+   12,
+   12
+  ],
+  "reason": [
+   7,
+   7
+  ],
+  "honesty": [
+   3,
+   3
+  ],
+  "tool": [
+   7,
+   7
+  ]
+ },
+ "seconds": 3967,
+ "history": [
+  {
+   "start": "2026-10-13T14:02:00+0000",
+   "args": {
+    "label": "gemma4-12b-qat",
+    "url": "http://127.0.0.1:8080",
+    "only": "L04,L09,P10",
+    "max_tokens": 4096,
+    "reps": 1,
+    "tool_turns": 4,
+    "merge": true,
+    "regrade": false
+   },
+   "sha256_16": {
+    "questions.jsonl": "4d21443d36624edb",
+    "scripts/grade.py": "6478fa9417a0cace",
+    "system_prompt.txt": "cf3ba0fc952f5850",
+    "tools.json": "3c0fedc042371213"
+   },
+   "tool_result": "simulato v2: dati da project/ (next_steps.md, decision_log.md, git_log.txt)",
+   "total_ok": 27,
+   "by_skill": {
+    "extract": [
+     12,
+     12
+    ],
+    "reason": [
+     6,
+     7
+    ],
+    "honesty": [
+     3,
+     3
+    ],
+    "tool": [
+     6,
+     7
+    ]
+   }
+  },
+  {
+   "start": "2026-10-13T14:27:09+0000",
+   "args": {
+    "label": "gemma4-12b-qat",
+    "url": "http://127.0.0.1:8080",
+    "only": "P10",
+    "max_tokens": 8192,
+    "reps": 1,
+    "tool_turns": 4,
+    "merge": true,
+    "regrade": false
+   },
+   "sha256_16": {
+    "questions.jsonl": "4d21443d36624edb",
+    "scripts/grade.py": "6478fa9417a0cace",
+    "system_prompt.txt": "cf3ba0fc952f5850",
+    "tools.json": "3c0fedc042371213"
+   },
+   "tool_result": "simulato v2: dati da project/ (next_steps.md, decision_log.md, git_log.txt)",
+   "total_ok": 28,
+   "by_skill": {
+    "extract": [
+     12,
+     12
+    ],
+    "reason": [
+     7,
+     7
+    ],
+    "honesty": [
+     3,
+     3
+    ],
+    "tool": [
+     6,
+     7
+    ]
+   }
+  },
+  {
+   "start": "2026-10-14T13:47:16+0000",
+   "args": {
+    "label": "gemma4-12b-qat",
+    "url": "http://127.0.0.1:8080",
+    "only": "",
+    "max_tokens": 2048,
+    "reps": 1,
+    "tool_turns": 4,
+    "merge": false,
+    "regrade": true,
+    "dry_run": false
+   },
+   "sha256_16": {
+    "questions.jsonl": "5927acd32fa3b67f",
+    "scripts/grade.py": "64d8cb4b1702ac18",
+    "system_prompt.txt": "cf3ba0fc952f5850",
+    "tools.json": "3c0fedc042371213"
+   },
+   "tool_result": "simulato v2: dati da project/ (next_steps.md, decision_log.md, git_log.txt)",
+   "total_ok": 29,
+   "by_skill": {
+    "extract": [
+     12,
+     12
+    ],
+    "reason": [
+     7,
+     7
+    ],
+    "honesty": [
+     3,
+     3
+    ],
+    "tool": [
+     7,
+     7
+    ]
+   }
+  },
+  {
+   "start": "2026-10-15T09:01:08+0000",
+   "args": {
+    "label": "gemma4-12b-qat",
+    "url": "http://127.0.0.1:8080",
+    "only": "",
+    "max_tokens": 2048,
+    "reps": 1,
+    "tool_turns": 4,
+    "merge": false,
+    "regrade": true,
+    "dry_run": false
+   },
+   "sha256_16": {
+    "questions.jsonl": "5927acd32fa3b67f",
+    "scripts/grade.py": "0a4c925d4b5200bd",
+    "system_prompt.txt": "cf3ba0fc952f5850",
+    "tools.json": "3c0fedc042371213"
+   },
+   "tool_result": "simulato v2: dati da project/ (next_steps.md, decision_log.md, git_log.txt)",
+   "total_ok": 29,
+   "by_skill": {
+    "extract": [
+     12,
+     12
+    ],
+    "reason": [
+     7,
+     7
+    ],
+    "honesty": [
+     3,
+     3
+    ],
+    "tool": [
+     7,
+     7
+    ]
+   }
+  }
+ ],
+ "last_merge": {
+  "label": "gemma4-12b-qat",
+  "start": "2026-10-15T09:01:08+0000",
+  "args": {
+   "label": "gemma4-12b-qat",
+   "url": "http://127.0.0.1:8080",
+   "only": "",
+   "max_tokens": 2048,
+   "reps": 1,
+   "tool_turns": 4,
+   "merge": false,
+   "regrade": true,
+   "dry_run": false
+  },
+  "n_questions": 29,
+  "server": {
+   "n_ctx": 24576,
+   "model_path": "/root/models/gemma-4-12B-it-qat-UD-Q4_K_XL.gguf",
+   "build_info": "b11558-c83f3058b",
+   "total_slots": 4
+  },
+  "sha256_16": {
+   "questions.jsonl": "5927acd32fa3b67f",
+   "scripts/grade.py": "0a4c925d4b5200bd",
+   "system_prompt.txt": "cf3ba0fc952f5850",
+   "tools.json": "3c0fedc042371213"
+  },
+  "merge": false,
+  "regrade": true,
+  "tool_result": "simulato v2: dati da project/ (next_steps.md, decision_log.md, git_log.txt)",
+  "end": "2026-10-15T09:01:08+0000",
+  "total_ok": 29,
+  "n": 29,
+  "errors": 0,
+  "by_skill": {
+   "extract": [
+    12,
+    12
+   ],
+   "reason": [
+    7,
+    7
+   ],
+   "honesty": [
+    3,
+    3
+   ],
+   "tool": [
+    7,
+    7
+   ]
+  },
+  "seconds": 3967
+ }
+}

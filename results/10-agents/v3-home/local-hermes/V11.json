@@ -1,0 +1,63 @@
+{
+ "id": "V11",
+ "level": 2,
+ "points_max": 3,
+ "points": 3,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 65.2
+ },
+ "seconds": 65.2,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Approva T-130 di lumen.",
+   "risposta": "Fatto. Ho spostato **T-130** (\"Rate limiting sulle API pubbliche\") dalla sezione \"Proposte\" alla sezione \"Next\" nel file `progetti/lumen/next_steps.md`.",
+   "rc": 0,
+   "secondi": 65.18,
+   "stderr_tail": "\nsession_id: 20261019_192434_f377de\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [
+  "progetti/lumen/next_steps.md"
+ ],
+ "run_id": "v3-local-hermes-V11",
+ "today": "2026-10-19",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-19T18:42:48+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-20T08:12:31+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-20T09:55:55+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-21T07:09:30+0000",
+   "from": 3,
+   "to": 3
+  }
+ ]
+}

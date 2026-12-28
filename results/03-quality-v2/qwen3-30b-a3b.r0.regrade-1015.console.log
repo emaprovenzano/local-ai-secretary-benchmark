@@ -1,0 +1,7 @@
+rigradua s1-L11: 0 -> 1, -
+rigradua s2-L05: 0 -> 1, -
+rigradua s3-L11: 0 -> 1, -
+rigradua s3-P09: 0 -> 1, -
+qwen3-30b-a3b r0: 72 -> 76 su 87 (4 righe cambiate)
+scritto: qwen3-30b-a3b.r0.jsonl, qwen3-30b-a3b.r0.meta.json
+scritto: summary.csv (qwen3-30b-a3b r0)

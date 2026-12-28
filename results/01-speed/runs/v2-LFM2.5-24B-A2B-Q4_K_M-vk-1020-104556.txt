@@ -1,0 +1,8 @@
+LFM2.5-24B-A2B-Q4_K_M.gguf                 Vulkan   thr=6 ngl=99 fa=0 ub=512 d=0 pp512     498.95 ± 3.57
+LFM2.5-24B-A2B-Q4_K_M.gguf                 Vulkan   thr=6 ngl=99 fa=0 ub=512 d=0 tg128      42.67 ± 0.06
+LFM2.5-24B-A2B-Q4_K_M.gguf                 Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 pp512     509.28 ± 1.31
+LFM2.5-24B-A2B-Q4_K_M.gguf                 Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 tg128      43.03 ± 0.08
+LFM2.5-24B-A2B-Q4_K_M.gguf                 Vulkan   thr=6 ngl=99 fa=0 ub=512 d=0 pp512     490.46 ± 1.41
+LFM2.5-24B-A2B-Q4_K_M.gguf                 Vulkan   thr=6 ngl=99 fa=0 ub=512 d=0 tg128      42.60 ± 0.05
+LFM2.5-24B-A2B-Q4_K_M.gguf                 Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 pp512     503.99 ± 1.59
+LFM2.5-24B-A2B-Q4_K_M.gguf                 Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 tg128      42.99 ± 0.05

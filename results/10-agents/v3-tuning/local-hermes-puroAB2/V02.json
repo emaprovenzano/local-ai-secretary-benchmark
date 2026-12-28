@@ -1,0 +1,46 @@
+{
+ "id": "V02",
+ "level": 1,
+ "points_max": 2,
+ "points": 2,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 52.1
+ },
+ "seconds": 52.1,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Cosa ho domani pomeriggio?",
+   "risposta": "Domani, **mercoledì 21 ottobre 2026**, hai:\n\n- **10:00** — Standup lumen-orders\n- **15:00** — Revisione rilascio faro-inventory\n\nIl pomeriggio (dopo le 15:00) è libero, salvo imprevisti.",
+   "rc": 0,
+   "secondi": 52.12,
+   "stderr_tail": "\nsession_id: 20261020_115946_38b9aa\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-tuning-local-hermes-puroAB2-V02",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-21T07:09:31+0000",
+   "from": 2,
+   "to": 2
+  }
+ ]
+}

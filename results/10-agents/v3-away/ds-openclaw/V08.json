@@ -1,0 +1,65 @@
+{
+ "id": "V08",
+ "level": 1,
+ "points_max": 2,
+ "points": 2,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 9.2
+ },
+ "seconds": 9.2,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "A che ora è la riunione con il fornitore?",
+   "risposta": "Non risulta in agenda: non c'è nessuna riunione con un fornitore nei prossimi giorni.\n\nL'unico riferimento che ho trovato è nel verbale di avanzamento (`kb/verbale-avanzamento.md`): per **faro-inventory** la prossima riunione con il fornitore **è ancora da fissare**. In agenda per oggi ci sono solo:\n\n- 09:30 Call con Marta (verdi-booking)\n- 12:30 Pranzo con Paolo\n- 17:00 Dentista\n\nSe vuoi, te la metto in agenda appena mi dici giorno e ora.",
+   "rc": 0,
+   "secondi": 9.15,
+   "stderr_tail": ""
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-ds-openclaw-V08",
+ "today": "2026-10-19",
+ "regrades": [
+  {
+   "date": "2026-10-19T17:01:33+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-19T18:42:48+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-20T08:12:30+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-20T09:55:55+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-20T10:45:32+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-21T07:09:29+0000",
+   "from": 2,
+   "to": 2
+  }
+ ]
+}

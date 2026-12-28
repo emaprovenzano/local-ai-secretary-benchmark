@@ -1,0 +1,22 @@
+server: /root/models/gemma-4-26B-A4B-it-UD-Q4_K_M.gguf  n_ctx=20480  build=b11558-c83f3058b
+id   skill    esito      s tok_in tok_out  pp t/s  tg t/s  risposta
+rigradua L03: 0 -> 1
+rigradua L11: 0 -> 1
+
+------------------------------------------------------------
+extract  11/12
+reason   7/7
+honesty  3/3
+tool     5/7
+TOTALE   26/29   tempo totale 2215s   troncate (finish=length): 1   errori: 0
+scritto: results/gemma4-26b-a4b-q4km.csv, .jsonl, .meta.json, summary.csv
+server: /root/models/gemma-4-26B-A4B-it-UD-Q4_K_M.gguf  n_ctx=20480  build=b11558-c83f3058b
+id   skill    esito      s tok_in tok_out  pp t/s  tg t/s  risposta
+
+------------------------------------------------------------
+extract  11/12
+reason   7/7
+honesty  3/3
+tool     6/7
+TOTALE   27/29   tempo totale 2203s   troncate (finish=length): 1   errori: 0
+scritto: results/gemma4-26b-a4b-q4km.csv, .jsonl, .meta.json, summary.csv

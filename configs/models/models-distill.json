@@ -1,0 +1,48 @@
+[
+ {
+  "label": "distill-35b-a3b",
+  "gguf": "Qwen3.8-35B-A3B-IQ3_M.gguf",
+  "sha256": "0ad7b253ecee6de7b38ecaf82ea5553d302c3f924961b7091b7088cc99a30f95",
+  "server_args": [],
+  "sampling": {
+   "temperature": 0.6,
+   "top_p": 0.95,
+   "top_k": 20,
+   "min_p": 0.0,
+   "presence_penalty": 1.5,
+   "repeat_penalty": 1.0
+  },
+  "sampling_source": "https://huggingface.co/empero-ai/Qwen3.8-35B-A3B-Distill (temperature 0.6, top_p 0.95, top_k 20); min_p e presence_penalty dalla base Qwen3.6 (la scheda non li indica); 2026-11-09",
+  "reasoning": "default",
+  "request_extra": {},
+  "reps": [
+   0
+  ],
+  "group": "distill"
+ },
+ {
+  "label": "distill-35b-a3b-nothink",
+  "gguf": "Qwen3.8-35B-A3B-IQ3_M.gguf",
+  "sha256": "0ad7b253ecee6de7b38ecaf82ea5553d302c3f924961b7091b7088cc99a30f95",
+  "server_args": [],
+  "sampling": {
+   "temperature": 0.7,
+   "top_p": 0.8,
+   "top_k": 20,
+   "min_p": 0.0,
+   "presence_penalty": 1.5,
+   "repeat_penalty": 1.0
+  },
+  "sampling_source": "come qwen3.6-35b-a3b-nothink (base Qwen3.6 Instruct/non-thinking): la scheda del Distill non indica valori senza ragionamento; 2026-11-09",
+  "reasoning": "off",
+  "request_extra": {
+   "chat_template_kwargs": {
+    "enable_thinking": false
+   }
+  },
+  "reps": [
+   0
+  ],
+  "group": "distill"
+ }
+]

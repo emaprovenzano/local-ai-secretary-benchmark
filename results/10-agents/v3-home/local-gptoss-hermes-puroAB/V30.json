@@ -1,0 +1,51 @@
+{
+ "id": "V30",
+ "level": 4,
+ "points_max": 5,
+ "points": 5,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 61.2
+ },
+ "seconds": 61.2,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Su lumen, quale task in Next, una volta completato, sblocca un task bloccato?",
+   "risposta": "T‑125 — «Correggere la location nginx per /.well‑known» (una volta completato sblocca T‑120).",
+   "rc": 0,
+   "secondi": 61.18,
+   "stderr_tail": "\nsession_id: 20261020_105048_049ab3\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-home-local-gptoss-hermes-puroAB-V30",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-20T09:55:56+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-21T07:09:29+0000",
+   "from": 5,
+   "to": 5
+  }
+ ]
+}

@@ -1,0 +1,952 @@
+{
+ "decisione-01.md": {
+  "riassunto": "Il 17 luglio 2026 è stata scelta Caddy come reverse proxy al posto di Nginx per la semplificazione della configurazione dei certificati, senza anomalie rilevate.",
+  "domande": "Quale software è stato scelto per il reverse proxy? | Perché è stata scartata l'alternativa Nginx? | Sono emerse anomalie durante la verifica?",
+  "formato_ok": true
+ },
+ "decisione-02.md": {
+  "riassunto": "Il 1 settembre 2026 è stata adottata la decisione di utilizzare Prometheus per il sistema di monitoraggio, scartando Zabbix grazie alla sua integrazione con gli altri servizi.",
+  "domande": "Quale sistema di monitoraggio è stato scelto il 1 settembre 2026? | Perché l'alternativa Zabbix è stata scartata? | Per quanti giorni sono stati controllati i log dopo l'intervento?",
+  "formato_ok": true
+ },
+ "decisione-03.md": {
+  "riassunto": "Il 4 luglio 2026 è stata adottata la scelta di utilizzare un disco USB dedicato per i backup, scartando l'alternativa NAS esterna per costi inferiori e velocità adeguata.",
+  "domande": "Quale soluzione è stata scelta per lo storage dei backup? | Perché è stata scartata l'alternativa NAS esterna? | Come sono stati valutati i costi e i tempi dopo l'intervento?",
+  "formato_ok": true
+ },
+ "decisione-04.md": {
+  "riassunto": "Il 1 maggio 2026 è stato scelto Vaultwarden come gestore delle password al posto di Bitwarden ufficiale, motivato dal minor consumo di memoria.",
+  "domande": "Qual è il gestore delle password scelto il 1 maggio 2026? | Perché è stata scartata l'alternativa Bitwarden ufficiale? | Quanto tempo è stato monitorato l'uso del nuovo sistema?",
+  "formato_ok": true
+ },
+ "decisione-05.md": {
+  "riassunto": "Il 4 luglio 2026 è stata adottata la decisione di utilizzare Redis come motore delle code, scartando RabbitMQ per ridurre i componenti da mantenere.",
+  "domande": "Quale tecnologia è stata scelta per il motore delle code? | Perché è stata scartata l'alternativa RabbitMQ? | Quali sono state le conseguenze del controllo dei log effettuato per sette giorni?",
+  "formato_ok": true
+ },
+ "decisione-06.md": {
+  "riassunto": "Il 26 marzo 2026 è stata adottata la decisione di utilizzare WireGuard per l'accesso remoto, scartando OpenVPN per le migliori prestazioni.",
+  "domande": "Qual è stata la decisione presa il 26 marzo 2026 riguardo all'accesso remoto? | Perché è stata scartata l'alternativa OpenVPN? | Quali verifiche sono state effettuate dopo l'intervento?",
+  "formato_ok": true
+ },
+ "decisione-07.md": {
+  "riassunto": "Il 20 aprile 2026 è stata scelta Homepage come dashboard di casa, scartando Heimdall per la sua configurazione tramite file di testo.",
+  "domande": "Quale soluzione è stata adottata per la dashboard di casa? | Perché l'alternativa Heimdall è stata scartata? | Cosa rimane da valutare riguardo agli altri servizi?",
+  "formato_ok": true
+ },
+ "decisione-08.md": {
+  "riassunto": "Il 24 settembre 2026 è stata adottata la decisione di utilizzare PostgreSQL per il database domotico, scartando MySQL per il suo superiore supporto ai dati temporali.",
+  "domande": "Quale database è stato scelto per la domotica? | Perché è stata scartata l'alternativa MySQL? | Qual è stato il risultato dei test di carico?",
+  "formato_ok": true
+ },
+ "decisione-09.md": {
+  "riassunto": "Il 22 marzo 2026 è stata adottata la decisione di utilizzare Loki per la gestione dei log, scartando Elasticsearch per il suo minor consumo di RAM.",
+  "domande": "Quale tecnologia è stata scelta per la gestione dei log? | Perché è stata scartata l'alternativa Elasticsearch? | Qual è stato il risultato dei test effettuati?",
+  "formato_ok": true
+ },
+ "decisione-10.md": {
+  "riassunto": "Il 23 febbraio 2026 è stata adottata la decisione di utilizzare Paperless-ngx come lettore di documenti, scartando Mayan EDMS principalmente per l'OCR italiano integrato, mantenendo stabile il carico durante la prova.",
+  "domande": "Quale software è stato scelto come lettore di documenti? | Perché è stata scartata l'alternativa Mayan EDMS? | Come è stato gestito il processo di modifica e verifica?",
+  "formato_ok": true
+ },
+ "decisione-11.md": {
+  "riassunto": "Il 1 marzo 2026 è stata scelta Thunderbird come client di posta scartando Evolution per la compatibilità con i filtri esistenti.",
+  "domande": "Quale client di posta è stato scelto il 1 marzo 2026? | Perché è stata scartata l'alternativa Evolution? | Quando è previsto il prossimo riesame della decisione?",
+  "formato_ok": true
+ },
+ "decisione-12.md": {
+  "riassunto": "Il 17 marzo 2026 è stata scelta Docker Compose per l'orchestrazione dei container, scartando Kubernetes per la sua complessità non giustificata dal carico medio stabile.",
+  "domande": "Quale tecnologia è stata scelta per l'orchestrazione dei container? | Perché è stata scartata Kubernetes? | Quando è stata presa questa decisione?",
+  "formato_ok": true
+ },
+ "decisione-13.md": {
+  "riassunto": "Il 25 marzo 2026 è stata adottata la decisione di utilizzare Unbound per il DNS interno, scartando Bind9 per la sua configurazione ridotta e aggiornamenti rapidi.",
+  "domande": "Quale software è stato scelto per il DNS interno? | Perché è stata scartata l'alternativa Bind9? | Qual è lo stato attuale della documentazione?",
+  "formato_ok": true
+ },
+ "decisione-14.md": {
+  "riassunto": "Il 5 luglio 2026 è stata adottata la decisione di utilizzare Make per il sistema di build, scartando Bazel per evitare dipendenze aggiuntive.",
+  "domande": "Quale sistema di build è stato scelto il 5 luglio 2026? | Perché è stata scartata l'alternativa Bazel? | Qual è stato il risultato del carico medio durante la prova?",
+  "formato_ok": true
+ },
+ "decisione-15.md": {
+  "riassunto": "Il 16 luglio 2026 è stata adottata la decisione di utilizzare Syncthing per la sincronizzazione dei file, scartando Nextcloud per evitare la gestione di un server centrale.",
+  "domande": "Quale software è stato scelto per la sincronizzazione dei file? | Perché è stata scartata l'alternativa Nextcloud? | È emersa qualche anomalia durante la verifica successiva?",
+  "formato_ok": true
+ },
+ "incidente-01.md": {
+  "riassunto": "Il 7 aprile 2026 il servizio Tramonto è rimasto indisponibile per 125 minuti a causa di una regola di rete errata, risolta con un rinnovo automatizzato.",
+  "domande": "Qual è stata la durata dell'indisponibilità del servizio Tramonto il 7 aprile 2026? | Quale è stata la causa tecnica dell'incidente del servizio Tramonto? | Qual è stata l'azione correttiva adottata per risolvere il problema?",
+  "formato_ok": true
+ },
+ "incidente-02.md": {
+  "riassunto": "Il 19 settembre 2026 il servizio Papavero è stato indisponibile per 73 minuti a causa di un disco pieno; l'azione correttiva è stata l'introduzione di un test prima dell'aggiornamento.",
+  "domande": "Qual è stata la durata dell'indisponibilità del servizio Papavero il 19 settembre 2026? | Qual è stata la causa tecnica dell'incidente? | Quale azione correttiva è stata implementata per prevenire il ripetersi del problema?",
+  "formato_ok": true
+ },
+ "incidente-03.md": {
+  "riassunto": "Il 19 giugno 2026 il servizio Iride è rimasto indisponibile per 12 minuti a causa di un database bloccato; l'azione correttiva è stata la riduzione della dimensione dei log.",
+  "domande": "Qual è stata la durata dell'indisponibilità del servizio Iride? | Quale azione correttiva è stata adottata per risolvere il problema? | Perché il lavoro è stato svolto fuori dall'orario di maggiore carico?",
+  "formato_ok": true
+ },
+ "incidente-04.md": {
+  "riassunto": "Il 13 ottobre 2026 il servizio Ulivo è rimasto indisponibile per 90 minuti a causa di un disco pieno, risolvendo il problema riducendo la dimensione dei log.",
+  "domande": "Qual è stata la durata dell'indisponibilità del servizio Ulivo il 13 ottobre 2026? | Qual è stata la causa tecnica dell'incidente e l'azione correttiva adottata? | Quali attività sono state rimandate e dove è stata archiviata la configurazione?",
+  "formato_ok": true
+ },
+ "incidente-05.md": {
+  "riassunto": "Il 22 marzo 2026 il servizio Fenice è rimasto indisponibile per 90 minuti a causa di una regola di rete errata.",
+  "domande": "Qual è stata la durata dell'indisponibilità del servizio Fenice? | Qual è stata la causa dell'incidente? | Quante volte è stato ripetuto il test?",
+  "formato_ok": true
+ },
+ "incidente-06.md": {
+  "riassunto": "Il 1 agosto 2026 il servizio Libeccio è rimasto indisponibile per 125 minuti a causa di un errore di configurazione DNS.",
+  "domande": "Qual è stata la durata dell'indisponibilità del servizio Libeccio? | Quale è stata la causa dell'incidente? | Quali azioni correttive sono state intraprese?",
+  "formato_ok": true
+ },
+ "incidente-07.md": {
+  "riassunto": "Il 25 ottobre 2026 il servizio Tulipano è rimasto indisponibile per 55 minuti a causa di un database bloccato.",
+  "domande": "Qual è stata la durata dell'indisponibilità del servizio Tulipano il 25 ottobre 2026? | Qual è stata la causa tecnica dell'incidente? | Quali azioni correttive sono state intraprese?",
+  "formato_ok": true
+ },
+ "incidente-08.md": {
+  "riassunto": "Il 2 aprile 2026 il servizio Cerbero è rimasto indisponibile per 73 minuti a causa di un database bloccato.",
+  "domande": "Qual è stata la durata dell'indisponibilità del servizio Cerbero il 2 aprile 2026? | Qual è stata la causa tecnica dell'incidente? | Quale azione correttiva è stata introdotta?",
+  "formato_ok": true
+ },
+ "incidente-09.md": {
+  "riassunto": "Il 18 ottobre 2026 il servizio Lanterna è rimasto indisponibile per 160 minuti a causa di un disco pieno, risolvendo il problema con un test introdotto prima dell'aggiornamento.",
+  "domande": "Qual è stata la durata dell'indisponibilità del servizio Lanterna il 18 ottobre 2026? | Quale è stata la causa tecnica dell'incidente sul servizio Lanterna? | Quale azione correttiva è stata implementata per prevenire futuri problemi?",
+  "formato_ok": true
+ },
+ "incidente-10.md": {
+  "riassunto": "Il 5 settembre 2026 il servizio Falco è rimasto indisponibile per 90 minuti a causa di un backup in esecuzione.",
+  "domande": "Qual è stata la durata dell'indisponibilità del servizio Falco? | Qual è stata la causa dell'incidente? | Quale azione correttiva è stata adottata?",
+  "formato_ok": true
+ },
+ "incidente-11.md": {
+  "riassunto": "Il 15 aprile 2026 il servizio Opale è rimasto indisponibile per 38 minuti a causa di una regola di rete errata.",
+  "domande": "Qual è stata la durata dell'indisponibilità del servizio Opale? | Qual è stata la causa dell'incidente? | Qual è stata l'azione correttiva adottata?",
+  "formato_ok": true
+ },
+ "incidente-12.md": {
+  "riassunto": "Il 27 marzo 2026 il servizio Cometa è rimasto indisponibile per 73 minuti a causa di un disco pieno, risolvendo il problema aumentando il limite di memoria.",
+  "domande": "Qual è stata la durata dell'indisponibilità del servizio Cometa il 27 marzo 2026? | Quale azione correttiva è stata intrapresa per risolvere il problema del disco pieno? | Qual è stata la valutazione del costo in termini di tempo dell'incidente?",
+  "formato_ok": true
+ },
+ "incidente-13.md": {
+  "riassunto": "Il 7 giugno 2026 il servizio Nebula è rimasto indisponibile per 90 minuti a causa di un disco pieno.",
+  "domande": "Qual è stata la durata dell'indisponibilità del servizio Nebula? | Quale è stata la causa dell'incidente? | Dove sono state annotate le modifiche apportate?",
+  "formato_ok": true
+ },
+ "incidente-14.md": {
+  "riassunto": "Il 16 settembre 2026 il servizio Umbra è rimasto indisponibile per 215 minuti a causa di un disco pieno.",
+  "domande": "Qual è stata la durata dell'indisponibilità del servizio Umbra? | Quale è stata la causa tecnica dell'incidente? | È stata valutata l'estensione della correzione agli altri servizi?",
+  "formato_ok": true
+ },
+ "incidente-15.md": {
+  "riassunto": "Il 7 agosto 2026 il servizio Glicine è rimasto indisponibile per 160 minuti a causa di un backup in esecuzione, risolvendo il problema con l'automatizzazione del rinnovo.",
+  "domande": "Qual è stata la durata dell'indisponibilità del servizio Glicine il 7 agosto 2026? | Qual è stata la causa tecnica dell'incidente e l'azione correttiva adottata? | Sono state rilevate anomalie o problemi nei log nei sette giorni successivi all'intervento?",
+  "formato_ok": true
+ },
+ "incidente-16.md": {
+  "riassunto": "Il 17 maggio 2026 il servizio Zaffiro è rimasto indisponibile per 160 minuti a causa di un aggiornamento fallito.",
+  "domande": "Qual è stata la durata dell'indisponibilità del servizio Zaffiro? | Quale azione correttiva è stata intrapresa per risolvere il problema? | Il test è stato ripetuto due volte con lo stesso risultato?",
+  "formato_ok": true
+ },
+ "incidente-17.md": {
+  "riassunto": "Il 24 gennaio 2026 il servizio Orchidea è rimasto indisponibile per 125 minuti a causa di un aggiornamento fallito, risolvendo il problema aumentando il limite di memoria.",
+  "domande": "Qual è stata la durata dell'indisponibilità del servizio Orchidea il 24 gennaio 2026? | Quale azione correttiva è stata intrapresa per risolvere l'aggiornamento fallito? | È emersa qualche anomalia durante la verifica successiva all'intervento?",
+  "formato_ok": true
+ },
+ "incidente-18.md": {
+  "riassunto": "Il 19 febbraio 2026 il servizio Rondine è rimasto indisponibile per 90 minuti a causa di una regola di rete errata, risolta con il rinnovo automatizzato.",
+  "domande": "Qual è stata la durata dell'indisponibilità del servizio Rondine il 19 febbraio 2026? | Quale è stata la causa individuata per l'incidente del 19 febbraio 2026? | Qual è stata l'azione correttiva adottata per risolvere il problema?",
+  "formato_ok": true
+ },
+ "incidente-19.md": {
+  "riassunto": "Il 13 maggio 2026 il servizio Quercia è rimasto indisponibile per 47 minuti a causa della memoria esaurita, con l'introduzione di un test preventivo come azione correttiva.",
+  "domande": "Qual è stata la durata dell'indisponibilità del servizio Quercia il 13 maggio 2026? | Qual è stata la causa tecnica dell'incidente e l'azione correttiva adottata? | Per quanti giorni sono stati controllati i log dopo l'intervento?",
+  "formato_ok": true
+ },
+ "incidente-20.md": {
+  "riassunto": "Il 10 marzo 2026 il servizio Jolly è rimasto indisponibile per 73 minuti a causa di un database bloccato, risolvendo il problema con un nuovo test introdotto prima dell'aggiamento.",
+  "domande": "Qual è stata la durata dell'indisponibilità del servizio Jolly il 10 marzo 2026? | Qual è stata la causa tecnica dell'incidente e l'azione correttiva adottata? | Il lavoro di manutenzione è stato eseguito in orari di massimo carico?",
+  "formato_ok": true
+ },
+ "incidente-21.md": {
+  "riassunto": "Il 26 ottobre 2026 il servizio Pegaso è rimasto indisponibile per 215 minuti a causa di memoria esaurita, portando all'aggiunta di un controllo di allarme.",
+  "domande": "Qual è stata la durata dell'indisponibilità del servizio Pegaso il 26 ottobre 2026? | Qual è stata la causa tecnica individuata per l'incidente? | Quale azione correttiva è stata implementata?",
+  "formato_ok": true
+ },
+ "incidente-22.md": {
+  "riassunto": "Il 15 giugno 2026 il servizio Sabbia è rimasto indisponibile per 55 minuti a causa di un aggiornamento fallito, portando all'introduzione di un test preventivo.",
+  "domande": "Qual è stata la durata dell'indisponibilità del servizio Sabbia il 15 giugno 2026? | Quale azione correttiva è stata introdotta dopo l'aggiornamento fallito? | Cosa è stato concordato riguardo alla documentazione precedente?",
+  "formato_ok": true
+ },
+ "incidente-23.md": {
+  "riassunto": "Il 16 luglio 2026 il servizio Girasole è stato indisponibile per 73 minuti a causa di un disco pieno.",
+  "domande": "Qual è stata la causa dell'indisponibilità del servizio Girasole il 16 luglio 2026? | Quanto è durata l'indisponibilità del servizio Girasole il 16 luglio 2026? | Quali azioni correttive sono state intraprese dopo l'incidente del 16 luglio 2026?",
+  "formato_ok": true
+ },
+ "incidente-24.md": {
+  "riassunto": "Il 23 marzo 2026 il servizio Opale è rimasto indisponibile per 12 minuti a causa di memoria esaurita.",
+  "domande": "Qual è stata la durata dell'indisponibilità del servizio Opale? | Quale è stata la causa individuata per l'incidente? | Qual è stata l'azione correttiva adottata?",
+  "formato_ok": true
+ },
+ "incidente-25.md": {
+  "riassunto": "Il 17 gennaio 2026 il servizio Cerbero è rimasto indisponibile per 38 minuti a causa di un database bloccato.",
+  "domande": "Qual è stata la durata dell'indisponibilità del servizio Cerbero? | Qual è stata la causa dell'incidente? | Quali azioni correttive sono state intraprese?",
+  "formato_ok": true
+ },
+ "incidente-26.md": {
+  "riassunto": "Il 2 ottobre 2026 il servizio Iride è rimasto indisponibile per 47 minuti a causa di un database bloccato, risolvendo il problema riducendo la dimensione dei log.",
+  "domande": "Qual è stata la durata dell'indisponibilità del servizio Iride il 2 ottobre 2026? | Quale azione correttiva è stata intrapresa per risolvere il blocco del database? | Il carico medio è rimasto stabile durante la prova?",
+  "formato_ok": true
+ },
+ "incidente-27.md": {
+  "riassunto": "Il 27 febbraio 2026 il servizio Delta è rimasto indisponibile per 47 minuti a causa di un aggiornamento fallito, risolvendo il problema aumentando il limite di memoria.",
+  "domande": "Qual è stata la durata dell'indisponibilità del servizio Delta il 27 febbraio 2026? | Quale azione correttiva è stata intrapresa per risolvere l'aggiornamento fallito? | Le modifiche apportate sono state registrate nel registro delle operazioni?",
+  "formato_ok": true
+ },
+ "incidente-28.md": {
+  "riassunto": "Il 24 settembre 2026 il servizio Glicine è rimasto indisponibile per 25 minuti a causa di un disco pieno, portando all'introduzione di un test prima dell'aggiornamento.",
+  "domande": "Qual è stata la durata dell'indisponibilità del servizio Glicine il 24 settembre 2026? | Qual è stata la causa individuata per l'incidente del 24 settembre 2026? | Quante volte è stato ripetuto il test introdotto come azione correttiva?",
+  "formato_ok": true
+ },
+ "incidente-29.md": {
+  "riassunto": "Il 16 agosto 2026 il servizio Horizon è rimasto indisponibile per 125 minuti a causa di un disco pieno.",
+  "domande": "Qual è stata la durata dell'indisponibilità del servizio Horizon il 16 agosto 2026? | Qual è stata la causa tecnica dell'incidente? | Quante volte è stato ripetuto il test correttivo introdotto?",
+  "formato_ok": true
+ },
+ "incidente-30.md": {
+  "riassunto": "Il 23 luglio 2026 il servizio Maestrale è stato indisponibile per 25 minuti a causa di un aggiornamento fallito, risolvendo il problema riducendo la dimensione dei log.",
+  "domande": "Qual è stata la durata dell'indisponibilità del servizio Maestrale il 23 luglio 2026? | Qual è stata la causa dell'incidente e l'azione correttiva adottata? | Dove sono state annotate le modifiche e archiviata la configurazione?",
+  "formato_ok": true
+ },
+ "procedura-01.md": {
+  "riassunto": "La procedura 01 per la rotazione dei log di Jolly è stata completata dopo aver avvisato i referenti, effettuato un backup e verificato i log, con modifiche annotate nel registro delle operazioni.",
+  "domande": "Quali sono i passaggi della procedura 01 per la rotazione dei log di Jolly? | Perché è stata riscritta la documentazione precedente? | Cosa è stato fatto con le attività minori?",
+  "formato_ok": true
+ },
+ "procedura-02.md": {
+  "riassunto": "La procedura 02 descrive il riavvio del servizio Fenice, effettuato fuori dall'orario di maggiore carico dopo aver avvisato i referenti e creato una copia di sicurezza.",
+  "domande": "Quali sono i passaggi per il riavvio del servizio Fenice? | Perché l'operazione è stata svolta fuori dall'orario di maggiore carico? | Quando verranno rimandate le attività minori?",
+  "formato_ok": true
+ },
+ "procedura-03.md": {
+  "riassunto": "La procedura 03 descrive il riavvio del servizio Sabbia, verificando i log per sette giorni dopo l'intervento e constatando un carico medio stabile.",
+  "domande": "Come si esegue il riavvio del servizio Sabbia? | Per quanti giorni sono stati controllati i log dopo l'intervento? | Qual è stato il risultato del carico medio durante la prova?",
+  "formato_ok": true
+ },
+ "procedura-04.md": {
+  "riassunto": "La procedura 04 per la pulizia dello spazio di Libeccio è stata eseguita fuori orario di carico massimo, con verifica dei log protratta per sette giorni senza anomalie.",
+  "domande": "Quali sono i passaggi della procedura di pulizia dello spazio di Libeccio? | Come è stato gestito il carico di lavoro durante l'intervento? | Per quanto tempo sono stati monitorati i log dopo l'operazione?",
+  "formato_ok": true
+ },
+ "procedura-05.md": {
+  "riassunto": "La procedura 05 ha riguardato la pulizia dello spazio del servizio Falco, eseguita fuori orario di carico con verifica dei log per sette giorni.",
+  "domande": "Quali sono i passaggi della procedura di pulizia dello spazio di Falco? | Quanto tempo è stata verificata la presenza di log dopo l'intervento? | Qual è stata la valutazione del costo in termini di tempo?",
+  "formato_ok": true
+ },
+ "procedura-06.md": {
+  "riassunto": "La procedura 06 descrive il ripristino da backup del servizio Jolly, eseguito fuori dall'orario di maggiore carico dopo aver avvisato i referenti e archiviato la configurazione.",
+  "domande": "Qual è la procedura per il ripristino da backup del servizio Jolly? | Perché il lavoro è stato svolto fuori dall'orario di maggiore carico? | Cosa è necessario fare riguardo alla documentazione precedente?",
+  "formato_ok": true
+ },
+ "procedura-07.md": {
+  "riassunto": "La procedura 07 ha descritto la migrazione dei dati di Ramarro, eseguita fuori orario per evitare disagi, previa copia di sicurezza e verifica dei log.",
+  "domande": "Qual è la procedura per la migrazione dei dati di Ramarro? | Quando è stata eseguita l'operazione di migrazione? | Cosa è stato concordato riguardo alla documentazione?",
+  "formato_ok": true
+ },
+ "procedura-08.md": {
+  "riassunto": "La procedura 08 descrive l'aggiornamento del servizio Tramonto, che ha registrato un carico medio stabile e un costo temporale accettabile.",
+  "domande": "Quali sono i passaggi della procedura di aggiornamento di Tramonto? | Come si è comportato il carico durante la prova? | È stato valutato l'estensione della procedura ad altri servizi?",
+  "formato_ok": true
+ },
+ "procedura-09.md": {
+  "riassunto": "La procedura 09 descrive la migrazione dei dati di Libeccio, verificata tramite i log per sette giorni dopo l'intervento.",
+  "domande": "Quali sono i passaggi della procedura 09 per la migrazione dei dati di Libeccio? | Quanto tempo è stato dedicato al controllo dei log dopo l'intervento? | Qual è stata l'evoluzione del carico medio durante la prova?",
+  "formato_ok": true
+ },
+ "procedura-10.md": {
+  "riassunto": "La procedura 10 descrive il riavvio del servizio Ginepro, eseguito con successo due volte, mantenendo stabile il carico medio e un costo temporale accettabile.",
+  "domande": "Quali sono i passaggi della procedura di riavvio di Ginepro? | Qual è stato il risultato dei test di riavvio? | Come è stata valutata l'efficacia temporale dell'operazione?",
+  "formato_ok": true
+ },
+ "procedura-11.md": {
+  "riassunto": "La procedura 11 ha verificato i permessi del servizio Tundra, con operazioni eseguite fuori dall'orario di maggiore carico e annotate nel registro.",
+  "domande": "Quali passaggi sono stati seguiti per verificare i permessi di Tundra? | È stata valutata l'estensione della procedura ad altri servizi? | Le modifiche sono state registrate?",
+  "formato_ok": true
+ },
+ "procedura-12.md": {
+  "riassunto": "La procedura 12 descrive la verifica dei permessi del servizio Glicine, completata con copia di sicurezza e controllo dei log per sette giorni, mentre alcune attività minori sono rimandate al mese successivo.",
+  "domande": "Quali sono i passaggi della procedura 12 per la verifica dei permessi di Glicine? | Per quanto tempo sono stati controllati i log dopo l'intervento? | È stata presa in considerazione l'estensione della procedura ad altri servizi?",
+  "formato_ok": true
+ },
+ "procedura-13.md": {
+  "riassunto": "La procedura 13 descrive il ripristino da backup di Ramarro, verificato tramite log per sette giorni e ripetuto due volte senza anomalie.",
+  "domande": "Qual è la procedura per il ripristino da backup di Ramarro? | Quanti giorni sono stati controllati i log dopo l'intervento? | Quante volte è stato ripetuto il test?",
+  "formato_ok": true
+ },
+ "procedura-14.md": {
+  "riassunto": "La procedura 14 descrive la migrazione dei dati del servizio Sabbia, eseguita fuori orario di carico con copia di sicurezza e verifica dei log senza anomalie.",
+  "domande": "Come è stata gestita la migrazione dei dati del servizio Sabbia? | Quali precauzioni sono state adottate per evitare disagi durante la procedura? | Quali risultati sono emersi dalla verifica successiva alla migrazione?",
+  "formato_ok": true
+ },
+ "procedura-15.md": {
+  "riassunto": "La procedura 15 descrive la rotazione dei log del servizio Quercia, comprendendo avvisi, backup e verifica, con configurazione archiviata e modifiche annotate.",
+  "domande": "Qual è la procedura per la rotazione dei log del servizio Quercia? | Cosa resta da valutare riguardo all'estensione dell'impostazione? | Dove è stata archiviata la copia della configurazione?",
+  "formato_ok": true
+ },
+ "procedura-16.md": {
+  "riassunto": "La procedura 16 per la pulizia dello spazio di Scirocco richiede avviso, backup e verifica dei log, con test ripetuti due volte con successo.",
+  "domande": "Qual è la procedura per la pulizia dello spazio di Scirocco? | Quanti test sono stati eseguiti e con quale risultato? | Qual è lo stato della documentazione precedente?",
+  "formato_ok": true
+ },
+ "procedura-17.md": {
+  "riassunto": "La procedura 17 descrive l'aggiornamento del servizio Zaffiro, che ha incluso avvisi, backup e verifica dei log, con modifiche annotate nel registro.",
+  "domande": "Come si aggiorna il servizio Zaffiro? | Quali passaggi sono stati eseguiti durante l'aggiornamento? | Dove sono state registrate le modifiche effettuate?",
+  "formato_ok": true
+ },
+ "procedura-18.md": {
+  "riassunto": "La procedura 18 descrive il ripristino da backup di Ramarro, verificato due volte con successo e annotato nel registro delle operazioni.",
+  "domande": "Quali sono i passaggi per il ripristino da backup di Ramarro? | È stato concordato di rivedere la questione? | Quante volte è stato ripetuto il test?",
+  "formato_ok": true
+ },
+ "procedura-19.md": {
+  "riassunto": "La procedura 19 descrive il riavvio del servizio Ulivo, eseguito fuori dall'orario di maggiore carico con copia di sicurezza e verifica dei log senza anomalie.",
+  "domande": "Quali sono i passaggi della procedura 19 per il riavvio di Ulivo? | Quando è stato svolto il lavoro di riavvio? | Sono emerse anomalie durante la verifica successiva?",
+  "formato_ok": true
+ },
+ "procedura-20.md": {
+  "riassunto": "La procedura 20 ha aggiornato il servizio Sabbia con successo, mantenendo stabile il carico medio e annotando tutte le modifiche nel registro.",
+  "domande": "Qual è il nome della procedura descritta? | Quale servizio è stato aggiornato? | Il carico è rimasto stabile durante la prova?",
+  "formato_ok": true
+ },
+ "procedura-21.md": {
+  "riassunto": "La procedura 21 descrive l'aggiornamento del servizio Scirocco, completato con successo dopo due test ripetuti e la verifica dei log senza anomalie.",
+  "domande": "Qual è la procedura per aggiornare il servizio Scirocco? | Quanti test sono stati eseguiti per verificare l'aggiornamento? | Sono emerse anomalie durante la verifica successiva?",
+  "formato_ok": true
+ },
+ "procedura-22.md": {
+  "riassunto": "La procedura 22 descrive l'aggiornamento del servizio Umbra, che ha richiesto sette giorni di verifica dei log e due test ripetuti senza anomalie.",
+  "domande": "Quali sono i passaggi della procedura di aggiornamento di Umbra? | Per quanti giorni sono stati controllati i log dopo l'intervento? | Quante volte è stato ripetuto il test e quali sono stati i risultati?",
+  "formato_ok": true
+ },
+ "procedura-23.md": {
+  "riassunto": "La procedura 23 ha verificato i permessi del servizio Ginepro, confermando stabilità del carico e assenza di anomalie dopo la modifica della configurazione.",
+  "domande": "Quali sono i passaggi della procedura di verifica dei permessi di Ginepro? | È emersa qualche anomalia durante la verifica successiva? | Il carico del servizio è rimasto stabile durante la prova?",
+  "formato_ok": true
+ },
+ "procedura-24.md": {
+  "riassunto": "La procedura 24 ha riguardato il controllo dei certificati di Horizon, eseguito fuori orario di punta con successo e carico stabile.",
+  "domande": "Qual è l'oggetto della procedura 24? | Quando è stato svolto il lavoro? | Qual è stato l'esito del controllo?",
+  "formato_ok": true
+ },
+ "procedura-25.md": {
+  "riassunto": "La procedura 25 ha riguardato la pulizia dello spazio del servizio Iride, eseguita fuori dall'orario di maggiore carico con due test ripetuti.",
+  "domande": "Quali sono i passaggi della procedura 25 per la pulizia dello spazio di Iride? | Come è stata gestita la tempistica delle attività per evitare disagi? | Quali decisioni sono state prese riguardo alle attività minori e alla revisione della questione?",
+  "formato_ok": true
+ },
+ "procedura-26.md": {
+  "riassunto": "La procedura 26 descrive la migrazione dei dati del servizio Girasole, eseguita fuori orario di carico con successo e senza anomalie.",
+  "domande": "Qual è l'ordine delle operazioni per la migrazione dei dati di Girasole? | Quali verifiche sono state effettuate dopo la procedura? | Come è stata gestita la documentazione delle modifiche?",
+  "formato_ok": true
+ },
+ "procedura-27.md": {
+  "riassunto": "La procedura 27 descrive l'aggiornamento del servizio Zaffiro, completato con successo dopo due test e un monitoraggio dei log di sette giorni.",
+  "domande": "Quali sono i passaggi della procedura di aggiornamento di Zaffiro? | Quanti test sono stati effettuati e con quale risultato? | Per quanti giorni sono stati controllati i log dopo l'intervento?",
+  "formato_ok": true
+ },
+ "procedura-28.md": {
+  "riassunto": "La procedura 28 per la verifica dei permessi di Ulivo ha richiesto avvisi, backup e verifica dei log, con carico medio stabile e attività minori rimandate al mese successivo.",
+  "domande": "Quali sono i passaggi della procedura 28 per la verifica dei permessi di Ulivo? | Come si è comportato il carico medio durante la prova? | Quali attività sono state rimandate al mese successivo?",
+  "formato_ok": true
+ },
+ "procedura-29.md": {
+  "riassunto": "La procedura 29 descrive l'aggiornamento del servizio Ulivo, effettuato fuori dall'orario di maggiore carico, con verifica dei log per sette giorni e costo in termini di tempo giudicato accettabile.",
+  "domande": "Quali sono i passaggi della procedura per l'aggiornamento del servizio Ulivo? | Perché è stato necessario riscrivere la documentazione precedente? | Come è stata gestita la verifica post-intervento per garantire l'assenza di disagi?",
+  "formato_ok": true
+ },
+ "procedura-30.md": {
+  "riassunto": "La procedura 30 descrive la rotazione dei log del servizio Abete, eseguita con successo dopo copia di sicurezza e verifica, con test ripetuti due volte e carico stabile.",
+  "domande": "Qual è l'oggetto della procedura 30? | Quanti test sono stati ripetuti con lo stesso risultato? | Cosa è stato concordato riguardo alla questione?",
+  "formato_ok": true
+ },
+ "procedura-31.md": {
+  "riassunto": "La procedura 31 ha gestito la rotazione dei log di Jolly, con test ripetuti due volte e carico medio stabile, mentre alcune attività minori sono state rimandate.",
+  "domande": "Quali sono i passaggi della procedura 31 per la rotazione dei log di Jolly? | Come si è comportato il carico medio durante la prova? | Quali attività sono state rimandate al mese successivo?",
+  "formato_ok": true
+ },
+ "procedura-32.md": {
+  "riassunto": "La procedura 32 descrive la verifica dei permessi del servizio Horizon, includendo backup, avvisi e controllo dei log per sette giorni.",
+  "domande": "Quali sono i passaggi della procedura 32 per la verifica dei permessi di Horizon? | Quanto tempo è stato dedicato al controllo dei log dopo l'intervento? | La documentazione precedente era completa o necessita di riscrittura?",
+  "formato_ok": true
+ },
+ "procedura-33.md": {
+  "riassunto": "La procedura 33 descrive il ripristino da backup di Girasole, eseguito fuori orario di carico e testato due volte con successo.",
+  "domande": "Qual è la procedura per il ripristino da backup di Girasole? | Quante volte è stato ripetuto il test di ripristino? | È stata valutata l'estensione della procedura ad altri servizi?",
+  "formato_ok": true
+ },
+ "procedura-34.md": {
+  "riassunto": "La procedura 34 descrive la pulizia dello spazio del servizio Ramarro, effettuata con copia di sicurezza e verifica dei log per sette giorni, mentre alcune attività minori sono state rimandate al mese successivo.",
+  "domande": "Quali sono i passaggi della procedura 34 per la pulizia dello spazio di Ramarro? | Quanto tempo è stata effettuata la verifica dei log dopo l'intervento? | Qual è lo stato della documentazione precedente?",
+  "formato_ok": true
+ },
+ "procedura-35.md": {
+  "riassunto": "La procedura 35 ha riguardato il controllo dei certificati del servizio Iride, con verifica dei log per sette giorni e carico medio stabile.",
+  "domande": "Quali sono i passaggi della procedura per il controllo dei certificati di Iride? | È stata valutata l'estensione della procedura ad altri servizi? | Quanto è durato il controllo dei log dopo l'intervento?",
+  "formato_ok": true
+ },
+ "procedura-36.md": {
+  "riassunto": "La procedura 36 descrive l'aggiornamento del servizio Horizon, che è stato testato due volte con carico medio stabile e senza anomalie.",
+  "domande": "Quali sono i passaggi della procedura 36 per l'aggiornamento di Horizon? | Come si è comportato il carico medio durante la prova? | Sono emerse anomalie durante la verifica successiva?",
+  "formato_ok": true
+ },
+ "procedura-37.md": {
+  "riassunto": "La procedura 37 per il controllo dei certificati del servizio Quercia è stata eseguita con successo, senza anomalie rilevate e con carico medio stabile.",
+  "domande": "Qual è l'oggetto della procedura 37? | Quali sono i passaggi operativi indicati? | Quali sono stati i risultati della verifica?",
+  "formato_ok": true
+ },
+ "procedura-38.md": {
+  "riassunto": "La procedura 38 descrive il riavvio del servizio Ramarro, eseguito fuori dall'orario di maggiore carico, con verifica dei log per sette giorni e costo temporale accettabile.",
+  "domande": "Quali sono i passaggi della procedura di riavvio di Ramarro? | Quanto tempo è stata effettuata la verifica dei log? | Qual è stata l'analisi del costo in termini di tempo?",
+  "formato_ok": true
+ },
+ "procedura-39.md": {
+  "riassunto": "La procedura 39 ha verificato i permessi del servizio Cometa, non rilevando anomalie e giudicando accettabile il dispendio di tempo.",
+  "domande": "Qual è la procedura per verificare i permessi del servizio Cometa? | Quali sono stati i risultati della verifica dei log? | È stato valutato l'estensione della procedura ad altri servizi?",
+  "formato_ok": true
+ },
+ "procedura-40.md": {
+  "riassunto": "La procedura 40 descrive il riavvio del servizio Edera, effettuato con successo dopo aver avvisato i referenti, eseguito un backup e verificato i log.",
+  "domande": "Qual è la procedura per il riavvio del servizio Edera? | Quali sono stati i risultati del test sul carico del servizio? | È necessario estendere la stessa impostazione agli altri servizi?",
+  "formato_ok": true
+ },
+ "procedura-41.md": {
+  "riassunto": "La procedura 41 descrive la pulizia dello spazio di Scirocco, verificata tramite log per sette giorni dopo l'intervento.",
+  "domande": "Quali sono i passaggi della procedura 41 per la pulizia di Scirocco? | Quanti giorni sono stati controllati i log dopo l'intervento? | Il costo in termini di tempo è stato considerato accettabile?",
+  "formato_ok": true
+ },
+ "procedura-42.md": {
+  "riassunto": "La procedura 42 descrive la migrazione dei dati di Lanterna, completata senza anomalie dopo sette giorni di verifica dei log.",
+  "domande": "Quali sono i passaggi della procedura di migrazione dei dati di Lanterna? | Quali sono stati i risultati della verifica dei log post-intervento? | Come è stata gestita la configurazione prima della modifica?",
+  "formato_ok": true
+ },
+ "procedura-43.md": {
+  "riassunto": "La procedura 43 per la migrazione dei dati di Maestrale è stata completata con successo dopo due test ripetuti, senza anomalie rilevate nei log.",
+  "domande": "Qual è l'oggetto della procedura 43? | Quante volte è stato ripetuto il test? | Quali attività sono state rimandate?",
+  "formato_ok": true
+ },
+ "procedura-44.md": {
+  "riassunto": "La procedura 44 per il controllo dei certificati di Quarzo è stata eseguita con successo, senza anomalie e con carico medio stabile.",
+  "domande": "Qual è la procedura per il controllo dei certificati di Quarzo? | Sono emerse anomalie durante la verifica? | Il carico è rimasto stabile durante la prova?",
+  "formato_ok": true
+ },
+ "procedura-45.md": {
+  "riassunto": "La procedura 45 descrive il controllo dei certificati del servizio Quarzo, comprendendo avvisi, backup e verifica dei log, con modifiche annotate nel registro.",
+  "domande": "Quali sono i passaggi della procedura 45 per il controllo dei certificati? | È stata archiviata una copia della configurazione prima della modifica? | Le modifiche sono state registrate nel registro delle operazioni?",
+  "formato_ok": true
+ },
+ "riunione-01.md": {
+  "riassunto": "Il 11 gennaio 2026 Luca Moretti, Marco Bellini ed Elena Fontana hanno valutato positivamente i tempi di Girasole e Tulipano, mentre per Quercia è stata discussa l'estensione dei backup a 3 giorni senza decisione e verificata l'assenza di anomalie.",
+  "domande": "Quali progetti sono stati discussi nella riunione del 11 gennaio 2026? | Qual è stata la decisione riguardo all'estensione dei backup per Quercia? | Per quanti giorni sono stati controllati i log dopo l'intervento su Quercia?",
+  "formato_ok": true
+ },
+ "riunione-02.md": {
+  "riassunto": "Il 6 luglio 2026 Andrea Riva, Chiara Longo e Paolo Greco hanno discusso di Iride e Orchidea, annotando le modifiche nel registro; su Horizon i log sono stati controllati per sette giorni e il test ripetuto due volte.",
+  "domande": "Quali sistemi sono stati oggetto di modifica e dove sono state annotate le operazioni? | Chi potrebbe diventare referente di Horizon? | Quali sono stati i risultati del controllo dei log e dei test su Horizon?",
+  "formato_ok": true
+ },
+ "riunione-03.md": {
+  "riassunto": "Il 15 ottobre 2026 Paolo Greco, Giulia Ferrante e Marco Bellini hanno discusso di Pegaso e Rondine, mentre per Fenice la proposta della porta 2176 non è stata approvata.",
+  "domande": "Chi ha partecipato alla riunione del 15 ottobre 2026? | Quale proposta per Fenice non è stata approvata? | Dove sono state annotate le modifiche apportate?",
+  "formato_ok": true
+ },
+ "riunione-04.md": {
+  "riassunto": "Il 16 aprile 2026 Marco Bellini, Andrea Riva e Chiara Longo hanno discusso di Kiwi e Fenice, confermando un carico medio stabile e un costo temporale accettabile, mentre per Quercia è stata proposta l'estensione dei backup a 3 giorni senza decisione finale.",
+  "domande": "Qual è stato l'esito della prova su Kiwi e Fenice? | È stata presa una decisione definitiva sui backup di Quercia? | Sono state riscontrate anomalie durante la verifica di Quercia?",
+  "formato_ok": true
+ },
+ "riunione-05.md": {
+  "riassunto": "Il 16 giugno 2026 Luca Moretti, Sara Colombo e Andrea Riva hanno verificato Nimbus e Mistral senza anomalie; su Quarzo la documentazione va riscritta e Marco Bellini potrebbe diventare referente.",
+  "domande": "Quali progetti sono stati verificati il 16 giugno 2026? | Chi potrebbe diventare referente di Quarzo? | Qual è lo stato della documentazione di Quarzo?",
+  "formato_ok": true
+ },
+ "riunione-06.md": {
+  "riassunto": "Il 27 ottobre 2026, Elena Fontana, Sara Colombo e Andrea Riva hanno discusso di Falco e Ramarro, confermando un carico medio stabile, e di Opale, dove la proposta della porta 9508 è stata respinta e la documentazione incompleta dovrà essere riscritta.",
+  "domande": "Qual è stato l'andamento del carico medio durante la prova su Falco e Ramarro? | Quale proposta relativa alla porta di Opale è stata rifiutata? | Cosa è stato concordato riguardo alla documentazione incompleta di Opale?",
+  "formato_ok": true
+ },
+ "riunione-07.md": {
+  "riassunto": "Il 9 gennaio 2026 Andrea Riva, Paolo Greco e Marco Bellini hanno discusso di Nebula e Umbra, confermando la ripetizione del test due volte con lo stesso risultato, mentre per Edera è stata proposta l'estensione dei backup a 3 giorni senza decisione.",
+  "domande": "Quali sono i presenti alla riunione del 9 gennaio 2026? | Quanti test sono stati ripetuti con lo stesso risultato per Nebula e Umbra? | È stata presa una decisione sull'estensione dei backup a 3 giorni per Edera?",
+  "formato_ok": true
+ },
+ "riunione-08.md": {
+  "riassunto": "Il 1 agosto 2026 si è riunito un gruppo con Paolo Greco, Chiara Longo e Luca Moretti per discutere dei progetti Cometa e Papavero, mentre per Lanterna il carico è rimasto stabile e i log sono stati controllati per sette giorni.",
+  "domande": "Quali progetti sono stati discussi nella riunione del 1 agosto 2026? | Qual è stato il risultato dei test ripetuti due volte? | Chi potrebbe diventare referente di Lanterna?",
+  "formato_ok": true
+ },
+ "riunione-09.md": {
+  "riassunto": "Il 13 luglio 2026 Chiara Longo, Andrea Riva ed Elena Fontana hanno discusso di Brezza e Falco, confermando che la documentazione va riscritta e che per Wisteria la porta 4059 non è stata approvata.",
+  "domande": "Quali attività sono state rimandate al mese successivo? | Perché il lavoro su Wisteria è stato svolto fuori dall'orario di maggiore carico? | Qual è stato l'andamento del carico medio durante la prova su Wisteria?",
+  "formato_ok": true
+ },
+ "riunione-10.md": {
+  "riassunto": "Il 24 marzo 2026, Andrea Riva, Sara Colombo e Marco Bellini hanno discusso Vortice e Tundra, confermando un carico medio stabile, e hanno valutato l'estensione di tale impostazione ad altri servizi.",
+  "domande": "Quali servizi sono stati discussi durante la riunione del 24 marzo 2026? | È stata presa una decisione sull'estensione dell'impostazione di Vortice e Tundra ad altri servizi? | Qual è la proposta relativa ai backup di Mistral?",
+  "formato_ok": true
+ },
+ "riunione-11.md": {
+  "riassunto": "Il 15 febbraio 2026 Marco Bellini, Paolo Greco e Chiara Longo hanno discusso di Mistral e Tulipano, confermando la stabilità del carico su due test ripetuti.",
+  "domande": "Quali sono i presenti alla riunione del 15 febbraio 2026? | Qual è stato il risultato dei test su Mistral e Tulipano? | Ci sono novità sul progetto Falco?",
+  "formato_ok": true
+ },
+ "riunione-12.md": {
+  "riassunto": "Il 8 ottobre 2026 Andrea Riva, Elena Fontana e Chiara Longo hanno discusso di Nimbus e Scirocco, archiviando la configurazione e concordando di riscrivere la documentazione incompleta.",
+  "domande": "Quali servizi sono stati discussi nella riunione del 8 ottobre 2026? | Qual è stato l'esito della proposta sulla porta 3834 per Ramarro? | Cosa è stato concordato riguardo alla documentazione precedente?",
+  "formato_ok": true
+ },
+ "riunione-13.md": {
+  "riassunto": "Il 2 luglio 2026, Luca Moretti, Chiara Longo ed Elena Fontana hanno discusso di Umbra e Maestrale, completando il lavoro fuori orario e decidendo di riscrivere la documentazione incompleta.",
+  "domande": "Chi ha partecipato alla riunione del 2 luglio 2026? | Quali progetti sono stati discussi durante l'incontro? | Qual è stato il giudizio sul costo in termini di tempo per Kiwi?",
+  "formato_ok": true
+ },
+ "riunione-14.md": {
+  "riassunto": "Il 25 aprile 2026, Chiara Longo, Sara Colombo e Giulia Ferrante hanno verificato i log di Delta e Libeccio per sette giorni dopo l'intervento.",
+  "domande": "Quali sono stati i presenti alla riunione del 25 aprile 2026? | Quanti giorni sono stati controllati i log di Delta e Libeccio? | Qual è lo stato attuale della documentazione?",
+  "formato_ok": true
+ },
+ "riunione-15.md": {
+  "riassunto": "Il 15 giugno 2026 si è tenuta una riunione con Paolo Greco, Sara Colombo e Giulia Ferrante per discutere di Vortice ed Edera, mentre su Pegaso la documentazione va riscritta.",
+  "domande": "Quali sono i partecipanti alla riunione del 15 giugno 2026? | Quali progetti sono stati discussi e quali sono le relative azioni intraprese? | Cosa è necessario fare riguardo alla documentazione di Pegaso?",
+  "formato_ok": true
+ },
+ "riunione-16.md": {
+  "riassunto": "Il 10 febbraio 2026 Giulia Ferrante, Andrea Riva e Paolo Greco hanno discusso di Maestrale e Brezza, confermando la ripetibilità dei test e l'incompletezza della documentazione.",
+  "domande": "Quali sono i presenti alla riunione del 10 febbraio 2026? | Quali sono stati i risultati del test su Maestrale e Brezza? | Qual è stato l'esito del controllo dei log su Kiwi?",
+  "formato_ok": true
+ },
+ "riunione-17.md": {
+  "riassunto": "Il 6 settembre 2026, Sara Colombo, Marco Bellini e Paolo Greco hanno verificato Scirocco e Ramarro senza anomalie, mentre su Iride non ci sono novità e i log sono stati controllati per sette giorni.",
+  "domande": "Quali progetti sono stati discussi nella riunione del 6 settembre 2026? | Quali sono stati i risultati della verifica di Scirocco e Ramarro? | Quanto tempo è stato dedicato al controllo dei log di Iride?",
+  "formato_ok": true
+ },
+ "riunione-18.md": {
+  "riassunto": "Il 23 ottobre 2026 Marco Bellini, Sara Colombo e Chiara Longo hanno discusso di Mistral e Quercia, confermando stabilità per Quarzo con due test ripetuti.",
+  "domande": "Chi ha partecipato alla riunione del 23 ottobre 2026? | Qual è stato il risultato dei test su Quarzo? | È stata archiviata una copia della configurazione prima delle modifiche?",
+  "formato_ok": true
+ },
+ "riunione-19.md": {
+  "riassunto": "Il 22 gennaio 2026 Marco Bellini, Sara Colombo ed Elena Fontana hanno discusso di Velluto e Tundra, verificando i log per sette giorni, mentre su Iride si è concordato di riscrivere la documentazione incompleta e rimandare le attività minori.",
+  "domande": "Quali sono i nomi dei presenti alla riunione del 22 gennaio 2026? | Per quanti giorni sono stati controllati i log dopo l'intervento su Velluto e Tundra? | Cosa è stato concordato riguardo alla documentazione di Iride?",
+  "formato_ok": true
+ },
+ "riunione-20.md": {
+  "riassunto": "Il 4 luglio 2026 Paolo Greco, Sara Colombo e Giulia Ferrante hanno verificato Jolly ed Edera senza anomalie, archiviando la configurazione; su Horizon non ci sono novità e le attività minori sono rimandate.",
+  "domande": "Chi ha partecipato alla riunione del 4 luglio 2026? | Quali progetti sono stati discussi e quali risultati ha avuto la verifica? | Cosa è stato deciso riguardo alle attività su Horizon?",
+  "formato_ok": true
+ },
+ "riunione-21.md": {
+  "riassunto": "Il 8 luglio 2026 Andrea Riva, Marco Bellini e Paolo Greco hanno verificato Tulipano e Umbra senza anomalie, mentre su Fenice il lavoro è stato eseguito fuori orario con log controllati per sette giorni.",
+  "domande": "Quali sono i presenti alla riunione del 21 luglio 2026? | Ci sono state anomalie durante la verifica di Tulipano e Umbra? | Per quanti giorni sono stati controllati i log dopo l'intervento su Fenice?",
+  "formato_ok": true
+ },
+ "riunione-22.md": {
+  "riassunto": "Il 1 giugno 2026 Elena Fontana, Sara Colombo e Marco Bellini hanno discusso di Kiwi e Tundra, richiedendo la riscrittura della documentazione, mentre su Ulivo il carico è rimasto stabile.",
+  "domande": "Quali azioni sono state concordate per la documentazione di Kiwi e Tundra? | Come si è comportato il carico medio durante la prova su Ulivo? | Dove sono state annotate le modifiche relative a Ulivo?",
+  "formato_ok": true
+ },
+ "riunione-23.md": {
+  "riassunto": "Il 19 maggio 2026 Luca Moretti, Chiara Longo e Andrea Riva hanno modificato Brezza e Iride, mentre su Libeccio non ci sono novità e il test è stato ripetuto due volte.",
+  "domande": "Chi ha partecipato alla riunione del 19 maggio 2026? | Quali sistemi sono stati modificati e dove sono state annotate le operazioni? | Quante volte è stato ripetuto il test su Libeccio e con quale risultato?",
+  "formato_ok": true
+ },
+ "riunione-24.md": {
+  "riassunto": "Il 17 marzo 2026, Sara Colombo, Elena Fontana e Luca Moretti hanno discusso di Kiwi e Cerbero, confermando la ripetibilità dei test, mentre su Cometa il costo temporale è risultato accettabile.",
+  "domande": "Quali modifiche sono state apportate a Kiwi e Cerbero? | Qual è stato il risultato della ripetizione dei test su Cometa? | È stata presa una decisione sull'estensione dell'impostazione di Cometa ad altri servizi?",
+  "formato_ok": true
+ },
+ "riunione-25.md": {
+  "riassunto": "Il 21 ottobre 2026, Giulia Ferrante, Andrea Riva e Chiara Longo hanno discusso di Tundra e Rondine, ripetendo un test due volte senza risultati diversi; su Nimbus non ci sono novità e la configurazione è stata archiviata prima delle modifiche.",
+  "domande": "Quali attività sono state rimandate al mese successivo? | Quante volte è stato ripetuto il test e con quale risultato? | È emersa qualche anomalia durante la verifica successiva su Nimbus?",
+  "formato_ok": true
+ },
+ "riunione-26.md": {
+  "riassunto": "Il 23 gennaio 2026, Paolo Greco, Chiara Longo ed Elena Fontana hanno discusso di Nimbus e Ramarro, richiedendo la riscrittura della documentazione incompleta, mentre su Opale il costo temporale è stato giudicato accettabile.",
+  "domande": "Quali progetti sono stati discussi nella riunione del 23 gennaio 2026? | Qual è stato l'esito della valutazione del carico medio durante le prove? | È stata presa una decisione sull'estensione dell'impostazione di Opale ad altri servizi?",
+  "formato_ok": true
+ },
+ "riunione-27.md": {
+  "riassunto": "Il 12 ottobre 2026 Paolo Greco, Elena Fontana e Giulia Ferrante hanno discusso di Ramarro e Opale, confermando che il test è stato ripetuto due volte con lo stesso risultato e che su Horizon il carico è rimasto stabile.",
+  "domande": "Chi ha partecipato alla riunione del 12 ottobre 2026? | Quanti test sono stati ripetuti con lo stesso risultato? | Qual è stata l'evoluzione del carico medio su Horizon?",
+  "formato_ok": true
+ },
+ "riunione-28.md": {
+  "riassunto": "Il 15 marzo 2026 Luca Moretti, Sara Colombo e Andrea Riva hanno verificato Wisteria e Pegaso senza anomalie, richiedendo la riscrittura della documentazione incompleta, mentre su Iride non ci sono novità e una configurazione è stata archiviata.",
+  "domande": "Quali sono i nomi dei presenti alla riunione del 15 marzo 2026? | Quali progetti sono stati discussi e quali anomalie sono emerse? | Cosa è stato fatto riguardo alla documentazione e alla configurazione di Iride?",
+  "formato_ok": true
+ },
+ "riunione-29.md": {
+  "riassunto": "Il 4 settembre 2026, Sara Colombo, Marco Bellini e Giulia Ferrante hanno verificato Vortice e Sabbia senza anomalie, archiviando le configurazioni; su Velluto non ci sono novità e il lavoro è stato svolto fuori dagli orari di carico.",
+  "domande": "Quali servizi sono stati verificati il 4 settembre 2026? | Sono state riscontrate anomalie durante la verifica? | È stata archiviata una copia della configurazione prima della modifica?",
+  "formato_ok": true
+ },
+ "riunione-30.md": {
+  "riassunto": "Il 12 maggio 2026, Chiara Longo, Sara Colombo e Luca Moretti hanno discusso di Lanterna e Vortice, decidendo di riscrivere la documentazione incompleta e di valutare l'estensione agli altri servizi.",
+  "domande": "Quali servizi sono stati discussi durante la riunione del 12 maggio 2026? | Cosa è stato concordato riguardo alla documentazione precedente? | Qual è lo stato attuale delle modifiche su Rondine?",
+  "formato_ok": true
+ },
+ "riunione-31.md": {
+  "riassunto": "Il 16 giugno 2026, Sara Colombo, Elena Fontana e Andrea Riva hanno ripetuto due volte il test su Cometa e Horizon con successo, mentre su Fenice non ci sono novità e le attività minori sono rimandate.",
+  "domande": "Chi ha partecipato alla riunione del 16 giugno 2026? | Quanti test sono stati ripetuti per Cometa e Horizon e con quale risultato? | Cosa è accaduto alle attività minori su Fenice?",
+  "formato_ok": true
+ },
+ "riunione-32.md": {
+  "riassunto": "Il 21 marzo 2026 Paolo Greco, Giulia Ferrante e Sara Colombo hanno concordato di rivedere la questione su Abete e Sabbia, mentre su Iride il costo temporale è risultato accettabile dopo due test ripetuti senza anomalie.",
+  "domande": "Quali sono i nomi dei presenti alla riunione del 21 marzo 2026? | Qual è stato l'esito dei test ripetuti su Iride? | Cosa è stato concordato riguardo ad Abete e Sabbia?",
+  "formato_ok": true
+ },
+ "riunione-33.md": {
+  "riassunto": "Il 14 luglio 2026 Giulia Ferrante, Elena Fontana e Paolo Greco hanno modificato le configurazioni di Orchidea e Ramarro, archiviando le copie precedenti e monitorando i log per sette giorni.",
+  "domande": "Chi ha partecipato alla riunione del 14 luglio 2026? | Quali sistemi sono stati modificati e come è stata gestita la configurazione? | Qual è stato l'impatto sul carico durante le prove su Opale?",
+  "formato_ok": true
+ },
+ "riunione-34.md": {
+  "riassunto": "Il 23 maggio 2026, Chiara Longo, Paolo Greco ed Elena Fontana hanno discusso di Nimbus e Cometa, confermando l'accettabilità dei tempi e l'archiviazione della configurazione. Su Lanterna non ci sono novità, con carico stabile e modifiche annotate nel registro.",
+  "domande": "Quali sono i nomi dei presenti alla riunione del 23 maggio 2026? | Quali progetti sono stati discussi e come è stato valutato il costo in termini di tempo? | Come è stato gestito il carico durante le prove su Lanterna?",
+  "formato_ok": true
+ },
+ "riunione-35.md": {
+  "riassunto": "Il 5 ottobre 2026 Giulia Ferrante, Luca Moretti e Chiara Longo hanno discusso di Jolly e Cerbero, ripetendo un test con successo e archiviando la configurazione. Su Opale il carico è rimasto stabile, ma la documentazione deve essere riscritta e le modifiche annotate.",
+  "domande": "Quali sono i nomi dei presenti alla riunione del 5 ottobre 2026? | Quanti test sono stati ripetuti con lo stesso risultato? | Cosa è necessario fare riguardo alla documentazione di Opale?",
+  "formato_ok": true
+ },
+ "riunione-36.md": {
+  "riassunto": "Il 14 luglio 2026, Paolo Greco, Marco Bellini e Sara Colombo hanno confermato che il test su Jolly e Umbra ha dato risultati coerenti su due ripetizioni, mentre su Zaffiro non ci sono novità e i log sono stati verificati per sette giorni.",
+  "domande": "Quali sono i risultati del test su Jolly e Umbra? | Perché la documentazione precedente deve essere riscritta? | Quanto tempo è stato dedicato al controllo dei log su Zaffiro?",
+  "formato_ok": true
+ },
+ "riunione-37.md": {
+  "riassunto": "Il 20 ottobre 2026, Chiara Longo, Paolo Greco e Andrea Riva hanno concordato di rivedere la questione di Quercia e Tulipano, mentre su Orchidea il costo temporale è stato giudicato accettabile dopo aver verificato i log per sette giorni.",
+  "domande": "Quali sono i presenti alla riunione del 20 ottobre 2026? | Cosa è stato concordato riguardo a Quercia e Tulipano? | Come è stata valutata la situazione di Orchidea?",
+  "formato_ok": true
+ },
+ "riunione-38.md": {
+  "riassunto": "Il 11 agosto 2026 Marco Bellini, Elena Fontana e Paolo Greco hanno discusso di Tulipano e Orchidea, mentre su Quarzo non ci sono novità.",
+  "domande": "Quali progetti sono stati discussi nella riunione del 11 agosto 2026? | Chi erano i presenti alla riunione? | Cosa deve essere fatto riguardo alla documentazione incompleta?",
+  "formato_ok": true
+ },
+ "riunione-39.md": {
+  "riassunto": "Il 22 agosto 2026 Elena Fontana, Chiara Longo e Marco Bellini hanno discusso di Opale e Rondine, riscontrando un carico medio stabile e la necessità di riscrivere la documentazione incompleta.",
+  "domande": "Quali sono i nomi dei presenti alla riunione del 22 agosto 2026? | Qual è stato l'andamento del carico medio durante la prova su Opale e Rondine? | Quanto tempo è stato dedicato al controllo dei log su Sabbia?",
+  "formato_ok": true
+ },
+ "riunione-40.md": {
+  "riassunto": "Il 27 giugno 2026, Sara Colombo, Elena Fontana e Luca Moretti hanno testato Orchidea e Maestrale fuori dagli orari di picco, ottenendo risultati coerenti al secondo tentativo.",
+  "domande": "Chi ha partecipato alla riunione del 27 giugno 2026? | Quante volte è stato ripetuto il test su Orchidea e Maestrale? | Qual è lo stato attuale della documentazione su Horizon?",
+  "formato_ok": true
+ },
+ "riunione-41.md": {
+  "riassunto": "Il 20 luglio 2026, Marco Bellini, Sara Colombo ed Elena Fontana hanno verificato Girasole e Quercia ripetendo il test due volte senza anomalie, mentre su Cometa il carico medio è rimasto stabile e il costo temporale giudicato accettabile.",
+  "domande": "Quali risultati ha dato la ripetizione del test su Girasole e Quercia? | Come è stato valutato il costo in termini di tempo per Cometa? | Qual è stata la decisione riguardo alla revisione della questione su Cometa?",
+  "formato_ok": true
+ },
+ "riunione-42.md": {
+  "riassunto": "Il 9 settembre 2026, Chiara Longo, Giulia Ferrante e Marco Bellini hanno discusso di Wisteria e Zaffiro, mentre su Delta il test è stato ripetuto due volte con lo stesso risultato.",
+  "domande": "Quali sono stati i temi principali discussi nella riunione del 9 settembre 2026? | Quanti test sono stati eseguiti su Delta e qual è stato il risultato? | Che fine ha fatto la configurazione di Delta prima della modifica?",
+  "formato_ok": true
+ },
+ "riunione-43.md": {
+  "riassunto": "Il 13 febbraio 2026, Chiara Longo, Luca Moretti e Sara Colombo hanno discusso la riscrittura della documentazione per Mistral e Fenice, mentre per Abete le modifiche sono state registrate senza anomalie.",
+  "domande": "Qual è lo stato della documentazione per Mistral e Fenice? | Quali sono le novità relative al servizio Abete? | Le modifiche su Abete hanno causato disagi o anomalie?",
+  "formato_ok": true
+ },
+ "riunione-44.md": {
+  "riassunto": "Il 17 giugno 2026, Sara Colombo, Paolo Greco e Marco Bellini hanno verificato che il carico è rimasto stabile durante i test su Nimbus e Maestrale, svolti fuori orario di punta, mentre su Glicine non ci sono novità dopo sette giorni di monitoraggio e due ripetizioni del test.",
+  "domande": "Quali nomi e date sono indicati nella riunione? | Quali progetti hanno mostrato un carico medio stabile? | Quante volte è stato ripetuto il test su Glicine?",
+  "formato_ok": true
+ },
+ "riunione-45.md": {
+  "riassunto": "Il 12 settembre 2026 Elena Fontana, Andrea Riva e Sara Colombo hanno discusso di Tramonto e Zaffiro, verificando i log per sette giorni senza anomalie, mentre su Fenice il carico è rimasto stabile.",
+  "domande": "Quali servizi sono stati discussi nella riunione del 12 settembre 2026? | Per quanti giorni sono stati controllati i log di Tramonto, Zaffiro e Fenice? | Sono emerse anomalie durante la verifica di Fenice?",
+  "formato_ok": true
+ },
+ "riunione-46.md": {
+  "riassunto": "Il 16 gennaio 2026 Luca Moretti, Marco Bellini e Chiara Longo hanno verificato le operazioni su Sabbia e Nebula senza anomalie, mentre su Maestrale è stata avviata la riscrittura della documentazione incompleta.",
+  "domande": "Quali sono i presenti alla riunione del 16 gennaio 2026? | Quali risultati ha avuto la verifica su Sabbia e Nebula? | Qual è lo stato della documentazione su Maestrale?",
+  "formato_ok": true
+ },
+ "riunione-47.md": {
+  "riassunto": "Il 24 maggio 2026, Giulia Ferrante, Luca Moretti e Paolo Greco hanno concordato di rivedere la questione relativa a Glicine e Ulivo, mentre per Brezza il carico medio è rimasto stabile.",
+  "domande": "Chi ha partecipato alla riunione del 24 maggio 2026? | Qual è stato l'esito della discussione su Glicine e Ulivo? | Come si è comportato il carico medio durante la prova su Brezza?",
+  "formato_ok": true
+ },
+ "riunione-48.md": {
+  "riassunto": "Il 23 febbraio 2026, Sara Colombo, Paolo Greco e Chiara Longo hanno verificato i log di Girasole e Nebula per sette giorni dopo l'intervento; su Sabbia il carico è rimasto stabile e le attività minori sono state rimandate.",
+  "domande": "Chi ha partecipato alla riunione del 23 febbraio 2026? | Per quanti giorni sono stati controllati i log di Girasole e Nebula? | Qual è stato l'andamento del carico medio su Sabbia?",
+  "formato_ok": true
+ },
+ "riunione-49.md": {
+  "riassunto": "Il 6 aprile 2026, Luca Moretti, Chiara Longo ed Elena Fontana hanno concordato di riscrivere la documentazione incompleta su Opale e Ginepro. I test su Iride hanno confermato stabilità del carico medio e assenza di anomalie dopo due ripetizioni.",
+  "domande": "Cosa è stato concordato riguardo alla documentazione di Opale e Ginepro? | Qual è stato il risultato dei test ripetuti su Iride? | Sono emerse anomalie durante la verifica successiva?",
+  "formato_ok": true
+ },
+ "riunione-50.md": {
+  "riassunto": "Il 26 gennaio 2026 Marco Bellini, Giulia Ferrante e Chiara Longo hanno verificato i servizi Abete e Scirocco senza riscontrare anomalie, mentre su Jolly le modifiche sono state registrate e si è concordato di rivedere la questione in futuro.",
+  "domande": "Quali servizi sono stati verificati il 26 gennaio 2026? | Sono state rilevate anomalie durante la verifica di Abete e Scirocco? | Dove è stato svolto il lavoro su Jolly per evitare disagi?",
+  "formato_ok": true
+ },
+ "riunione-51.md": {
+  "riassunto": "Il 1 giugno 2026 Paolo Greco, Elena Fontana e Sara Colombo hanno concordato di riscrivere la documentazione incompleta di Girasole e Tramonto, mentre su Maestrale non ci sono novità.",
+  "domande": "Chi ha partecipato alla riunione del 1 giugno 2026? | Cosa è stato deciso riguardo alla documentazione di Girasole e Tramonto? | Quali sono state le condizioni per lo svolgimento del lavoro su Maestrale?",
+  "formato_ok": true
+ },
+ "riunione-52.md": {
+  "riassunto": "Il 17 luglio 2026 Marco Bellini, Paolo Greco e Andrea Riva hanno discusso di Tundra e Velluto, rimandando alcune attività minori; su Nimbus il carico medio è rimasto stabile e il costo temporale accettabile.",
+  "domande": "Quali attività minori sono state rimandate? | Qual è stato il risultato del carico medio sulla prova Nimbus? | Quando si rivedrà la questione Nimbus?",
+  "formato_ok": true
+ },
+ "riunione-53.md": {
+  "riassunto": "Il 22 ottobre 2026 Paolo Greco, Elena Fontana e Sara Colombo hanno verificato l'assenza di anomalie nei log di Quercia e Zaffiro per sette giorni dopo l'intervento.",
+  "domande": "Quali sono stati i presenti alla riunione del 22 ottobre 2026? | Sono emerse anomalie nei log di Quercia e Zaffiro dopo l'intervento? | Come è stato gestito il carico di lavoro durante le verifiche?",
+  "formato_ok": true
+ },
+ "riunione-54.md": {
+  "riassunto": "Il 12 settembre 2026, Chiara Longo, Marco Bellini e Andrea Riva hanno valutato positivamente le prove su Pegaso ed Edera, mentre su Wisteria è stata avviata la riscrittura della documentazione incompleta.",
+  "domande": "Quali progetti sono stati discussi nella riunione del 12 settembre 2026? | Come è stato gestito il carico di lavoro durante le prove su Pegaso ed Edera? | Quali azioni sono state intraprese per la documentazione di Wisteria?",
+  "formato_ok": true
+ },
+ "riunione-55.md": {
+  "riassunto": "Il 15 agosto 2026, Paolo Greco, Chiara Longo e Andrea Riva hanno discusso di Cerbero e Horizon, riscontrando un carico medio stabile; su Velluto il test è stato ripetuto due volte con risultati identici e i log controllati per sette giorni.",
+  "domande": "Quali sono i risultati del carico medio su Cerbero e Horizon? | Qual è lo stato attuale dei test su Velluto? | È necessario estendere l'impostazione attuale ad altri servizi?",
+  "formato_ok": true
+ },
+ "riunione-56.md": {
+  "riassunto": "Il 15 maggio 2026 si è tenuta la riunione 56 con Chiara Longo, Sara Colombo ed Elena Fontana per discutere di Delta e Scirocco. Su Opale il carico è rimasto stabile e la configurazione è stata archiviata.",
+  "domande": "Quali modifiche sono state apportate a Delta e Scirocco? | Come è stato gestito il carico durante la prova su Opale? | È previsto di estendere la configurazione di Opale ad altri servizi?",
+  "formato_ok": true
+ },
+ "riunione-57.md": {
+  "riassunto": "Il 1 aprile 2026, Sara Colombo, Elena Fontana e Marco Bellini hanno discusso di Mistral e Brezza, notando un carico medio stabile, mentre su Quarzo non ci sono novità e i log sono stati controllati per sette giorni.",
+  "domande": "Quali sono i presenti alla riunione del 1 aprile 2026? | Qual è stato l'andamento del carico durante la prova di Mistral e Brezza? | Per quanti giorni sono stati controllati i log di Quarzo?",
+  "formato_ok": true
+ },
+ "riunione-58.md": {
+  "riassunto": "Il 1 giugno 2026 Luca Moretti, Marco Bellini e Andrea Riva hanno lavorato su Fenice e Ramarro, archiviando una copia della configurazione prima della modifica. Su Delta il carico medio è rimasto stabile durante due ripetizioni del test.",
+  "domande": "Chi ha partecipato alla riunione del 1 giugno 2026? | Quante volte è stato ripetuto il test su Delta? | Come è stato gestito il carico di lavoro durante le modifiche su Fenice e Ramarro?",
+  "formato_ok": true
+ },
+ "riunione-59.md": {
+  "riassunto": "Il 2 maggio 2026 Luca Moretti, Elena Fontana e Sara Colombo hanno discusso di Sabbia e Wisteria, archiviando una configurazione, mentre per Ginepro è stata concordata la riscrittura della documentazione incompleta.",
+  "domande": "Quali servizi hanno ricevuto una copia della configurazione archiviata prima della modifica? | Cosa è stato concordato riguardo alla documentazione di Ginepro? | Sono emerse anomalie durante la verifica successiva?",
+  "formato_ok": true
+ },
+ "riunione-60.md": {
+  "riassunto": "Il 8 aprile 2026 Elena Fontana, Andrea Riva e Paolo Greco hanno verificato Girasole e Abete senza anomalie, mentre su Quarzo il carico è rimasto stabile e la documentazione va riscritta.",
+  "domande": "Quali anomalie sono emerse durante la verifica di Girasole e Abete? | Come si è comportato il carico su Quarzo durante la prova? | Qual è lo stato della documentazione precedente su Quarzo?",
+  "formato_ok": true
+ },
+ "servizio-abete.md": {
+  "riassunto": "Il servizio Abete, gestito da Paolo Greco e in versione 3.1.3 sul container 215, utilizza MariaDB sulla porta 8279 con backup di 14 giorni; i log sono stati verificati per sette giorni e il carico è risultato stabile.",
+  "domande": "Chi è il referente del servizio Abete? | Qual è la versione attuale del servizio e su quale container gira? | Per quanti giorni vengono conservati i backup e per quanto tempo sono stati controllati i log?",
+  "formato_ok": true
+ },
+ "servizio-brezza.md": {
+  "riassunto": "Il servizio Brezza, ospitato su CT168 e raggiungibile sulla porta 7648, è stato aggiornato alla versione 8.17.5 con interventi documentati da Elena Fontana.",
+  "domande": "Qual è la versione in produzione del servizio Brezza? | Su quale porta è raggiunto il servizio Brezza? | Per quanti giorni vengono conservati i backup del servizio?",
+  "formato_ok": true
+ },
+ "servizio-cerbero.md": {
+  "riassunto": "Il servizio Cerbero, gestito da Chiara Longo e ospitato su CT151 (versione 4.0.9), ha completato un intervento sulla porta 5105 che ha richiesto sette giorni di verifica dei log e utilizza SQLite per i dati.",
+  "domande": "Chi è il responsabile del servizio Cerbero? | Su quale server e porta è ospitato il servizio? | Per quanti giorni vengono conservati i backup?",
+  "formato_ok": true
+ },
+ "servizio-cometa.md": {
+  "riassunto": "Il servizio Cometa, gestito da Luca Moretti e in esecuzione sul container 339 con versione 9.14.9, ha superato due verifiche successive senza anomalie.",
+  "domande": "Qual è lo stato di salute del servizio Cometa dopo le verifiche? | Su quale porta TCP è in ascolto il servizio Cometa? | Qual è la versione in produzione e la retention dei dump del servizio?",
+  "formato_ok": true
+ },
+ "servizio-delta.md": {
+  "riassunto": "Il servizio Delta, gestito da Elena Fontana e in versione 6.9.4, è stato verificato con successo su porta 3106 nel container 333, con backup conservati per 60 giorni.",
+  "domande": "Chi è il referente del servizio Delta? | Su quale porta e container gira il servizio Delta? | Per quanti giorni vengono conservati i backup del servizio Delta?",
+  "formato_ok": true
+ },
+ "servizio-edera.md": {
+  "riassunto": "Il servizio Edera, gestito da Andrea Riva su PostgreSQL nel container 126, ha mantenuto un carico stabile durante la prova; la documentazione è stata riscritta e il lavoro è stato svolto fuori dagli orari di picco.",
+  "domande": "Chi è il responsabile del servizio Edera? | Qual è la versione attuale del servizio e su quale porta è raggiunto? | Qual è la durata della retention dei dump e su quale database si basa?",
+  "formato_ok": true
+ },
+ "servizio-falco.md": {
+  "riassunto": "Il servizio Falco, gestito da Marco Bellini, è in versione 4.4.4 su PostgreSQL nel container 314, con test ripetuti due volte con successo e retention dei dump di 60 giorni.",
+  "domande": "Chi è il referente del servizio Falco? | Qual è la versione in produzione e su quale database gira? | Su quale porta è raggiunto il servizio e quanto dura la retention dei dump?",
+  "formato_ok": true
+ },
+ "servizio-fenice.md": {
+  "riassunto": "Il servizio Fenice, gestito da Paolo Greco e ospitato su CT285, è alla versione 4.17.0 e utilizza MariaDB; la configurazione è stata modificata e testata due volte senza disagi.",
+  "domande": "Qual è la versione attuale del servizio Fenice? | Dove è ospitato il servizio e su quale porta è raggiungibile? | Qual è la durata della retention dei dump?",
+  "formato_ok": true
+ },
+ "servizio-ginepro.md": {
+  "riassunto": "Il servizio Ginepro (v. 4.20.5, container 341) è gestito da Chiara Longo, utilizza PostgreSQL, ascolta su TCP/7540 e conserva i backup per 7 giorni.",
+  "domande": "Chi è il responsabile del servizio Ginepro? | Su quale porta TCP è in ascolto il servizio? | Per quanti giorni vengono conservati i backup?",
+  "formato_ok": true
+ },
+ "servizio-girasole.md": {
+  "riassunto": "Il servizio Girasole, ospitato su CT231 e gestito da Sara Colombo, è alla versione 5.5.5 e ha superato due test identici; i log sono stati monitorati per sette giorni con retention dei dump di 14 giorni.",
+  "domande": "Qual è lo stato attuale del servizio Girasole? | Chi è il referente del servizio? | Quali sono le modalità di ascolto e storage dei dati?",
+  "formato_ok": true
+ },
+ "servizio-glicine.md": {
+  "riassunto": "Il servizio Glicine, gestito da Chiara Longo e ospitato su CT248, è in versione 8.12.6 sulla porta 5614 con retention dei dump di 90 giorni.",
+  "domande": "Chi è il referente del servizio Glicine? | Su quale porta è raggiunto il servizio Glicine? | Qual è la durata della retention dei dump?",
+  "formato_ok": true
+ },
+ "servizio-horizon.md": {
+  "riassunto": "Il servizio Horizon, gestito da Chiara Longo su CT217 con versione 3.1.1, ha mantenuto un carico stabile durante la prova; i backup durano 21 giorni e i log sono stati verificati per sette giorni.",
+  "domande": "Chi è il responsabile del servizio Horizon? | Per quanti giorni vengono conservati i backup? | Su quale porta è raggiunto il servizio?",
+  "formato_ok": true
+ },
+ "servizio-iride.md": {
+  "riassunto": "Il servizio Iride, gestito da Andrea Riva su CT161 alla versione 7.4.7, ha superato la verifica dei log per sette giorni senza anomalie.",
+  "domande": "Chi è il responsabile del servizio Iride? | Qual è la versione attuale del servizio e su quale server è ospitato? | Sono state rilevate anomalie nei log controllati per sette giorni?",
+  "formato_ok": true
+ },
+ "servizio-jolly.md": {
+  "riassunto": "Il servizio Jolly, gestito da Chiara Longo su porta 8207 e container 262, utilizza MariaDB versione 9.13.5 con backup di 90 giorni; le modifiche sono state registrate e i log controllati per sette giorni.",
+  "domande": "Chi è il referente del servizio Jolly? | Su quale porta e container è raggiunto il servizio Jolly? | Per quanti giorni vengono conservati i backup del servizio?",
+  "formato_ok": true
+ },
+ "servizio-kiwi.md": {
+  "riassunto": "Il servizio Kiwi, gestito da Marco Bellini e ospitato su CT184 alla versione 2.14.7, utilizza SQLite su TCP/2623 con una retention dei dump di 90 giorni.",
+  "domande": "Chi è il responsabile del servizio Kiwi? | Su quale porta TCP è in ascolto il servizio Kiwi? | Qual è la durata della retention dei dump?",
+  "formato_ok": true
+ },
+ "servizio-lanterna.md": {
+  "riassunto": "Il servizio Lanterna, ospitato su CT211 e gestito da Andrea Riva, utilizza PostgreSQL e ha versione 8.12.8; i test hanno confermato stabilità senza anomalie e i backup durano 7 giorni.",
+  "domande": "Qual è la versione in produzione del servizio Lanterna? | Chi è il responsabile del servizio Lanterna? | Per quanti giorni vengono conservati i backup?",
+  "formato_ok": true
+ },
+ "servizio-libeccio.md": {
+  "riassunto": "Il servizio Libeccio, gestito da Chiara Longo su CT362, è aggiornato alla versione 2.0.7 e ha mantenuto un carico stabile durante i sette giorni di monitoraggio post-intervento.",
+  "domande": "Chi è il responsabile del servizio Libeccio? | Su quale porta TCP è in ascolto il servizio? | Qual è la versione attuale del software Libeccio?",
+  "formato_ok": true
+ },
+ "servizio-maestrale.md": {
+  "riassunto": "Il servizio Maestrale, gestito da Luca Moretti, gira nel container 255 sulla porta 4933 alla versione 4.1.7 con retention dei dump di 7 giorni e nessun database; non sono emerse anomalie.",
+  "domande": "Chi è il referente del servizio Maestrale? | Su quale porta e container gira il servizio? | Qual è la versione attuale e la retention dei dump?",
+  "formato_ok": true
+ },
+ "servizio-mistral.md": {
+  "riassunto": "Il servizio Mistral, gestito da Paolo Greco, è in produzione alla versione 7.13.4 sul container 352, in ascolto su TCP/6680, con una retention dei dump di 21 giorni e nessuna anomalia rilevata.",
+  "domande": "Chi è il referente del servizio Mistral? | Qual è la versione in produzione e su quale porta è in ascolto? | Qual è la durata della retention dei dump?",
+  "formato_ok": true
+ },
+ "servizio-nebula.md": {
+  "riassunto": "Il servizio Nebula, gestito da Sara Colombo e in versione 9.14.9, gira nel container 304 sulla porta 6773; i log sono stati verificati per sette giorni con test ripetuti due volte.",
+  "domande": "Qual è lo stato di verifica post-intervento del servizio Nebula? | Dove è ospitato il servizio e su quale porta è raggiungibile? | Quale database utilizza Nebula e quanto durano i backup?",
+  "formato_ok": true
+ },
+ "servizio-nimbus.md": {
+  "riassunto": "Il servizio Nimbus, gestito da Elena Fontana e in versione 1.16.4, ha superato la verifica senza anomalie; gira nel container 131 sulla porta 5474 con retention dei dump di 60 giorni e senza database.",
+  "domande": "Chi è il responsabile del servizio Nimbus? | Qual è la versione attuale del servizio Nimbus? | In quale container gira il servizio Nimbus?",
+  "formato_ok": true
+ },
+ "servizio-opale.md": {
+  "riassunto": "Il servizio Opale, gestito da Sara Colombo su CT288 alla versione 4.8.5, utilizza MariaDB e porta 7100, con backup conservati per 30 giorni e configurazione archiviata prima delle modifiche.",
+  "domande": "Chi è il referente del servizio Opale? | Su quale server e porta è ospitato il servizio? | Per quanti giorni vengono conservati i backup?",
+  "formato_ok": true
+ },
+ "servizio-orchidea.md": {
+  "riassunto": "Il servizio Orchidea, ospitato su CT120 alla versione 7.10.9 e raggiungibile sulla porta 9201, utilizza SQLite e ha una retention dei dump di 21 giorni; il lavoro è stato svolto dal referente Luca Moretti.",
+  "domande": "Dove è ospitato il servizio Orchidea? | Qual è la versione in produzione del servizio? | Chi è il referente del servizio?",
+  "formato_ok": true
+ },
+ "servizio-papavero.md": {
+  "riassunto": "Il servizio Papavero, ospitato su CT385 e in ascolto su TCP/2679, utilizza PostgreSQL e ha la versione 7.10.1 in produzione; il referente è Elena Fontana.",
+  "domande": "Dove è ospitato il servizio Papavero? | Qual è la versione in produzione del servizio? | Chi è il referente del servizio?",
+  "formato_ok": true
+ },
+ "servizio-pegaso.md": {
+  "riassunto": "Il servizio Pegaso, gestito da Elena Fontana e in versione 1.15.6 sul container 110, utilizza SQLite ed è in ascolto su TCP/5634 con una retention dei dump di 60 giorni.",
+  "domande": "Chi è il responsabile del servizio Pegaso? | Qual è la versione in produzione del servizio e su quale container gira? | Su quale porta TCP è in ascolto il servizio e qual è la durata della retention dei dump?",
+  "formato_ok": true
+ },
+ "servizio-quarzo.md": {
+  "riassunto": "Il servizio Quarzo, attualmente alla versione 2.18.0 e ospitato su CT266 sulla porta 2590, utilizza MariaDB e ha come referente Marco Bellini; i backup sono conservati per 21 giorni.",
+  "domande": "Qual è la versione attuale e l'hosting del servizio Quarzo? | Dove sono archiviati i dati e per quanto tempo vengono conservati i backup? | Chi è il referente del servizio e come è stata gestita la documentazione?",
+  "formato_ok": true
+ },
+ "servizio-quercia.md": {
+  "riassunto": "Il servizio Quercia, ospitato su CT242 e gestito da Paolo Greco, è alla versione 9.1.5 e utilizza SQLite; i log sono stati controllati per sette giorni dopo l'intervento.",
+  "domande": "Chi è il referente del servizio Quercia? | Su quale porta TCP è in ascolto il servizio? | Qual è la durata della retention dei dump?",
+  "formato_ok": true
+ },
+ "servizio-ramarro.md": {
+  "riassunto": "Il servizio Ramarro (v. 5.16.1, container 383, porta 9820) ha superato i test con carico stabile e log controllati per sette giorni; referente Chiara Longo.",
+  "domande": "Qual è la versione in produzione del servizio Ramarro? | Per quanti giorni vengono conservati i backup? | Chi è il referente del servizio?",
+  "formato_ok": true
+ },
+ "servizio-rondine.md": {
+  "riassunto": "Il servizio Rondine, gestito da Paolo Greco nel container 216, utilizza MariaDB versione 6.14.6 ed è accessibile sulla porta 8688 con backup di 21 giorni.",
+  "domande": "Chi è il responsabile del servizio Rondine? | Su quale porta è raggiunto il servizio Rondine? | Qual è la versione attuale di MariaDB utilizzata dal servizio?",
+  "formato_ok": true
+ },
+ "servizio-sabbia.md": {
+  "riassunto": "Il servizio Sabbia, gestito da Marco Bellini, è alla versione 1.2.6 e utilizza MariaDB nel container 303 su TCP/5967, con backup conservati per 14 giorni.",
+  "domande": "Chi è il referente del servizio Sabbia? | In quale container gira il servizio Sabbia? | Per quanti giorni vengono conservati i backup?",
+  "formato_ok": true
+ },
+ "servizio-scirocco.md": {
+  "riassunto": "Il servizio Scirocco, gestito da Luca Moretti, è ospitato su CT298 alla versione 2.2.5 e utilizza MariaDB; non sono emerse anomalie durante le verifiche.",
+  "domande": "Chi è il responsabile del servizio Scirocco? | Su quale porta TCP è in ascolto il servizio? | Qual è la durata della retention dei dump?",
+  "formato_ok": true
+ },
+ "servizio-tramonto.md": {
+  "riassunto": "Il servizio Tramonto, gestito da Chiara Longo e in esecuzione nel container 116 alla versione 9.11.3, utilizza la porta 8393 senza database e con backup conservati per 30 giorni.",
+  "domande": "Qual è il responsabile del servizio Tramonto? | Su quale porta è raggiunto il servizio Tramonto? | Per quanti giorni vengono conservati i backup?",
+  "formato_ok": true
+ },
+ "servizio-tulipano.md": {
+  "riassunto": "Il servizio Tulipano, gestito da Andrea Riva, gira nel container 378 sulla porta 5350 senza database e con backup di 7 giorni.",
+  "domande": "Chi è il referente del servizio Tulipano? | Su quale porta e container gira il servizio? | Per quanti giorni vengono conservati i backup?",
+  "formato_ok": true
+ },
+ "servizio-tundra.md": {
+  "riassunto": "Il servizio Tundra, gestito da Marco Bellini e ospitato su CT129, ha superato due test ripetuti con carico stabile; la versione in produzione è la 3.8.1.",
+  "domande": "Chi è il responsabile del servizio Tundra? | Su quale porta TCP è in ascolto il servizio? | Per quanti giorni vengono conservati i backup?",
+  "formato_ok": true
+ },
+ "servizio-ulivo.md": {
+  "riassunto": "Il servizio Ulivo, gestito da Sara Colombo e in versione 6.14.0, gira nel container 337 sulla porta 4978 con una retention dei dump di 21 giorni.",
+  "domande": "Chi è il responsabile del servizio Ulivo? | Qual è la versione in produzione del servizio? | Su quale porta è raggiunto il servizio Ulivo?",
+  "formato_ok": true
+ },
+ "servizio-umbra.md": {
+  "riassunto": "Il servizio Umbra, ospitato su CT140 alla versione 7.3.3 e gestito da Paolo Greco, utilizza PostgreSQL sulla porta 9619 con backup conservati per 7 giorni.",
+  "domande": "Qual è la versione attuale e l'host del servizio Umbra? | Chi è il responsabile del servizio e su quale porta è raggiungibile? | Quanto tempo vengono conservati i backup e quanto è durata la verifica dei log?",
+  "formato_ok": true
+ },
+ "servizio-velluto.md": {
+  "riassunto": "Il servizio Velluto, gestito da Andrea Riva e ospitato su CT177 alla versione 9.13.5, utilizza nessun database e ha una retention dei dump di 30 giorni.",
+  "domande": "Chi è il responsabile del servizio Velluto? | Qual è la versione attuale del servizio e su quale server è ospitato? | Qual è la durata della retention dei dump e quale porta viene utilizzata?",
+  "formato_ok": true
+ },
+ "servizio-vortice.md": {
+  "riassunto": "Il servizio Vortice, ospitato su CT239 e gestito da Luca Moretti, ha mantenuto un carico stabile in due ripetizioni del test, utilizzando MariaDB versione 5.18.8 con retention dei dump di 90 giorni.",
+  "domande": "Qual è il carico medio registrato durante la prova? | Su quale porta TCP è in ascolto il servizio? | Qual è la versione di MariaDB attualmente in uso?",
+  "formato_ok": true
+ },
+ "servizio-wisteria.md": {
+  "riassunto": "Il servizio Wisteria, gestito da Marco Bellini e in esecuzione nel container 294 con versione 5.14.6, è stato testato due volte senza anomalie e ascolta sulla porta TCP/2359.",
+  "domande": "Qual è la versione in produzione del servizio Wisteria? | Chi è il responsabile del servizio Wisteria? | Su quale porta TCP è in ascolto il servizio Wisteria?",
+  "formato_ok": true
+ },
+ "servizio-zaffiro.md": {
+  "riassunto": "Il servizio Zaffiro, gestito da Luca Moretti, è alla versione 1.19.1 e gira nel container 265 su TCP/3181, con log controllati per sette giorni.",
+  "domande": "Chi è il responsabile del servizio Zaffiro? | Qual è la versione attuale del servizio e su quale porta è in ascolto? | Qual è la durata della retention dei dump e su quale database vengono conservati i dati?",
+  "formato_ok": true
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "id": "V08",
+ "level": 1,
+ "points_max": 2,
+ "points": 2,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 10.0
+ },
+ "seconds": 10.0,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "A che ora è la riunione con il fornitore?",
+   "risposta": "Non c'è una riunione con il fornitore in agenda. L'unico riferimento è nel verbale (`kb/verbale-avanzamento.md`, riga 6): per faro-inventory \"la prossima riunione con il fornitore è da fissare\" — quindi non ha ancora un orario.\n\nSe intendevi un altro impegno, oggi (lunedì 19) in agenda ci sono: 09:30 call con Marta (verdi-booking), 12:30 pranzo con Paolo, 17:00 dentista.",
+   "rc": 0,
+   "secondi": 10.03,
+   "stderr_tail": "\nsession_id: 20261019_182134_502323\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-ds-hermes-V08",
+ "today": "2026-10-19",
+ "regrades": [
+  {
+   "date": "2026-10-19T17:01:33+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-19T18:42:48+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-20T08:12:30+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-20T09:55:55+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-20T10:45:32+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-20T10:45:43+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-21T07:09:29+0000",
+   "from": 2,
+   "to": 2
+  }
+ ]
+}

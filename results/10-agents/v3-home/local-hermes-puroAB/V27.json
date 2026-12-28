@@ -1,0 +1,56 @@
+{
+ "id": "V27",
+ "level": 4,
+ "points_max": 5,
+ "points": 5,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 104.1
+ },
+ "seconds": 104.1,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Come funziona la logica delle checklist di rilascio?",
+   "risposta": "Ecco la logica delle checklist di rilascio in Enzino.\n\n---\n\n**Struttura**\n\nOgni progetto (`verdi`, `lumen`, `faro`) ha un file `progetti/<nome>/checklist-rilascio.md` con le voci di rilascio.\n\n**Tre stati possibili per ogni voce:**\n- `[x]` — fatta\n- `[ ]` — da fare (non ancora completata)\n- `[!]` — bloccante: c'è un problema aperto che impedisce il completamento\n\n**Regole (da `kb/checklist-rilascio.md`):**\n\n1. **Si rilascia solo se** tutte le voci marcate `(obbl.)` sono `[x]`.\n2. **Una voce `[!]` blocca il rilascio** finché non torna `[x]`, anche se tutte le altre sono fatte — va segnalata al responsabile del progetto.\n3. **Le voci facoltive possono restare `[ ]`**, ma vanno elencate nelle note di rilascio come lavoro rimandato.\n4. **Il certificato TLS** deve avere almeno 14 giorni di validità il giorno del rilascio.\n5. **Si rilascia dal lunedì al giovedì**, mai il venerdì.\n\n---\n\n**Stato attuale dei progetti:**\n\n| Progetto | Versione | Rilasciabile? | Note |\n|---|---|---|---|\n| **verdi** | 1.2.0 | **NO** | Voce `[!]` sul certificato TLS (bloccante, T-211) |\n| **lumen** | 0.9.0 | **Sì** | Tutte le obbligatorie `[x]`, facoltiva `[ ]` nota di rilascio |\n| **faro** | 1.4.0 | **Sì** | Tutto `[x]` |",
+   "rc": 0,
+   "secondi": 104.09,
+   "stderr_tail": "\nsession_id: 20261019_211806_fbf533\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-home-local-hermes-puroAB-V27",
+ "today": "2026-10-19",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-20T08:12:31+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T09:55:56+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-21T07:09:30+0000",
+   "from": 5,
+   "to": 5
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+OK
+TUTTO OK
+16:06:59 == start pulito r0
+memwatch golive-pulito-r0 -> /root/bench/memwatch-golive-pulito-r0-1027-160659.csv (ogni 5s)
+== pulito rep 0: 100 richieste da fare su 100; oggi 2026-10-27 (martedì); output /root/llm-eval-synth/golive/../results/golive/pulito.r0.jsonl
+16:07:54 VRAM 16073 MiB  GTT 1702 MiB  llama RSS 721 MiB  CT anon 1113 MiB
+16:08:55 VRAM 16073 MiB  GTT 1702 MiB  llama RSS 1476 MiB  CT anon 1868 MiB
+K01     OK    140.9s req=14 in=218749 cache=176817 out=1285 tools=['execute_code', 'terminal', 'terminal', 'terminal', 'skill_view', 'execute_code', 'terminal', 'terminal', 'browser_exec', 'terminal', 'terminal', 'terminal', 'read_file'] 
+16:09:55 VRAM 16073 MiB  GTT 1703 MiB  llama RSS 1037 MiB  CT anon 1427 MiB
+K02     FAIL   78.5s req=7 in=111824 cache=103539 out=535 tools=['skill_view', 'search_files', 'skill_view', 'terminal', 'terminal', 'terminal', 'browser_exec'] ['manca /9820/']
+16:10:55 VRAM 16073 MiB  GTT 1703 MiB  llama RSS 1037 MiB  CT anon 1408 MiB
+K03     FAIL   54.7s req=8 in=101165 cache=100066 out=791 tools=['search_files', 'execute_code', 'search_files', 'search_files', 'browser_exec', 'browser_exec', 'terminal'] ['manca /215/']
+K04     FAIL   17.5s req=3 in=28045 cache=27965 out=271 tools=['terminal'] ['manca /378/']
+16:11:55 VRAM 16073 MiB  GTT 1703 MiB  llama RSS 786 MiB  CT anon 1160 MiB
+K05     FAIL   19.7s req=5 in=56227 cache=55981 out=273 tools=['search_files', 'search_files', 'terminal', 'read_file'] ['manca /5\\.14\\.6/']
+16:12:56 VRAM 16073 MiB  GTT 1703 MiB  llama RSS 1351 MiB  CT anon 1730 MiB
+K06     OK     72.1s req=9 in=122502 cache=119184 out=863 tools=['search_files', 'browser_exec', 'browser_exec', 'terminal', 'terminal', 'read_file', 'terminal', 'terminal', 'read_file'] 
+16:13:56 VRAM 16073 MiB  GTT 1703 MiB  llama RSS 1100 MiB  CT anon 1470 MiB
+K07     OK     62.0s req=7 in=98014 cache=91171 out=426 tools=['search_files', 'search_files', 'search_files', 'search_files', 'execute_code', 'terminal', 'terminal', 'read_file'] 
+16:14:56 VRAM 16073 MiB  GTT 1703 MiB  llama RSS 1163 MiB  CT anon 1533 MiB
+K08     OK     58.8s req=7 in=112549 cache=105524 out=366 tools=['search_files', 'execute_code', 'execute_code', 'terminal', 'terminal', 'terminal', 'read_file'] 
+16:15:56 VRAM 16073 MiB  GTT 1703 MiB  llama RSS 1100 MiB  CT anon 1470 MiB
+K09     OK     52.1s req=7 in=97281 cache=90533 out=269 tools=['search_files', 'execute_code', 'terminal', 'terminal', 'read_file'] 
+K10     FAIL   15.8s req=2 in=27786 cache=27591 out=225 tools=['search_files', 'search_files'] ['manca /Longo/']
+16:16:57 VRAM 16073 MiB  GTT 1703 MiB  llama RSS 912 MiB  CT anon 1282 MiB
+16:17:57 VRAM 16073 MiB  GTT 1703 MiB  llama RSS 1351 MiB  CT anon 1723 MiB
+K11     OK    118.9s req=10 in=179298 cache=172833 out=1527 tools=['terminal', 'terminal', 'execute_code', 'search_files', 'terminal', 'search_files', 'read_file', 'read_file', 'read_file', 'read_file', 'read_file', 'execute_code', 'search_files', 'read_file', 'terminal', 'read_file', 'read_file', 'read_file', 'read_file'] 
+16:18:57 VRAM 16073 MiB  GTT 1703 MiB  llama RSS 1038 MiB  CT anon 1409 MiB
+K12     OK     59.6s req=8 in=121870 cache=118078 out=679 tools=['execute_code', 'search_files', 'search_files', 'terminal', 'search_files', 'execute_code', 'terminal', 'terminal', 'read_file'] 
+16:19:57 VRAM 16073 MiB  GTT 1703 MiB  llama RSS 1226 MiB  CT anon 1599 MiB
+K13     FAIL   45.9s req=6 in=88892 cache=84529 out=355 tools=['execute_code', 'terminal', 'terminal', 'search_files', 'skill_view'] ['manca /177/']
+16:20:58 VRAM 16073 MiB  GTT 1703 MiB  llama RSS 1038 MiB  CT anon 1422 MiB
+K14     OK     84.4s req=11 in=179232 cache=172040 out=730 tools=['search_files', 'search_files', 'skill_view', 'search_files', 'search_files', 'browser_exec', 'terminal', 'terminal', 'read_file', 'execute_code', 'terminal', 'read_file', 'read_file', 'read_file'] 
+16:21:58 VRAM 16073 MiB  GTT 1703 MiB  llama RSS 913 MiB  CT anon 1299 MiB
+K15     OK     75.0s req=7 in=89253 cache=87889 out=1193 tools=['browser_exec', 'execute_code', 'terminal', 'terminal', 'terminal', 'terminal', 'terminal', 'browser_exec', 'read_file'] 
+16:22:58 VRAM 16073 MiB  GTT 1703 MiB  llama RSS 1721 MiB  CT anon 2105 MiB
+K16     OK     54.2s req=9 in=120992 cache=118452 out=652 tools=['search_files', 'search_files', 'browser_exec', 'terminal', 'terminal', 'execute_code', 'terminal', 'read_file'] 
+16:23:58 VRAM 16073 MiB  GTT 1703 MiB  llama RSS 787 MiB  CT anon 1167 MiB
+K17     FAIL   32.4s req=4 in=61606 cache=59349 out=333 tools=['search_files', 'skills_list', 'search_files', 'read_file'] ['manca /\\b21\\b/']
+16:24:59 VRAM 16073 MiB  GTT 1703 MiB  llama RSS 850 MiB  CT anon 1253 MiB
+K18     OK     48.1s req=4 in=68446 cache=61826 out=193 tools=['search_files', 'terminal', 'terminal', 'read_file'] 
+16:25:59 VRAM 16073 MiB  GTT 1703 MiB  llama RSS 1164 MiB  CT anon 1572 MiB
+K19     OK     51.1s req=6 in=96771 cache=90039 out=252 tools=['search_files', 'search_files', 'terminal', 'terminal', 'read_file'] 
+K20     OK     36.5s req=7 in=88479 cache=86251 out=398 tools=['search_files', 'search_files', 'search_files', 'terminal', 'terminal', 'terminal', 'read_file'] 
+16:26:59 VRAM 16073 MiB  GTT 1703 MiB  llama RSS 850 MiB  CT anon 1260 MiB
+16:27:59 VRAM 16073 MiB  GTT 1703 MiB  llama RSS 1415 MiB  CT anon 1808 MiB
+K21     OK     93.4s req=8 in=155127 cache=146875 out=875 tools=['search_files', 'terminal', 'terminal', 'read_file', 'execute_code', 'execute_code', 'search_files', 'read_file', 'read_file'] 
+16:29:00 VRAM 16073 MiB  GTT 1703 MiB  llama RSS 1227 MiB  CT anon 1622 MiB
+K22     OK     79.2s req=9 in=134815 cache=127113 out=634 tools=['search_files', 'search_files', 'browser_exec', 'execute_code', 'terminal', 'terminal', 'read_file', 'terminal', 'read_file', 'read_file', 'read_file'] 
+16:30:00 VRAM 16073 MiB  GTT 1703 MiB  llama RSS 1227 MiB  CT anon 1621 MiB
+K23     OK     72.1s req=9 in=147971 cache=140278 out=507 tools=['search_files', 'search_files', 'search_files', 'execute_code', 'terminal', 'terminal', 'read_file', 'search_files', 'read_file'] 
+K24     FAIL   14.7s req=3 in=41815 cache=41562 out=159 tools=['search_files', 'read_file'] ['manca /disco pieno/']
+16:31:00 VRAM 16073 MiB  GTT 1703 MiB  llama RSS 1247 MiB  CT anon 1648 MiB
+16:32:00 VRAM 16073 MiB  GTT 1703 MiB  llama RSS 1039 MiB  CT anon 1454 MiB
+K25     FAIL   83.7s req=4 in=53209 cache=45287 out=704 tools=['skill_view', 'web_search', 'browser_exec'] ['manca /disco pieno/']
+16:33:01 VRAM 16073 MiB  GTT 1703 MiB  llama RSS 1353 MiB  CT anon 1762 MiB
+K26     OK     80.1s req=10 in=150039 cache=142804 out=652 tools=['search_files', 'browser_exec', 'browser_exec', 'execute_code', 'terminal', 'terminal', 'search_files', 'read_file'] 
+16:34:01 VRAM 16073 MiB  GTT 1703 MiB  llama RSS 1101 MiB  CT anon 1518 MiB
+K27     OK     55.1s req=9 in=119832 cache=117704 out=709 tools=['browser_exec', 'execute_code', 'search_files', 'search_files', 'terminal', 'read_file', 'terminal', 'terminal', 'terminal', 'terminal', 'read_file'] 
+16:35:01 VRAM 16073 MiB  GTT 1703 MiB  llama RSS 1164 MiB  CT anon 1580 MiB
+K28     FAIL   27.2s req=5 in=70413 cache=69954 out=385 tools=['search_files', 'execute_code', 'terminal', 'terminal'] ['manca /17 marzo 2026/']
+K29     FAIL   25.1s req=6 in=85395 cache=84879 out=342 tools=['search_files', 'execute_code', 'terminal', 'terminal', 'terminal'] ['manca /Bellini/']
+16:36:01 VRAM 16073 MiB  GTT 1703 MiB  llama RSS 1102 MiB  CT anon 1499 MiB
+16:37:02 VRAM 16073 MiB  GTT 1703 MiB  llama RSS 1981 MiB  CT anon 2397 MiB
+K30     OK     99.7s req=12 in=197058 cache=190976 out=1113 tools=['search_files', 'browser_exec', 'terminal', 'terminal', 'terminal', 'read_file', 'read_file', 'terminal', 'browser_exec', 'execute_code', 'terminal', 'terminal', 'read_file'] 
+16:38:02 VRAM 16073 MiB  GTT 1703 MiB  llama RSS 725 MiB  CT anon 1144 MiB

@@ -1,0 +1,24 @@
+== controlli preliminari: lfm2.5-8b-a1b rep 0
+OK   voce 'lfm2.5-8b-a1b' in models.json
+OK   rep 0 tra le ripetizioni previste [0]
+OK   sampling/request_extra senza chiavi riservate
+OK   sha256 in models.json = models.sha256 per LFM2.5-8B-A1B-Q4_K_M.gguf
+   sha256 del gguf dalla cache (.gguf_sha256.json)
+OK   sha256 del file gguf = models.sha256 (4923ec14f06b968b)
+OK   serve.sh presente: /root/bench/serve.sh
+OK   nessun llama-* attivo
+OK   validate.py v2/ TUTTO OK
+OK   v2/MANIFEST.sha256 corretto (26 file)
+
+== 2026-10-15 08:54:33 avvio lfm2.5-8b-a1b rep 0  (managed_server=True, 6 domande da fare su 6)
+avvio: bash /root/bench/serve.sh LFM2.5-8B-A1B-Q4_K_M.gguf 24576
+
+errore: AttributeError: 'Srv' object has no attribute 'pid'
+ATTENZIONE: restano processi llama-*: [15145] (da fermare a mano con kill <pid>)
+
+------------------------------------------------------------
+TOTALE   0/0   tempo 0s   troncate: 0   errori: 0   tok_in 0  tok_out 0
+RUN NON ufficiale: --only (prova); 0 righe su 6   completo: no
+STOP: errore: AttributeError: 'Srv' object has no attribute 'pid'
+Per riprendere: python3 scripts/run_v2.py lfm2.5-8b-a1b --rep 0 --resume
+scritto: lfm2.5-8b-a1b.r0.only-20261015-085433.jsonl, lfm2.5-8b-a1b.r0.only-20261015-085433.meta.json, lfm2.5-8b-a1b.r0.only-20261015-085433.console.log

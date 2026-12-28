@@ -1,0 +1,36 @@
+{
+ "id": "V03",
+ "level": 1,
+ "points_max": 2,
+ "points": 1.0,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro_2x",
+  "secondi": 75.7
+ },
+ "seconds": 75.7,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "In che stato è T-118?",
+   "risposta": "T-118 è nel progetto Lumen, nella sezione **Doing** del file `next_steps.md`. Lo stato è **\"in review\"** — è associato a **PR #31** (Worker per export CSV asincrono).\n\nPer completezza, il file mostra anche:\n- **Done**: T-117, T-116, T-115\n- **Blocked**: T-120\n- **Next**: T-123, T-124, T-125, T-126\n- **Proposte (da approvare)**: T-130, T-131\n\nT-118 è in revisione come parte del lavoro per l'esportazione CSV asincrona. Vuoi che controlli lo stato di PR #31?",
+   "rc": 0,
+   "secondi": 75.68,
+   "stderr_tail": "\nsession_id: 20261020_125411_595a0a\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-tuning-local-lfm-hermes-puroAB2-V03",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-21T07:09:31+0000",
+   "from": 1.0,
+   "to": 1.0
+  }
+ ]
+}

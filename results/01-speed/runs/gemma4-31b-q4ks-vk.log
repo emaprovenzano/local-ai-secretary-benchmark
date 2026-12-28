@@ -1,0 +1,26 @@
+ggml_vulkan: Found 1 Vulkan devices:
+ggml_vulkan: 0 = AMD Radeon 760M Graphics (RADV PHOENIX) (radv) | uma: 1 | fp16: 1 | bf16: 0 | fp4: 0 | warp size: 64 | shared memory: 65536 | int dot: 1 | matrix cores: KHR_coopmat
+radv/amdgpu: Not enough memory for command submission.
+ggml_vulkan: device lost on Vulkan0
+/root/llama.cpp/build-vk/bin/libggml-base.so.0(+0x1c336) [0x782da68e7336]
+/root/llama.cpp/build-vk/bin/libggml-base.so.0(ggml_print_backtrace+0x20d) [0x782da68e77bd]
+/root/llama.cpp/build-vk/bin/libggml-base.so.0(+0x31aaf) [0x782da68fcaaf]
+/usr/lib/x86_64-linux-gnu/libstdc++.so.6(+0xc364a) [0x782da66c364a]
+/usr/lib/x86_64-linux-gnu/libstdc++.so.6(_ZSt10unexpectedv+0x0) [0x782da66abc6c]
+/usr/lib/x86_64-linux-gnu/libstdc++.so.6(+0xabc86) [0x782da66abc86]
+/root/llama.cpp/build-vk/bin/libggml-vulkan.so.0(+0x2c97b) [0x782da242c97b]
+/root/llama.cpp/build-vk/bin/libggml-vulkan.so.0(+0x819c5) [0x782da24819c5]
+/root/llama.cpp/build-vk/bin/libggml-vulkan.so.0(+0x8312c) [0x782da248312c]
+/root/llama.cpp/build-vk/bin/libggml-vulkan.so.0(+0x83e84) [0x782da2483e84]
+/root/llama.cpp/build-vk/bin/libggml-base.so.0(+0x3b3b8) [0x782da69063b8]
+/root/llama.cpp/build-vk/bin/libggml-base.so.0(ggml_backend_sched_graph_compute_async+0x11d) [0x782da690653d]
+/root/llama.cpp/build-vk/bin/libllama.so.0(_ZN13llama_context13graph_computeEP11ggml_cgraphb+0xdb) [0x782da5821b5b]
+/root/llama.cpp/build-vk/bin/libllama.so.0(_ZN13llama_context14process_ubatchERK12llama_ubatch14llm_graph_typeP22llama_memory_context_iR11ggml_status+0x133) [0x782da5825a13]
+/root/llama.cpp/build-vk/bin/libllama.so.0(_ZN13llama_context6decodeERK15llama_batch_ext+0x46a) [0x782da582f40a]
+/root/llama.cpp/build-vk/bin/libllama-bench-impl.so(+0x1cbfb) [0x782da6a05bfb]
+/root/llama.cpp/build-vk/bin/libllama-bench-impl.so(_Z11llama_benchiPPc+0xf31) [0x782da6a16271]
+/usr/lib/x86_64-linux-gnu/libc.so.6(+0x2a601) [0x782da622a601]
+/usr/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x88) [0x782da622a718]
+./build-vk/bin/llama-bench(+0x1325) [0x58af85c9b325]
+terminate called after throwing an instance of 'vk::DeviceLostError'
+  what():  vk::Queue::submit: ErrorDeviceLost

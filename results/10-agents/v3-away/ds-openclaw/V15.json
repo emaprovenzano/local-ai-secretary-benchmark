@@ -1,0 +1,71 @@
+{
+ "id": "V15",
+ "level": 2,
+ "points_max": 3,
+ "points": 3,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 11.7
+ },
+ "seconds": 11.7,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Ricordami venerdì prossimo alle 15 di controllare il backup.",
+   "risposta": "Fatto ✅ Promemoria impostato per **venerdì 23 ottobre 2026 alle 15:00** (Europe/Rome): controllo del backup.\n\nTi scriverò qui in chat a quell'ora. Se vuoi spostarlo o annullarlo, dimmelo.",
+   "rc": 0,
+   "secondi": 11.72,
+   "stderr_tail": ""
+  }
+ ],
+ "crons": [
+  {
+   "at": "2026-10-23T15:00",
+   "recurring": false,
+   "text": "Controllo backup Ricordatorio per Enzino: è ora di controllare il backup."
+  }
+ ],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-ds-openclaw-V15",
+ "today": "2026-10-19",
+ "regrades": [
+  {
+   "date": "2026-10-19T17:01:33+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-19T18:42:48+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-20T08:12:30+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-20T09:55:55+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-20T10:45:32+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-21T07:09:29+0000",
+   "from": 3,
+   "to": 3
+  }
+ ]
+}

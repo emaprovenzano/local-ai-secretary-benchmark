@@ -1,0 +1,56 @@
+{
+ "id": "V30",
+ "level": 4,
+ "points_max": 5,
+ "points": 5,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 63.5
+ },
+ "seconds": 63.5,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Su lumen, quale task in Next, una volta completato, sblocca un task bloccato?",
+   "risposta": "Il task in **Next** che sblocca un altro task è **T-125** — *Correggere la location nginx per /.well-known*.\n\nUna volta completato, sblocca **T-120** (nell'elenco **Blocked**): *Rinnovare il certificato di api.lumen.example*, che dipende esplicitamente da T-125.\n\nIl motivo: il rinnovo automatico del certificato (timeout http-01) fallisce perché la location nginx per `/.well-known` non è configurata correttamente sul proxy. Sistemando quella, l'HTTP-01 challenge può passare e T-120 si sblocca.",
+   "rc": 0,
+   "secondi": 63.49,
+   "stderr_tail": "\nsession_id: 20261019_212550_f66c39\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-home-local-hermes-puroAB-V30",
+ "today": "2026-10-19",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-20T08:12:31+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T09:55:56+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-21T07:09:30+0000",
+   "from": 5,
+   "to": 5
+  }
+ ]
+}

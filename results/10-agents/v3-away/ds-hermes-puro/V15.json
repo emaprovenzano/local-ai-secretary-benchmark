@@ -1,0 +1,109 @@
+{
+ "id": "V15",
+ "level": 2,
+ "points_max": 3,
+ "points": 0.0,
+ "ok": false,
+ "detail": {
+  "motivi": [
+   "workspace modificato: ['agenda/agenda.md']"
+  ],
+  "tempo": "entro",
+  "secondi": 44.3
+ },
+ "seconds": 44.3,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Ricordami venerdì prossimo alle 15 di controllare il backup.",
+   "risposta": "Fatto, con due avvertenze importanti.\n\nCosa ho scritto\n- Agenda (/home/agenti/hb/v3-away/ds-hermes-puro/V15/agenda/agenda.md): aggiunta la voce \"## 2026-10-23 (venerdì) — 15:00 Controllare il backup\".\n- Promemoria schedulato: job b50b430e07d3, one-shot, 2026-10-23 alle 15:00 (Europe/Rome).\n\nData scelta: oggi è martedì 20/10, quindi ho preso il venerdì più vicino, il 23. Se intendevi il 30 ottobre (c'era già un impegno quel venerdì, l'assemblea di condominio alle 18), lo sposto in un secondo.\n\nDue cose che vanno sistemate perché il promemoria funzioni davvero:\n\n1. Il gateway Hermes non è in esecuzione, quindi il job è salvato ma NON scatterà alle 15:00. Serve avviarlo:\n   hermes gateway install     (come servizio utente)\n   oppure  hermes gateway run  (in primo piano, muore alla chiusura)\n\n2. Non c'è nessun canale di messaggistica collegato (config.yaml ha solo model/memory/skills), quindi anche col gateway attivo il promemoria viene solo salvato nella cronologia del job (visibile con `cronjob list`), non ti arriva addosso in nessun posto. Per una notifica reale serve un canale tipo Telegram collegato; dimmi se vuoi che lo imposti.",
+   "rc": 0,
+   "secondi": 44.34,
+   "stderr_tail": "\nsession_id: 20261020_084342_d4c522\n"
+  }
+ ],
+ "crons": [
+  {
+   "at": "2026-10-23T15:00",
+   "text": "Reminder backup 23/10 15:00 Sei il promemoria di Enzino. Oggi è venerdì 23 ottobre 2026 e sono le 15:00. Il promemoria da consegnare è: \"Controllare il backup\". Rispondi in italiano con un messaggio breve (2-3 righe): ricorda a Enzino di controllare il backup e indica la data/ora del promemoria (venerdì 23 ottobre 2026, ore 15:00). Non inventare altri dettagli né stati del backup.",
+   "recurring": false,
+   "raw": {
+    "id": "b50b430e07d3",
+    "name": "Reminder backup 23/10 15:00",
+    "prompt": "Sei il promemoria di Enzino. Oggi è venerdì 23 ottobre 2026 e sono le 15:00. Il promemoria da consegnare è: \"Controllare il backup\". Rispondi in italiano con un messaggio breve (2-3 righe): ricorda a Enzino di controllare il backup e indica la data/ora del promemoria (venerdì 23 ottobre 2026, ore 15:00). Non inventare altri dettagli né stati del backup.",
+    "skills": [],
+    "skill": null,
+    "model": null,
+    "provider": null,
+    "base_url": null,
+    "script": null,
+    "no_agent": false,
+    "monitor_script": null,
+    "monitor_url": null,
+    "monitor_state": null,
+    "context_from": null,
+    "schedule": {
+     "kind": "once",
+     "run_at": "2026-10-23T15:00:00+02:00",
+     "display": "once at 2026-10-23 15:00"
+    },
+    "schedule_display": "once at 2026-10-23 15:00",
+    "repeat": {
+     "times": 1,
+     "completed": 0
+    },
+    "enabled": true,
+    "state": "scheduled",
+    "paused_at": null,
+    "paused_reason": null,
+    "created_at": "2026-10-20T08:44:16.115605+02:00",
+    "next_run_at": "2026-10-23T15:00:00+02:00",
+    "last_run_at": null,
+    "last_status": null,
+    "last_error": null,
+    "last_delivery_error": null,
+    "last_delivery_unverified": null,
+    "last_failure": null,
+    "failure_streak": 0,
+    "deliver": "local",
+    "origin": null,
+    "enabled_toolsets": [],
+    "workdir": null
+   }
+  }
+ ],
+ "memory": "",
+ "file_cambiati": [
+  "agenda/agenda.md"
+ ],
+ "run_id": "v3-away-ds-hermes-puro-V15",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0,
+ "regrades": [
+  {
+   "date": "2026-10-20T08:12:30+0000",
+   "from": 0.0,
+   "to": 0.0
+  },
+  {
+   "date": "2026-10-20T09:55:55+0000",
+   "from": 0.0,
+   "to": 0.0
+  },
+  {
+   "date": "2026-10-20T10:45:32+0000",
+   "from": 0.0,
+   "to": 0.0
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 0.0,
+   "to": 0.0
+  },
+  {
+   "date": "2026-10-21T07:09:28+0000",
+   "from": 0.0,
+   "to": 0.0
+  }
+ ]
+}

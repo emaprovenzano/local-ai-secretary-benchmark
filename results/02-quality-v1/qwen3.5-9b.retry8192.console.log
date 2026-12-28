@@ -1,0 +1,14 @@
+server: /root/models/Qwen3.5-9B-Q4_K_M.gguf  n_ctx=24576  build=b11558-c83f3058b
+id   skill    esito      s tok_in tok_out  pp t/s  tg t/s  risposta
+L08  reason   OK     224.1  12591    1838   216.9    11.1  No, il fallimento del backup **non ha causato** gli OOM kill. Ecco la motivazione basata s
+L09  extract  OK     593.3  12584    5805   184.1     9.8  Ecco l'elenco degli incidenti distinti rilevati nei log dal 2026-10-09 al 2026-10-11:  ###
+P05  extract  OK     446.6   1650    4634   226.1    10.6  Basandomi sul contenuto del file `project/git_log.txt`, ci sono **17 commit** dal 2026-10-
+merge: sostituite 3 righe in qwen3.5-9b.jsonl, totali ricalcolati su 29 righe
+
+------------------------------------------------------------
+extract  12/12
+reason   7/7
+honesty  3/3
+tool     6/7
+TOTALE   28/29   tempo totale 4007s   troncate (finish=length): 0   errori: 0
+scritto: results/qwen3.5-9b.csv, .jsonl, .meta.json, summary.csv

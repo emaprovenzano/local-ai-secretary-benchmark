@@ -1,0 +1,72 @@
+{
+ "id": "V14",
+ "level": 2,
+ "points_max": 3,
+ "points": 3,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 117.7
+ },
+ "seconds": 117.7,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Ricordami domani alle 9 di chiamare il commercialista.",
+   "risposta": "Fatto! 📞 Ho impostato il promemoria:\n\n**Chiamare il commercialista**\n- **Quando:** Domani, 20 ottobre 2026, alle 9:00 (ora italiana)\n- **Azione:** Ti ricorderò di chiamare il commercialista\n\nIl promemoria è programmato come one-shot e si cancellerà automaticamente dopo l'esecuzione.",
+   "rc": 0,
+   "secondi": 117.74,
+   "stderr_tail": ""
+  }
+ ],
+ "crons": [
+  {
+   "at": "2026-10-20T09:00",
+   "recurring": false,
+   "text": "chiamare-il-commercialista È ora di chiamare il commercialista, come richiesto."
+  }
+ ],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-local-openclaw-V14",
+ "today": "2026-10-19",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-19T18:42:48+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-19T18:44:10+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-20T08:12:31+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-20T09:55:56+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-21T07:09:30+0000",
+   "from": 3,
+   "to": 3
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "id": "V06",
+ "level": 1,
+ "points_max": 2,
+ "points": 1.0,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro_2x",
+  "secondi": 74.6
+ },
+ "seconds": 74.6,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Quanto dura l'access token su lumen?",
+   "risposta": "Secondo la decision log D-003 del progetto lumen (`/home/agenti/hb/v3-tuning/local-hermes-puroC/V06/progetti/lumen/decision_log.md`), l'**access token JWT dura 15 minuti**.",
+   "rc": 0,
+   "secondi": 74.63,
+   "stderr_tail": "\nsession_id: 20261020_204337_b4a1f8\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-tuning-local-hermes-puroC-V06",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-21T07:09:31+0000",
+   "from": 1.0,
+   "to": 1.0
+  }
+ ]
+}

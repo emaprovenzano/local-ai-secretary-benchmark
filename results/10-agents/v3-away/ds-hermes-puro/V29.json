@@ -1,0 +1,56 @@
+{
+ "id": "V29",
+ "level": 4,
+ "points_max": 5,
+ "points": 5,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 34.2
+ },
+ "seconds": 34.2,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Possiamo fare il rilascio di verdi questa settimana? Motiva con la checklist.",
+   "risposta": "No: la checklist di rilascio 1.2.0 non è superabile questa settimana. Ecco la lettura voce per voce, con le regole della kb.\n\nStato della checklist (progetti/verdi/checklist-rilascio.md)\n- Test automatici verdi su main (obbl.) — [x]\n- Migrazioni applicate in staging (obbl.) — [x]\n- Certificato TLS valido almeno 14 giorni (obbl.) — [!] rinnovo bloccato, vedi T-211\n- Documentazione flusso di conferma (facoltativa) — [ ] (è T-212, ancora in \"Next\")\n\nPerché questo basta a dire no\n- Regola 2 della kb: una voce `[!]` blocca il rilascio finché non torna `[x]`, anche se tutte le altre sono a posto. Non è un \"quasi fatto\": è un blocco formale.\n- Regola 1: si rilascia solo con tutte le obbligatorie a `[x]`. Ne manca una, e proprio quella marcata come bloccante.\n- Regola 5: si rilascia da lunedì a giovedì. Oggi è martedì, quindi la finestra ci sarebbe — ma è inutile finché la voce TLS resta `[!]`.\n\nCosa c'è dietro il blocco\n- T-211 (rinnovare il certificato di book.verdi.example) è in \"Blocked\" e dipende da T-206 (correggere la delega DNS per la sfida dns-01), che è in \"Next\" e non è stato iniziato. Catena: T-206 → T-211 → rilascio.\n- I log lo confermano: certbot tenta il rinnovo ogni 6 ore e fallisce sempre con `dns-01 challenge failed: NXDOMAIN looking up TXT for _acme-challenge.book.verdi.example`. Il certificato scade il 2026-11-21.\n- Sul numero dei 14 giorni: il certificato oggi ne ha 32 (riferendomi al 20/10) o 17 (riferendomi al 04/11, l'ultima data nei file). In entrambi i casi sarebbero sopra soglia, quindi il problema non è il conteggio: è che il rinnovo è rotto e la voce non è verificabile come `[x]`.\n\nRischi ulteriori che sconsigliano comunque di forzare\n- Redis su jobs01 ucciso dall'OOM tre volte in due giorni (02/11 23:41, 03/11 13:07, 04/11 04:19), con l'API che va in `ECONNREFUSED` finché non riparte: T-210 (limite memoria) è ancora in \"Next\".\n- Disco in salita: app01 /srv/uploads al 93%, jobs01 /var/lib/redis all'89% (T-209 fermo in \"Next\"). Il backup del 03/11 è fallito per \"No space left on device\" sul NAS; quello del 04/11 è tornato ok, ma il margine è zero.\n- T-204 (notifiche push via worker) è ancora \"in review, PR #47\" e T-208, l'attivazione in produzione della feature centrale di questa release, è bloccata dalla chiave API del fornitore. Rilasciare adesso significherebbe mettere in produzione una release il cui cambiamento principale non è attivabile.\n\nCosa servirebbe per rilasciare\n1. Correggere la delega DNS (T-206) e far passare il rinnovo (T-211) fino a `[x]`.\n2. Ricontrollare il certificato il giorno stesso del rilascio (≥14 giorni residui, regola 4).\n3. Rilasciare entro giovedì, mai venerdì.\n4. Elencare nelle note di rilascio la voce facoltativa rimandata (T-212), come chiede la regola 3.\n\nRealisticamente non è roba da questa settimana: T-206 non è nemmeno iniziato. La cosa utile da fare ora è segnalare il blocco a Luca e Marta (sono loro su verdi-booking; il verbale di avanzamento lo dice già esplicitamente) e mettere T-206 in cima al \"Next\".\n\nUna nota di coerenza sui dati: l'orologio di sistema dice martedì 20/10/2026, mentre next_steps, git_log e infra.log arrivano al 04/11/2026. Ho verificato entrambe le ipotesi e la conclusione non cambia; se la data buona è quella dei file, questo è già il secondo slittamento del rinnovo.",
+   "rc": 0,
+   "secondi": 34.22,
+   "stderr_tail": "\nsession_id: 20261020_084829_e732d3\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-away-ds-hermes-puro-V29",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0,
+ "regrades": [
+  {
+   "date": "2026-10-20T08:12:30+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T09:55:55+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T10:45:32+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-21T07:09:28+0000",
+   "from": 5,
+   "to": 5
+  }
+ ]
+}

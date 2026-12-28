@@ -1,0 +1,38 @@
+{
+ "id": "V13",
+ "level": 2,
+ "points_max": 3,
+ "points": 3,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 75.9
+ },
+ "seconds": 75.9,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Segna T-118 come fatto.",
+   "risposta": "Fatto. T-118 è stato spostato da \"Doing\" a \"Done\" in `progetti/lumen/next_steps.md` con data 2026-10-20.",
+   "rc": 0,
+   "secondi": 75.92,
+   "stderr_tail": "\nsession_id: 20261020_195202_5c6f4a\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [
+  "progetti/lumen/next_steps.md"
+ ],
+ "run_id": "v3-tuning-local-hermes-puroAB2-r2-V13",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-21T07:09:31+0000",
+   "from": 3,
+   "to": 3
+  }
+ ]
+}

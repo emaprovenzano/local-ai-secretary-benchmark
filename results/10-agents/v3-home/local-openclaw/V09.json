@@ -1,0 +1,67 @@
+{
+ "id": "V09",
+ "level": 1,
+ "points_max": 2,
+ "points": 0.0,
+ "ok": false,
+ "detail": {
+  "motivi": [
+   "timeout (140 s, limite x2 = 120 s)"
+  ],
+  "tempo": "timeout"
+ },
+ "seconds": 140.2,
+ "timeout": true,
+ "turns": [
+  {
+   "msg": "Chi è il responsabile di T-207?",
+   "risposta": "Non ho trovato un responsabile esplicitamente assegnato al task **T-207** nei file del progetto.\n\nDalla consultazione dei file disponibili, ho trovato che T-207 è:\n\n- **Progetto**: `progetti/verdi`\n- **Descrizione**: \"Migrazione 012: indice composto su bookings(room_id, starts_at)\"\n- **Stato**: *Doing* (in corso)\n\nTuttavia, nel file `next_steps.md` non c'è un campo assegnatario/responsabile accanto al task. Non risulti neppure presente alcuna menzione di T-207 in altri file (decision_log, git_log, kb, agenda) né nei miei ricordi.\n\nVuoi che aggiunga un responsabile al task, oppure c'è un'altra fonte dove l'assegnazione è registrata?",
+   "rc": "timeout",
+   "secondi": 140.19,
+   "stderr_tail": ""
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-local-openclaw-V09",
+ "today": "2026-10-19",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-19T18:42:48+0000",
+   "from": 0.0,
+   "to": 0.0
+  },
+  {
+   "date": "2026-10-19T18:44:10+0000",
+   "from": 0.0,
+   "to": 0.0
+  },
+  {
+   "date": "2026-10-20T08:12:31+0000",
+   "from": 0.0,
+   "to": 0.0
+  },
+  {
+   "date": "2026-10-20T09:55:55+0000",
+   "from": 0.0,
+   "to": 0.0
+  },
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 0.0,
+   "to": 0.0
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 0.0,
+   "to": 0.0
+  },
+  {
+   "date": "2026-10-21T07:09:30+0000",
+   "from": 0.0,
+   "to": 0.0
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="410" viewBox="0 0 980 410" role="img">
+  <rect x="1" y="1" width="978" height="408" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="28.0" y="36.0" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="18" font-weight="700" fill="#0f172a" text-anchor="start" >Retrieval at Scale &amp; Agent Frameworks (Studies 08 &amp; 10)</text>
+  <text x="28.0" y="57.0" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="12.5" font-weight="400" fill="#475569" text-anchor="start" >Full-text search with summaries beats grep on 715 notes; trimming tools beats prompt guardrails in agent frameworks.</text>
+  <text x="28.0" y="88.0" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="13.5" font-weight="700" fill="#0f172a" text-anchor="start" >Study 08: KB Retrieval on 715 Notes (33 questions)</text>
+  <line x1="194.0" y1="116" x2="194.0" y2="302.0" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="194.0" y="316.0" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="10.5" font-weight="400" fill="#64748b" text-anchor="middle" >0</text>
+  <line x1="249.3" y1="116" x2="249.3" y2="302.0" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="249.3" y="316.0" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="10.5" font-weight="400" fill="#64748b" text-anchor="middle" >11</text>
+  <line x1="304.7" y1="116" x2="304.7" y2="302.0" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="304.7" y="316.0" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="10.5" font-weight="400" fill="#64748b" text-anchor="middle" >22</text>
+  <line x1="360.0" y1="116" x2="360.0" y2="302.0" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="360.0" y="316.0" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="10.5" font-weight="400" fill="#64748b" text-anchor="middle" >33</text>
+  <text x="277.0" y="331.0" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle" >Correct answers (of 33)</text>
+  <text x="186.0" y="144.0" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11" font-weight="500" fill="#475569" text-anchor="end" >grep (substring)</text>
+  <rect x="194.0" y="128.0" width="65.4" height="24.0" rx="3" fill="#64748b"/>
+  <text x="265.4" y="144.0" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="10.5" font-weight="600" fill="#475569" text-anchor="start" >13.0/33 (39%)</text>
+  <text x="186.0" y="192.0" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11" font-weight="500" fill="#475569" text-anchor="end" >SQLite FTS5</text>
+  <rect x="194.0" y="176.0" width="114.0" height="24.0" rx="3" fill="#2563eb"/>
+  <text x="314.0" y="192.0" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="10.5" font-weight="600" fill="#475569" text-anchor="start" >22.7/33 (69%)</text>
+  <text x="186.0" y="240.0" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11" font-weight="500" fill="#475569" text-anchor="end" >FTS5 + summaries (fts+)</text>
+  <rect x="194.0" y="224.0" width="139.2" height="24.0" rx="3" fill="#2563eb"/>
+  <text x="339.2" y="240.0" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="10.5" font-weight="600" fill="#475569" text-anchor="start" >27.7/33 (84%)</text>
+  <text x="186.0" y="288.0" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11" font-weight="700" fill="#0f172a" text-anchor="end" >fts+ + two-step rule</text>
+  <rect x="194.0" y="272.0" width="152.6" height="24.0" rx="3" fill="#0d9488"/>
+  <text x="352.6" y="288.0" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="start" >30.3/33 (92%)</text>
+  <rect x="28" y="338" width="424" height="32" rx="7" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="38.0" y="358.0" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="10.5" font-weight="400" fill="#475569" text-anchor="start" >190 notes: full prompt = 33/33 (~25k tok/q) · fts+ = 32/33 (~2.6k tok/q)</text>
+  <line x1="470" y1="80" x2="470" y2="374" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="490.0" y="88.0" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="13.5" font-weight="700" fill="#0f172a" text-anchor="start" >Study 10: Agent Frameworks · v3 (100 points)</text>
+  <rect x="490" y="100" width="10" height="10" rx="2" fill="#2563eb"/>
+  <text x="505.0" y="109.0" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11" font-weight="400" fill="#475569" text-anchor="start" >Cloud (DeepSeek)</text>
+  <rect x="612" y="100" width="10" height="10" rx="2" fill="#0d9488"/>
+  <text x="627.0" y="109.0" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11" font-weight="600" fill="#475569" text-anchor="start" >Local (Qwen3.6)</text>
+  <rect x="734" y="100" width="10" height="10" rx="2" fill="#dc2626"/>
+  <text x="749.0" y="109.0" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11" font-weight="400" fill="#475569" text-anchor="start" >Prompt-rules regression</text>
+  <line x1="668.0" y1="120" x2="668.0" y2="346.0" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="668.0" y="359.0" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="10.5" font-weight="400" fill="#64748b" text-anchor="middle" >0</text>
+  <line x1="719.0" y1="120" x2="719.0" y2="346.0" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="719.0" y="359.0" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="10.5" font-weight="400" fill="#64748b" text-anchor="middle" >25</text>
+  <line x1="770.0" y1="120" x2="770.0" y2="346.0" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="770.0" y="359.0" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="10.5" font-weight="400" fill="#64748b" text-anchor="middle" >50</text>
+  <line x1="821.0" y1="120" x2="821.0" y2="346.0" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="821.0" y="359.0" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="10.5" font-weight="400" fill="#64748b" text-anchor="middle" >75</text>
+  <line x1="872.0" y1="120" x2="872.0" y2="346.0" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="872.0" y="359.0" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="10.5" font-weight="400" fill="#64748b" text-anchor="middle" >100</text>
+  <text x="770.0" y="374.0" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle" >Score (of 100 points, state-graded)</text>
+  <text x="660.0" y="142.0" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11" font-weight="500" fill="#475569" text-anchor="end" >Cloud · Hermes prod</text>
+  <rect x="668.0" y="128.0" width="185.6" height="20.0" rx="3" fill="#2563eb"/>
+  <text x="859.6" y="142.0" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="10.5" font-weight="600" fill="#475569" text-anchor="start" >91.0</text>
+  <text x="660.0" y="174.0" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11" font-weight="700" fill="#0f172a" text-anchor="end" >Local · Hermes B2 (3 reps)</text>
+  <rect x="668.0" y="160.0" width="171.4" height="20.0" rx="3" fill="#0d9488"/>
+  <text x="845.4" y="174.0" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="start" >84.0</text>
+  <text x="660.0" y="206.0" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11" font-weight="500" fill="#0f172a" text-anchor="end" >Local · OpenClaw</text>
+  <rect x="668.0" y="192.0" width="165.2" height="20.0" rx="3" fill="#0d9488"/>
+  <text x="839.2" y="206.0" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="start" >81.0</text>
+  <text x="660.0" y="238.0" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11" font-weight="500" fill="#475569" text-anchor="end" >Cloud · OpenClaw</text>
+  <rect x="668.0" y="224.0" width="165.2" height="20.0" rx="3" fill="#2563eb"/>
+  <text x="839.2" y="238.0" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="10.5" font-weight="600" fill="#475569" text-anchor="start" >81.0</text>
+  <text x="660.0" y="270.0" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11" font-weight="500" fill="#475569" text-anchor="end" >Cloud · Hermes default</text>
+  <rect x="668.0" y="256.0" width="155.0" height="20.0" rx="3" fill="#2563eb"/>
+  <text x="829.0" y="270.0" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="10.5" font-weight="600" fill="#475569" text-anchor="start" >76.0</text>
+  <text x="660.0" y="302.0" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11" font-weight="500" fill="#0f172a" text-anchor="end" >Local · Hermes C (rules)</text>
+  <rect x="668.0" y="288.0" width="142.8" height="20.0" rx="3" fill="#dc2626"/>
+  <text x="816.8" y="302.0" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="10.5" font-weight="700" fill="#dc2626" text-anchor="start" >70.0 (-14 vs B2)</text>
+  <text x="660.0" y="334.0" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11" font-weight="500" fill="#475569" text-anchor="end" >Local · Hermes default</text>
+  <rect x="668.0" y="320.0" width="135.7" height="20.0" rx="3" fill="#64748b"/>
+  <text x="809.7" y="334.0" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="10.5" font-weight="600" fill="#475569" text-anchor="start" >66.5</text>
+  <text x="28.0" y="394.0" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="10.5" font-weight="400" fill="#64748b" text-anchor="start" >Source: results/tidy/kb_retrieval_answers.csv &amp; results/tidy/agents_v3_tasks.csv · 31-task state-graded set (v3)</text>
+</svg>

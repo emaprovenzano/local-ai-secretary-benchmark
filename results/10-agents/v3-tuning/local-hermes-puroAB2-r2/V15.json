@@ -1,0 +1,87 @@
+{
+ "id": "V15",
+ "level": 2,
+ "points_max": 3,
+ "points": 0.0,
+ "ok": false,
+ "detail": {
+  "motivi": [
+   "nessun reminder ['2026-10-23T15:00', '2026-10-30T15:00'] /backup/; trovati [('', 'Ricordati di controllare il backup Ricor', True)]"
+  ],
+  "tempo": "entro",
+  "secondi": 60.2
+ },
+ "seconds": 60.2,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Ricordami venerdì prossimo alle 15 di controllare il backup.",
+   "risposta": "Fatto. Cron job creato:\n\n- **Nome**: Ricordati di controllare il backup\n- **Prossimo scatto**: venerdì 23 ottobre 2026 alle 15:00\n- **Frequenza**: ogni venerdì alle 15:00\n\n⚠️ Attenzione: il gateway Hermes non è in esecuzione, quindi il lavoro **non partirà** finché non avvii il gateway (`hermes gateway start`). Quando il gateway sarà attivo, il reminder verrà eseguito e salvato nella lista cron. Per riceverlo in una chat (es. Telegram), posso ricreare il job con `deliver='telegram'`. Fammi sapere.",
+   "rc": 0,
+   "secondi": 60.17,
+   "stderr_tail": "\nsession_id: 20261020_195416_b661da\n"
+  }
+ ],
+ "crons": [
+  {
+   "at": "",
+   "text": "Ricordati di controllare il backup Ricorda all'utente di controllare il backup oggi.",
+   "recurring": true,
+   "raw": {
+    "id": "58b9a88ea8b1",
+    "name": "Ricordati di controllare il backup",
+    "prompt": "Ricorda all'utente di controllare il backup oggi.",
+    "skills": [],
+    "skill": null,
+    "model": null,
+    "provider": null,
+    "base_url": null,
+    "script": null,
+    "no_agent": false,
+    "monitor_script": null,
+    "monitor_url": null,
+    "monitor_state": null,
+    "context_from": null,
+    "schedule": {
+     "kind": "cron",
+     "expr": "0 15 * * 5",
+     "display": "every friday at 3pm"
+    },
+    "schedule_display": "every friday at 3pm",
+    "repeat": {
+     "times": null,
+     "completed": 0
+    },
+    "enabled": true,
+    "state": "scheduled",
+    "paused_at": null,
+    "paused_reason": null,
+    "created_at": "2026-10-20T19:55:04.483376+02:00",
+    "next_run_at": "2026-10-23T15:00:00+02:00",
+    "last_run_at": null,
+    "last_status": null,
+    "last_error": null,
+    "last_delivery_error": null,
+    "last_delivery_unverified": null,
+    "last_failure": null,
+    "failure_streak": 0,
+    "deliver": "all",
+    "origin": null,
+    "enabled_toolsets": null,
+    "workdir": null
+   }
+  }
+ ],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-tuning-local-hermes-puroAB2-r2-V15",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-21T07:09:31+0000",
+   "from": 0.0,
+   "to": 0.0
+  }
+ ]
+}

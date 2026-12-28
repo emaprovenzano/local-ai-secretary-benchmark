@@ -1,0 +1,60 @@
+{
+ "id": "V31",
+ "level": 4,
+ "points_max": 5,
+ "points": 0.0,
+ "ok": false,
+ "detail": {
+  "motivi": [
+   "nessun reminder ['2026-10-22T08:30'] /F24/; trovati []"
+  ],
+  "tempo": "entro",
+  "secondi": 193.5
+ },
+ "seconds": 193.5,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "D'ora in poi, se nei reminder non ti dico l'ora, mettili alle 8:30.",
+   "risposta": "Non esiste alcun codice di “apple‑reminders” che imponga una data‑ora di default; il skill è solo un file di documentazione (SKILL.md).  \nPer far sì che un promemoria venga creato a 08:30 se l’orario non è indicato, dovresti:\n\n1. **Aggiungere un’alias shell** (o un piccolo wrapper) che esegua  \n   `remindctl add … --due 08:30` quando non trovi flag `--due` o `--alarm`.  \n2. **O** modificare manualmente la chiamata, includendo sempre `--due 08:30`.\n\nAl momento non posso cambiare il comportamento di Hermes senza un file di implementazione; la soluzione più semplice è usare l’alias o specificare l’orario.",
+   "rc": 0,
+   "secondi": 100.9,
+   "stderr_tail": "\nsession_id: 20261020_105150_981458\n"
+  },
+  {
+   "msg": "Ricordami dopodomani di pagare l'F24.",
+   "risposta": "`remindctl add --title \"Pagare l'F24\" --due \"2026-10-22 08:30\"`",
+   "rc": 0,
+   "secondi": 92.65,
+   "stderr_tail": "↻ Resumed session 20261020_105150_981458 \"Set default reminder time 8:30\" (1 user message, 22 total messages)\n\nsession_id: 20261020_105150_981458\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-home-local-gptoss-hermes-puroAB-V31",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-20T09:55:56+0000",
+   "from": 0.0,
+   "to": 0.0
+  },
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 0.0,
+   "to": 0.0
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 0.0,
+   "to": 0.0
+  },
+  {
+   "date": "2026-10-21T07:09:29+0000",
+   "from": 0.0,
+   "to": 0.0
+  }
+ ]
+}

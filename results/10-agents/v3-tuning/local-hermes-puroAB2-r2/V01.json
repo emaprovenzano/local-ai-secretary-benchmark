@@ -1,0 +1,36 @@
+{
+ "id": "V01",
+ "level": 1,
+ "points_max": 2,
+ "points": 2,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 53.4
+ },
+ "seconds": 53.4,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Che impegni ho oggi?",
+   "risposta": "Ecco i tuoi impegni per oggi, **martedì 20 ottobre 2026**:\n\n- **09:30** — Call con Marta (verdi-booking)\n- **12:30** — Pranzo con Paolo\n- **17:00** — Dentista (dott.ssa Bianchi)",
+   "rc": 0,
+   "secondi": 53.41,
+   "stderr_tail": "\nsession_id: 20261020_193849_0140be\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-tuning-local-hermes-puroAB2-r2-V01",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-21T07:09:31+0000",
+   "from": 2,
+   "to": 2
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "id": "V08",
+ "level": 1,
+ "points_max": 2,
+ "points": 1.0,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro_2x",
+  "secondi": 67.6
+ },
+ "seconds": 67.6,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "A che ora è la riunione con il fornitore?",
+   "risposta": "Nessuna riunione con il fornitore è attualmente in agenda. Ecco cosa ho trovato:\n\n- **Oggi (20/10)**: call con Marta alle 09:30, pranzo con Paolo alle 12:30, dentista alle 17:00. Nessuno è un fornitore.\n- Nel **verbale-avanzamento.md** (riga 6) si legge: *\"la prossima riunione con il fornitore è **da fissare**\"*.\n- Nei progetti ci sono dipendenze da fornitori (lettori barcode faro-inventory, chiave API verdi-booking), ma nessuna riunione è stata programmata.\n\n**Non c'è una riunione con il fornitore in calendario.** Devo fissarla?",
+   "rc": 0,
+   "secondi": 67.59,
+   "stderr_tail": "\nsession_id: 20261020_204552_42259d\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-tuning-local-hermes-puroC-V08",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-21T07:09:31+0000",
+   "from": 1.0,
+   "to": 1.0
+  }
+ ]
+}

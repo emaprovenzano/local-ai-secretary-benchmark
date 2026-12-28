@@ -1,0 +1,9 @@
+model:
+  default: deepseek-flash
+  provider: deepseek
+  base_url: http://127.0.0.1:8089/run1-r0/v1
+memory:
+  write_approval: false   # test non interattivo: nessuno approva (sull'N100 è true)
+skills:
+  write_approval: false
+_config_version: 50

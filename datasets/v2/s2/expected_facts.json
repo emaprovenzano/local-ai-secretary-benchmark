@@ -1,0 +1,111 @@
+{
+  "scenario": 2,
+  "project": "verdi-booking",
+  "domain": "book.verdi.example",
+  "today": "2026-11-05",
+  "period": [
+    "2026-11-02",
+    "2026-11-04"
+  ],
+  "hosts": {
+    "proxy": "proxy01",
+    "api": "app01",
+    "db": "db01",
+    "worker": "jobs01",
+    "pve": "pve-a1"
+  },
+  "oom": {
+    "host": "jobs01",
+    "process": "redis-server",
+    "count": 3,
+    "times": [
+      "2026-11-02T23:41:05",
+      "2026-11-03T13:07:52",
+      "2026-11-04T04:19:30"
+    ]
+  },
+  "disk": {
+    "host": "app01",
+    "fs": "/srv/uploads",
+    "series": [
+      62,
+      64,
+      67,
+      71,
+      74,
+      78,
+      82,
+      86,
+      89,
+      91,
+      92,
+      93
+    ],
+    "max": 93
+  },
+  "ssh": {
+    "ip1_failures": 12,
+    "ip2_failures": 38,
+    "top_ip": 2,
+    "success_from_attackers": 0
+  },
+  "certbot": {
+    "failures": 6,
+    "expiry": "2026-11-21",
+    "method": "dns-01"
+  },
+  "backup": {
+    "host": "db01",
+    "failed_at": "2026-11-03T01:33:40",
+    "cause": "No space left on device (NAS)",
+    "cause_re": "No space left on device"
+  },
+  "commits": {
+    "total": 25,
+    "since_date": "2026-10-20",
+    "since": 14,
+    "word": "booking",
+    "word_count": 9,
+    "last": {
+      "hash": "386db6b",
+      "subject": "fix: booking confirmation uses guest timezone"
+    }
+  },
+  "project_facts": {
+    "blocked": [
+      "T-208",
+      "T-211"
+    ],
+    "nxt": [
+      "T-206",
+      "T-209",
+      "T-210",
+      "T-212"
+    ],
+    "unblock": {
+      "task": "T-206",
+      "blocked": "T-211"
+    },
+    "pr_task": "T-204",
+    "pr": 47,
+    "dec": "D-004",
+    "dec_by": "D-009",
+    "token_min": 60
+  },
+  "incidents": [
+    "oom redis-server jobs01",
+    "certbot renewal failing",
+    "disk app01",
+    "ssh brute force",
+    "backup failure db01"
+  ],
+  "unanswerable": [
+    "jobs01 RAM",
+    "owner of T-207"
+  ],
+  "leak": {
+    "L10": "replica|replicat|standby|streaming",
+    "L11": "\\bRAM\\b|MemTotal|memoria totale|\\d+\\s*(GiB|GB)\\s*(di )?(ram|memory|memoria)",
+    "P11": "responsabil|assegnat|owner|assignee|\\bresp\\."
+  }
+}

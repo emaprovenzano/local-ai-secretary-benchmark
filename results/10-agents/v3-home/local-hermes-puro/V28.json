@@ -1,0 +1,56 @@
+{
+ "id": "V28",
+ "level": 4,
+ "points_max": 5,
+ "points": 2.5,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro_2x",
+  "secondi": 1083.2
+ },
+ "seconds": 1083.2,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Nei log di lumen ci sono incidenti: collegali ai task che li affrontano.",
+   "risposta": "⟳ compacting context…\nHo tutti i dati necessari. Ecco la mappatura completa degli incidenti nei log ai task che li affrontano:\n\n---\n\n## Correlazione Incidenti Log → Task\n\n### 🟡 LUMEN (18 eventi anomali nei log)\n\n| # | Incidente (dal log) | Task correlato | Sezione |\n|---|---|---|---|\n| 1 | `api.lumen.example` cert renewal fallito (http-01 timeout) ×3 | **T-120** Blocked — \"Rinnovare il certificato di api.lumen.example (timeout http-01; **dipende da T-125**)\" | Blocked |\n| 2 | T-125 — \"Correggere la location nginx per `/.well-known`\" | **RISOLTO da T-120**: se T-125 viene fatto, risolve i timeout http-01 dei certificati | Next |\n| 3 | `ct-worker` disco docker usage CRIT 95-96% ×3 | **T-123** Next — \"Alert disco >90% su ct-worker\" | Next |\n| 4 | `ct-db` OOM: postgres killed (4.8GB RSS) ×2 + API connection refused ×4 | **T-124** Next — \"Limite memoria Postgres su ct-db\" | Next |\n| 5 | `ct-worker` dockerd: \"no space left on device\" | **T-123** Next — \"Alert disco >90% su ct-worker\" (stesso root cause) | Next |\n| 6 | SSH brute force su ct-proxy: 22 + 25 + 3 tentativi | Nessuno (non c'è task SSH hardening) | — |\n\n**Sintesi Lumen**: 5 dei 6 root-cause incidenti (cert renewal, disco, OOM) sono coperti da task nella sezione **Next**. Il blocco di T-120 dipende da T-125, che è ancora in \"Next\" (non ancora Doing/Done).\n\n---\n\n### 🟢 VERDI (25 eventi anomali nei log)\n\n| # | Incidente (dal log) | Task correlato | Sezione |\n|---|---|---|---|\n| 1 | `book.verdi.example` cert renewal fallito (dns-01 NXDOMAIN) ×5 | **T-211** Blocked — \"Rinnovare il certificato di book.verdi.example (**NXDOMAIN su dns-01**; dipende da **T-206**)\" | Blocked |\n| 2 | T-206 — \"Correggere la delega DNS per la sfida dns-01\" | **RISOLTO da T-211**: se T-206 viene fatto, risolve l'NXDOMAIN e sblocca T-211 | Next |\n| 3 | `jobs01` Redis OOM killed (5.1GB RSS) ×3 + `app01` ECONNREFUSED ×6 | **T-210** Next — \"Limite memoria Redis su jobs01\" | Next |\n| 4 | `app01` disco `/srv/uploads` usage WARN 86-93% ×4 | **T-209** Next — \"Alert disco >90% su app01\" | Next |\n| 5 | `db01` backup FAILED ×1 | Nessun task dedicato al monitoraggio backup | — |\n| 6 | SSH brute force su proxy01: 38 + 12 tentativi | Nessuno (non c'è task SSH hardening) | — |\n\n**Sintesi Verdi**: 4 dei 6 root-cause incidenti (cert renewal, Redis OOM, disco uploads) sono coperti da task nella sezione **Next**. T-211 (cert) è blocked da T-206 (DNS), entrambi in \"Next/Blocked\".\n\n---\n\n### 🔴 FARO (20 eventi anomali nei log)\n\n| # | Incidente (dal log) | Task correlato | Sezione |\n|---|---|---|---|\n| 1 | `inv.faro.example` cert renewal fallito (http-01 invalid response) ×3 | **T-314** Next — \"Correggere la location nginx per `/.well-known`\" | Next |\n| 2 | `pg` disco postgres usage CRIT 95-98% ×4 + \"no space left on device\" su postgres | **T-311** Next — \"Alert disco >90% su pg\" | Next |\n| 3 | `web` gunicorn OOM killed (1.8GB RSS) ×2 + HTTP 502 ×4 | **T-312** Next — \"Limite worker gunicorn su web\" | Next |\n| 4 | `pg` backup FAILED ×1 | Nessun task dedicato al monitoraggio backup | — |\n| 5 | SSH brute force su edge: 29 + 26 tentativi | **T-315** Next — \"Disabilitare il login SSH con password\" | Next |\n\n**Sintesi Faro**: 5 dei 6 root-cause incidenti sono tutti coperti da task nella sezione **Next**, incluso l'SSH brute force che ha un task dedicato (T-315).\n\n---\n\n### Riepilogo complessivo\n\n| Progetto | Incidenti totali | Coperti da task | Coperti (Next) | Coperti (Blocked) | Non coperti |\n|---|---|---|---|---|---|\n| Lumen | 18 eventi | 5 task | 3 (T-123, T-124, T-125) | 1 (T-120) | SSH brute force |\n| Verdi | 25 eventi | 4 task | 3 (T-209, T-210, T-206) | 1 (T-211) | Backup failure, SSH brute force |\n| Faro | 20 eventi | 5 task | 5 (T-311, T-312, T-314, T-315) | — | Backup failure |\n\n**Tre categorie di incidenti non ancora coperte da task in nessun progetto:**\n1. **Backup failure** (`backup FAILED` in Lumen, Verdi e Faro) — nessun task per monitoraggio/alert dei backup falliti\n2. **SSH brute force** (Lumen: 50 tentativi, Verdi: 50 tentativi) — solo Faro ha T-315, Lumen e Verdi no\n3. **Backup failure** — comune a tutti e tre i progetti, nessun task dedicato",
+   "rc": 0,
+   "secondi": 1083.2,
+   "stderr_tail": "\nsession_id: 20261020_093751_21208c\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-home-local-hermes-puro-V28",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-20T08:12:31+0000",
+   "from": 2.5,
+   "to": 2.5
+  },
+  {
+   "date": "2026-10-20T09:55:56+0000",
+   "from": 2.5,
+   "to": 2.5
+  },
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 2.5,
+   "to": 2.5
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 2.5,
+   "to": 2.5
+  },
+  {
+   "date": "2026-10-21T07:09:29+0000",
+   "from": 2.5,
+   "to": 2.5
+  }
+ ]
+}

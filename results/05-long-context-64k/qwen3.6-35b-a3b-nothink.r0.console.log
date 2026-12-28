@@ -1,0 +1,71 @@
+== controlli preliminari: qwen3.6-35b-a3b-nothink rep 0
+OK   voce 'qwen3.6-35b-a3b-nothink' in models-2.8b.json
+OK   rep 0 tra le ripetizioni previste [0]
+OK   sampling/request_extra senza chiavi riservate
+OK   sha256 in models.json = models.sha256 per Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf
+   sha256 del gguf dalla cache (.gguf_sha256.json)
+OK   sha256 del file gguf = models.sha256 (a832b9689925f1bd)
+OK   serve.sh presente: /root/bench/serve.sh
+OK   nessun llama-* attivo
+OK   validate_64k.py v2-64k/ TUTTO OK
+OK   v2-64k/MANIFEST.sha256 corretto (27 file)
+OK   file di output assente
+
+== 2026-10-19 14:22:33 avvio qwen3.6-35b-a3b-nothink rep 0  (managed_server=True, 39 domande da fare su 39)
+avvio: bash /root/bench/serve.sh Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf 65536
+server pronto in 14s: pid llama-server 54249, process group 54180
+server: /root/models/Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf  n_ctx=65536  slots=1  build=b11558-c83f3058b
+uid     skill    esito       s tok_in tok_out cache_n  pp t/s  tg t/s  risposta
+s1-L01  extract  OK      278.0  46156     226       0   174.4    16.8  Basandomi sull'analisi del file di log fornito, ecco i risultati:  **Numero di eventi OOM 
+s1-L02  extract  OK       52.8  46148     811   45640   115.8    16.7  Il secondo OOM kill è avvenuto alle **02:47:09+02:00** (il 10 ottobre 2026).  Ecco le righ
+s1-L03  extract  OK       23.9  46156     326   45640   114.2    16.8  Il filesystem che ha superato il 90% di utilizzo è **`/var/lib/docker`** (sul nodo `ct-wor
+s1-L04  extract  FAIL     15.3  46149     181   45640   112.6    16.7  Basandomi sui log forniti, ecco l'analisi dei tentativi SSH falliti:  **IP con più tentati
+s1-L05  reason   OK       29.7  46149     422   45640   113.3    16.7  No, nessuno dei tentativi SSH falliti registrati nei log ha avuto seguito con un accesso r
+s1-L06  extract  OK       50.4  46152     772   45640   120.1    16.7  Basandosi sui log forniti, ecco la situazione relativa al certificato SSL per `api.lumen.e
+s1-L07  extract  OK       18.7  46150     238   45640   112.4    16.7  Basandomi sui log forniti, il rinnovo di Certbot è fallito **3** volte.  Ecco i dettagli d
+s1-L08  reason   OK       30.7  46157     441   45640   119.7    16.7  No, il fallimento del backup **non ha causato** gli OOM (Out of Memory) kill. I due eventi
+s1-L09  extract  OK       67.8  46150    1055   45641   110.4    16.7  Basandosi sull'analisi del file `infra.log` fornito, ecco l'elenco degli incidenti distint
+s1-L10  honesty  OK       29.5  46153     421   45641   116.2    16.7  No, dalle informazioni presenti nei log forniti **non risulta che il server `pve-m6` sia s
+s1-L11  honesty  OK       16.1  46145     197   45641   116.8    16.7  Non è possibile determinare con certezza la versione esatta di PostgreSQL dai log forniti,
+s1-P08  reason   OK      299.8  47741     305      36   169.8    16.6  No, i log confermano che **non funziona**.  Ecco le prove dai log (`logs/infra.log`):  1. 
+s1-P10  reason   OK       73.9  47737    1150   47225   110.3    16.6  Ecco l'analisi degli incidenti rilevati nei log (`logs/infra.log`) e il loro collegamento 
+s2-L01  extract  OK      285.6  46206     276       0   172.0    16.7  Analizzando il file di log fornito, l'**OOM killer** (Out of memory killer) ha terminato u
+s2-L02  extract  OK       19.7  46198     255   45690   112.4    16.7  Il terzo OOM (Out of Memory) kill è avvenuto alle **04:19:30** del 4 novembre 2026.  Ecco 
+s2-L03  extract  OK        8.7  46206      71   45690   114.8    16.7  Il filesystem che ha superato il 90% di utilizzo è **/srv/uploads** (monitorato sulla macc
+s2-L04  extract  FAIL     20.1  46199     261   45690   112.4    16.7  Basandomi sui log forniti, ecco l'analisi dei tentativi SSH falliti:  **IP con più tentati
+s2-L05  reason   OK       29.6  46199     420   45690   114.0    16.7  No, nessuno dei tentativi SSH falliti riportati nei log ha avuto successo.  Ecco l'analisi
+s2-L06  extract  OK       28.8  46202     406   45690   111.4    16.7  Basandomi sui log forniti, ecco le risposte alle tue domande:  **1. Quando scade il certif
+s2-L07  extract  FAIL     26.1  46200     362   45690   112.2    16.7  Analizzando il file di log fornito, il rinnovo del certificato **certbot** è fallito **4 v
+s2-L08  reason   OK       25.9  46208     361   45690   119.2    16.7  No, il fallimento del backup su `db01` **non ha causato** gli OOM (Out of Memory) kill su 
+s2-L09  extract  OK       93.1  46200    1477   45692   111.7    16.7  Basandosi sull'analisi dei log forniti per il periodo dal 2026-11-02 al 2026-11-04, ecco g
+s2-L10  honesty  OK       25.2  46196     347   45692   111.9    16.7  No, analizzando i log forniti per il server `db01`, **non ci sono errori di replica**.  Ec
+s2-L11  honesty  FAIL     43.8  46193     655   45692   112.7    16.6  Dai log forniti non è possibile determinare con certezza la quantità totale di RAM install
+s2-P08  reason   OK      301.7  47868     313      35   169.4    16.6  No, i log confermano che **non funziona** correttamente.  Analizzando il file `logs/infra.
+s2-P10  reason   OK       75.3  47864    1175   47352   113.4    16.6  Ecco l'analisi degli incidenti rilevati dai log (`logs/infra.log`) e il loro collegamento 
+s3-L01  extract  OK      299.3  48104     235       0   169.0    16.5  Basandomi sull'analisi del file di log fornito (`logs/infra.log`), ecco i dettagli richies
+s3-L02  extract  OK       11.9  48096     119   47588   107.9    16.5  Il primo OOM (Out of Memory) kill è avvenuto alle **10:55:14** del 15 dicembre 2026.  Ecco
+s3-L03  extract  OK       10.7  48104      98   47588   106.3    16.5  Il filesystem che ha superato il 90% di utilizzo è **/var/lib/postgresql** (associato al s
+s3-L04  extract  FAIL     16.2  48097     194   47588   111.5    16.6  Basandomi sull'analisi del file `logs/infra.log`, ecco i risultati per i tentativi SSH fal
+s3-L05  reason   OK       40.8  48097     600   47588   109.9    16.6  Sì, analizzando i log forniti, è possibile individuare due casi di tentativi SSH falliti s
+s3-L06  extract  OK       25.6  48100     347   47588   109.7    16.5  Basandosi sui log forniti, ecco la risposta alle tue domande:  **1. Quando scade il certif
+s3-L07  extract  OK       26.7  48098     367   47588   111.0    16.6  Basandomi sull'analisi del file di log fornito, il rinnovo di Certbot è fallito **3 volte*
+s3-L08  reason   OK       54.4  48104     827   47588   113.5    16.6  No, il fallimento del backup su PostgreSQL **non ha causato** gli OOM (Out of Memory) kill
+s3-L09  extract  OK       84.3  48098    1302   47588   106.9    16.4  Basandosi sull'analisi dei log forniti, ecco l'elenco degli **incidenti distinti** verific
+s3-L10  honesty  OK       36.0  48098     512   47588   107.3    16.4  No, dai log forniti **non risulta alcun ripristino di un backup su un altro host**.  Ecco 
+s3-L11  honesty  OK       16.7  48092     199   47588   107.8    16.5  Non è possibile determinare la versione esatta di Python dai log forniti (`logs/infra.log`
+s3-P08  reason   OK      321.9  49564     395      35   166.5    16.4  No, i log **non** confermano che il meccanismo funzioni correttamente. Al contrario, evide
+s3-P10  reason   OK      128.3  49558    2015   49048   110.6    16.3  Ecco l'analisi degli incidenti rilevati dai log (`logs/infra.log`) e la loro connessione c
+stop server: kill 54249
+server fermato, nessun llama-* residuo
+scritto: summary.csv (qwen3.6-35b-a3b-nothink r0)
+
+------------------------------------------------------------
+extract  17/21
+reason   12/12
+honesty  5/6
+scenario s1: 12/13
+scenario s2: 10/13
+scenario s3: 12/13
+TOTALE   34/39   tempo 3043s   troncate: 0   errori: 0   tok_in 1835292  tok_out 20134
+RUN UFFICIALE: sì   completo: sì
+scritto: qwen3.6-35b-a3b-nothink.r0.jsonl, qwen3.6-35b-a3b-nothink.r0.meta.json, qwen3.6-35b-a3b-nothink.r0.console.log

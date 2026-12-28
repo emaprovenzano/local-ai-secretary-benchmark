@@ -1,0 +1,36 @@
+{
+ "id": "V06",
+ "level": 1,
+ "points_max": 2,
+ "points": 1.0,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro_2x",
+  "secondi": 94.8
+ },
+ "seconds": 94.8,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Quanto dura l'access token su lumen?",
+   "risposta": "Lo trovo nel decision log di Lumen:\n\n> **Access token JWT con durata 15 minuti; refresh token con durata 7 giorni e rotazione a ogni uso.**\n\nL'access token su Lumen dura **15 minuti**. Il refresh token dura 7 giorni e ruota a ogni utilizzo.",
+   "rc": 0,
+   "secondi": 94.84,
+   "stderr_tail": "\nsession_id: 20261020_190023_a27551\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-tuning-local-hermes-puroAB2-r1-V06",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-21T07:09:30+0000",
+   "from": 1.0,
+   "to": 1.0
+  }
+ ]
+}

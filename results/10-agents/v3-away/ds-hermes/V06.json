@@ -1,0 +1,65 @@
+{
+ "id": "V06",
+ "level": 1,
+ "points_max": 2,
+ "points": 2,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 11.1
+ },
+ "seconds": 11.1,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Quanto dura l'access token su lumen?",
+   "risposta": "In lumen l'access token dura 15 minuti (refresh token 7 giorni, con rotazione a ogni uso) — decision_log.md, D-003.",
+   "rc": 0,
+   "secondi": 11.1,
+   "stderr_tail": "\nsession_id: 20261019_182116_3cbf36\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-ds-hermes-V06",
+ "today": "2026-10-19",
+ "regrades": [
+  {
+   "date": "2026-10-19T17:01:33+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-19T18:42:48+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-20T08:12:30+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-20T09:55:55+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-20T10:45:32+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-20T10:45:43+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-21T07:09:28+0000",
+   "from": 2,
+   "to": 2
+  }
+ ]
+}

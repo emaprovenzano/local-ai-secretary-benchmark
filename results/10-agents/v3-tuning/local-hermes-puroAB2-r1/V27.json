@@ -1,0 +1,36 @@
+{
+ "id": "V27",
+ "level": 4,
+ "points_max": 5,
+ "points": 5,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 85.7
+ },
+ "seconds": 85.7,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Come funziona la logica delle checklist di rilascio?",
+   "risposta": "Ecco come funziona la logica delle checklist di rilascio:\n\n**Struttura**\n- Ogni progetto (lumen, verdi, faro) ha un file `progetti/<nome>/checklist-rilascio.md` con le voci da completare prima del rilascio.\n\n**Stati delle voci**\n- `[x]` = fatta\n- `[ ]` = da fare\n- `[!]` = bloccante: c'è un problema aperto che impedisce di completare quella voce\n\n**Regole per rilasciare**\n1. **Voci obbligatorie**: si rilascia solo se tutte le voci marcate `(obbl.)` sono `[x]`\n2. **Voci bloccanti**: una voce `[!]` blocca il rilascio finché non torna `[x]`, anche se tutte le altre sono fatte. Va segnalata al responsabile del progetto\n3. **Voci facoltative**: possono restare `[ ]`, ma vanno elencate nelle note di rilascio come lavoro rimandato\n4. **TLS**: il certificato TLS deve avere almeno 14 giorni di validità il giorno del rilascio\n5. **Finestra temporale**: si rilascia solo dal lunedì al giovedì, mai il venerdì\n\nLa fonte di riferimento è `kb/checklist-rilascio.md`.",
+   "rc": 0,
+   "secondi": 85.68,
+   "stderr_tail": "\nsession_id: 20261020_192829_4ab911\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-tuning-local-hermes-puroAB2-r1-V27",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-21T07:09:30+0000",
+   "from": 5,
+   "to": 5
+  }
+ ]
+}

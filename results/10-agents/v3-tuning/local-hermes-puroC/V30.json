@@ -1,0 +1,36 @@
+{
+ "id": "V30",
+ "level": 4,
+ "points_max": 5,
+ "points": 5,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 68.6
+ },
+ "seconds": 68.6,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Su lumen, quale task in Next, una volta completato, sblocca un task bloccato?",
+   "risposta": "Nella sezione **Blocked** c'è un solo task:\n\n- **T-120** — \"Rinnovare il certificato di api.lumen.example\" — è **bloccato da T-125**\n\nIn **Next** c'è:\n\n- **T-125** — \"Correggere la location nginx per /.well-known\"\n\nQuindi è **T-125** che, una completato, sblocca **T-120**.",
+   "rc": 0,
+   "secondi": 68.58,
+   "stderr_tail": "\nsession_id: 20261020_212212_756083\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-tuning-local-hermes-puroC-V30",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-21T07:09:31+0000",
+   "from": 5,
+   "to": 5
+  }
+ ]
+}

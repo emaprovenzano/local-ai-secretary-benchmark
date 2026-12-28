@@ -1,0 +1,14 @@
+server: /root/models/Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf  n_ctx=24576  build=b11558-c83f3058b
+id   skill    esito      s tok_in tok_out  pp t/s  tg t/s  risposta
+L04  extract  OK     366.7  12583    6254   242.6    19.9  Dai log forniti, l'IP che registra il maggior numero di tentativi SSH falliti è **`<REDACT
+L09  extract  OK     249.5  12584    4694   195.6    19.0  Ecco l'elenco degli incidenti distinti rilevati nei log dal 09 al 11 ottobre 2026, raggrup
+P10  reason   OK     310.3  14171    4747   234.9    19.0  Ecco la mappatura diretta tra gli incidenti emersi nei log di infrastruttura e i task di `
+merge: sostituite 3 righe in qwen3.6-35b-a3b-q3kxl.jsonl, totali ricalcolati su 29 righe
+
+------------------------------------------------------------
+extract  12/12
+reason   7/7
+honesty  3/3
+tool     6/7
+TOTALE   28/29   tempo totale 2594s   troncate (finish=length): 0   errori: 0
+scritto: results/qwen3.6-35b-a3b-q3kxl.csv, .jsonl, .meta.json, summary.csv

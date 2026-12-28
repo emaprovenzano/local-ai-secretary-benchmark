@@ -1,0 +1,4 @@
+0 wall 41.81 s | tg 5.2 t/s | pp 23.3 t/s | {}
+1 wall 40.87 s | tg 5.19 t/s | pp 35.4 t/s | {}
+2 wall 40.92 s | tg 5.18 t/s | pp 35.2 t/s | {}
+3 wall 40.98 s | tg 5.18 t/s | pp 35.1 t/s | {}

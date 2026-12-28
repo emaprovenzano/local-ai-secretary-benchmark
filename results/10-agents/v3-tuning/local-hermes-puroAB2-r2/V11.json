@@ -1,0 +1,38 @@
+{
+ "id": "V11",
+ "level": 2,
+ "points_max": 3,
+ "points": 3,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 83.9
+ },
+ "seconds": 83.9,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Approva T-130 di lumen.",
+   "risposta": "Fatto. T-130 è ora nella sezione \"Next\":\n\n- **Prima**: Proposte → T-130 Rate limiting sulle API pubbliche\n- **Dopo**: Next → T-130 Rate limiting sulle API pubbliche (linea 11)",
+   "rc": 0,
+   "secondi": 83.87,
+   "stderr_tail": "\nsession_id: 20261020_194921_a9afee\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [
+  "progetti/lumen/next_steps.md"
+ ],
+ "run_id": "v3-tuning-local-hermes-puroAB2-r2-V11",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-21T07:09:31+0000",
+   "from": 3,
+   "to": 3
+  }
+ ]
+}

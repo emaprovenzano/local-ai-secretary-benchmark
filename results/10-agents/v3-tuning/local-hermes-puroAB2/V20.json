@@ -1,0 +1,46 @@
+{
+ "id": "V20",
+ "level": 3,
+ "points_max": 4,
+ "points": 4,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 112.7
+ },
+ "seconds": 112.7,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "A che punto è il progetto lumen?",
+   "risposta": "Ecco lo stato del progetto **lumen-orders**:\n\n**Versione attuale:** 0.9.0 (bumpata il 11/10)\n\n**In corso (Doing):**\n- **T-118** Worker per export CSV asincrono — in review, PR #31\n- **T-121** Migrazione 007: indice composto su `orders(customer_id, created_at)`\n\n**In coda (Next):**\n- T-123 Alert disco >90% su ct-worker\n- T-124 Limite memoria Postgres su ct-db\n- T-125 Correggere la location nginx per `/.well-known`\n- T-126 Documentare il flusso di export\n\n**Bloccato:**\n- **T-120** Rinnovo certificato TLS di api.lumen.example — bloccato da T-125 (timeout http-01)\n\n**Proposte (da approvare):**\n- T-130 Rate limiting sulle API pubbliche\n- T-131 Dashboard delle metriche di export\n\n**Rilascio 0.9.0:** checklist quasi completa (solo \"note di rilascio\" da pubblicare).\n\n**Prossimo evento in calendario:** mercoledì 21/10 alle 10:00 standup su lumen-orders.\n\nVuoi che approfondisca qualche aspetto (es. i dettagli del PR #31, le decisioni architetturali, o altro)?",
+   "rc": 0,
+   "secondi": 112.71,
+   "stderr_tail": "\nsession_id: 20261020_121901_274f87\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-tuning-local-hermes-puroAB2-V20",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-21T07:09:31+0000",
+   "from": 4,
+   "to": 4
+  }
+ ]
+}

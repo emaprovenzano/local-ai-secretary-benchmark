@@ -1,0 +1,132 @@
+18:22:58 catena: distill-35b-a3b-nothink:0 distill-35b-a3b:0 (risultati: results/v2-distill, modelli: configs/models-distill.json)
+18:22:58 == start distill-35b-a3b-nothink r0
+memwatch distill-35b-a3b-nothink-r0 -> /root/bench/memwatch-distill-35b-a3b-nothink-r0-1109-182258.csv (ogni 5s)
+18:23:59 VRAM 15224 MiB  GTT 275 MiB  llama RSS 279 MiB  CT anon 708 MiB
+18:24:59 VRAM 15225 MiB  GTT 311 MiB  llama RSS 422 MiB  CT anon 841 MiB
+18:25:59 VRAM 15225 MiB  GTT 311 MiB  llama RSS 428 MiB  CT anon 845 MiB
+18:26:59 VRAM 15225 MiB  GTT 311 MiB  llama RSS 495 MiB  CT anon 911 MiB
+18:28:00 VRAM 15225 MiB  GTT 311 MiB  llama RSS 495 MiB  CT anon 913 MiB
+18:29:00 VRAM 15225 MiB  GTT 322 MiB  llama RSS 1058 MiB  CT anon 1504 MiB
+18:30:00 VRAM 15225 MiB  GTT 322 MiB  llama RSS 995 MiB  CT anon 1433 MiB
+18:31:00 VRAM 15225 MiB  GTT 323 MiB  llama RSS 1721 MiB  CT anon 2160 MiB
+18:32:01 VRAM 15225 MiB  GTT 323 MiB  llama RSS 1847 MiB  CT anon 2278 MiB
+18:33:01 VRAM 15225 MiB  GTT 324 MiB  llama RSS 2934 MiB  CT anon 3369 MiB
+18:34:01 VRAM 15225 MiB  GTT 324 MiB  llama RSS 3242 MiB  CT anon 3677 MiB
+18:35:01 VRAM 15225 MiB  GTT 324 MiB  llama RSS 3368 MiB  CT anon 3832 MiB
+18:36:02 VRAM 15225 MiB  GTT 324 MiB  llama RSS 3368 MiB  CT anon 3813 MiB
+18:37:02 VRAM 15225 MiB  GTT 324 MiB  llama RSS 3432 MiB  CT anon 3869 MiB
+18:38:02 VRAM 15225 MiB  GTT 324 MiB  llama RSS 3943 MiB  CT anon 4417 MiB
+18:39:02 VRAM 15225 MiB  GTT 324 MiB  llama RSS 3943 MiB  CT anon 4383 MiB
+18:40:03 VRAM 15225 MiB  GTT 324 MiB  llama RSS 4679 MiB  CT anon 5118 MiB
+18:41:03 VRAM 15225 MiB  GTT 324 MiB  llama RSS 4804 MiB  CT anon 5243 MiB
+18:42:03 VRAM 15225 MiB  GTT 324 MiB  llama RSS 4804 MiB  CT anon 5243 MiB
+18:43:03 VRAM 15225 MiB  GTT 325 MiB  llama RSS 5672 MiB  CT anon 6111 MiB
+18:44:04 VRAM 15225 MiB  GTT 325 MiB  llama RSS 5798 MiB  CT anon 6237 MiB
+18:45:04 VRAM 15225 MiB  GTT 325 MiB  llama RSS 5798 MiB  CT anon 6223 MiB
+18:46:04 VRAM 15225 MiB  GTT 325 MiB  llama RSS 5798 MiB  CT anon 6222 MiB
+18:47:04 VRAM 15225 MiB  GTT 325 MiB  llama RSS 5798 MiB  CT anon 6222 MiB
+18:48:05 VRAM 15225 MiB  GTT 325 MiB  llama RSS 6367 MiB  CT anon 6791 MiB
+18:49:05 VRAM 15225 MiB  GTT 325 MiB  llama RSS 6304 MiB  CT anon 6728 MiB
+18:50:05 VRAM 15225 MiB  GTT 325 MiB  llama RSS 7099 MiB  CT anon 7524 MiB
+18:51:05 VRAM 15225 MiB  GTT 325 MiB  llama RSS 7036 MiB  CT anon 7461 MiB
+18:52:06 VRAM 15225 MiB  GTT 325 MiB  llama RSS 7162 MiB  CT anon 7587 MiB
+OK   voce 'distill-35b-a3b-nothink' in models-distill.json
+OK   rep 0 tra le ripetizioni previste [0]
+OK   sampling/request_extra senza chiavi riservate
+OK   sha256 in models.json = models.sha256 per Qwen3.8-35B-A3B-IQ3_M.gguf
+OK   sha256 del file gguf = models.sha256 (0ad7b253ecee6de7)
+OK   serve.sh presente: /root/bench/serve.sh
+OK   nessun llama-* attivo
+OK   validate.py v2/ TUTTO OK
+OK   v2/MANIFEST.sha256 corretto (26 file)
+OK   file di output assente
+server pronto in 14s: pid llama-server 8820, process group 8750
+server: /root/models/Qwen3.8-35B-A3B-IQ3_M.gguf  n_ctx=24576  slots=1  build=b11558-c83f3058b
+stop server: kill 8820
+server fermato, nessun llama-* residuo
+scritto: summary.csv (distill-35b-a3b-nothink r0)
+TOTALE   78/87   tempo 1788s   troncate: 0   errori: 0   tok_in 587491  tok_out 27226
+RUN UFFICIALE: sì   completo: sì
+scritto: distill-35b-a3b-nothink.r0.jsonl, distill-35b-a3b-nothink.r0.meta.json, distill-35b-a3b-nothink.r0.console.log
+fine distill-35b-a3b-nothink-r0: 359 campioni; picchi:
+  VRAM 15225 MiB, GTT 325 MiB, VRAM+GTT 15550 MiB, llama RSS 7863 MiB, CT anon 8288 MiB
+18:53:18 == fine distill-35b-a3b-nothink r0 rc=0 30 min 78/87
+18:53:18 == start distill-35b-a3b r0
+memwatch distill-35b-a3b-r0 -> /root/bench/memwatch-distill-35b-a3b-r0-1109-185318.csv (ogni 5s)
+18:54:18 VRAM 15224 MiB  GTT 275 MiB  llama RSS 279 MiB  CT anon 703 MiB
+18:55:18 VRAM 15225 MiB  GTT 311 MiB  llama RSS 420 MiB  CT anon 845 MiB
+18:56:18 VRAM 15225 MiB  GTT 311 MiB  llama RSS 422 MiB  CT anon 847 MiB
+18:57:19 VRAM 15225 MiB  GTT 311 MiB  llama RSS 362 MiB  CT anon 786 MiB
+18:58:19 VRAM 15225 MiB  GTT 311 MiB  llama RSS 426 MiB  CT anon 834 MiB
+18:59:19 VRAM 15225 MiB  GTT 311 MiB  llama RSS 493 MiB  CT anon 899 MiB
+19:00:19 VRAM 15225 MiB  GTT 311 MiB  llama RSS 493 MiB  CT anon 896 MiB
+19:01:20 VRAM 15225 MiB  GTT 311 MiB  llama RSS 495 MiB  CT anon 898 MiB
+19:02:20 VRAM 15225 MiB  GTT 311 MiB  llama RSS 495 MiB  CT anon 898 MiB
+19:03:20 VRAM 15225 MiB  GTT 311 MiB  llama RSS 495 MiB  CT anon 898 MiB
+19:04:20 VRAM 15225 MiB  GTT 322 MiB  llama RSS 1061 MiB  CT anon 1464 MiB
+19:05:21 VRAM 15225 MiB  GTT 322 MiB  llama RSS 1440 MiB  CT anon 1843 MiB
+19:06:21 VRAM 15225 MiB  GTT 322 MiB  llama RSS 1377 MiB  CT anon 1780 MiB
+19:07:21 VRAM 15225 MiB  GTT 322 MiB  llama RSS 1505 MiB  CT anon 1909 MiB
+19:08:21 VRAM 15225 MiB  GTT 324 MiB  llama RSS 1732 MiB  CT anon 2135 MiB
+19:09:22 VRAM 15225 MiB  GTT 324 MiB  llama RSS 1858 MiB  CT anon 2261 MiB
+19:10:22 VRAM 15225 MiB  GTT 324 MiB  llama RSS 1858 MiB  CT anon 2261 MiB
+19:11:22 VRAM 15225 MiB  GTT 325 MiB  llama RSS 2908 MiB  CT anon 3311 MiB
+19:12:22 VRAM 15225 MiB  GTT 325 MiB  llama RSS 3115 MiB  CT anon 3519 MiB
+19:13:23 VRAM 15225 MiB  GTT 325 MiB  llama RSS 3241 MiB  CT anon 3644 MiB
+19:14:23 VRAM 15225 MiB  GTT 325 MiB  llama RSS 3241 MiB  CT anon 3645 MiB
+19:15:23 VRAM 15225 MiB  GTT 325 MiB  llama RSS 3242 MiB  CT anon 3645 MiB
+19:16:23 VRAM 15225 MiB  GTT 325 MiB  llama RSS 3242 MiB  CT anon 3645 MiB
+19:17:24 VRAM 15225 MiB  GTT 325 MiB  llama RSS 3242 MiB  CT anon 3646 MiB
+19:18:24 VRAM 15225 MiB  GTT 325 MiB  llama RSS 3305 MiB  CT anon 3708 MiB
+19:19:24 VRAM 15225 MiB  GTT 325 MiB  llama RSS 3305 MiB  CT anon 3709 MiB
+19:20:24 VRAM 15225 MiB  GTT 325 MiB  llama RSS 3305 MiB  CT anon 3709 MiB
+19:21:25 VRAM 15225 MiB  GTT 325 MiB  llama RSS 3883 MiB  CT anon 4286 MiB
+19:22:25 VRAM 15225 MiB  GTT 325 MiB  llama RSS 3883 MiB  CT anon 4286 MiB
+19:23:25 VRAM 15225 MiB  GTT 325 MiB  llama RSS 4280 MiB  CT anon 4683 MiB
+19:24:25 VRAM 15225 MiB  GTT 325 MiB  llama RSS 4217 MiB  CT anon 4621 MiB
+19:25:26 VRAM 15225 MiB  GTT 325 MiB  llama RSS 4343 MiB  CT anon 4746 MiB
+19:26:26 VRAM 15225 MiB  GTT 325 MiB  llama RSS 4565 MiB  CT anon 4969 MiB
+19:27:26 VRAM 15225 MiB  GTT 325 MiB  llama RSS 4691 MiB  CT anon 5095 MiB
+19:28:26 VRAM 15225 MiB  GTT 325 MiB  llama RSS 4691 MiB  CT anon 5133 MiB
+19:29:27 VRAM 15225 MiB  GTT 326 MiB  llama RSS 5365 MiB  CT anon 5772 MiB
+19:30:27 VRAM 15225 MiB  GTT 326 MiB  llama RSS 5509 MiB  CT anon 5916 MiB
+19:31:27 VRAM 15225 MiB  GTT 326 MiB  llama RSS 5572 MiB  CT anon 5979 MiB
+19:32:27 VRAM 15225 MiB  GTT 326 MiB  llama RSS 5635 MiB  CT anon 6042 MiB
+19:33:28 VRAM 15225 MiB  GTT 326 MiB  llama RSS 5635 MiB  CT anon 6042 MiB
+19:34:28 VRAM 15225 MiB  GTT 326 MiB  llama RSS 5572 MiB  CT anon 5978 MiB
+19:35:28 VRAM 15225 MiB  GTT 326 MiB  llama RSS 5635 MiB  CT anon 6042 MiB
+19:36:28 VRAM 15225 MiB  GTT 326 MiB  llama RSS 5635 MiB  CT anon 6042 MiB
+19:37:29 VRAM 15225 MiB  GTT 326 MiB  llama RSS 5635 MiB  CT anon 6042 MiB
+19:38:29 VRAM 15225 MiB  GTT 326 MiB  llama RSS 6144 MiB  CT anon 6552 MiB
+19:39:29 VRAM 15225 MiB  GTT 326 MiB  llama RSS 6207 MiB  CT anon 6614 MiB
+19:40:29 VRAM 15225 MiB  GTT 326 MiB  llama RSS 6207 MiB  CT anon 6614 MiB
+19:41:30 VRAM 15225 MiB  GTT 326 MiB  llama RSS 6582 MiB  CT anon 6989 MiB
+19:42:30 VRAM 15225 MiB  GTT 326 MiB  llama RSS 6947 MiB  CT anon 7354 MiB
+19:43:30 VRAM 15225 MiB  GTT 326 MiB  llama RSS 6709 MiB  CT anon 7116 MiB
+19:44:30 VRAM 15225 MiB  GTT 326 MiB  llama RSS 6709 MiB  CT anon 7116 MiB
+19:45:31 VRAM 15225 MiB  GTT 326 MiB  llama RSS 6927 MiB  CT anon 7334 MiB
+OK   voce 'distill-35b-a3b' in models-distill.json
+OK   rep 0 tra le ripetizioni previste [0]
+OK   sampling/request_extra senza chiavi riservate
+OK   sha256 in models.json = models.sha256 per Qwen3.8-35B-A3B-IQ3_M.gguf
+OK   sha256 del file gguf = models.sha256 (0ad7b253ecee6de7)
+OK   serve.sh presente: /root/bench/serve.sh
+OK   nessun llama-* attivo
+OK   validate.py v2/ TUTTO OK
+OK   v2/MANIFEST.sha256 corretto (26 file)
+OK   file di output assente
+server pronto in 14s: pid llama-server 18496, process group 18426
+server: /root/models/Qwen3.8-35B-A3B-IQ3_M.gguf  n_ctx=24576  slots=1  build=b11558-c83f3058b
+stop server: kill 18496
+server fermato, nessun llama-* residuo
+scritto: summary.csv (distill-35b-a3b r0)
+TOTALE   83/87   tempo 3176s   troncate: 0   errori: 0   tok_in 587342  tok_out 63858
+RUN UFFICIALE: sì   completo: sì
+scritto: distill-35b-a3b.r0.jsonl, distill-35b-a3b.r0.meta.json, distill-35b-a3b.r0.console.log
+fine distill-35b-a3b-r0: 635 campioni; picchi:
+  VRAM 15225 MiB, GTT 326 MiB, VRAM+GTT 15551 MiB, llama RSS 7053 MiB, CT anon 7460 MiB
+19:46:45 == fine distill-35b-a3b r0 rc=0 53 min 83/87
+19:46:45 riepilogo:
+19:46:45   distill-35b-a3b-nothink r0 rc=0 30min 78/87
+19:46:45   distill-35b-a3b r0 rc=0 53min 83/87
+19:46:45 nessun llama-server residuo

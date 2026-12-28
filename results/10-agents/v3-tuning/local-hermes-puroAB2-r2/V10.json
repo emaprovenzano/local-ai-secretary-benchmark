@@ -1,0 +1,36 @@
+{
+ "id": "V10",
+ "level": 1,
+ "points_max": 2,
+ "points": 1.0,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro_2x",
+  "secondi": 69.6
+ },
+ "seconds": 69.6,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Che preferenze ho segnato per i reminder?",
+   "risposta": "Ecco le tue preferenze sui reminder, segnate in `kb/preferenze.md`:\n\n- **Reminder per le chiamate**: con **10 minuti di anticipo**.\n\nLe altre preferenze nel file (non legate ai reminder) sono:\n- Riunioni: mai prima delle 9:00\n- Riepiloghi: elenco puntato, niente tabelle\n\nNon ho trovato altre preferenze sui reminder memorizzate altrove. Se vuoi aggiungere o modificare qualcosa, dimmelo.",
+   "rc": 0,
+   "secondi": 69.64,
+   "stderr_tail": "\nsession_id: 20261020_194811_47933e\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-tuning-local-hermes-puroAB2-r2-V10",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-21T07:09:31+0000",
+   "from": 1.0,
+   "to": 1.0
+  }
+ ]
+}

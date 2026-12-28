@@ -1,0 +1,33 @@
+== controlli preliminari: qwen3.6-35b-a3b-nothink-cnt2 rep 2
+OK   voce 'qwen3.6-35b-a3b-nothink-cnt2' in models-conteggi2.json
+OK   rep 2 tra le ripetizioni previste [0, 1, 2]
+OK   sampling/request_extra senza chiavi riservate
+OK   sha256 in models.json = models.sha256 per Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf
+   sha256 del gguf dalla cache (.gguf_sha256.json)
+OK   sha256 del file gguf = models.sha256 (a832b9689925f1bd)
+OK   serve.sh presente: /root/bench/serve.sh
+OK   nessun llama-* attivo
+OK   validate_64k.py v2-64k/ TUTTO OK
+OK   v2-64k/MANIFEST.sha256 corretto (27 file)
+OK   file di output assente
+
+== 2026-10-26 09:55:03 avvio qwen3.6-35b-a3b-nothink-cnt2 rep 2  (managed_server=True, 3 domande da fare su 3)
+avvio: bash /root/bench/serve.sh Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf 65536
+server pronto in 18s: pid llama-server 14562, process group 14493
+server: /root/models/Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf  n_ctx=65536  slots=1  build=b11558-c83f3058b
+uid     skill    esito       s tok_in tok_out cache_n  pp t/s  tg t/s  risposta
+s1-L09  extract  OK      362.6  96904    1057   47524   111.7    16.5  [{"name": "file_gruppi", "arguments": {"file": "logs/infra.log", "pattern": ".*(ERROR|WARN
+s2-L09  extract  FAIL    377.6 306654     458  252070    63.0    16.0  [{"name": "file_gruppi", "arguments": {"file": "logs/infra.log", "dal": "2026-11-02", "al"
+s3-L09  extract  OK      376.9 101111     921   49539   107.9    16.3  [{"name": "file_gruppi", "arguments": {"file": "logs/infra.log", "pattern": "(ERROR|CRIT|W
+stop server: kill 14562
+server fermato, nessun llama-* residuo
+scritto: summary.csv (qwen3.6-35b-a3b-nothink-cnt2 r2)
+
+------------------------------------------------------------
+extract  2/3
+scenario s1: 1/1
+scenario s2: 0/1
+scenario s3: 1/1
+TOTALE   2/3   tempo 1117s   troncate: 0   errori: 0   tok_in 504669  tok_out 2436
+RUN UFFICIALE: sì   completo: sì
+scritto: qwen3.6-35b-a3b-nothink-cnt2.r2.jsonl, qwen3.6-35b-a3b-nothink-cnt2.r2.meta.json, qwen3.6-35b-a3b-nothink-cnt2.r2.console.log

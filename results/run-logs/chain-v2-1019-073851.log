@@ -1,0 +1,102 @@
+07:38:51 catena: minicpm-v4.7-35b-a3b:1 minicpm-v4.7-35b-a3b:2 (risultati: results/v2-2.8b, modelli: configs/models-2.8b.json)
+07:38:51 == start minicpm-v4.7-35b-a3b r1
+memwatch minicpm-v4.7-35b-a3b-r1 -> /root/bench/memwatch-minicpm-v4.7-35b-a3b-r1-1019-073851.csv (ogni 5s)
+07:39:51 VRAM 15224 MiB  GTT 275 MiB  llama RSS 278 MiB  CT anon 461 MiB
+07:40:51 VRAM 15224 MiB  GTT 311 MiB  llama RSS 365 MiB  CT anon 570 MiB
+07:41:51 VRAM 15224 MiB  GTT 311 MiB  llama RSS 494 MiB  CT anon 672 MiB
+07:42:52 VRAM 15224 MiB  GTT 322 MiB  llama RSS 995 MiB  CT anon 1189 MiB
+07:43:52 VRAM 15224 MiB  GTT 322 MiB  llama RSS 995 MiB  CT anon 1166 MiB
+07:44:52 VRAM 15225 MiB  GTT 322 MiB  llama RSS 1124 MiB  CT anon 1295 MiB
+07:45:52 VRAM 15225 MiB  GTT 323 MiB  llama RSS 1722 MiB  CT anon 1895 MiB
+07:46:53 VRAM 15225 MiB  GTT 323 MiB  llama RSS 1847 MiB  CT anon 2016 MiB
+07:47:53 VRAM 15225 MiB  GTT 324 MiB  llama RSS 2815 MiB  CT anon 3008 MiB
+07:48:53 VRAM 15225 MiB  GTT 324 MiB  llama RSS 3210 MiB  CT anon 3446 MiB
+07:49:53 VRAM 15225 MiB  GTT 324 MiB  llama RSS 3148 MiB  CT anon 3344 MiB
+07:50:53 VRAM 15225 MiB  GTT 324 MiB  llama RSS 3274 MiB  CT anon 3471 MiB
+07:51:54 VRAM 15225 MiB  GTT 324 MiB  llama RSS 3783 MiB  CT anon 3955 MiB
+07:52:54 VRAM 15225 MiB  GTT 324 MiB  llama RSS 3783 MiB  CT anon 3956 MiB
+07:53:54 VRAM 15225 MiB  GTT 324 MiB  llama RSS 3909 MiB  CT anon 4082 MiB
+07:54:54 VRAM 15225 MiB  GTT 324 MiB  llama RSS 4521 MiB  CT anon 4689 MiB
+07:55:55 VRAM 15225 MiB  GTT 324 MiB  llama RSS 4647 MiB  CT anon 4815 MiB
+07:56:55 VRAM 15225 MiB  GTT 324 MiB  llama RSS 5494 MiB  CT anon 5663 MiB
+07:57:55 VRAM 15225 MiB  GTT 324 MiB  llama RSS 5620 MiB  CT anon 5789 MiB
+07:58:55 VRAM 15225 MiB  GTT 324 MiB  llama RSS 5620 MiB  CT anon 5791 MiB
+07:59:56 VRAM 15225 MiB  GTT 324 MiB  llama RSS 5620 MiB  CT anon 5786 MiB
+08:00:56 VRAM 15225 MiB  GTT 324 MiB  llama RSS 6189 MiB  CT anon 6355 MiB
+08:01:56 VRAM 15225 MiB  GTT 324 MiB  llama RSS 6126 MiB  CT anon 6292 MiB
+08:02:56 VRAM 15225 MiB  GTT 324 MiB  llama RSS 6852 MiB  CT anon 7020 MiB
+08:03:57 VRAM 15225 MiB  GTT 324 MiB  llama RSS 6978 MiB  CT anon 7145 MiB
+OK   voce 'minicpm-v4.7-35b-a3b' in models-2.8b.json
+OK   rep 1 tra le ripetizioni previste [0, 1, 2]
+OK   sampling/request_extra senza chiavi riservate
+OK   sha256 in models.json = models.sha256 per MiniCPM-V-4_7-35B-A3B-IQ3_M.gguf
+OK   sha256 del file gguf = models.sha256 (eb388e89340364d2)
+OK   serve.sh presente: /root/bench/serve.sh
+OK   nessun llama-* attivo
+OK   validate.py v2/ TUTTO OK
+OK   v2/MANIFEST.sha256 corretto (26 file)
+OK   file di output assente
+server pronto in 12s: pid llama-server 5464, process group 5395
+server: /root/models/MiniCPM-V-4_7-35B-A3B-IQ3_M.gguf  n_ctx=24576  slots=1  build=b11558-c83f3058b
+stop server: kill 5464
+server fermato, nessun llama-* residuo
+scritto: summary.csv (minicpm-v4.7-35b-a3b r1)
+TOTALE   79/87   tempo 1540s   troncate: 0   errori: 0   tok_in 587776  tok_out 21534
+RUN UFFICIALE: sì   completo: sì
+scritto: minicpm-v4.7-35b-a3b.r1.jsonl, minicpm-v4.7-35b-a3b.r1.meta.json, minicpm-v4.7-35b-a3b.r1.console.log
+fine minicpm-v4.7-35b-a3b-r1: 309 campioni; picchi:
+  VRAM 15225 MiB, GTT 324 MiB, VRAM+GTT 15549 MiB, llama RSS 7732 MiB, CT anon 7899 MiB
+08:04:59 == fine minicpm-v4.7-35b-a3b r1 rc=0 26 min 79/87
+08:04:59 == start minicpm-v4.7-35b-a3b r2
+memwatch minicpm-v4.7-35b-a3b-r2 -> /root/bench/memwatch-minicpm-v4.7-35b-a3b-r2-1019-080459.csv (ogni 5s)
+08:05:59 VRAM 15224 MiB  GTT 275 MiB  llama RSS 278 MiB  CT anon 447 MiB
+08:06:59 VRAM 15224 MiB  GTT 311 MiB  llama RSS 424 MiB  CT anon 592 MiB
+08:08:00 VRAM 15224 MiB  GTT 311 MiB  llama RSS 494 MiB  CT anon 664 MiB
+08:09:00 VRAM 15224 MiB  GTT 311 MiB  llama RSS 432 MiB  CT anon 601 MiB
+08:10:00 VRAM 15224 MiB  GTT 322 MiB  llama RSS 1058 MiB  CT anon 1227 MiB
+08:11:00 VRAM 15224 MiB  GTT 322 MiB  llama RSS 995 MiB  CT anon 1165 MiB
+08:12:01 VRAM 15225 MiB  GTT 323 MiB  llama RSS 1722 MiB  CT anon 1892 MiB
+08:13:01 VRAM 15225 MiB  GTT 323 MiB  llama RSS 1848 MiB  CT anon 2017 MiB
+08:14:01 VRAM 15225 MiB  GTT 324 MiB  llama RSS 3057 MiB  CT anon 3226 MiB
+08:15:01 VRAM 15225 MiB  GTT 324 MiB  llama RSS 3326 MiB  CT anon 3497 MiB
+08:16:02 VRAM 15225 MiB  GTT 324 MiB  llama RSS 3327 MiB  CT anon 3497 MiB
+08:17:02 VRAM 15225 MiB  GTT 324 MiB  llama RSS 3391 MiB  CT anon 3561 MiB
+08:18:02 VRAM 15225 MiB  GTT 324 MiB  llama RSS 3841 MiB  CT anon 4011 MiB
+08:19:02 VRAM 15225 MiB  GTT 324 MiB  llama RSS 3904 MiB  CT anon 4098 MiB
+08:20:03 VRAM 15225 MiB  GTT 324 MiB  llama RSS 4697 MiB  CT anon 4870 MiB
+08:21:03 VRAM 15225 MiB  GTT 324 MiB  llama RSS 4760 MiB  CT anon 4930 MiB
+08:22:03 VRAM 15225 MiB  GTT 325 MiB  llama RSS 5446 MiB  CT anon 5613 MiB
+08:23:03 VRAM 15225 MiB  GTT 325 MiB  llama RSS 5487 MiB  CT anon 5654 MiB
+08:24:04 VRAM 15225 MiB  GTT 325 MiB  llama RSS 5612 MiB  CT anon 5780 MiB
+08:25:04 VRAM 15225 MiB  GTT 325 MiB  llama RSS 5612 MiB  CT anon 5780 MiB
+08:26:04 VRAM 15225 MiB  GTT 325 MiB  llama RSS 5612 MiB  CT anon 5780 MiB
+08:27:04 VRAM 15225 MiB  GTT 325 MiB  llama RSS 6182 MiB  CT anon 6350 MiB
+08:28:04 VRAM 15225 MiB  GTT 325 MiB  llama RSS 6119 MiB  CT anon 6287 MiB
+08:29:05 VRAM 15225 MiB  GTT 325 MiB  llama RSS 6850 MiB  CT anon 7016 MiB
+08:30:05 VRAM 15225 MiB  GTT 325 MiB  llama RSS 6975 MiB  CT anon 7142 MiB
+08:31:05 VRAM 15225 MiB  GTT 325 MiB  llama RSS 7601 MiB  CT anon 7769 MiB
+OK   voce 'minicpm-v4.7-35b-a3b' in models-2.8b.json
+OK   rep 2 tra le ripetizioni previste [0, 1, 2]
+OK   sampling/request_extra senza chiavi riservate
+OK   sha256 in models.json = models.sha256 per MiniCPM-V-4_7-35B-A3B-IQ3_M.gguf
+OK   sha256 del file gguf = models.sha256 (eb388e89340364d2)
+OK   serve.sh presente: /root/bench/serve.sh
+OK   nessun llama-* attivo
+OK   validate.py v2/ TUTTO OK
+OK   v2/MANIFEST.sha256 corretto (26 file)
+OK   file di output assente
+server pronto in 20s: pid llama-server 9517, process group 9448
+server: /root/models/MiniCPM-V-4_7-35B-A3B-IQ3_M.gguf  n_ctx=24576  slots=1  build=b11558-c83f3058b
+stop server: kill 9517
+server fermato, nessun llama-* residuo
+scritto: summary.csv (minicpm-v4.7-35b-a3b r2)
+TOTALE   75/87   tempo 1548s   troncate: 0   errori: 0   tok_in 588675  tok_out 21638
+RUN UFFICIALE: sì   completo: sì
+scritto: minicpm-v4.7-35b-a3b.r2.jsonl, minicpm-v4.7-35b-a3b.r2.meta.json, minicpm-v4.7-35b-a3b.r2.console.log
+fine minicpm-v4.7-35b-a3b-r2: 312 campioni; picchi:
+  VRAM 15225 MiB, GTT 325 MiB, VRAM+GTT 15550 MiB, llama RSS 7664 MiB, CT anon 7831 MiB
+08:31:25 == fine minicpm-v4.7-35b-a3b r2 rc=0 26 min 75/87
+08:31:25 riepilogo:
+08:31:25   minicpm-v4.7-35b-a3b r1 rc=0 26min 79/87
+08:31:25   minicpm-v4.7-35b-a3b r2 rc=0 26min 75/87
+08:31:25 nessun llama-server residuo

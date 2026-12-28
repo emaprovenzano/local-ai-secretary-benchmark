@@ -1,0 +1,4 @@
+granite-4.2-8b-Q4_K_M.gguf                 Vulkan   thr=6 ngl=99 fa=0 ub=512 d=0 pp512     224.82 ± 0.64
+granite-4.2-8b-Q4_K_M.gguf                 Vulkan   thr=6 ngl=99 fa=0 ub=512 d=0 tg128      13.71 ± 0.03
+granite-4.2-8b-Q4_K_M.gguf                 Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 pp512     234.47 ± 0.27
+granite-4.2-8b-Q4_K_M.gguf                 Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 tg128      13.96 ± 0.00

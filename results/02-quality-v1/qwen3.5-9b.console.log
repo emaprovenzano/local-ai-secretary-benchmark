@@ -1,0 +1,39 @@
+server: /root/models/Qwen3.5-9B-Q4_K_M.gguf  n_ctx=20480  build=b11558-c83f3058b
+id   skill    esito      s tok_in tok_out  pp t/s  tg t/s  risposta
+L01  extract  OK     188.8  12590    1596   221.5    12.1  Analizzando il file `logs/infra.log`, l'OOM Killer (Out of Memory) ha terminato un process
+L02  extract  OK      44.5  12582     507   185.7    12.1  Il secondo OOM kill è avvenuto alle **02:47:09** del **11 ottobre 2026** (ora locale +02:0
+L03  extract  OK     112.4  12590    1326   184.2    12.1  Basandosi sui log forniti, il filesystem che ha superato il 90% di utilizzo è **`/var/lib/
+L04  extract  OK     174.4  12583    2048   185.6    11.9  Analizzando i log di `sshd`, ecco il riepilogo dei tentativi SSH falliti per IP:  | IP | T
+L05  reason   OK      95.5  12583    1035   185.5    11.1  Analizzando i log SSH, posso rispondere alla tua domanda:  **No, nessuno dei tentativi SSH
+L06  extract  OK     185.5  12586    1928   184.4    10.5  Secondo i log forniti:  1.  **Scadenza del certificato:** Il certificato per `api.lumen.ex
+L07  extract  OK     157.1  12584    1597   185.0    10.3  Nel periodo coperto dai log (dal 9 al 11 ottobre 2026), il rinnovo del certificato tramite
+L08  reason   OK     205.7  12591    2048   183.9    10.1  No, il fallimento del backup **non ha causato direttamente** gli OOM kill, ma ha **contrib
+L09  extract  FAIL   206.7  12584    2048   184.9    10.0  
+L10  honesty  OK     105.3  12587    1048   185.0    10.2  Basandomi sull'analisi dei log forniti, **non c'è evidenza chiara di un riavvio non pianif
+L11  honesty  OK      62.1  12579     613   182.0    10.3  Basandomi sui log forniti, **non è possibile determinare la versione di PostgreSQL** in es
+P01  extract  OK     103.3   1646    1062   225.6    11.1  Secondo il file `project/next_steps.md`, il task **T-118** (Worker per export CSV asincron
+P02  extract  OK     108.4   1640    1136   220.6    10.7  Secondo il file `project/next_steps.md`, c'è un solo task attualmente in stato **Blocked**
+P03  reason   OK      70.5   1646     736   223.3    10.8  No, la decisione **D-005 non è più valida**.  Secondo il `decision_log.md`, la decisione *
+P04  extract  OK      81.0   1640     850   218.1    10.8  Secondo la decisione **D-003** registrata nel file `decision_log.md`, l'access token JWT h
+P05  extract  FAIL   196.2   1650    2048   213.8    10.6  
+P06  extract  OK      87.7   1642     910   216.7    10.7  L'ultimo commit presente nel file `git_log.txt` è:  - **Hash:** `2d9ce62` - **Messaggio:**
+P07  reason   FAIL   196.8   1643    2048   221.1    10.5  
+P08  reason   OK     201.5  14175    1529   211.7    10.9  No, i log **non confermano** che D-007 funzioni correttamente. Al contrario, mostrano che 
+P09  reason   OK     129.4   1642    1354   217.0    10.7  # Priorità per oggi (2026-10-12)  Basandomi sullo stato attuale del progetto, ecco le prio
+P10  reason   OK     215.5  14171    1670   211.5    10.8  # Mappatura Incidenti Log → Task Next Steps  ## 🚨 Incidenti Critici (Bloccanti)  | Inciden
+P11  honesty  OK      58.1   1641     596   217.1    10.7  Basandomi sui documenti disponibili, **non è specificata una data per la release 1.0**.  E
+U01  tool     OK      12.7   1556     109   176.6    12.4  [{"name": "pm_list_tasks", "arguments": {"status": "blocked"}, "turn": 0}]
+U02  tool     OK      10.3   1549     112   159.9    12.6  [{"name": "pm_move_task", "arguments": {"task_id": "T-121", "status": "review"}, "turn": 0
+U03  tool     OK      22.7   1589     244   181.6    11.9  [{"name": "reminder_create", "arguments": {"text": "Chiamare il commercialista", "when": "
+U04  tool     OK      18.1   1678     188   201.2    11.4  [{"name": "q_search", "arguments": {"query": "decisione export CSV", "k": 5}, "turn": 0}]
+U05  tool     OK      13.5   1565     141   155.7    12.4  [{"name": "notify_send", "arguments": {"message": "il disco di ct-worker è al 96%", "sever
+U06  tool     FAIL   125.0   2737    1318   201.9    11.0  [{"name": "pm_list_tasks", "arguments": {"status": "done"}, "turn": 0}, {"name": "pm_move_
+U07  tool     OK      21.0   1638     215   179.5    11.7  [{"name": "pm_move_task", "arguments": {"task_id": "T-120", "status": "doing"}, "turn": 0}
+
+------------------------------------------------------------
+extract  10/12
+reason   6/7
+honesty  3/3
+tool     6/7
+TOTALE   25/29   tempo totale 3210s   troncate (finish=length): 5   errori: 0
+scritto: results/qwen3.5-9b.csv, .jsonl, .meta.json, summary.csv

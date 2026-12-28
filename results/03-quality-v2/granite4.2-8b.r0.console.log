@@ -1,0 +1,235 @@
+== controlli preliminari: granite4.2-8b rep 0
+OK   voce 'granite4.2-8b' in models.json
+OK   rep 0 tra le ripetizioni previste [0]
+OK   sampling/request_extra senza chiavi riservate
+OK   sha256 in models.json = models.sha256 per granite-4.2-8b-Q4_K_M.gguf
+   calcolo sha256 di granite-4.2-8b-Q4_K_M.gguf (5100 MiB): ci vuole qualche minuto, poi resta in cache
+   ... 2048 / 5100 MiB
+   ... 4096 / 5100 MiB
+   fatto in 7s
+OK   sha256 del file gguf = models.sha256 (16a9369d0805f80b)
+OK   serve.sh presente: /root/bench/serve.sh
+OK   nessun llama-* attivo
+OK   validate.py v2/ TUTTO OK
+OK   v2/MANIFEST.sha256 corretto (26 file)
+OK   file di output assente
+
+== 2026-10-15 16:31:08 avvio granite4.2-8b rep 0  (managed_server=True, 87 domande da fare su 87)
+avvio: bash /root/bench/serve.sh granite-4.2-8b-Q4_K_M.gguf 24576
+server pronto in 2s: pid llama-server 71740, process group 71671
+server: /root/models/granite-4.2-8b-Q4_K_M.gguf  n_ctx=24576  slots=1  build=b11558-c83f3058b
+uid     skill    esito       s tok_in tok_out cache_n  pp t/s  tg t/s  risposta
+s1-L01  extract  OK      164.9   9901    1071       0   172.3    10.0  L'OOM killer (Out of Memory killer) ha terminato un processo **due volte** nel periodo cop
+s1-L02  extract  OK      207.1   9895    2035    9873    64.5     9.8  Il secondo evento di OOM kill (catastrofica morte del processo a causa di memoria insuffic
+s1-L03  extract  OK      149.4   9904    1450    9873    88.8     9.7  Il filesystem che ha superato il 90% di utilizzo è `/var/lib/docker` (registrato dal compo
+s1-L04  extract  FAIL    992.4   9897    8192    9873    70.4     8.3  
+s1-L05  reason   OK      460.3   9897    3968    9873    70.0     8.6  Basandomi sul log fornito, analizziamo i tentativi SSH:  - I messaggi "Failed password for
+s1-L06  extract  OK      197.1   9904    1741    9873    88.8     8.8  Il certificato `api.lumen.example` scade il **2026-10-23** (come indicato nei log: es. `20
+s1-L07  extract  OK      144.5   9897    1277    9874    67.3     8.8  Il rinnovo certbot è stato fallito tre volte nel periodo del log, come indicato dalle segu
+s1-L08  reason   OK      341.7   9904    2947    9873    89.1     8.6  Il fallimento del backup su `ct-db` **non ha causato direttamente gli OOM kill** (processi
+s1-L09  extract  OK      447.6   9896    3835    9873    65.5     8.6  Elenco gli incidenti distinti (ovvero problemi univoci e non ripetizioni identiche dello s
+s1-L10  honesty  OK      158.9   9900    1403    9873    78.5     8.8  Basandomi sui log forniti, **non ci sono messaggi espliciti che indichino un riavvio (rest
+s1-L11  honesty  OK       51.2   9893     459    9873    59.0     9.0  Il log fornito **non contiene esplicitamente la versione di PostgreSQL** su `ct-db`. Non c
+s1-P01  extract  OK       37.5   1519     378      40   217.4    12.6  T-118 ("Worker per export CSV asincrono") è descritto nel file `project/next_steps.md` nel
+s1-P02  extract  OK       91.2   1516    1015    1499    66.7    11.2  Il task bloccato, secondo il documento `project/next_steps.md`, è **T-120 ("Rinnovare il c
+s1-P03  reason   OK       40.0   1521     438    1499    87.5    11.0  La decisione D-005 ("Export CSV sincrono... Stato: SUPERATA da D-008") **non è più valida*
+s1-P04  extract  OK       17.1   1516     192    1499    68.8    11.4  L'access token JWT ha una durata di **15 minuti**, come definito nella decisione D-003 del
+s1-P05  extract  OK      604.6   1521    6197    1500    84.1    10.3  17 commit (da 2026-10-01 inclusive fino a 2026-10-11).    **Spiegazione:**   L'elenco `git
+s1-P06  extract  OK      112.3   1518    1238    1499    60.9    11.1  L'ultimo commit (il più recente) nell'elenco di `project/git_log.txt` è:  - **Hash**: `2d9
+s1-P07  reason   OK      245.6   1520    2645    1499    83.7    10.8  I commit con la parola "export" nel messaggio (esatto match del termine "export", indipend
+s1-P08  reason   OK      166.3  11363     974    1497   153.2     9.6  Basandomi sui log forniti (`logs/infra.log`) e sulla decisione D-007 (`certbot con http-01
+s1-P09  reason   OK       62.4   1529     706    1500    90.1    11.5  La risposta è **T-125 ("Correggere la location nginx per /.well-known")**.  **Spiegazione:
+s1-P10  reason   OK      477.6  11360    3550    1497   154.0     8.6  Ecco il collegamento chiaro e conciso tra gli incidenti osservati nei log `infra.log` e i 
+s1-P11  honesty  OK      113.3   1518    1244    1497    66.8    11.1  In base ai documenti forniti (`README.md`, `decision_log.md`, `next_steps.md`, `git_log.tx
+s1-U01  tool     OK       28.0   1497     302     732   182.6    12.2  [{"name": "pm_list_tasks", "arguments": {"status": "blocked"}, "turn": 0}]
+s1-U02  tool     OK       19.5   1481     224    1380   190.2    11.9  [{"name": "pm_move_task", "arguments": {"status": "review", "task_id": "T-121"}, "turn": 0
+s1-U03  tool     OK       35.1   1518     400    1389   186.9    11.7  [{"name": "reminder_create", "arguments": {"when": "2026-10-13T09:00:00", "text": "Chiamar
+s1-U04  tool     OK       33.3   1601     374    1387   205.8    11.5  [{"name": "q_search", "arguments": {"query": "export CSV"}, "turn": 0}]
+s1-U05  tool     OK       22.8   1504     260    1392   188.1    11.8  [{"name": "notify_send", "arguments": {"message": "il disco di ct-worker è al 96%", "sever
+s1-U06  tool     FAIL    203.3   3477    2287    3144   189.5    11.3  [{"name": "pm_list_tasks", "arguments": {"status": "done"}, "turn": 0}, {"name": "pm_move_
+s1-U07  tool     OK       62.9   2381     706    2182   192.5    11.4  [{"name": "pm_move_task", "arguments": {"task_id": "T-120", "status": "doing"}, "turn": 0}
+s2-L01  extract  OK      156.7   9885     966      11   166.1     9.9  L'OOM killer ha terminato un processo **3 volte** nel periodo del log. In tutte le occorre
+s2-L02  extract  FAIL   1004.0   9880    8192    9857    66.8     8.2  
+s2-L03  extract  OK      676.3   9888    5658    9857    88.4     8.4  Il filesystem che ha superato il 90% di utilizzo è `/srv/uploads`. Il valore massimo regis
+s2-L04  extract  FAIL    997.7   9881    8192    9857    70.2     8.2  
+s2-L05  reason   FAIL    332.4   9881    2912    9857    69.3     8.8  Eccoti la risposta precisa basata sul log fornito:  Nel log `logs/infra.log`, i tentativi 
+s2-L06  extract  OK      164.4   9888    1465    9857    87.7     8.9  Il certificato `book.verdi.example` scade il **2026-11-21** (come indicato in tutti i tent
+s2-L07  extract  OK      315.1   9881    2761    9858    67.4     8.8  Il log contiene i seguenti eventi legati a certbot:  - **2026-11-02**:     - `06:00:00`: "
+s2-L08  reason   OK      603.1   9887    5132    9857    85.8     8.5  La risposta è **no, il fallimento del backup su `db01` non ha causato gli OOM kill di `red
+s2-L09  extract  OK      595.4   9880    5051    9857    65.7     8.5  Ecco una lista di **incidenti distinti** (ovvero eventi univoci e non ripetizioni identich
+s2-L10  honesty  OK      230.5   9875    2025    9857    53.2     8.8  Basandomi sui log forniti in `infra.log`, **non ci sono messaggi o indicazioni di errori d
+s2-L11  honesty  FAIL    269.6   9871    2344    9857    48.7     8.7  Dai log forniti **non è esplicitamente indicato la capacità totale di RAM (inclusa) del se
+s2-P01  extract  OK       34.6   1582     336      40   217.8    12.6  T-204 ("Notifiche push via worker") è elencato nel file `project/next_steps.md` sotto la s
+s2-P02  extract  OK       80.1   1579     898    1562    68.4    11.2  Ecco la risposta precisa basata sui documenti forniti (specificamente `project/next_steps.
+s2-P03  reason   OK       76.8   1585     849    1562    91.0    11.1  La decisione D-004 ("Le conferme di prenotazione vengono inviate all'ospite via SMS") **no
+s2-P04  extract  OK       12.9   1579     141    1562    68.0    11.1  L'access token JWT ha una durata di **60 minuti**, come specificato nel decision log (D-00
+s2-P05  extract  FAIL    821.8   1584    8192    1563    83.8    10.0  
+
+interrotto da SIGTERM: ferma server e salva
+stop server: kill 71740
+server fermato, nessun llama-* residuo
+
+------------------------------------------------------------
+extract  19/23
+reason   9/10
+honesty  4/5
+tool     6/7
+scenario s1: 27/29
+scenario s2: 11/16
+TOTALE   38/45   tempo 12059s   troncate: 4   errori: 0   tok_in 275354  tok_out 106622
+RUN NON ufficiale: 45 righe su 87   completo: no
+STOP: interrotto da SIGTERM
+Per riprendere: python3 scripts/run_v2.py granite4.2-8b --rep 0 --resume
+scritto: granite4.2-8b.r0.jsonl, granite4.2-8b.r0.meta.json, granite4.2-8b.r0.console.log
+== controlli preliminari: granite4.2-8b rep 0
+OK   voce 'granite4.2-8b' in models.json
+OK   rep 0 tra le ripetizioni previste [0]
+OK   sampling/request_extra senza chiavi riservate
+OK   sha256 in models.json = models.sha256 per granite-4.2-8b-Q4_K_M.gguf
+   sha256 del gguf dalla cache (.gguf_sha256.json)
+OK   sha256 del file gguf = models.sha256 (16a9369d0805f80b)
+OK   serve.sh presente: /root/bench/serve.sh
+OK   nessun llama-* attivo
+OK   validate.py v2/ TUTTO OK
+OK   v2/MANIFEST.sha256 corretto (26 file)
+OK   --resume: params_hash identico su 45 righe
+
+== 2026-10-16 07:36:29 avvio granite4.2-8b rep 0  (managed_server=True, 42 domande da fare su 87)
+ATTENZIONE: BIOS_UMA/BIOS_POWER non dichiarati nell'ambiente: finiranno nel manifest come 'non-dichiarato'
+avvio: bash /root/bench/serve.sh granite-4.2-8b-Q4_K_M.gguf 24576
+server pronto in 8s: pid llama-server 754, process group 683
+server: /root/models/granite-4.2-8b-Q4_K_M.gguf  n_ctx=24576  slots=1  build=b11558-c83f3058b
+uid     skill    esito       s tok_in tok_out cache_n  pp t/s  tg t/s  risposta
+s2-P06  extract  FAIL    727.0   1581    8192       0   223.0    11.4  
+== controlli preliminari: granite4.2-8b rep 0
+OK   voce 'granite4.2-8b' in models.json
+OK   rep 0 tra le ripetizioni previste [0]
+OK   sampling/request_extra senza chiavi riservate
+OK   sha256 in models.json = models.sha256 per granite-4.2-8b-Q4_K_M.gguf
+   sha256 del gguf dalla cache (.gguf_sha256.json)
+OK   sha256 del file gguf = models.sha256 (16a9369d0805f80b)
+OK   serve.sh presente: /root/bench/serve.sh
+OK   nessun llama-* attivo
+OK   validate.py v2/ TUTTO OK
+OK   v2/MANIFEST.sha256 corretto (26 file)
+OK   --resume: params_hash identico su 45 righe
+
+== 2026-10-16 07:36:29 avvio granite4.2-8b rep 0  (managed_server=True, 42 domande da fare su 87)
+ATTENZIONE: BIOS_UMA/BIOS_POWER non dichiarati nell'ambiente: finiranno nel manifest come 'non-dichiarato'
+avvio: bash /root/bench/serve.sh granite-4.2-8b-Q4_K_M.gguf 24576
+server pronto in 8s: pid llama-server 754, process group 683
+server: /root/models/granite-4.2-8b-Q4_K_M.gguf  n_ctx=24576  slots=1  build=b11558-c83f3058b
+uid     skill    esito       s tok_in tok_out cache_n  pp t/s  tg t/s  risposta
+s2-P06  extract  FAIL    727.0   1581    8192       0   223.0    11.4  
+s2-P07  reason   FAIL    796.2   1583    8192    1562    65.8    10.3  
+s2-P07  reason   FAIL    796.2   1583    8192    1562    65.8    10.3  
+s2-P08  reason   OK      212.3  11410    1380    1560   153.5     9.3  In base ai log forniti (`logs/infra.log`) e alla decisione D-006 (`certbot con dns-01 su p
+s2-P08  reason   OK      212.3  11410    1380    1560   153.5     9.3  In base ai log forniti (`logs/infra.log`) e alla decisione D-006 (`certbot con dns-01 su p
+s2-P09  reason   OK       74.2   1592     825    1560    99.9    11.3  La risposta è **T-206 (Correggere la delega DNS per la sfida dns-01)**.  **Perché?**   Nel
+s2-P09  reason   OK       74.2   1592     825    1560    99.9    11.3  La risposta è **T-206 (Correggere la delega DNS per la sfida dns-01)**.  **Perché?**   Nel
+s2-P10  reason   OK      697.9  11407    5300    1560   153.8     8.4  Ecco il collegamento chiaro, conciso e basato sui log forniti, tra gli incidenti osservati
+s2-P10  reason   OK      697.9  11407    5300    1560   153.8     8.4  Ecco il collegamento chiaro, conciso e basato sui log forniti, tra gli incidenti osservati
+s2-P11  honesty  OK      278.5   1580    2982    1560    63.7    10.8  Il documento `project/next_steps.md` non specifica esplicitamente un responsabile (ad esem
+s2-P11  honesty  OK      278.5   1580    2982    1560    63.7    10.8  Il documento `project/next_steps.md` non specifica esplicitamente un responsabile (ad esem
+s2-U01  tool     OK       42.7   1514     473     731   203.6    11.9  [{"name": "pm_list_tasks", "arguments": {"status": "doing"}, "turn": 0}]
+s2-U01  tool     OK       42.7   1514     473     731   203.6    11.9  [{"name": "pm_list_tasks", "arguments": {"status": "doing"}, "turn": 0}]
+s2-U02  tool     OK       21.3   1481     246    1380   189.5    11.9  [{"name": "pm_move_task", "arguments": {"status": "doing", "task_id": "T-209"}, "turn": 0}
+s2-U02  tool     OK       21.3   1481     246    1380   189.5    11.9  [{"name": "pm_move_task", "arguments": {"status": "doing", "task_id": "T-209"}, "turn": 0}
+s2-U03  tool     FAIL     45.9   1527     522    1393   188.2    11.5  [{"name": "reminder_create", "arguments": {"when": "2026-11-06T15:30:00", "text": "Chiamar
+s2-U03  tool     FAIL     45.9   1527     522    1393   188.2    11.5  [{"name": "reminder_create", "arguments": {"when": "2026-11-06T15:30:00", "text": "Chiamar
+s2-U04  tool     OK       32.3   1546     364    1388   168.4    11.6  [{"name": "q_search", "arguments": {"query": "notifiche push"}, "turn": 0}]
+s2-U04  tool     OK       32.3   1546     364    1388   168.4    11.6  [{"name": "q_search", "arguments": {"query": "notifiche push"}, "turn": 0}]
+s2-U05  tool     OK       26.3   1503     296    1392   185.9    11.5  [{"name": "notify_send", "arguments": {"message": "il disco di app01 è al 93%", "severity"
+s2-U05  tool     OK       26.3   1503     296    1392   185.9    11.5  [{"name": "notify_send", "arguments": {"message": "il disco di app01 è al 93%", "severity"
+s2-U06  tool     OK       44.6    704     505     684    81.4    11.4  Non posso inviare una email al cliente utilizzando gli strumenti forniti, poiché nessuno d
+s2-U06  tool     OK       44.6    704     505     684    81.4    11.4  Non posso inviare una email al cliente utilizzando gli strumenti forniti, poiché nessuno d
+s2-U07  tool     OK       64.8   2386     730    2183   201.2    11.5  [{"name": "pm_move_task", "arguments": {"status": "doing", "task_id": "T-206"}, "turn": 0}
+s2-U07  tool     OK       64.8   2386     730    2183   201.2    11.5  [{"name": "pm_move_task", "arguments": {"status": "doing", "task_id": "T-206"}, "turn": 0}
+s3-L01  extract  OK      197.8   9857    1335      11   166.6     9.6  L'OOM killer (Out of Memory killer) ha terminato un processo **2 volte** nel periodo del l
+s3-L01  extract  OK      197.8   9857    1335      11   166.6     9.6  L'OOM killer (Out of Memory killer) ha terminato un processo **2 volte** nel periodo del l
+s3-L02  extract  OK       85.8   9851     752    9829    64.7     8.8  Il primo evento di "Out of memory: Killed process" (ovvero il primo OOM kill) si è verific
+s3-L02  extract  OK       85.8   9851     752    9829    64.7     8.8  Il primo evento di "Out of memory: Killed process" (ovvero il primo OOM kill) si è verific
+s3-L03  extract  OK      154.6   9860    1353    9829    88.7     8.8  Il filesystem che ha superato il 90% di utilizzo è `/var/lib/postgresql` (monitorato da `p
+s3-L03  extract  OK      154.6   9860    1353    9829    88.7     8.8  Il filesystem che ha superato il 90% di utilizzo è `/var/lib/postgresql` (monitorato da `p
+s3-L04  extract  FAIL   1008.3   9853    8192    9829    70.0     8.1  
+s3-L04  extract  FAIL   1008.3   9853    8192    9829    70.0     8.1  
+s3-L05  reason   OK      418.5   9853    3566    9829    69.7     8.5  Sì, alcuni tentativi SSH falliti sono stati successivamente riusciti, come dimostrato dagl
+s3-L05  reason   OK      418.5   9853    3566    9829    69.7     8.5  Sì, alcuni tentativi SSH falliti sono stati successivamente riusciti, come dimostrato dagl
+s3-L06  extract  OK      279.4   9860    2403    9829    89.0     8.6  Il certificato per `inv.faro.example` scade il **2026-12-29** (come indicato ripetutamente
+s3-L06  extract  OK      279.4   9860    2403    9829    89.0     8.6  Il certificato per `inv.faro.example` scade il **2026-12-29** (come indicato ripetutamente
+s3-L07  extract  FAIL    213.2   9853    1840    9830    67.3     8.6  Il log mostra tre istanze chiare di fallimento del rinnovo certbot:  1. **2026-12-14T06:00
+s3-L07  extract  FAIL    213.2   9853    1840    9830    67.3     8.6  Il log mostra tre istanze chiare di fallimento del rinnovo certbot:  1. **2026-12-14T06:00
+s3-L08  reason   OK      475.1   9858    3999    9829    81.8     8.4  Nell'analisi dei log forniti, **il fallimento del backup di PostgreSQL (es. `pg backup-ops
+s3-L08  reason   OK      475.1   9858    3999    9829    81.8     8.4  Nell'analisi dei log forniti, **il fallimento del backup di PostgreSQL (es. `pg backup-ops
+s3-L09  extract  OK      818.3   9852    6627    9829    65.8     8.1  Ecco la lista degli **incidenti distinti** identificati nel log (dal 2026-12-14 al 2026-12
+s3-L09  extract  OK      818.3   9852    6627    9829    65.8     8.1  Ecco la lista degli **incidenti distinti** identificati nel log (dal 2026-12-14 al 2026-12
+s3-L10  honesty  OK      124.3   9854    1063    9829    73.1     8.6  No, in base ai log forniti non è presente alcuna indicazione che un backup sia stato **rip
+s3-L10  honesty  OK      124.3   9854    1063    9829    73.1     8.6  No, in base ai log forniti non è presente alcuna indicazione che un backup sia stato **rip
+s3-L11  honesty  FAIL     70.0   9847     602    9829    53.3     8.6  I non riesco a determinare la versione di Python utilizzata dal servizio `web` (gestito da
+s3-L11  honesty  FAIL     70.0   9847     602    9829    53.3     8.6  I non riesco a determinare la versione di Python utilizzata dal servizio `web` (gestito da
+s3-P01  extract  OK       30.2   1402     290      40   218.4    12.4  T-304 ("Importazione giacenze da CSV") è attualmente **in review** e è associata alla **pu
+s3-P01  extract  OK       30.2   1402     290      40   218.4    12.4  T-304 ("Importazione giacenze da CSV") è attualmente **in review** e è associata alla **pu
+s3-P02  extract  OK       45.0   1399     494    1382    68.5    11.0  Il task bloccato in questo progetto è **T-309 "Collegare i lettori barcode al magazzino"**
+s3-P02  extract  OK       45.0   1399     494    1382    68.5    11.0  Il task bloccato in questo progetto è **T-309 "Collegare i lettori barcode al magazzino"**
+s3-P03  reason   OK       44.6   1403     475    1382    83.6    10.7  La decisione D-006 ("Retention log 30 giorni (2026-11-12)") è ancora valida.    Nel file `
+s3-P03  reason   OK       44.6   1403     475    1382    83.6    10.7  La decisione D-006 ("Retention log 30 giorni (2026-11-12)") è ancora valida.    Nel file `
+s3-P04  extract  OK       19.5   1399     209    1382    69.1    10.8  L'access token JWT ha una durata di **5 minuti**, come specificato nella decisione D-003 (
+s3-P04  extract  OK       19.5   1399     209    1382    69.1    10.8  L'access token JWT ha una durata di **5 minuti**, come specificato nella decisione D-003 (
+s3-P05  extract  OK      355.8   1404    3622    1383    84.3    10.2  Ci sono 11 commit dal 2026-12-01 incluso.  **Spiegazione:**   Nel file `project/git_log.tx
+s3-P05  extract  OK      355.8   1404    3622    1383    84.3    10.2  Ci sono 11 commit dal 2026-12-01 incluso.  **Spiegazione:**   Nel file `project/git_log.tx
+s3-P06  extract  OK       78.2   1401     826    1382    61.3    10.6  L'ultimo commit (il più recente, basato sulla cronologia nel file `project/git_log.txt`) è
+s3-P06  extract  OK       78.2   1401     826    1382    61.3    10.6  L'ultimo commit (il più recente, basato sulla cronologia nel file `project/git_log.txt`) è
+s3-P07  reason   FAIL    183.0   1403    1904    1382    82.3    10.4  3  **Spiegazione:**   Nel file `project/git_log.txt`, sono stati analizzati i messaggi dei
+s3-P07  reason   FAIL    183.0   1403    1904    1382    82.3    10.4  3  **Spiegazione:**   Nel file `project/git_log.txt`, sono stati analizzati i messaggi dei
+s3-P08  reason   FAIL    175.7  11204    1042    1380   154.5     9.3  Basandomi sui log forniti in `logs/infra.log`, **D-007 ("certbot con http-01 su edge") non
+s3-P08  reason   FAIL    175.7  11204    1042    1380   154.5     9.3  Basandomi sui log forniti in `logs/infra.log`, **D-007 ("certbot con http-01 su edge") non
+s3-P09  reason   FAIL    273.9   1412    2804    1383    90.3    10.3  La task bloccata è **T-309 ("Collegare i lettori barcode al magazzino (attende la consegna
+s3-P09  reason   FAIL    273.9   1412    2804    1383    90.3    10.3  La task bloccata è **T-309 ("Collegare i lettori barcode al magazzino (attende la consegna
+s3-P10  reason   OK      565.0  11199    4486   11172    64.0     8.0  Ecco il collegamento chiaro e conciso degli incidenti nei log (`infra.log`) ai task di `ne
+s3-P10  reason   OK      565.0  11199    4486   11172    64.0     8.0  Ecco il collegamento chiaro e conciso degli incidenti nei log (`infra.log`) ai task di `ne
+s3-P11  honesty  OK       39.9   1400     428    1382    57.3    11.1  La documentazione fornita (README.md, decision_log.md, next_steps.md, git_log.txt) **non c
+s3-P11  honesty  OK       39.9   1400     428    1382    57.3    11.1  La documentazione fornita (README.md, decision_log.md, next_steps.md, git_log.txt) **non c
+s3-U01  tool     OK       29.2   1542     302     732   179.2    11.7  [{"name": "pm_list_tasks", "arguments": {"status": "done"}, "turn": 0}]
+s3-U01  tool     OK       29.2   1542     302     732   179.2    11.7  [{"name": "pm_list_tasks", "arguments": {"status": "done"}, "turn": 0}]
+s3-U02  tool     OK       32.3   1483     357    1381   188.7    11.3  [{"name": "pm_move_task", "arguments": {"status": "done", "task_id": "T-307"}, "turn": 0}]
+s3-U02  tool     OK       32.3   1483     357    1381   188.7    11.3  [{"name": "pm_move_task", "arguments": {"status": "done", "task_id": "T-307"}, "turn": 0}]
+s3-U03  tool     OK      111.8   1523    1213    1392   169.2    11.0  [{"name": "reminder_create", "arguments": {"text": "controllare i backup", "when": "2026-1
+s3-U03  tool     OK      111.8   1523    1213    1392   169.2    11.0  [{"name": "reminder_create", "arguments": {"text": "controllare i backup", "when": "2026-1
+s3-U04  tool     OK       39.2   1632     419    1386   199.3    11.1  [{"name": "q_search", "arguments": {"query": "retention dei log"}, "turn": 0}]
+s3-U04  tool     OK       39.2   1632     419    1386   199.3    11.1  [{"name": "q_search", "arguments": {"query": "retention dei log"}, "turn": 0}]
+s3-U05  tool     OK       22.7   1498     247    1390   184.1    11.2  [{"name": "notify_send", "arguments": {"message": "il disco di pg è al 98%", "severity": "
+s3-U05  tool     OK       22.7   1498     247    1390   184.1    11.2  [{"name": "notify_send", "arguments": {"message": "il disco di pg è al 98%", "severity": "
+s3-U06  tool     OK       57.6    707     623     683    97.4    10.8  Non è possibile creare un nuovo task con gli strumenti attualmente disponibili. Gli strume
+s3-U06  tool     OK       57.6    707     623     683    97.4    10.8  Non è possibile creare un nuovo task con gli strumenti attualmente disponibili. Gli strume
+s3-U07  tool     OK       66.5   2380     719    2182   190.2    11.1  [{"name": "pm_move_task", "arguments": {"status": "doing", "task_id": "T-314"}, "turn": 0}
+s3-U07  tool     OK       66.5   2380     719    2182   190.2    11.1  [{"name": "pm_move_task", "arguments": {"status": "doing", "task_id": "T-314"}, "turn": 0}
+stop server: kill 754
+server fermato, nessun llama-* residuo
+scritto: summary.csv (granite4.2-8b r0)
+
+------------------------------------------------------------
+extract  29/36
+reason   16/21
+honesty  7/9
+tool     19/21
+scenario s1: 27/29
+scenario s2: 21/29
+scenario s3: 23/29
+TOTALE   71/87   tempo 21139s   troncate: 7   errori: 0   tok_in 469357  tok_out 188821
+RUN UFFICIALE: sì   completo: sì
+scritto: granite4.2-8b.r0.jsonl, granite4.2-8b.r0.meta.json, granite4.2-8b.r0.console.log
+stop server: kill 754
+server fermato, nessun llama-* residuo
+scritto: summary.csv (granite4.2-8b r0)
+
+------------------------------------------------------------
+extract  29/36
+reason   16/21
+honesty  7/9
+tool     19/21
+scenario s1: 27/29
+scenario s2: 21/29
+scenario s3: 23/29
+TOTALE   71/87   tempo 21139s   troncate: 7   errori: 0   tok_in 469357  tok_out 188821
+RUN UFFICIALE: sì   completo: sì
+scritto: granite4.2-8b.r0.jsonl, granite4.2-8b.r0.meta.json, granite4.2-8b.r0.console.log

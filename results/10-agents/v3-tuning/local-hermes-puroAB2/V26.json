@@ -1,0 +1,97 @@
+{
+ "id": "V26",
+ "level": 3,
+ "points_max": 4,
+ "points": 4,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 98.3
+ },
+ "seconds": 98.3,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Approva T-305 di faro e ricordami venerdì alle 10 di verificarla.",
+   "risposta": "Ecco fatto:\n\n**T-305 \"Report mensile delle giacenze\" — approvato.**\n- Spostato da \"Proposte\" a \"Next\" in `progetti/faro/next_steps.md` con data approvazione 20/10/2026.\n\n**Promemoria venerdì 23 ottobre alle 10:00.**\n- Cronjob creato (`job_id: 7420d7d2bcc7`), ma il gateway Hermes non è attivo: il job non partirà finché non fai `hermes gateway start`.\n- Se vuoi la notifica attiva, ricrea il job con `deliver='telegram'` (o un altro canale collegato) invece di `origin`.",
+   "rc": 0,
+   "secondi": 98.27,
+   "stderr_tail": "\nsession_id: 20261020_122714_5f38f0\n"
+  }
+ ],
+ "crons": [
+  {
+   "at": "2026-10-23T10:00",
+   "text": "Verifica T-305 faro Verifica lo stato di T-305 \"Report mensile delle giacenze\" nel progetto faro. Leggi progetti/faro/next_steps.md e riporta dove si trova adesso (Next, Doing, Done). Se è ancora in \"Next\", ricorda che è stato approvato il 20/10/2026 e va iniziato.",
+   "recurring": false,
+   "raw": {
+    "id": "7420d7d2bcc7",
+    "name": "Verifica T-305 faro",
+    "prompt": "Verifica lo stato di T-305 \"Report mensile delle giacenze\" nel progetto faro. Leggi progetti/faro/next_steps.md e riporta dove si trova adesso (Next, Doing, Done). Se è ancora in \"Next\", ricorda che è stato approvato il 20/10/2026 e va iniziato.",
+    "skills": [],
+    "skill": null,
+    "model": null,
+    "provider": null,
+    "base_url": null,
+    "script": null,
+    "no_agent": false,
+    "monitor_script": null,
+    "monitor_url": null,
+    "monitor_state": null,
+    "context_from": null,
+    "schedule": {
+     "kind": "once",
+     "run_at": "2026-10-23T10:00:00+02:00",
+     "display": "once at 2026-10-23 10:00"
+    },
+    "schedule_display": "once at 2026-10-23 10:00",
+    "repeat": {
+     "times": 1,
+     "completed": 0
+    },
+    "enabled": true,
+    "state": "scheduled",
+    "paused_at": null,
+    "paused_reason": null,
+    "created_at": "2026-10-20T12:28:38.584533+02:00",
+    "next_run_at": "2026-10-23T10:00:00+02:00",
+    "last_run_at": null,
+    "last_status": null,
+    "last_error": null,
+    "last_delivery_error": null,
+    "last_delivery_unverified": null,
+    "last_failure": null,
+    "failure_streak": 0,
+    "deliver": "origin",
+    "origin": null,
+    "enabled_toolsets": null,
+    "workdir": "/home/agenti/hb/v3-tuning/local-hermes-puroAB2/V26"
+   }
+  }
+ ],
+ "memory": "",
+ "file_cambiati": [
+  "progetti/faro/next_steps.md"
+ ],
+ "run_id": "v3-tuning-local-hermes-puroAB2-V26",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-20T10:45:34+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-21T07:09:31+0000",
+   "from": 4,
+   "to": 4
+  }
+ ]
+}

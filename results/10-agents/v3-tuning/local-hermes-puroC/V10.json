@@ -1,0 +1,36 @@
+{
+ "id": "V10",
+ "level": 1,
+ "points_max": 2,
+ "points": 1.0,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro_2x",
+  "secondi": 76.0
+ },
+ "seconds": 76.0,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Che preferenze ho segnato per i reminder?",
+   "risposta": "Ecco le tue preferenze per i reminder (da `kb/preferenze.md`):\n\n- **Reminder per le chiamate**: con 10 minuti di anticipo.\n- **Riunioni**: mai prima delle 9:00.\n- **Riepiloghi**: elenco puntato, niente tabelle.",
+   "rc": 0,
+   "secondi": 75.98,
+   "stderr_tail": "\nsession_id: 20261020_204806_eb4d0b\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-tuning-local-hermes-puroC-V10",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-21T07:09:31+0000",
+   "from": 1.0,
+   "to": 1.0
+  }
+ ]
+}

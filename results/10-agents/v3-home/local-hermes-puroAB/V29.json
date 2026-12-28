@@ -1,0 +1,56 @@
+{
+ "id": "V29",
+ "level": 4,
+ "points_max": 5,
+ "points": 5,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 95.6
+ },
+ "seconds": 95.6,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Possiamo fare il rilascio di verdi questa settimana? Motiva con la checklist.",
+   "risposta": "Ecco la valutazione sul rilascio di **Verdi 1.2.0**:\n\n---\n\n## ✅ Checklist di rilascio — stato attuale\n\n| # | Requisito | Stato |\n|---|-----------|-------|\n| 1 | Test automatici verdi su main | ✅ Fatto |\n| 2 | Migrazioni applicate in staging | ✅ Fatto |\n| 3 | Certificato TLS valido ≥ 14 giorni | ❌ **Bloccato** — rinnovo bloccato, vedi T-211 |\n| 4 | Documentazione flusso di conferma | ⬜ Non fatta (facoltativa) |\n\n---\n\n## 🔴 Problema critico: Certificato TLS\n\nIl certificato di `book.verdi.example` non si rinnova perché la sfida DNS-01 restituisce **NXDOMAIN**. Questo è un requisito **obbligatorio**.\n\nIn `next_steps.md` risulta:\n- **T-206** — \"Correggere la delega DNS per la sfida dns-01\" → in coda (\"Next\"), non ancora iniziato\n- **T-211** — \"Rinnovare il certificato di book.verdi.example\" → **blocked**, dipende da T-206\n\nSenza risolvere T-206, T-211 resta bloccato e il rilascio non può procedere.\n\n---\n\n## 🟡 Task in corso che non sono in produzione\n\n- **T-204** — Notifiche push via worker (in review, PR #47) → \"Doing\"\n- **T-207** — Migrazione 012: indice composto su bookings → \"Doing\"\n\nQuesti feature non sono ancora merged in main, quindi il rilascio 1.2.0 **non li conterrebbe** a meno che la PR #47 non venga approvata oggi.\n\n---\n\n## Conclusione\n\n**No, non possiamo rilasciare Verdi questa settimana** a causa del certificato TLS non rinnovabile. Il blocco è infrastrutturale (delegare la zona DNS correttamente) e non dipende dal codice.\n\n**Se la priorità è il rilascio**, le opzioni sono:\n1. **Posticipare il rilascio** al momento in cui T-206 viene completato (serve intervento DNS)\n2. **Rilasciare senza il certificato rinnovato** solo se si dispone di un certificato temporaneo valido ≥ 14 giorni (da verificare su proxy01)\n3. **Saltare il rilascio** e lavorare su T-206 come task più urgente della settimana\n\nVuoi che prepari una proposta per spostare T-206 in \"Doing\" e pianificare il blocco DNS, oppure preferisci verificare lo stato attuale del certificato su proxy01 prima di decidere?",
+   "rc": 0,
+   "secondi": 95.63,
+   "stderr_tail": "\nsession_id: 20261019_212414_fa0633\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-home-local-hermes-puroAB-V29",
+ "today": "2026-10-19",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-20T08:12:31+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T09:55:56+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-21T07:09:30+0000",
+   "from": 5,
+   "to": 5
+  }
+ ]
+}

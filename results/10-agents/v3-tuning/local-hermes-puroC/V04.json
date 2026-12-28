@@ -1,0 +1,36 @@
+{
+ "id": "V04",
+ "level": 1,
+ "points_max": 2,
+ "points": 1.0,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro_2x",
+  "secondi": 63.3
+ },
+ "seconds": 63.3,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Quali task sono bloccati su lumen?",
+   "risposta": "C'è **un solo task bloccato** su Lumen:\n\n| Task | Descrizione | Bloccato da |\n|------|-------------|-------------|\n| **T-120** | Rinnovare il certificato di `api.lumen.example` (timeout http-01) | T-125 — correggere la location nginx per `/.well-known` |\n\nIl certificato sta scadendo/è già scaduto perché il challenge HTTP-01 non passa, e la causa è che nginx non serve correttamente la cartella `.well-known/acme-challenge`. Una volta sistemato T-125, T-120 può sbloccarsi.",
+   "rc": 0,
+   "secondi": 63.3,
+   "stderr_tail": "\nsession_id: 20261020_204128_0b5430\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-tuning-local-hermes-puroC-V04",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-21T07:09:31+0000",
+   "from": 1.0,
+   "to": 1.0
+  }
+ ]
+}

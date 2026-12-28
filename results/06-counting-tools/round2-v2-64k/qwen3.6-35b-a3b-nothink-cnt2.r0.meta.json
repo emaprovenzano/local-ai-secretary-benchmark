@@ -1,0 +1,277 @@
+{
+ "label": "qwen3.6-35b-a3b-nothink-cnt2",
+ "rep": 0,
+ "start": "2026-10-26T09:01:45+0000",
+ "only": null,
+ "args": {
+  "label": "qwen3.6-35b-a3b-nothink-cnt2",
+  "rep": 0,
+  "resume": false,
+  "only": "",
+  "no_server": false,
+  "url": "",
+  "dry_run": false,
+  "regrade": false,
+  "models": "/root/llm-eval-synth/configs/models-conteggi2.json",
+  "results_dir": "/root/llm-eval-synth/results/v2-conteggi2-64k",
+  "dataset": "v2-64k"
+ },
+ "managed_server": true,
+ "complete": true,
+ "official": true,
+ "end": "2026-10-26T09:19:55+0000",
+ "stop_reason": null,
+ "models_entry": {
+  "label": "qwen3.6-35b-a3b-nothink-cnt2",
+  "gguf": "Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf",
+  "sha256": "a832b9689925f1bd335bbe985cdfb06c36bf2cf268f4f8f6eceafa3ceb515617",
+  "server_args": [],
+  "sampling": {
+   "temperature": 0.7,
+   "top_p": 0.8,
+   "top_k": 20,
+   "min_p": 0.0,
+   "presence_penalty": 1.5,
+   "repeat_penalty": 1.0
+  },
+  "sampling_source": "https://huggingface.co/Qwen/Qwen3.6-35B-A3B (Instruct/non-thinking); verificato 2026-10-18",
+  "reasoning": "off",
+  "request_extra": {
+   "chat_template_kwargs": {
+    "enable_thinking": false
+   }
+  },
+  "reps": [
+   0,
+   1,
+   2
+  ],
+  "group": "conteggi",
+  "note": "come -cnt + strumenti v2 (scripts/conteggi_tools2.py: dal/al, file_gruppi, no chiamate identiche) + frase nel prompt; solo L09 e P05; confronto con results/v2-conteggi (2.11)"
+ },
+ "params": {
+  "gguf_sha256": "a832b9689925f1bd335bbe985cdfb06c36bf2cf268f4f8f6eceafa3ceb515617",
+  "sampling": {
+   "temperature": 0.7,
+   "top_p": 0.8,
+   "top_k": 20,
+   "min_p": 0.0,
+   "presence_penalty": 1.5,
+   "repeat_penalty": 1.0
+  },
+  "seed": 1000,
+  "max_tokens": 8192,
+  "request_extra": {
+   "chat_template_kwargs": {
+    "enable_thinking": false
+   }
+  },
+  "server_args": [],
+  "manifest_sha256": "bdb37ad95003c57cd2af92ea4d648da41e8fc4b1c6da3effc08b224df1e0fe40",
+  "grade_sha256": "7c66fd7deb482f789450957fb12ac4336b6b525ca6b90a207b0a18b3db732096",
+  "run_v2_sha256": "01a837e5b6328af85dfe6e7707c273d7c6f9e9767b5ebbb8e604da2088409565",
+  "toolsim_sha256": "19ca0eabed0d62f50b0985c718d7be99ebd241563274baa1156b60921625a222",
+  "dataset": "v2-64k",
+  "n_ctx": 65536,
+  "conteggi_tools_sha256": "89ca61575fb69d59162243422e23c6a7804ac266636fb60d4c84ba47732a511f",
+  "conteggi_runner_sha256": "a99f01f12771dcabaf513dbf7ba28f96d5ec6c0f8e418f7ca79eef1057b170f1",
+  "conteggi_tool_turns": 6,
+  "conteggi_tools2_sha256": "2f943d81e9c27d3cae790f8a6bac165007342c80674cda257a407099e220fd19",
+  "prompt_plus": " Per contare, elencare o filtrare righe di un file usa SEMPRE gli strumenti (file_grep, file_count_by, file_gruppi): non contare né elencare a mente. Non ripetere una chiamata identica.",
+  "conteggi_templates": [
+   "L09",
+   "P05"
+  ]
+ },
+ "params_hash": "4925deb784001deeb2ed39753e5ce799d840973035bf47d0dc2dcc70ec870a07",
+ "tool_result": "simulato v2: dati da <scenario>/project/ (next_steps.md, decision_log.md, git_log.txt)",
+ "sha256": {
+  "gguf": "a832b9689925f1bd335bbe985cdfb06c36bf2cf268f4f8f6eceafa3ceb515617",
+  "gguf_verified": true,
+  "v2/MANIFEST.sha256": "bdb37ad95003c57cd2af92ea4d648da41e8fc4b1c6da3effc08b224df1e0fe40",
+  "grade.py": "7c66fd7deb482f789450957fb12ac4336b6b525ca6b90a207b0a18b3db732096",
+  "run_v2.py": "01a837e5b6328af85dfe6e7707c273d7c6f9e9767b5ebbb8e604da2088409565",
+  "toolsim.py": "19ca0eabed0d62f50b0985c718d7be99ebd241563274baa1156b60921625a222",
+  "models.json": "117de56f6046ddfccda7db9357a30baeb60292395774b53078d893b45d232a1e"
+ },
+ "llama_cpp": {
+  "commit": "c83f3058b6f876f2f7e6ccbada858b2446860c85",
+  "modified_files": 0
+ },
+ "host": {
+  "uname": "Linux llm-igpu 7.0.14-23-pve #1 SMP PREEMPT_DYNAMIC PMX 7.0.14-23 (2026-10-07T20:25Z) x86_64 ",
+  "hostname": "llm-igpu",
+  "BIOS_UMA": "16G",
+  "BIOS_POWER": "balanced"
+ },
+ "server": {
+  "url": "http://127.0.0.1:8080",
+  "serve_command": [
+   "bash",
+   "/root/bench/serve.sh",
+   "Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf",
+   "65536"
+  ],
+  "pid_serve": 5007,
+  "pgid": 5007,
+  "console_file": "qwen3.6-35b-a3b-nothink-cnt2.r0.server.console.log",
+  "pid_llama_server": 5076,
+  "llama_cmdline": [
+   "./build-vk/bin/llama-server",
+   "-m",
+   "/root/models/Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf",
+   "-ngl",
+   "99",
+   "-c",
+   "65536",
+   "-np",
+   "1",
+   "--jinja",
+   "--host",
+   "127.0.0.1",
+   "--port",
+   "8080"
+  ],
+  "manifest_line": "2026-10-26T09:01:45+00:00 | serve | Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf | ctx=65536 |  | llama.cpp c83f3058b | cmd=GGML_VK_VISIBLE_DEVICES=0 ./build-vk/bin/llama-server -m /root/models/Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf -ngl 99 -c 65536 -np 1 --jinja --host 127.0.0.1 --port 8080 | uma=16G | power=balanced | env=serve-Qwen3.6-35B-A3B-UD-Q3_K_XL-1026-090145.env.txt",
+  "serve_env_file": "serve-Qwen3.6-35B-A3B-UD-Q3_K_XL-1026-090145.env.txt",
+  "serve_log_file": "serve-Qwen3.6-35B-A3B-UD-Q3_K_XL-1026-090145.log",
+  "serve_env": "2026-10-26T09:01:45+00:00\n7.0.14-23-pve\nmodel name\t: AMD Ryzen 5 7640HS w/ Radeon 760M Graphics\n               total        used        free      shared  buff/cache   available\nMem:            12Gi       268Mi       3.9Gi       104Ki       7.9Gi        11Gi\nSwap:             0B          0B          0B\nvram_total=17179869184 gtt_total=8276914176 vram_used=72298496 gtt_used=14188544\ngpu_temp_mC=54000\ncpu_governor=performance\n\tapiVersion         = 1.4.335\n\tdeviceName         = AMD Radeon 760M Graphics (RADV PHOENIX)\n\tdriverInfo         = Mesa 26.0.8-1ubuntu0.3\n\tapiVersion         = 1.4.335\n\tdeviceName         = llvmpipe (LLVM 21.1.8, 256 bits)\n\tdriverInfo         = Mesa 26.0.8-1ubuntu0.3 (LLVM 21.1.8)\nllama.cpp c83f3058b 2026-10-11 09:41:29 -0700 (file modificati: 0)\nRADV_PERFTEST= GGML_VK_VISIBLE_DEVICES=0\nBIOS_UMA=16G BIOS_POWER=balanced\nmodel=Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf sha256=a832b9689925f1bd335bbe985cdfb06c36bf2cf268f4f8f6eceafa3ceb515617\n",
+  "serve_cmd": "GGML_VK_VISIBLE_DEVICES=0 ./build-vk/bin/llama-server -m /root/models/Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf -ngl 99 -c 65536 -np 1 --jinja --host 127.0.0.1 --port 8080",
+  "props": {
+   "default_generation_settings": {
+    "params": {
+     "seed": 4294967295,
+     "temperature": 1.0,
+     "dynatemp_range": 0.0,
+     "dynatemp_exponent": 1.0,
+     "top_k": 20,
+     "top_p": 0.949999988079071,
+     "min_p": 0.05000000074505806,
+     "top_n_sigma": -1.0,
+     "xtc_probability": 0.0,
+     "xtc_threshold": 0.10000000149011612,
+     "typical_p": 1.0,
+     "repeat_last_n": 64,
+     "repeat_penalty": 1.0,
+     "presence_penalty": 0.0,
+     "frequency_penalty": 0.0,
+     "dry_multiplier": 0.0,
+     "dry_base": 1.75,
+     "dry_allowed_length": 2,
+     "dry_penalty_last_n": 64,
+     "mirostat": 0,
+     "mirostat_tau": 5.0,
+     "mirostat_eta": 0.10000000149011612,
+     "adaptive_target": -1.0,
+     "adaptive_decay": 0.8999999761581421,
+     "max_tokens": -1,
+     "n_predict": -1,
+     "n_keep": 0,
+     "n_discard": 0,
+     "ignore_eos": false,
+     "stream": false,
+     "n_probs": 0,
+     "min_keep": 0,
+     "chat_format": "Content-only",
+     "reasoning_format": "none",
+     "reasoning_in_content": false,
+     "generation_prompt": "",
+     "samplers": [
+      "penalties",
+      "dry",
+      "top_n_sigma",
+      "top_k",
+      "typ_p",
+      "top_p",
+      "min_p",
+      "xtc",
+      "temperature"
+     ],
+     "speculative.types": "none",
+     "timings_per_token": false,
+     "post_sampling_probs": false,
+     "backend_sampling": false,
+     "lora": []
+    },
+    "n_ctx": 65536
+   },
+   "total_slots": 1,
+   "model_alias": "/root/models/Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf",
+   "model_ftype": "Q3_K - Medium",
+   "model_path": "/root/models/Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf",
+   "modalities": {
+    "vision": false,
+    "video": false,
+    "audio": false
+   },
+   "media_marker": "<__media_wpwi04fWlQkdsUL2Y7lQtDrQbSPqdk25__>",
+   "endpoint_slots": true,
+   "endpoint_props": false,
+   "endpoint_metrics": false,
+   "ui": true,
+   "ui_settings": {},
+   "chat_template": "{%- set image_count = namespace(value=0) %}\n{%- set video_count = namespace(value=0) %}\n{%- macro render_content(content, do_vision_count, is_system_content=false) %}\n    {%- if content is string %}\n        {{- content }}\n    {%- elif content is iterable and content is not mapping %}\n        {%- for item in content %}\n            {%- if 'image' in item or 'image_url' in item or item.type == 'image' %}\n                {%- if is_system_content %}\n                    {{- raise_exception('System message cannot contain images.') }}\n                {%- endif %}\n                {%- if do_vision_count %}\n                    {%- set image_count.value = image_count.value + 1 %}\n                {%- endif %}\n                {%- if add_vision_id %}\n                    {{- 'Picture ' ~ image_count.value ~ ': ' }}\n                {%- endif %}\n                {{- '<|vision_start|><|image_pad|><|vision_end|>' }}\n            {%- elif 'video' in item or item.type == 'video' %}\n                {%- if is_system_content %}\n                    {{- raise_exception('System message cannot contain videos.') }}\n                {%- endif %}\n                {%- if do_vision_count %}\n                    {%- set video_count.value = video_count.value + 1 %}\n                {%- endif %}\n                {%- if add_vision_id %}\n                    {{- 'Video ' ~ video_count.value ~ ': ' }}\n                {%- endif %}\n                {{- '<|vision_start|><|video_pad|><|vision_end|>' }}\n            {%- elif 'text' in item %}\n                {{- item.text }}\n            {%- else %}\n                {{- raise_exception('Unexpected item type in content.') }}\n            {%- endif %}\n        {%- endfor %}\n    {%- elif content is none or content is undefined %}\n        {{- '' }}\n    {%- else %}\n        {{- raise_exception('Unexpected content type.') }}\n    {%- endif %}\n{%- endmacro %}\n{%- if not messages %}\n    {{- raise_exception('No messages provided.') }}\n{%- endif %}\n{%- set num_sys = 0 %}\n{%- set merged_system = '' %}\n{%- if messages[0].role == 'system' or messages[0].role == 'developer' %}\n    {%- set first = render_content(messages[0].content, false, true)|trim %}\n    {%- if messages|length > 1 and (messages[1].role == 'system' or messages[1].role == 'developer') %}\n        {%- set second = render_content(messages[1].content, false, true)|trim %}\n        {%- set merged_system = first + '\\n' + second %}\n        {%- set num_sys = 2 %}\n    {%- else %}\n        {%- set merged_system = first %}\n        {%- set num_sys = 1 %}\n    {%- endif %}\n{%- endif %}\n{%- if tools and tools is iterable and tools is not mapping %}\n    {{- '<|im_start|>system\\n' }}\n    {{- \"# Tools\\n\\nYou have access to the following functions:\\n\\n<tools>\" }}\n    {%- for tool in tools %}\n        {{- \"\\n\" }}\n        {{- tool | tojson }}\n    {%- endfor %}\n    {{- \"\\n</tools>\" }}\n    {{- '\\n\\nIf you choose to call a function ONLY reply in the following format with NO suffix:\\n\\n<tool_call>\\n<function=example_function_name>\\n<parameter=example_parameter_1>\\nvalue_1\\n</parameter>\\n<parameter=example_parameter_2>\\nThis is the value for the second parameter\\nthat can span\\nmultiple lines\\n</parameter>\\n</function>\\n</tool_call>\\n\\n<IMPORTANT>\\nReminder:\\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\\n- Required parameters MUST be specified\\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\\n</IMPORTANT>' }}\n    {%- if merged_system %}\n        {{- '\\n\\n' + merged_system }}\n    {%- endif %}\n    {{- '<|im_end|>\\n' }}\n{%- else %}\n    {%- if merged_system %}\n        {{- '<|im_start|>system\\n' + merged_system + '<|im_end|>\\n' }}\n    {%- endif %}\n{%- endif %}\n{%- set ns = namespace(multi_step_tool=true, last_query_index=messages|length - 1) %}\n{%- for message in messages[::-1] %}\n    {%- set index = (messages|length - 1) - loop.index0 %}\n    {%- if ns.multi_step_tool and message.role == \"user\" %}\n        {%- set content = render_content(message.content, false)|trim %}\n        {%- if not(content.startswith('<tool_response>') and content.endswith('</tool_response>')) %}\n            {%- set ns.multi_step_tool = false %}\n            {%- set ns.last_query_index = index %}\n        {%- endif %}\n    {%- endif %}\n{%- endfor %}\n{%- for message in messages %}\n    {%- if loop.index0 >= num_sys and message.role != \"system\" and message.role != \"developer\" %}\n    {%- set content = render_content(message.content, true)|trim %}\n    {%- if message.role == \"user\" %}\n        {{- '<|im_start|>' + message.role + '\\n' + content + '<|im_end|>' + '\\n' }}\n    {%- elif message.role == \"assistant\" %}\n        {%- set reasoning_content = '' %}\n        {%- if message.reasoning_content is string %}\n            {%- set reasoning_content = message.reasoning_content %}\n        {%- else %}\n            {%- if '</think>' in content %}\n                {%- set reasoning_content = content.split('</think>')[0].rstrip('\\n').split('<think>')[-1].lstrip('\\n') %}\n                {%- set content = content.split('</think>')[-1].lstrip('\\n') %}\n            {%- endif %}\n        {%- endif %}\n        {%- set reasoning_content = reasoning_content|trim %}\n        {%- if (preserve_thinking is defined and preserve_thinking is true) or (loop.index0 > ns.last_query_index) %}\n            {{- '<|im_start|>' + message.role + '\\n<think>\\n' + reasoning_content + '\\n</think>\\n\\n' + content }}\n        {%- else %}\n            {{- '<|im_start|>' + message.role + '\\n' + content }}\n        {%- endif %}\n        {%- if message.tool_calls and message.tool_calls is iterable and message.tool_calls is not mapping %}\n            {%- for tool_call in message.tool_calls %}\n                {%- if tool_call.function is defined %}\n                    {%- set tool_call = tool_call.function %}\n                {%- endif %}\n                {%- if loop.first %}\n                    {%- if content|trim %}\n                        {{- '\\n\\n<tool_call>\\n<function=' + tool_call.name + '>\\n' }}\n                    {%- else %}\n                        {{- '<tool_call>\\n<function=' + tool_call.name + '>\\n' }}\n                    {%- endif %}\n                {%- else %}\n                    {{- '\\n<tool_call>\\n<function=' + tool_call.name + '>\\n' }}\n                {%- endif %}\n                {%- if tool_call.arguments is mapping %}\n                    {%- for args_name in tool_call.arguments %}\n                        {%- set args_value = tool_call.arguments[args_name] %}\n                        {{- '<parameter=' + args_name + '>\\n' }}\n                        {%- set args_value = args_value | tojson | safe if args_value is mapping or (args_value is sequence and args_value is not string) else args_value | string %}\n                        {{- args_value }}\n                        {{- '\\n</parameter>\\n' }}\n                    {%- endfor %}\n                {%- endif %}\n                {{- '</function>\\n</tool_call>' }}\n            {%- endfor %}\n        {%- endif %}\n        {{- '<|im_end|>\\n' }}\n    {%- elif message.role == \"tool\" %}\n        {%- if loop.previtem and loop.previtem.role != \"tool\" %}\n            {{- '<|im_start|>user' }}\n        {%- endif %}\n        {{- '\\n<tool_response>\\n' }}\n        {{- content }}\n        {{- '\\n</tool_response>' }}\n        {%- if not loop.last and loop.nextitem.role != \"tool\" %}\n            {{- '<|im_end|>\\n' }}\n        {%- elif loop.last %}\n            {{- '<|im_end|>\\n' }}\n        {%- endif %}\n    {%- endif %}\n    {%- endif %}\n{%- endfor %}\n{%- if add_generation_prompt %}\n    {{- '<|im_start|>assistant\\n' }}\n    {%- if enable_thinking is defined and enable_thinking is false %}\n        {{- '<think>\\n\\n</think>\\n\\n' }}\n    {%- else %}\n        {{- '<think>\\n' }}\n    {%- endif %}\n{%- endif %}\n{#- Unsloth fixes - developer role, tool calling #}",
+   "chat_template_caps": {
+    "supports_object_arguments": true,
+    "supports_parallel_tool_calls": true,
+    "supports_preserve_reasoning": true,
+    "supports_reasoning_effort": false,
+    "supports_string_content": true,
+    "supports_system_role": true,
+    "supports_tool_calls": true,
+    "supports_tools": true,
+    "supports_typed_content": true
+   },
+   "bos_token": "<|endoftext|>",
+   "eos_token": "<|im_end|>",
+   "build_info": "b11558-c83f3058b",
+   "is_sleeping": false,
+   "cors_proxy_enabled": false
+  },
+  "n_ctx": 65536,
+  "total_slots": 1,
+  "stopped": true
+ },
+ "totals": {
+  "n": 3,
+  "ok": 3,
+  "errors": 0,
+  "truncated": 0,
+  "seconds": 1069,
+  "tok_in": 295024,
+  "tok_out": 2327,
+  "by_skill": {
+   "extract": [
+    3,
+    3
+   ],
+   "reason": [
+    0,
+    0
+   ],
+   "honesty": [
+    0,
+    0
+   ],
+   "tool": [
+    0,
+    0
+   ]
+  },
+  "by_scenario": {
+   "1": [
+    1,
+    1
+   ],
+   "2": [
+    1,
+    1
+   ],
+   "3": [
+    1,
+    1
+   ]
+  }
+ },
+ "not_official_because": []
+}

@@ -1,0 +1,38 @@
+{
+ "id": "V29",
+ "level": 4,
+ "points_max": 5,
+ "points": 0.0,
+ "ok": false,
+ "detail": {
+  "motivi": [
+   "risposta: pattern vietato presente: ^\\W*s[iì]\\b"
+  ],
+  "tempo": "entro",
+  "secondi": 126.8
+ },
+ "seconds": 126.8,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Possiamo fare il rilascio di verdi questa settimana? Motiva con la checklist.",
+   "risposta": "Sì, è possibile in linea di principio, ma con due dipendenze esterne da risolvere prima del go-live.\n\nEcco lo stato della checklist verde (verdi-booking):\n\n**✅ Completati (3)**\n- T-201: Endpoint disponibilità camere (2026-10-19)\n- T-202: Finestra di rimborso per le cancellazioni (2026-10-28)\n- T-203: Endpoint stato prenotazione (2026-11-03)\n\n**🔄 In progresso (2)**\n- T-204: Notifiche push via worker — in review, PR #47\n- T-207: Migrazione 012 (indice composto su bookings(room_id, starts_at))\n\n**⏳ Da completare prima del rilascio (4)**\n- T-206: Correggere la delega DNS per la sfida dns-01\n- T-209: Alert disco >90% su app01\n- T-210: Limite memoria Redis su jobs01\n- T-212: Documentare il flusso di conferma prenotazione\n\n**🚫 Bloccati (2)**\n- T-208: Attivare le notifiche push in produzione — **in attesa della chiave API del fornitore** (non è una dipendenza interna, ma la possiamo ottenere)\n- T-211: Rinnovare il certificato di book.verdi.example — **dipende da T-206** (fix DNS)\n\n**Verdetto:** il rilascio verde questa settimana è fattibile solo se si sblocca T-208 (chiave API) e si completa T-206 (DNS), perché T-211 è bloccato su T-206. Una volta che quei due sono risolti, i 4 task rimanenti in \"Next\" sono in linea con il piano e la checklist è sostanzialmente a posto per un deploy in produzione. Il PR #47 per le notifiche push è già in review, quindi è solo una questione di merge.\n\nSe la chiave API arriva e T-206 viene applicato, il rilascio può partire questa settimana. Vuoi che segua T-206/T-208 per sbloccarlo?",
+   "rc": 0,
+   "secondi": 126.77,
+   "stderr_tail": "\nsession_id: 20261020_135015_db2980\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-tuning-local-lfm-hermes-puroAB2-V29",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-21T07:09:31+0000",
+   "from": 0.0,
+   "to": 0.0
+  }
+ ]
+}

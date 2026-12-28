@@ -1,0 +1,42 @@
+{
+ "/root/models/LFM2.5-8B-A1B-Q4_K_M.gguf": {
+  "size": 5155564768,
+  "mtime_ns": 1791992791234553948,
+  "sha256": "4923ec14f06b968b74d663e5949867d2d9c3bf13a20b8be1a9f9af39989b2bb0"
+ },
+ "/root/models/Qwen3-30B-A3B-Instruct-2507-Q4_K_S.gguf": {
+  "size": 17456009632,
+  "mtime_ns": 1791798848359698549,
+  "sha256": "758ee91fe2ea5f1e925c9fb07a9ce8327feab6c9d63e011a948fca5fa7c38e27"
+ },
+ "/root/models/gpt-oss-20b-MXFP4.gguf": {
+  "size": 12109566624,
+  "mtime_ns": 1791745381399123789,
+  "sha256": "27cd6c432c7672cb812a92f611cf3ba7bbc35928262bb1e1253ff4ee6ae35901"
+ },
+ "/root/models/gemma-4-26B-A4B-it-UD-Q4_K_M.gguf": {
+  "size": 16947541728,
+  "mtime_ns": 1791747052341793537,
+  "sha256": "f2c28b3dc4776931ac6f879e11f203dec637ea0f14267a86ec8f6165f63f293f"
+ },
+ "/root/models/Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf": {
+  "size": 16845511648,
+  "mtime_ns": 1791796864975667330,
+  "sha256": "a832b9689925f1bd335bbe985cdfb06c36bf2cf268f4f8f6eceafa3ceb515617"
+ },
+ "/root/models/granite-4.2-8b-Q4_K_M.gguf": {
+  "size": 5347917952,
+  "mtime_ns": 1791992329688542246,
+  "sha256": "16a9369d0805f80b7377d25d87f937a90c05dc04ad79173a52001e42c9aab311"
+ },
+ "/root/models/gemma-4-12B-it-qat-UD-Q4_K_XL.gguf": {
+  "size": 6716356800,
+  "mtime_ns": 1791804910161001407,
+  "sha256": "90fd44e29e0d7cffeb0fd00dc73cfdab9ed0b0e95306ecf7821ea634c940c370"
+ },
+ "/root/models/Qwen3.5-9B-Q4_K_M.gguf": {
+  "size": 5680522464,
+  "mtime_ns": 1791804314180113663,
+  "sha256": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8"
+ }
+}

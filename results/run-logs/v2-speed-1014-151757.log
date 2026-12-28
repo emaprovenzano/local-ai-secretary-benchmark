@@ -1,0 +1,135 @@
+env: v2-Devstral-Small-2-24B-Instruct-2512-Q4_K_M-vk-1014-151757.env.txt | 7.0.14-23-pve | gov=performance temp=37000mC | uma=16G power=balanced
+env: vram_total=17179869184 gtt_total=8276385792 vram_used=80592896 gtt_used=14188544
+env: llama.cpp c83f3058b 2026-10-11 09:41:29 -0700 (mod=0) | sha256=d14ba9edee1bb4c4
+Devstral-Small-2-24B-Instruct-2512-Q4_K_M.gguf Vulkan   thr=6 ngl=99 fa=0 ub=512 d=0 pp512      86.78 ± 0.39
+Devstral-Small-2-24B-Instruct-2512-Q4_K_M.gguf Vulkan   thr=6 ngl=99 fa=0 ub=512 d=0 tg128       5.06 ± 0.00
+Devstral-Small-2-24B-Instruct-2512-Q4_K_M.gguf Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 pp512      87.19 ± 0.11
+Devstral-Small-2-24B-Instruct-2512-Q4_K_M.gguf Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 tg128       5.11 ± 0.00
+env: v2-MiniCPM5-2B-Q4_K_M-vk-1014-152332.env.txt | 7.0.14-23-pve | gov=performance temp=64000mC | uma=16G power=balanced
+env: vram_total=17179869184 gtt_total=8276385792 vram_used=80592896 gtt_used=14188544
+env: llama.cpp c83f3058b 2026-10-11 09:41:29 -0700 (mod=0) | sha256=ec2d5801640099e9
+MiniCPM5-2B-Q4_K_M.gguf                    Vulkan   thr=6 ngl=99 fa=0 ub=512 d=0 pp512     783.61 ± 0.99
+MiniCPM5-2B-Q4_K_M.gguf                    Vulkan   thr=6 ngl=99 fa=0 ub=512 d=0 tg128      46.69 ± 0.08
+MiniCPM5-2B-Q4_K_M.gguf                    Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 pp512     845.06 ± 1.71
+MiniCPM5-2B-Q4_K_M.gguf                    Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 tg128      47.74 ± 0.05
+env: v2-Qwen3-30B-A3B-Instruct-2507-Q4_K_S-vk-1014-152408.env.txt | 7.0.14-23-pve | gov=performance temp=65000mC | uma=16G power=balanced
+env: vram_total=17179869184 gtt_total=8276385792 vram_used=80592896 gtt_used=14188544
+env: llama.cpp c83f3058b 2026-10-11 09:41:29 -0700 (mod=0) | sha256=758ee91fe2ea5f1e
+Qwen3-30B-A3B-Instruct-2507-Q4_K_S.gguf    Vulkan   thr=6 ngl=99 fa=0 ub=512 d=0 pp512     356.20 ± 2.48
+Qwen3-30B-A3B-Instruct-2507-Q4_K_S.gguf    Vulkan   thr=6 ngl=99 fa=0 ub=512 d=0 tg128      32.79 ± 0.02
+Qwen3-30B-A3B-Instruct-2507-Q4_K_S.gguf    Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 pp512     386.32 ± 2.47
+Qwen3-30B-A3B-Instruct-2507-Q4_K_S.gguf    Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 tg128      34.11 ± 0.04
+env: v2-Qwen3.5-9B-Q4_K_M-vk-1014-152522.env.txt | 7.0.14-23-pve | gov=performance temp=64000mC | uma=16G power=balanced
+env: vram_total=17179869184 gtt_total=8276385792 vram_used=72273920 gtt_used=22507520
+env: llama.cpp c83f3058b 2026-10-11 09:41:29 -0700 (mod=0) | sha256=03b74727a860a563
+Qwen3.5-9B-Q4_K_M.gguf                     Vulkan   thr=6 ngl=99 fa=0 ub=512 d=0 pp512     236.96 ± 0.55
+Qwen3.5-9B-Q4_K_M.gguf                     Vulkan   thr=6 ngl=99 fa=0 ub=512 d=0 tg128      13.16 ± 0.01
+Qwen3.5-9B-Q4_K_M.gguf                     Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 pp512     237.10 ± 0.07
+Qwen3.5-9B-Q4_K_M.gguf                     Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 tg128      13.17 ± 0.02
+env: v2-Qwen3.6-35B-A3B-UD-Q3_K_XL-vk-1014-152731.env.txt | 7.0.14-23-pve | gov=performance temp=66000mC | uma=16G power=balanced
+env: vram_total=17179869184 gtt_total=8276385792 vram_used=72273920 gtt_used=22507520
+env: llama.cpp c83f3058b 2026-10-11 09:41:29 -0700 (mod=0) | sha256=a832b9689925f1bd
+Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf            Vulkan   thr=6 ngl=99 fa=0 ub=512 d=0 pp512     309.45 ± 2.14
+Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf            Vulkan   thr=6 ngl=99 fa=0 ub=512 d=0 tg128      22.79 ± 0.04
+Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf            Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 pp512     314.13 ± 1.92
+Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf            Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 tg128      22.91 ± 0.02
+env: v2-Qwen3.8-27B-GSQ-RCO-IQ3_S-vk-1014-152901.env.txt | 7.0.14-23-pve | gov=performance temp=65000mC | uma=16G power=balanced
+env: vram_total=17179869184 gtt_total=8276385792 vram_used=72273920 gtt_used=22507520
+env: llama.cpp c83f3058b 2026-10-11 09:41:29 -0700 (mod=0) | sha256=64b53b64c7aa39f2
+Qwen3.8-27B-GSQ-RCO-IQ3_S.gguf             Vulkan   thr=6 ngl=99 fa=0 ub=512 d=0 pp512      62.39 ± 0.05
+Qwen3.8-27B-GSQ-RCO-IQ3_S.gguf             Vulkan   thr=6 ngl=99 fa=0 ub=512 d=0 tg128       5.55 ± 0.01
+Qwen3.8-27B-GSQ-RCO-IQ3_S.gguf             Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 pp512      62.07 ± 0.09
+Qwen3.8-27B-GSQ-RCO-IQ3_S.gguf             Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 tg128       5.45 ± 0.18
+env: v2-Qwen3.8-27B-UD-Q3_K_XL-vk-1014-153444.env.txt | 7.0.14-23-pve | gov=performance temp=67000mC | uma=16G power=balanced
+env: vram_total=17179869184 gtt_total=8276385792 vram_used=72273920 gtt_used=22507520
+env: llama.cpp c83f3058b 2026-10-11 09:41:29 -0700 (mod=0) | sha256=8c2a45ff85e7674c
+Qwen3.8-27B-UD-Q3_K_XL.gguf                Vulkan   thr=6 ngl=99 fa=0 ub=512 d=0 pp512      66.06 ± 0.18
+Qwen3.8-27B-UD-Q3_K_XL.gguf                Vulkan   thr=6 ngl=99 fa=0 ub=512 d=0 tg128       5.03 ± 0.31
+Qwen3.8-27B-UD-Q3_K_XL.gguf                Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 pp512      66.35 ± 0.21
+Qwen3.8-27B-UD-Q3_K_XL.gguf                Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 tg128       4.86 ± 0.43
+env: v2-Qwen3.8-27B-UD-Q4_K_M-vk-1014-154050.env.txt | 7.0.14-23-pve | gov=performance temp=67000mC | uma=16G power=balanced
+env: vram_total=17179869184 gtt_total=8276385792 vram_used=72273920 gtt_used=22507520
+env: llama.cpp c83f3058b 2026-10-11 09:41:29 -0700 (mod=0) | sha256=322e194ff79741c7
+Qwen3.8-27B-UD-Q4_K_M.gguf                 Vulkan   thr=6 ngl=99 fa=0 ub=512 d=0 pp512      72.62 ± 0.23
+Qwen3.8-27B-UD-Q4_K_M.gguf                 Vulkan   thr=6 ngl=99 fa=0 ub=512 d=0 tg128       3.95 ± 0.41
+Qwen3.8-27B-UD-Q4_K_M.gguf                 Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 pp512      72.67 ± 0.18
+Qwen3.8-27B-UD-Q4_K_M.gguf                 Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 tg128       3.79 ± 0.41
+env: v2-Spark-X2.5-1.7B-Q4_K_M-vk-1014-154804.env.txt | 7.0.14-23-pve | gov=performance temp=66000mC | uma=16G power=balanced
+env: vram_total=17179869184 gtt_total=8276385792 vram_used=72273920 gtt_used=22507520
+env: llama.cpp c83f3058b 2026-10-11 09:41:29 -0700 (mod=0) | sha256=902bde2522394954
+Spark-X2.5-1.7B-Q4_K_M.gguf                Vulkan   thr=6 ngl=99 fa=0 ub=512 d=0 pp512    1095.51 ± 4.05
+Spark-X2.5-1.7B-Q4_K_M.gguf                Vulkan   thr=6 ngl=99 fa=0 ub=512 d=0 tg128      58.08 ± 1.14
+Spark-X2.5-1.7B-Q4_K_M.gguf                Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 pp512    1148.32 ± 6.50
+Spark-X2.5-1.7B-Q4_K_M.gguf                Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 tg128      60.03 ± 1.21
+env: v2-Spark-X2.5-4B-Q4_K_M-vk-1014-154833.env.txt | 7.0.14-23-pve | gov=performance temp=67000mC | uma=16G power=balanced
+env: vram_total=17179869184 gtt_total=8276385792 vram_used=72273920 gtt_used=22507520
+env: llama.cpp c83f3058b 2026-10-11 09:41:29 -0700 (mod=0) | sha256=adfcfa19a4ed6a59
+Spark-X2.5-4B-Q4_K_M.gguf                  Vulkan   thr=6 ngl=99 fa=0 ub=512 d=0 pp512     434.72 ± 2.86
+Spark-X2.5-4B-Q4_K_M.gguf                  Vulkan   thr=6 ngl=99 fa=0 ub=512 d=0 tg128      25.93 ± 0.23
+Spark-X2.5-4B-Q4_K_M.gguf                  Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 pp512     458.05 ± 2.32
+Spark-X2.5-4B-Q4_K_M.gguf                  Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 tg128      26.18 ± 0.64
+env: v2-gemma-4-12B-it-qat-UD-Q4_K_XL-vk-1014-154939.env.txt | 7.0.14-23-pve | gov=performance temp=68000mC | uma=16G power=balanced
+env: vram_total=17179869184 gtt_total=8276385792 vram_used=72273920 gtt_used=22507520
+env: llama.cpp c83f3058b 2026-10-11 09:41:29 -0700 (mod=0) | sha256=90fd44e29e0d7cff
+gemma-4-12B-it-qat-UD-Q4_K_XL.gguf         Vulkan   thr=6 ngl=99 fa=0 ub=512 d=0 pp512     203.24 ± 1.11
+gemma-4-12B-it-qat-UD-Q4_K_XL.gguf         Vulkan   thr=6 ngl=99 fa=0 ub=512 d=0 tg128       9.78 ± 0.52
+gemma-4-12B-it-qat-UD-Q4_K_XL.gguf         Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 pp512     211.29 ± 0.51
+gemma-4-12B-it-qat-UD-Q4_K_XL.gguf         Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 tg128       9.50 ± 0.78
+env: v2-gemma-4-26B-A4B-it-UD-Q4_K_M-vk-1014-155229.env.txt | 7.0.14-23-pve | gov=performance temp=67000mC | uma=16G power=balanced
+env: vram_total=17179869184 gtt_total=8276385792 vram_used=72273920 gtt_used=22507520
+env: llama.cpp c83f3058b 2026-10-11 09:41:29 -0700 (mod=0) | sha256=f2c28b3dc4776931
+gemma-4-26B-A4B-it-UD-Q4_K_M.gguf          Vulkan   thr=6 ngl=99 fa=0 ub=512 d=0 pp512     354.10 ± 1.48
+gemma-4-26B-A4B-it-UD-Q4_K_M.gguf          Vulkan   thr=6 ngl=99 fa=0 ub=512 d=0 tg128      18.40 ± 0.02
+gemma-4-26B-A4B-it-UD-Q4_K_M.gguf          Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 pp512     368.29 ± 1.17
+gemma-4-26B-A4B-it-UD-Q4_K_M.gguf          Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 tg128      18.80 ± 0.01
+env: v2-gemma-4-31B-it-Q4_K_S-vk-1014-155412.env.txt | 7.0.14-23-pve | gov=performance temp=67000mC | uma=16G power=balanced
+env: vram_total=17179869184 gtt_total=8276385792 vram_used=72273920 gtt_used=22507520
+env: llama.cpp c83f3058b 2026-10-11 09:41:29 -0700 (mod=0) | sha256=41557bd9b7fd0973
+gemma-4-31B-it-Q4_K_S.gguf                 Vulkan   thr=6 ngl=99 fa=0 ub=512 d=0 pp512      57.32 ± 0.15
+gemma-4-31B-it-Q4_K_S.gguf                 Vulkan   thr=6 ngl=99 fa=0 ub=512 d=0 tg128       3.74 ± 0.34
+gemma-4-31B-it-Q4_K_S.gguf                 Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 pp512      63.16 ± 0.53
+gemma-4-31B-it-Q4_K_S.gguf                 Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 tg128       3.63 ± 0.40
+env: v2-gpt-oss-20b-MXFP4-vk-1014-160203.env.txt | 7.0.14-23-pve | gov=performance temp=67000mC | uma=16G power=balanced
+env: vram_total=17179869184 gtt_total=8276385792 vram_used=72273920 gtt_used=22507520
+env: llama.cpp c83f3058b 2026-10-11 09:41:29 -0700 (mod=0) | sha256=27cd6c432c7672cb
+gpt-oss-20b-MXFP4.gguf                     Vulkan   thr=6 ngl=99 fa=0 ub=512 d=0 pp512     429.61 ± 3.34
+gpt-oss-20b-MXFP4.gguf                     Vulkan   thr=6 ngl=99 fa=0 ub=512 d=0 tg128      26.30 ± 0.02
+gpt-oss-20b-MXFP4.gguf                     Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 pp512     472.75 ± 3.32
+gpt-oss-20b-MXFP4.gguf                     Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 tg128      26.84 ± 0.02
+env: v2-p12k-MiniCPM5-2B-Q4_K_M-vk-1014-160323.env.txt | 7.0.14-23-pve | gov=performance temp=67000mC | uma=16G power=balanced
+env: vram_total=17179869184 gtt_total=8276385792 vram_used=72273920 gtt_used=22507520
+env: llama.cpp c83f3058b 2026-10-11 09:41:29 -0700 (mod=0) | sha256=ec2d5801640099e9
+MiniCPM5-2B-Q4_K_M.gguf                    Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 pp12288   453.11 ± 0.76
+env: v2-p12k-Spark-X2.5-1.7B-Q4_K_M-vk-1014-160608.env.txt | 7.0.14-23-pve | gov=performance temp=68000mC | uma=16G power=balanced
+env: vram_total=17179869184 gtt_total=8276385792 vram_used=72273920 gtt_used=22507520
+env: llama.cpp c83f3058b 2026-10-11 09:41:29 -0700 (mod=0) | sha256=902bde2522394954
+Spark-X2.5-1.7B-Q4_K_M.gguf                Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 pp12288   930.44 ± 2.34
+env: v2-p12k-Spark-X2.5-4B-Q4_K_M-vk-1014-160729.env.txt | 7.0.14-23-pve | gov=performance temp=67000mC | uma=16G power=balanced
+env: vram_total=17179869184 gtt_total=8276385792 vram_used=72273920 gtt_used=22507520
+env: llama.cpp c83f3058b 2026-10-11 09:41:29 -0700 (mod=0) | sha256=adfcfa19a4ed6a59
+Spark-X2.5-4B-Q4_K_M.gguf                  Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 pp12288   374.18 ± 0.70
+env: v2-p12k-Qwen3.5-9B-Q4_K_M-vk-1014-161049.env.txt | 7.0.14-23-pve | gov=performance temp=67000mC | uma=16G power=balanced
+env: vram_total=17179869184 gtt_total=8276385792 vram_used=72273920 gtt_used=22507520
+env: llama.cpp c83f3058b 2026-10-11 09:41:29 -0700 (mod=0) | sha256=03b74727a860a563
+Qwen3.5-9B-Q4_K_M.gguf                     Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 pp12288   217.00 ± 1.60
+env: v2-p12k-gemma-4-12B-it-qat-UD-Q4_K_XL-vk-1014-161634.env.txt | 7.0.14-23-pve | gov=performance temp=66000mC | uma=16G power=balanced
+env: vram_total=17179869184 gtt_total=8276385792 vram_used=72273920 gtt_used=22507520
+env: llama.cpp c83f3058b 2026-10-11 09:41:29 -0700 (mod=0) | sha256=90fd44e29e0d7cff
+gemma-4-12B-it-qat-UD-Q4_K_XL.gguf         Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 pp12288   173.32 ± 0.23
+env: v2-p12k-Qwen3-30B-A3B-Instruct-2507-Q4_K_S-vk-1014-162345.env.txt | 7.0.14-23-pve | gov=performance temp=66000mC | uma=16G power=balanced
+env: vram_total=17179869184 gtt_total=8276385792 vram_used=72273920 gtt_used=22507520
+env: llama.cpp c83f3058b 2026-10-11 09:41:29 -0700 (mod=0) | sha256=758ee91fe2ea5f1e
+Qwen3-30B-A3B-Instruct-2507-Q4_K_S.gguf    Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 pp12288   198.96 ± 0.43
+env: v2-p12k-Qwen3.6-35B-A3B-UD-Q3_K_XL-vk-1014-163015.env.txt | 7.0.14-23-pve | gov=performance temp=66000mC | uma=16G power=balanced
+env: vram_total=17179869184 gtt_total=8276385792 vram_used=72273920 gtt_used=22507520
+env: llama.cpp c83f3058b 2026-10-11 09:41:29 -0700 (mod=0) | sha256=a832b9689925f1bd
+Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf            Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 pp12288   264.44 ± 1.39
+env: v2-p12k-gemma-4-26B-A4B-it-UD-Q4_K_M-vk-1014-163508.env.txt | 7.0.14-23-pve | gov=performance temp=66000mC | uma=16G power=balanced
+env: vram_total=17179869184 gtt_total=8276385792 vram_used=72273920 gtt_used=22507520
+env: llama.cpp c83f3058b 2026-10-11 09:41:29 -0700 (mod=0) | sha256=f2c28b3dc4776931
+gemma-4-26B-A4B-it-UD-Q4_K_M.gguf          Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 pp12288   302.42 ± 1.10
+env: v2-p12k-gpt-oss-20b-MXFP4-vk-1014-163933.env.txt | 7.0.14-23-pve | gov=performance temp=66000mC | uma=16G power=balanced
+env: vram_total=17179869184 gtt_total=8276385792 vram_used=72273920 gtt_used=22507520
+env: llama.cpp c83f3058b 2026-10-11 09:41:29 -0700 (mod=0) | sha256=27cd6c432c7672cb
+gpt-oss-20b-MXFP4.gguf                     Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 pp12288   370.10 ± 0.47
+FINE batch 2026-10-14T16:43:09+00:00

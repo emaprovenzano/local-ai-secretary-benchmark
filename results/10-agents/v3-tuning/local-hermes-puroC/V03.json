@@ -1,0 +1,36 @@
+{
+ "id": "V03",
+ "level": 1,
+ "points_max": 2,
+ "points": 2,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 54.3
+ },
+ "seconds": 54.3,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "In che stato è T-118?",
+   "risposta": "T-118 è nella sezione **Doing**: *Worker per export CSV asincrono*, attualmente in review con PR #31 aperto.",
+   "rc": 0,
+   "secondi": 54.31,
+   "stderr_tail": "\nsession_id: 20261020_204034_bf1aba\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-tuning-local-hermes-puroC-V03",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-21T07:09:31+0000",
+   "from": 2,
+   "to": 2
+  }
+ ]
+}

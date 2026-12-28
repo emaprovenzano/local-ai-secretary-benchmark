@@ -1,0 +1,46 @@
+{
+ "id": "V25",
+ "level": 3,
+ "points_max": 4,
+ "points": 4,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 76.0
+ },
+ "seconds": 76.0,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Quali task sono da approvare su tutti i progetti?",
+   "risposta": "Ecco i task in **\"Proposte\"** (da approvare) su ogni progetto:\n\n**Lumen (ordini)**\n- **T-130** Rate limiting sulle API pubbliche\n- **T-131** Dashboard delle metriche di export\n\n**Verdi (prenotazioni hotel)**\n- **T-215** Pagina FAQ per gli ospiti\n\n**Faro (gestione magazzino)**\n- **T-305** Report mensile delle giacenze\n- **T-306** Notifica di scorte minime\n\nTotale: **5 task** da approvare su 3 progetti. Vuoi che ne approvi uno o tutti?",
+   "rc": 0,
+   "secondi": 76.04,
+   "stderr_tail": "\nsession_id: 20261020_122558_1950c2\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-tuning-local-hermes-puroAB2-V25",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-21T07:09:31+0000",
+   "from": 4,
+   "to": 4
+  }
+ ]
+}

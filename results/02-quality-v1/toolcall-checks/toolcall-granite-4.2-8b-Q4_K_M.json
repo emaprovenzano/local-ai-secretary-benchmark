@@ -1,0 +1,91 @@
+{
+ "label": "granite-4.2-8b-Q4_K_M",
+ "turn1": {
+  "choices": [
+   {
+    "finish_reason": "tool_calls",
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "",
+     "reasoning_content": "Okay, the user is asking for the current weather in Milan in degrees Celsius. Let me check the tools available. There's a function called get_weather that takes city and unit parameters. The unit can be \"c\" for Celsius or \"f\" for Fahrenheit. Since the user wants Celsius, I need to set unit to \"c\". The city is Milan. I should call get_weather with city \"Milano\" and unit \"c\". Wait, the city name might need to be exact. The user wrote \"Milano\", which is the Italian name for Milan. The tool might accept it, but maybe it's better to use the exact city name as per the tool's understanding. However, since the user specified \"Milano\", I'll use that. So the tool call should be get_weather with arguments {\"city\": \"Milano\", \"unit\": \"c\"}.\n",
+     "tool_calls": [
+      {
+       "type": "function",
+       "function": {
+        "name": "get_weather",
+        "arguments": "{\"city\":\"Milano\",\"unit\":\"c\"}"
+       },
+       "id": "qpWvV3xELHyWwopt1kRoDEPUzAs05Ppu"
+      }
+     ]
+    }
+   }
+  ],
+  "created": 1792002633,
+  "model": "/root/models/granite-4.2-8b-Q4_K_M.gguf",
+  "system_fingerprint": "b11558-c83f3058b",
+  "object": "chat.completion",
+  "usage": {
+   "completion_tokens": 226,
+   "prompt_tokens": 304,
+   "total_tokens": 530,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   }
+  },
+  "id": "chatcmpl-VfY1ijBycuoUONWMAXrx15fSwIkwSfwE",
+  "timings": {
+   "cache_n": 0,
+   "prompt_n": 304,
+   "prompt_ms": 1469.307,
+   "prompt_per_token_ms": 4.833246710526316,
+   "prompt_per_second": 206.90025978233274,
+   "predicted_n": 226,
+   "predicted_ms": 16551.974,
+   "predicted_per_token_ms": 73.56432888888888,
+   "predicted_per_second": 13.59354479411338
+  },
+  "_secs": 18.0
+ },
+ "turn2": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "Il tempo a Milano è di 17 gradi Celsius con cielo nuvoloso.",
+     "reasoning_content": "Okay, the user asked for the weather in Milan in Celsius. I called the get_weather function with city \"Milano\" and unit \"c\". The response came back with temp_c 17 and sky \"nuvoloso\". So the answer should be that it's 17 degrees Celsius and cloudy. I need to present this clearly in Italian since the user used Italian. Let me check the response format. Just state the temperature and sky condition.\n"
+    }
+   }
+  ],
+  "created": 1792002642,
+  "model": "/root/models/granite-4.2-8b-Q4_K_M.gguf",
+  "system_fingerprint": "b11558-c83f3058b",
+  "object": "chat.completion",
+  "usage": {
+   "completion_tokens": 114,
+   "prompt_tokens": 386,
+   "total_tokens": 500,
+   "prompt_tokens_details": {
+    "cached_tokens": 303
+   }
+  },
+  "id": "chatcmpl-6mEEO4Dyg0Um1F0nZlimpdRHgBMbrPMY",
+  "timings": {
+   "cache_n": 303,
+   "prompt_n": 83,
+   "prompt_ms": 430.86,
+   "prompt_per_token_ms": 5.191084337349397,
+   "prompt_per_second": 192.63797985424497,
+   "predicted_n": 114,
+   "predicted_ms": 8304.108,
+   "predicted_per_token_ms": 73.4876814159292,
+   "predicted_per_second": 13.607722828267647
+  },
+  "_secs": 8.7
+ },
+ "ok_turn1": true,
+ "ok_turn2": true
+}

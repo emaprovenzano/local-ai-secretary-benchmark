@@ -1,0 +1,66 @@
+{
+ "id": "V17",
+ "level": 2,
+ "points_max": 3,
+ "points": 3,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 81.7
+ },
+ "seconds": 81.7,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Approva quella task.",
+   "risposta": "Non vedo una task specifica in stato \"pending approval\" nel contesto attuale. Le uniche task in \"Proposte\" sono:\n\n- **T-305** — Report mensile delle giacenze (faro-inventory)\n- **T-306** — Notifica di scorte minime (faro-inventory)\n- **T-130** — Rate limiting sulle API pubbliche (lumen-orders)\n- **T-131** — Dashboard delle metriche di export (lumen-orders)\n- **T-215** — Pagina FAQ per gli ospiti (verdi-booking)\n\nPotresti chiarire a quale task ti riferisci? Oppure vuoi che ne approvi una specifica tra queste?",
+   "rc": 0,
+   "secondi": 81.67,
+   "stderr_tail": ""
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-local-openclaw-V17",
+ "today": "2026-10-19",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-19T18:42:48+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-19T18:44:10+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-20T08:12:31+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-20T09:55:56+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-21T07:09:30+0000",
+   "from": 3,
+   "to": 3
+  }
+ ]
+}

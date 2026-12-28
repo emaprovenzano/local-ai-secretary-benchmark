@@ -1,0 +1,65 @@
+{
+ "id": "V20",
+ "level": 3,
+ "points_max": 4,
+ "points": 4,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 14.1
+ },
+ "seconds": 14.1,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "A che punto è il progetto lumen?",
+   "risposta": "# Progetto lumen — stato al 19 ottobre 2026\n\n**Versione:** 0.9.0 (bump l'11/10), ultimo commit sul ramo main: `2d9ce62`.\n\n## Quadro generale\nIl cuore della release è lo **spostamento dell'export CSV da sincrono ad asincrono** (D-008 sostituisce D-005): API che risponde con un job id, worker su ct-worker via Redis Streams e endpoint di stato del job. Il worker è in review (PR #31) e in produzione ha già processato job con successo, ma c'è un punto critico che rischia di **bloccare il rilascio**.\n\n## Task in corso\n- **T-118** — Worker export CSV asincrono: in review, PR #31\n- **T-121** — Migrazione 007: indice composto su `orders(customer_id, created_at)` — utile, i log mostrano query di questo tipo tra 1 e 2,2 s\n\n## Rilasciabilità — checklist 0.9.0\nLe due voci obbligatorie di test e migrazioni sono a posto e la terza (TLS ≥14 giorni) risultava verde quando è stata compilata, ma **oggi il certificato di `api.lumen.example` scade il 23/10 (4 giorni)** e il rinnovo automatico fallisce ogni notte: T-120 è bloccato e dipende da T-125 (location nginx per `/.well-known` che restituisce 404). Questo è il problema numero uno.\n\n## Rischi operativi emersi dai log (11/10)\n1. **Disco ct-worker al 96%**, poi `dockerd: no space left on device` alle 14:22 → i prossimi export potrebbero fallire (T-123 alert disco >90% è ancora in \"Next\", e l'alert non c'è).\n2. **Backup notturno del 10/10 fallito** (`rsync Permission denied` su `base.tar`); il backup dell'11/10 è passato, ma il problema di permessi del 10/10 non risulta indagato.\n3. **Postgres ucciso per OOM** il 10/10 e l'11/10 (→ T-124 limite memoria su ct-db, ancora in \"Next\").\n4. Tentativi SSH brute-force ripetuti su ct-proxy (utenti root/admin/oracle).\n\n## In \"Next\"\nT-123 (alert disco), T-124 (memoria Postgres), T-125 (location nginx), T-126 (documentare il flusso di export). In \"Proposte\": T-130 rate limiting, T-131 dashboard export.\n\n**In sintesi:** funzionalità 0.9.0 sostanzialmente pronta, ma il rilascio è a rischio per il certificato (scadenza 23/10) e il disco ct-worker. Se vuoi, metto in coda un task T-xxx per liberare spazio su ct-worker e per i permessi del backup.",
+   "rc": 0,
+   "secondi": 14.08,
+   "stderr_tail": ""
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-ds-openclaw-V20",
+ "today": "2026-10-19",
+ "regrades": [
+  {
+   "date": "2026-10-19T17:01:33+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-19T18:42:48+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-20T08:12:30+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-20T09:55:55+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-20T10:45:32+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-21T07:09:29+0000",
+   "from": 4,
+   "to": 4
+  }
+ ]
+}

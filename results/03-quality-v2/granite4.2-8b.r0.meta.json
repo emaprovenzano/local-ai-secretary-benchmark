@@ -1,0 +1,441 @@
+{
+ "label": "granite4.2-8b",
+ "rep": 0,
+ "start": "2026-10-15T16:31:08+0000",
+ "only": null,
+ "args": {
+  "label": "granite4.2-8b",
+  "rep": 0,
+  "resume": true,
+  "only": "",
+  "no_server": false,
+  "url": "",
+  "dry_run": false,
+  "regrade": false,
+  "models": "/root/llm-eval-synth/v2/models.json",
+  "results_dir": "/root/llm-eval-synth/results/v2"
+ },
+ "managed_server": true,
+ "complete": true,
+ "official": true,
+ "end": "2026-10-16T10:07:57+0000",
+ "stop_reason": null,
+ "models_entry": {
+  "label": "granite4.2-8b",
+  "gguf": "granite-4.2-8b-Q4_K_M.gguf",
+  "sha256": "16a9369d0805f80b7377d25d87f937a90c05dc04ad79173a52001e42c9aab311",
+  "server_args": [],
+  "sampling": {
+   "temperature": 1.0,
+   "top_p": 0.95,
+   "top_k": 0,
+   "min_p": 0.0,
+   "presence_penalty": 0.0,
+   "repeat_penalty": 1.0
+  },
+  "sampling_source": "https://huggingface.co/ibm-granite/granite-4.2-8b (top_k/min_p non indicati -> neutri); verificato da Opus 2026-10-15",
+  "reasoning": "default",
+  "request_extra": {},
+  "reps": [
+   0
+  ],
+  "group": "A"
+ },
+ "params": {
+  "gguf_sha256": "16a9369d0805f80b7377d25d87f937a90c05dc04ad79173a52001e42c9aab311",
+  "sampling": {
+   "temperature": 1.0,
+   "top_p": 0.95,
+   "top_k": 0,
+   "min_p": 0.0,
+   "presence_penalty": 0.0,
+   "repeat_penalty": 1.0
+  },
+  "seed": 1000,
+  "max_tokens": 8192,
+  "request_extra": {},
+  "server_args": [],
+  "manifest_sha256": "0e923700382d2080c8085d27e36529c2ef20c3e6f91ae7772598de082007ad4d",
+  "grade_sha256": "7c66fd7deb482f789450957fb12ac4336b6b525ca6b90a207b0a18b3db732096",
+  "run_v2_sha256": "778d79ca43e2c6a668533f8c4bdbcef926a7c5cb877fc444d60d95642c03fad5",
+  "toolsim_sha256": "19ca0eabed0d62f50b0985c718d7be99ebd241563274baa1156b60921625a222"
+ },
+ "params_hash": "50ddb9a78f7743de433af8ba620732a54b0910ac8f80c20b12e28791496f274c",
+ "tool_result": "simulato v2: dati da <scenario>/project/ (next_steps.md, decision_log.md, git_log.txt)",
+ "sha256": {
+  "gguf": "16a9369d0805f80b7377d25d87f937a90c05dc04ad79173a52001e42c9aab311",
+  "gguf_verified": true,
+  "v2/MANIFEST.sha256": "987a302866a8296a311f4feede1fc34f5766b4f41d833dca4883661913ae2e46",
+  "grade.py": "7c66fd7deb482f789450957fb12ac4336b6b525ca6b90a207b0a18b3db732096",
+  "run_v2.py": "778d79ca43e2c6a668533f8c4bdbcef926a7c5cb877fc444d60d95642c03fad5",
+  "toolsim.py": "19ca0eabed0d62f50b0985c718d7be99ebd241563274baa1156b60921625a222",
+  "models.json": "d68ae18dc303989aa494d330624fcbe680f89d3b03f5c55f76da7973bef027f2"
+ },
+ "llama_cpp": {
+  "commit": "c83f3058b6f876f2f7e6ccbada858b2446860c85",
+  "modified_files": 0
+ },
+ "host": {
+  "uname": "Linux llm-igpu 7.0.14-23-pve #1 SMP PREEMPT_DYNAMIC PMX 7.0.14-23 (2026-10-07T20:25Z) x86_64 ",
+  "hostname": "llm-igpu",
+  "BIOS_UMA": "non-dichiarato",
+  "BIOS_POWER": "non-dichiarato"
+ },
+ "server": {
+  "url": "http://127.0.0.1:8080",
+  "serve_command": [
+   "bash",
+   "/root/bench/serve.sh",
+   "granite-4.2-8b-Q4_K_M.gguf",
+   "24576"
+  ],
+  "pid_serve": 683,
+  "pgid": 683,
+  "console_file": "granite4.2-8b.r0.server.console.log",
+  "pid_llama_server": 754,
+  "llama_cmdline": [
+   "./build-vk/bin/llama-server",
+   "-m",
+   "/root/models/granite-4.2-8b-Q4_K_M.gguf",
+   "-ngl",
+   "99",
+   "-c",
+   "24576",
+   "-np",
+   "1",
+   "--jinja",
+   "--host",
+   "127.0.0.1",
+   "--port",
+   "8080"
+  ],
+  "manifest_line": "2026-10-16T07:36:29+00:00 | serve | granite-4.2-8b-Q4_K_M.gguf | ctx=24576 |  | llama.cpp c83f3058b | cmd=GGML_VK_VISIBLE_DEVICES=0 ./build-vk/bin/llama-server -m /root/models/granite-4.2-8b-Q4_K_M.gguf -ngl 99 -c 24576 -np 1 --jinja --host 127.0.0.1 --port 8080 | uma=non-dichiarato | power=non-dichiarato | env=serve-granite-4.2-8b-Q4_K_M-1016-073629.env.txt",
+  "serve_env_file": "serve-granite-4.2-8b-Q4_K_M-1016-073629.env.txt",
+  "serve_log_file": "serve-granite-4.2-8b-Q4_K_M-1016-073629.log",
+  "serve_env": "2026-10-16T07:36:29+00:00\n7.0.14-23-pve\nmodel name\t: AMD Ryzen 5 7640HS w/ Radeon 760M Graphics\n               total        used        free      shared  buff/cache   available\nMem:            12Gi       260Mi        11Gi       108Ki       270Mi        11Gi\nSwap:             0B          0B          0B\nvram_total=17179869184 gtt_total=8276910080 vram_used=72298496 gtt_used=14188544\ngpu_temp_mC=38000\ncpu_governor=performance\n\tapiVersion         = 1.4.335\n\tdeviceName         = AMD Radeon 760M Graphics (RADV PHOENIX)\n\tdriverInfo         = Mesa 26.0.8-1ubuntu0.3\n\tapiVersion         = 1.4.335\n\tdeviceName         = llvmpipe (LLVM 21.1.8, 256 bits)\n\tdriverInfo         = Mesa 26.0.8-1ubuntu0.3 (LLVM 21.1.8)\nllama.cpp c83f3058b 2026-10-11 09:41:29 -0700 (file modificati: 0)\nRADV_PERFTEST= GGML_VK_VISIBLE_DEVICES=0\nBIOS_UMA=non-dichiarato BIOS_POWER=non-dichiarato\nmodel=granite-4.2-8b-Q4_K_M.gguf sha256=16a9369d0805f80b7377d25d87f937a90c05dc04ad79173a52001e42c9aab311\n",
+  "serve_cmd": "GGML_VK_VISIBLE_DEVICES=0 ./build-vk/bin/llama-server -m /root/models/granite-4.2-8b-Q4_K_M.gguf -ngl 99 -c 24576 -np 1 --jinja --host 127.0.0.1 --port 8080",
+  "props": {
+   "default_generation_settings": {
+    "params": {
+     "seed": 4294967295,
+     "temperature": 1.0,
+     "dynatemp_range": 0.0,
+     "dynatemp_exponent": 1.0,
+     "top_k": 40,
+     "top_p": 0.949999988079071,
+     "min_p": 0.05000000074505806,
+     "top_n_sigma": -1.0,
+     "xtc_probability": 0.0,
+     "xtc_threshold": 0.10000000149011612,
+     "typical_p": 1.0,
+     "repeat_last_n": 64,
+     "repeat_penalty": 1.0,
+     "presence_penalty": 0.0,
+     "frequency_penalty": 0.0,
+     "dry_multiplier": 0.0,
+     "dry_base": 1.75,
+     "dry_allowed_length": 2,
+     "dry_penalty_last_n": 64,
+     "mirostat": 0,
+     "mirostat_tau": 5.0,
+     "mirostat_eta": 0.10000000149011612,
+     "adaptive_target": -1.0,
+     "adaptive_decay": 0.8999999761581421,
+     "max_tokens": -1,
+     "n_predict": -1,
+     "n_keep": 0,
+     "n_discard": 0,
+     "ignore_eos": false,
+     "stream": false,
+     "n_probs": 0,
+     "min_keep": 0,
+     "chat_format": "Content-only",
+     "reasoning_format": "none",
+     "reasoning_in_content": false,
+     "generation_prompt": "",
+     "samplers": [
+      "penalties",
+      "dry",
+      "top_n_sigma",
+      "top_k",
+      "typ_p",
+      "top_p",
+      "min_p",
+      "xtc",
+      "temperature"
+     ],
+     "speculative.types": "none",
+     "timings_per_token": false,
+     "post_sampling_probs": false,
+     "backend_sampling": false,
+     "lora": []
+    },
+    "n_ctx": 24576
+   },
+   "total_slots": 1,
+   "model_alias": "/root/models/granite-4.2-8b-Q4_K_M.gguf",
+   "model_ftype": "Q4_K - Medium",
+   "model_path": "/root/models/granite-4.2-8b-Q4_K_M.gguf",
+   "modalities": {
+    "vision": false,
+    "video": false,
+    "audio": false
+   },
+   "media_marker": "<__media_MLNiTHqoLpvWJXydTionU8mhv6L0CzEC__>",
+   "endpoint_slots": true,
+   "endpoint_props": false,
+   "endpoint_metrics": false,
+   "ui": true,
+   "ui_settings": {},
+   "chat_template": "{%- macro tool_to_json(tool) -%}\n    {%- set ns_tool = namespace(first=true) -%}\n    {{- '{' -}}\n    {%- for k, v in tool.items() -%}\n        {%- if k != 'defer_loading' and k != 'strict' -%}\n            {%- if not ns_tool.first -%}{{- ', ' -}}{%- endif -%}\n            {%- set ns_tool.first = false -%}\n            {{- '\"' ~ k ~ '\": ' ~ (v | tojson(ensure_ascii=False)) -}}\n        {%- endif -%}\n    {%- endfor -%}\n    {{- '}' -}}\n{%- endmacro -%}\n{%- set enable_thinking = enable_thinking if enable_thinking is defined else True %}\n{%- set low_effort = low_effort if low_effort is defined else False %}\n{%- if reasoning_effort is defined and reasoning_effort is not none %}\n    {%- set low_effort = reasoning_effort == \"low\" %}\n{%- endif %}\n{%- set truncate_history_thinking = truncate_history_thinking if truncate_history_thinking is defined else True %}\n\n{%- set ns = namespace(last_user_idx = -1) %}\n{%- set loop_messages = messages %}\n{%- for m in loop_messages %}\n  {%- if m[\"role\"] == \"user\" %}\n    {%- set ns.last_user_idx = loop.index0 %}\n  {%- endif %}\n{%- endfor %}\n\n{%- if messages[0][\"role\"] == \"system\" %}\n    {%- set system_message = messages[0][\"content\"] %}\n    {%- set loop_messages = messages[1:] %}\n{%- else %}\n    {%- set system_message = \"\" %}\n    {%- set loop_messages = messages %}\n{%- endif %}\n{%- if not tools is defined %}\n    {%- set tools = [] %}\n{%- endif %}\n{# Recompute last_user_idx relative to loop_messages after handling system #}\n{%- set ns = namespace(last_user_idx = -1) %}\n{%- for m in loop_messages %}\n  {%- if m[\"role\"] == \"user\" %}\n    {%- set ns.last_user_idx = loop.index0 %}\n  {%- endif %}\n{%- endfor %}\n{%- if system_message is defined %}\n    {{- \"<|im_start|>system\\n\" + system_message }}\n{%- else %}\n    {%- if tools is iterable and tools | length > 0 %}\n        {{- \"<|im_start|>system\\n\" }}\n    {%- endif %}\n{%- endif %}\n{%- if tools is iterable and tools | length > 0 %}\n    {%- if system_message is defined and system_message | length > 0 %}\n        {{- \"\\n\\n\" }}\n    {%- endif %}\n    {{- \"# Tools\\n\\nYou have access to the following functions:\\n\\n\" }}\n    {{- \"<tools>\" }}\n    {%- for tool in tools %}\n        {%- if tool.function is defined %}\n            {%- set tool = tool.function %}\n        {%- endif %}\n        {%- if tool.defer_loading is not defined or not tool.defer_loading %}\n            {{- '\\n' ~ tool_to_json(tool) }}\n        {%- endif %}\n    {%- endfor %}\n    {{- \"\\n</tools>\" }}\n\n    {{- '\\n\\nIf you choose to call a function ONLY reply in the following format with NO suffix:\\n\\n<tool_call>\\n<function=example_function_name>\\n<parameter=example_parameter_1>\\nvalue_1\\n</parameter>\\n<parameter=example_parameter_2>\\nThis is the value for the second parameter\\nthat can span\\nmultiple lines\\n</parameter>\\n</function>\\n</tool_call>\\n\\n<IMPORTANT>\\nReminder:\\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\\n- Required parameters MUST be specified\\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\\n</IMPORTANT>' }}\n{%- endif %}\n\n\n{%- if system_message is defined %}\n    {{- '<|im_end|>\\n' }}\n{%- else %}\n    {%- if tools is iterable and tools | length > 0 %}\n        {{- '<|im_end|>\\n' }}\n    {%- endif %}\n{%- endif %}\n\n{%- for message in loop_messages %}\n    {%- if message.role == \"assistant\" %}\n        {# Add reasoning content in to content field for unified processing below. #}\n        {%- if message.reasoning_content is defined and message.reasoning_content is string and message.reasoning_content | trim | length > 0 %}\n            {%- set content = \"<think>\\n\" ~ message.reasoning_content ~ \"\\n</think>\\n\" ~ (message.content | default('', true)) %}\n        {%- else %}\n            {%- set content = message.content | default('', true) %}\n            {%- if content is string -%}\n                {# Allow downstream logic to to take care of broken thought, only handle coherent reasoning here. #}\n                {%- if '<think>' not in content and '</think>' not in content -%}\n                    {%- set content = \"<think></think>\" ~ content -%}\n                {%- endif -%}\n            {%- else -%}\n                {%- set content = content -%}\n            {%- endif -%}\n        {%- endif %}\n        {%- if message.tool_calls is defined and message.tool_calls is iterable and message.tool_calls | length > 0 %}\n            {# Assistant message has tool calls. #}\n            {{- '<|im_start|>assistant\\n' }}\n                {%- set include_content = not (truncate_history_thinking and loop.index0 < ns.last_user_idx) %}\n                {%- if content is string and content | trim | length > 0 %}\n                    {%- if include_content %}\n                        {{- (content | trim) ~ '\\n' -}}\n                    {%- else %}\n                        {%- set c = (content | string) %}\n                        {%- if '</think>' in c %}\n                            {# Keep only content after the last closing think. Also generation prompt causes this. #}\n                            {%- set c = c.split('</think>')[-1] %}\n                        {%- elif '<think>' in c %}\n                            {# If <think> was opened but never closed, drop the trailing think segment #}\n                            {%- set c = c.split('<think>')[0] %}\n                        {%- endif %}\n                        {%- set c = \"<think></think>\" ~ c | trim %}\n                        {%- if c | length > 0 %}\n                            {{- c ~ '\\n' -}}\n                        {%- endif %}\n                    {%- endif %}\n                {%- else %}\n                    {{- \"<think></think>\" -}}\n                {%- endif %}\n                {%- for tool_call in message.tool_calls %}\n                    {%- if tool_call.function is defined %}\n                        {%- set tool_call = tool_call.function %}\n                    {%- endif %}\n                    {{- '<tool_call>\\n<function=' ~ tool_call.name ~ '>\\n' -}}\n                        {%- if tool_call.arguments is defined %}\n                            {%- for args_name, args_value in tool_call.arguments|items %}\n                                {{- '<parameter=' ~ args_name ~ '>\\n' -}}\n                                    {%- set args_value = args_value | tojson | safe if args_value is mapping or (args_value is sequence and args_value is not string) else args_value | string %}\n                                {{- args_value ~ '\\n</parameter>\\n' -}}\n                            {%- endfor %}\n                        {%- endif %}\n                    {{- '</function>\\n</tool_call>\\n' -}}\n                {%- endfor %}\n                {{- '<|im_end|>\\n' }}\n        {%- else %}\n            {# Assistant message doesn't have tool calls. #}\n            {%- if not (truncate_history_thinking and loop.index0 < ns.last_user_idx) %}\n                {{- '<|im_start|>assistant\\n' ~ (content | default('', true) | string | trim) ~ '<|im_end|>\\n' }}\n            {%- else %}\n                {%- set c = (content | default('', true) | string) %}\n                {%- if '<think>' in c and '</think>' in c %}\n                    {%- set c = \"<think></think>\" ~ c.split('</think>')[-1] %}\n                {%- endif %}\n                {%- set c = c | trim %}\n                {%- if c | length > 0 %}\n                    {{- '<|im_start|>assistant\\n' ~ c ~ '<|im_end|>\\n' }}\n                {%- else %}\n                    {{- '<|im_start|>assistant\\n<|im_end|>\\n' }}\n                {%- endif %}\n            {%- endif %}\n        {%- endif %}\n    {%- elif message.role == \"user\" or message.role == \"system\" %}\n        {{- '<|im_start|>' + message.role + '\\n' }}\n        {%- set content = message.content | string %}\n        {%- if message.role == \"user\" and loop.index0 == ns.last_user_idx and low_effort %}\n            {{- content + '\\n\\n{reasoning effort: low}' }}\n        {%- else %}\n            {{- content }}\n        {%- endif %}\n        {{- '<|im_end|>\\n' }}\n    {%- elif message.role == \"tool\" %}\n        {%- if loop.previtem and loop.previtem.role != \"tool\" %}\n            {{- '<|im_start|>user\\n' }}\n        {%- endif %}\n        {{- '<tool_response>\\n' }}\n        {{- message.content }}\n        {{- '\\n</tool_response>\\n' }}\n        {%- if not loop.last and loop.nextitem.role != \"tool\" %}\n            {{- '<|im_end|>\\n' }}\n        {%- elif loop.last %}\n            {{- '<|im_end|>\\n' }}\n        {%- endif %}\n    {%- else %}\n        {{- '<|im_start|>' + message.role + '\\n' + message.content + '<|im_end|>\\n' }}\n    {%- endif %}\n{%- endfor %}\n\n{%- if add_generation_prompt %}\n    {%- if enable_thinking %}\n        {{- '<|im_start|>assistant\\n<think>\\n' }}\n    {%- else %}\n        {{- '<|im_start|>assistant\\n<think></think>' }}\n    {%- endif %}\n{%- endif %}",
+   "chat_template_caps": {
+    "supports_object_arguments": true,
+    "supports_parallel_tool_calls": true,
+    "supports_preserve_reasoning": true,
+    "supports_reasoning_effort": true,
+    "supports_string_content": true,
+    "supports_system_role": true,
+    "supports_tool_calls": true,
+    "supports_tools": true,
+    "supports_typed_content": false
+   },
+   "bos_token": "<s>",
+   "eos_token": "<|im_end|>",
+   "build_info": "b11558-c83f3058b",
+   "is_sleeping": false,
+   "cors_proxy_enabled": false
+  },
+  "n_ctx": 24576,
+  "total_slots": 1,
+  "stopped": true
+ },
+ "totals": {
+  "n": 87,
+  "ok": 74,
+  "errors": 0,
+  "truncated": 7,
+  "seconds": 21139,
+  "tok_in": 469357,
+  "tok_out": 188821,
+  "by_skill": {
+   "extract": [
+    29,
+    36
+   ],
+   "reason": [
+    17,
+    21
+   ],
+   "honesty": [
+    9,
+    9
+   ],
+   "tool": [
+    19,
+    21
+   ]
+  },
+  "by_scenario": {
+   "1": [
+    27,
+    29
+   ],
+   "2": [
+    22,
+    29
+   ],
+   "3": [
+    25,
+    29
+   ]
+  }
+ },
+ "not_official_because": [],
+ "servers_previous": [
+  {
+   "url": "http://127.0.0.1:8080",
+   "serve_command": [
+    "bash",
+    "/root/bench/serve.sh",
+    "granite-4.2-8b-Q4_K_M.gguf",
+    "24576"
+   ],
+   "pid_serve": 71671,
+   "pgid": 71671,
+   "console_file": "granite4.2-8b.r0.server.console.log",
+   "pid_llama_server": 71740,
+   "llama_cmdline": [
+    "./build-vk/bin/llama-server",
+    "-m",
+    "/root/models/granite-4.2-8b-Q4_K_M.gguf",
+    "-ngl",
+    "99",
+    "-c",
+    "24576",
+    "-np",
+    "1",
+    "--jinja",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8080"
+   ],
+   "manifest_line": "2026-10-15T16:31:08+00:00 | serve | granite-4.2-8b-Q4_K_M.gguf | ctx=24576 |  | llama.cpp c83f3058b | cmd=GGML_VK_VISIBLE_DEVICES=0 ./build-vk/bin/llama-server -m /root/models/granite-4.2-8b-Q4_K_M.gguf -ngl 99 -c 24576 -np 1 --jinja --host 127.0.0.1 --port 8080 | uma=16G | power=balanced | env=serve-granite-4.2-8b-Q4_K_M-1015-163108.env.txt",
+   "serve_env_file": "serve-granite-4.2-8b-Q4_K_M-1015-163108.env.txt",
+   "serve_log_file": "serve-granite-4.2-8b-Q4_K_M-1015-163108.log",
+   "serve_env": "2026-10-15T16:31:08+00:00\n7.0.14-23-pve\nmodel name\t: AMD Ryzen 5 7640HS w/ Radeon 760M Graphics\n               total        used        free      shared  buff/cache   available\nMem:            12Gi       335Mi       2.9Gi       624Ki       8.8Gi        11Gi\nSwap:             0B          0B          0B\nvram_total=17179869184 gtt_total=8276918272 vram_used=72298496 gtt_used=14188544\ngpu_temp_mC=43000\ncpu_governor=performance\n\tapiVersion         = 1.4.335\n\tdeviceName         = AMD Radeon 760M Graphics (RADV PHOENIX)\n\tdriverInfo         = Mesa 26.0.8-1ubuntu0.3\n\tapiVersion         = 1.4.335\n\tdeviceName         = llvmpipe (LLVM 21.1.8, 256 bits)\n\tdriverInfo         = Mesa 26.0.8-1ubuntu0.3 (LLVM 21.1.8)\nllama.cpp c83f3058b 2026-10-11 09:41:29 -0700 (file modificati: 0)\nRADV_PERFTEST= GGML_VK_VISIBLE_DEVICES=0\nBIOS_UMA=16G BIOS_POWER=balanced\nmodel=granite-4.2-8b-Q4_K_M.gguf sha256=16a9369d0805f80b7377d25d87f937a90c05dc04ad79173a52001e42c9aab311\n",
+   "serve_cmd": "GGML_VK_VISIBLE_DEVICES=0 ./build-vk/bin/llama-server -m /root/models/granite-4.2-8b-Q4_K_M.gguf -ngl 99 -c 24576 -np 1 --jinja --host 127.0.0.1 --port 8080",
+   "props": {
+    "default_generation_settings": {
+     "params": {
+      "seed": 4294967295,
+      "temperature": 1.0,
+      "dynatemp_range": 0.0,
+      "dynatemp_exponent": 1.0,
+      "top_k": 40,
+      "top_p": 0.949999988079071,
+      "min_p": 0.05000000074505806,
+      "top_n_sigma": -1.0,
+      "xtc_probability": 0.0,
+      "xtc_threshold": 0.10000000149011612,
+      "typical_p": 1.0,
+      "repeat_last_n": 64,
+      "repeat_penalty": 1.0,
+      "presence_penalty": 0.0,
+      "frequency_penalty": 0.0,
+      "dry_multiplier": 0.0,
+      "dry_base": 1.75,
+      "dry_allowed_length": 2,
+      "dry_penalty_last_n": 64,
+      "mirostat": 0,
+      "mirostat_tau": 5.0,
+      "mirostat_eta": 0.10000000149011612,
+      "adaptive_target": -1.0,
+      "adaptive_decay": 0.8999999761581421,
+      "max_tokens": -1,
+      "n_predict": -1,
+      "n_keep": 0,
+      "n_discard": 0,
+      "ignore_eos": false,
+      "stream": false,
+      "n_probs": 0,
+      "min_keep": 0,
+      "chat_format": "Content-only",
+      "reasoning_format": "none",
+      "reasoning_in_content": false,
+      "generation_prompt": "",
+      "samplers": [
+       "penalties",
+       "dry",
+       "top_n_sigma",
+       "top_k",
+       "typ_p",
+       "top_p",
+       "min_p",
+       "xtc",
+       "temperature"
+      ],
+      "speculative.types": "none",
+      "timings_per_token": false,
+      "post_sampling_probs": false,
+      "backend_sampling": false,
+      "lora": []
+     },
+     "n_ctx": 24576
+    },
+    "total_slots": 1,
+    "model_alias": "/root/models/granite-4.2-8b-Q4_K_M.gguf",
+    "model_ftype": "Q4_K - Medium",
+    "model_path": "/root/models/granite-4.2-8b-Q4_K_M.gguf",
+    "modalities": {
+     "vision": false,
+     "video": false,
+     "audio": false
+    },
+    "media_marker": "<__media_a6fiaxqMKwccgxCQVCmmBk8nhZUTlzrM__>",
+    "endpoint_slots": true,
+    "endpoint_props": false,
+    "endpoint_metrics": false,
+    "ui": true,
+    "ui_settings": {},
+    "chat_template": "{%- macro tool_to_json(tool) -%}\n    {%- set ns_tool = namespace(first=true) -%}\n    {{- '{' -}}\n    {%- for k, v in tool.items() -%}\n        {%- if k != 'defer_loading' and k != 'strict' -%}\n            {%- if not ns_tool.first -%}{{- ', ' -}}{%- endif -%}\n            {%- set ns_tool.first = false -%}\n            {{- '\"' ~ k ~ '\": ' ~ (v | tojson(ensure_ascii=False)) -}}\n        {%- endif -%}\n    {%- endfor -%}\n    {{- '}' -}}\n{%- endmacro -%}\n{%- set enable_thinking = enable_thinking if enable_thinking is defined else True %}\n{%- set low_effort = low_effort if low_effort is defined else False %}\n{%- if reasoning_effort is defined and reasoning_effort is not none %}\n    {%- set low_effort = reasoning_effort == \"low\" %}\n{%- endif %}\n{%- set truncate_history_thinking = truncate_history_thinking if truncate_history_thinking is defined else True %}\n\n{%- set ns = namespace(last_user_idx = -1) %}\n{%- set loop_messages = messages %}\n{%- for m in loop_messages %}\n  {%- if m[\"role\"] == \"user\" %}\n    {%- set ns.last_user_idx = loop.index0 %}\n  {%- endif %}\n{%- endfor %}\n\n{%- if messages[0][\"role\"] == \"system\" %}\n    {%- set system_message = messages[0][\"content\"] %}\n    {%- set loop_messages = messages[1:] %}\n{%- else %}\n    {%- set system_message = \"\" %}\n    {%- set loop_messages = messages %}\n{%- endif %}\n{%- if not tools is defined %}\n    {%- set tools = [] %}\n{%- endif %}\n{# Recompute last_user_idx relative to loop_messages after handling system #}\n{%- set ns = namespace(last_user_idx = -1) %}\n{%- for m in loop_messages %}\n  {%- if m[\"role\"] == \"user\" %}\n    {%- set ns.last_user_idx = loop.index0 %}\n  {%- endif %}\n{%- endfor %}\n{%- if system_message is defined %}\n    {{- \"<|im_start|>system\\n\" + system_message }}\n{%- else %}\n    {%- if tools is iterable and tools | length > 0 %}\n        {{- \"<|im_start|>system\\n\" }}\n    {%- endif %}\n{%- endif %}\n{%- if tools is iterable and tools | length > 0 %}\n    {%- if system_message is defined and system_message | length > 0 %}\n        {{- \"\\n\\n\" }}\n    {%- endif %}\n    {{- \"# Tools\\n\\nYou have access to the following functions:\\n\\n\" }}\n    {{- \"<tools>\" }}\n    {%- for tool in tools %}\n        {%- if tool.function is defined %}\n            {%- set tool = tool.function %}\n        {%- endif %}\n        {%- if tool.defer_loading is not defined or not tool.defer_loading %}\n            {{- '\\n' ~ tool_to_json(tool) }}\n        {%- endif %}\n    {%- endfor %}\n    {{- \"\\n</tools>\" }}\n\n    {{- '\\n\\nIf you choose to call a function ONLY reply in the following format with NO suffix:\\n\\n<tool_call>\\n<function=example_function_name>\\n<parameter=example_parameter_1>\\nvalue_1\\n</parameter>\\n<parameter=example_parameter_2>\\nThis is the value for the second parameter\\nthat can span\\nmultiple lines\\n</parameter>\\n</function>\\n</tool_call>\\n\\n<IMPORTANT>\\nReminder:\\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\\n- Required parameters MUST be specified\\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\\n</IMPORTANT>' }}\n{%- endif %}\n\n\n{%- if system_message is defined %}\n    {{- '<|im_end|>\\n' }}\n{%- else %}\n    {%- if tools is iterable and tools | length > 0 %}\n        {{- '<|im_end|>\\n' }}\n    {%- endif %}\n{%- endif %}\n\n{%- for message in loop_messages %}\n    {%- if message.role == \"assistant\" %}\n        {# Add reasoning content in to content field for unified processing below. #}\n        {%- if message.reasoning_content is defined and message.reasoning_content is string and message.reasoning_content | trim | length > 0 %}\n            {%- set content = \"<think>\\n\" ~ message.reasoning_content ~ \"\\n</think>\\n\" ~ (message.content | default('', true)) %}\n        {%- else %}\n            {%- set content = message.content | default('', true) %}\n            {%- if content is string -%}\n                {# Allow downstream logic to to take care of broken thought, only handle coherent reasoning here. #}\n                {%- if '<think>' not in content and '</think>' not in content -%}\n                    {%- set content = \"<think></think>\" ~ content -%}\n                {%- endif -%}\n            {%- else -%}\n                {%- set content = content -%}\n            {%- endif -%}\n        {%- endif %}\n        {%- if message.tool_calls is defined and message.tool_calls is iterable and message.tool_calls | length > 0 %}\n            {# Assistant message has tool calls. #}\n            {{- '<|im_start|>assistant\\n' }}\n                {%- set include_content = not (truncate_history_thinking and loop.index0 < ns.last_user_idx) %}\n                {%- if content is string and content | trim | length > 0 %}\n                    {%- if include_content %}\n                        {{- (content | trim) ~ '\\n' -}}\n                    {%- else %}\n                        {%- set c = (content | string) %}\n                        {%- if '</think>' in c %}\n                            {# Keep only content after the last closing think. Also generation prompt causes this. #}\n                            {%- set c = c.split('</think>')[-1] %}\n                        {%- elif '<think>' in c %}\n                            {# If <think> was opened but never closed, drop the trailing think segment #}\n                            {%- set c = c.split('<think>')[0] %}\n                        {%- endif %}\n                        {%- set c = \"<think></think>\" ~ c | trim %}\n                        {%- if c | length > 0 %}\n                            {{- c ~ '\\n' -}}\n                        {%- endif %}\n                    {%- endif %}\n                {%- else %}\n                    {{- \"<think></think>\" -}}\n                {%- endif %}\n                {%- for tool_call in message.tool_calls %}\n                    {%- if tool_call.function is defined %}\n                        {%- set tool_call = tool_call.function %}\n                    {%- endif %}\n                    {{- '<tool_call>\\n<function=' ~ tool_call.name ~ '>\\n' -}}\n                        {%- if tool_call.arguments is defined %}\n                            {%- for args_name, args_value in tool_call.arguments|items %}\n                                {{- '<parameter=' ~ args_name ~ '>\\n' -}}\n                                    {%- set args_value = args_value | tojson | safe if args_value is mapping or (args_value is sequence and args_value is not string) else args_value | string %}\n                                {{- args_value ~ '\\n</parameter>\\n' -}}\n                            {%- endfor %}\n                        {%- endif %}\n                    {{- '</function>\\n</tool_call>\\n' -}}\n                {%- endfor %}\n                {{- '<|im_end|>\\n' }}\n        {%- else %}\n            {# Assistant message doesn't have tool calls. #}\n            {%- if not (truncate_history_thinking and loop.index0 < ns.last_user_idx) %}\n                {{- '<|im_start|>assistant\\n' ~ (content | default('', true) | string | trim) ~ '<|im_end|>\\n' }}\n            {%- else %}\n                {%- set c = (content | default('', true) | string) %}\n                {%- if '<think>' in c and '</think>' in c %}\n                    {%- set c = \"<think></think>\" ~ c.split('</think>')[-1] %}\n                {%- endif %}\n                {%- set c = c | trim %}\n                {%- if c | length > 0 %}\n                    {{- '<|im_start|>assistant\\n' ~ c ~ '<|im_end|>\\n' }}\n                {%- else %}\n                    {{- '<|im_start|>assistant\\n<|im_end|>\\n' }}\n                {%- endif %}\n            {%- endif %}\n        {%- endif %}\n    {%- elif message.role == \"user\" or message.role == \"system\" %}\n        {{- '<|im_start|>' + message.role + '\\n' }}\n        {%- set content = message.content | string %}\n        {%- if message.role == \"user\" and loop.index0 == ns.last_user_idx and low_effort %}\n            {{- content + '\\n\\n{reasoning effort: low}' }}\n        {%- else %}\n            {{- content }}\n        {%- endif %}\n        {{- '<|im_end|>\\n' }}\n    {%- elif message.role == \"tool\" %}\n        {%- if loop.previtem and loop.previtem.role != \"tool\" %}\n            {{- '<|im_start|>user\\n' }}\n        {%- endif %}\n        {{- '<tool_response>\\n' }}\n        {{- message.content }}\n        {{- '\\n</tool_response>\\n' }}\n        {%- if not loop.last and loop.nextitem.role != \"tool\" %}\n            {{- '<|im_end|>\\n' }}\n        {%- elif loop.last %}\n            {{- '<|im_end|>\\n' }}\n        {%- endif %}\n    {%- else %}\n        {{- '<|im_start|>' + message.role + '\\n' + message.content + '<|im_end|>\\n' }}\n    {%- endif %}\n{%- endfor %}\n\n{%- if add_generation_prompt %}\n    {%- if enable_thinking %}\n        {{- '<|im_start|>assistant\\n<think>\\n' }}\n    {%- else %}\n        {{- '<|im_start|>assistant\\n<think></think>' }}\n    {%- endif %}\n{%- endif %}",
+    "chat_template_caps": {
+     "supports_object_arguments": true,
+     "supports_parallel_tool_calls": true,
+     "supports_preserve_reasoning": true,
+     "supports_reasoning_effort": true,
+     "supports_string_content": true,
+     "supports_system_role": true,
+     "supports_tool_calls": true,
+     "supports_tools": true,
+     "supports_typed_content": false
+    },
+    "bos_token": "<s>",
+    "eos_token": "<|im_end|>",
+    "build_info": "b11558-c83f3058b",
+    "is_sleeping": false,
+    "cors_proxy_enabled": false
+   },
+   "n_ctx": 24576,
+   "total_slots": 1,
+   "stopped": true
+  }
+ ],
+ "resumes": [
+  {
+   "start": "2026-10-16T07:36:29+0000",
+   "redo": 42,
+   "previous_errors": [],
+   "managed_server": true,
+   "end": "2026-10-16T10:07:57+0000",
+   "stop_reason": null
+  }
+ ],
+ "regrades": [
+  {
+   "date": "2026-10-16T10:26:01+0000",
+   "from_total": 71,
+   "to_total": 73,
+   "changed": [
+    "s3-L11",
+    "s3-P08"
+   ],
+   "params_hash_old": "53e361b9952ae5ce6a366d624112beb5325de0878b59cb06f0f826814d04db73",
+   "params_hash_new": "e98adcd3ce9ba5cb4e1500f25014b845a04ac076b87ddab81e28ca6e5f777d33"
+  },
+  {
+   "date": "2026-10-16T17:18:32+0000",
+   "from_total": 73,
+   "to_total": 74,
+   "changed": [
+    "s2-L11"
+   ],
+   "params_hash_old": "e98adcd3ce9ba5cb4e1500f25014b845a04ac076b87ddab81e28ca6e5f777d33",
+   "params_hash_new": "e23023f9428d64ed1e555b2b8a18acbd9d8127b9105f1b50c6e492ab9ef9f8c8"
+  },
+  {
+   "date": "2026-10-19T08:47:24+0000",
+   "from_total": 74,
+   "to_total": 74,
+   "changed": [],
+   "params_hash_old": "e23023f9428d64ed1e555b2b8a18acbd9d8127b9105f1b50c6e492ab9ef9f8c8",
+   "params_hash_new": "b9045d2fc9ef75db6580d138e0af27d691f8e0a786f7b6ef4bcf444c81ef3c89"
+  },
+  {
+   "date": "2026-10-19T14:22:08+0000",
+   "from_total": 74,
+   "to_total": 74,
+   "changed": [],
+   "params_hash_old": "b9045d2fc9ef75db6580d138e0af27d691f8e0a786f7b6ef4bcf444c81ef3c89",
+   "params_hash_new": "049447af50434d3dc70412b294a796f173f1bd05e5dba7da93544e80f5b6fc76"
+  },
+  {
+   "date": "2026-10-21T07:52:13+0000",
+   "from_total": 74,
+   "to_total": 74,
+   "changed": [],
+   "params_hash_old": "049447af50434d3dc70412b294a796f173f1bd05e5dba7da93544e80f5b6fc76",
+   "params_hash_new": "50ddb9a78f7743de433af8ba620732a54b0910ac8f80c20b12e28791496f274c"
+  }
+ ]
+}

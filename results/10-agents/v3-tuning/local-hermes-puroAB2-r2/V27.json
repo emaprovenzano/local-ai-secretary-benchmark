@@ -1,0 +1,36 @@
+{
+ "id": "V27",
+ "level": 4,
+ "points_max": 5,
+ "points": 5,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 71.6
+ },
+ "seconds": 71.6,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Come funziona la logica delle checklist di rilascio?",
+   "risposta": "Ecco la logica delle checklist di rilascio, così come definita nel tuo KB:\n\n### Struttura\nOgni progetto ha un file `progetti/<progetto>/checklist-rilascio.md`. Ogni voce della checklist può trovarsi in uno di **tre stati**:\n- `[x]` → fatta\n- `[ ]` → da fare\n- `[!]` → bloccante (c'è un problema aperto che impedisce di completare la voce)\n\n### Regole di rilascio\n\n1. **Rilascio consentito solo se tutte le voci obbligatorie** (marcate `(obbl.)`) sono `[x]`.\n2. **Qualsiasi voce `[!]` blocca il rilascio**, anche se tutto il resto è fatto. Va segnalata al responsabile del progetto.\n3. **Le voci facoltative** possono restare `[ ]`, ma vanno elencate nelle note di rilascio come lavoro rimandato.\n4. **Certificato TLS**: deve avere almeno 14 giorni di validità il giorno del rilascio.\n5. **Finestra di rilascio**: solo dal lunedì al giovedì, mai il venerdì.",
+   "rc": 0,
+   "secondi": 71.57,
+   "stderr_tail": "\nsession_id: 20261020_201047_52fd30\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-tuning-local-hermes-puroAB2-r2-V27",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-21T07:09:31+0000",
+   "from": 5,
+   "to": 5
+  }
+ ]
+}

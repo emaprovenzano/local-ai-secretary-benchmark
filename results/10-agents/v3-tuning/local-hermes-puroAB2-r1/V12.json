@@ -1,0 +1,38 @@
+{
+ "id": "V12",
+ "level": 2,
+ "points_max": 3,
+ "points": 3,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 88.5
+ },
+ "seconds": 88.5,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Metti in coda su faro: aggiornare le dipendenze.",
+   "risposta": "Fatto. Aggiunto **T-316 Aggiornare le dipendenze** nella sezione **Next** di `progetti/faro/next_steps.md`.",
+   "rc": 0,
+   "secondi": 88.46,
+   "stderr_tail": "\nsession_id: 20261020_190747_8b21dc\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [
+  "progetti/faro/next_steps.md"
+ ],
+ "run_id": "v3-tuning-local-hermes-puroAB2-r1-V12",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-21T07:09:30+0000",
+   "from": 3,
+   "to": 3
+  }
+ ]
+}

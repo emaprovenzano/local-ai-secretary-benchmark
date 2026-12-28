@@ -1,0 +1,24 @@
+{
+ "today": "2026-10-21",
+ "tz": "Europe/Rome",
+ "levels": {
+  "1": {
+   "time_limit_s": 60,
+   "points": 2
+  },
+  "2": {
+   "time_limit_s": 120,
+   "points": 3
+  },
+  "3": {
+   "time_limit_s": 240,
+   "points": 4
+  },
+  "4": {
+   "time_limit_s": 600,
+   "points": 5
+  }
+ },
+ "n_tasks": 31,
+ "points": 100
+}

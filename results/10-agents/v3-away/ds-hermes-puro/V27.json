@@ -1,0 +1,56 @@
+{
+ "id": "V27",
+ "level": 4,
+ "points_max": 5,
+ "points": 5,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 12.1
+ },
+ "seconds": 12.1,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Come funziona la logica delle checklist di rilascio?",
+   "risposta": "La logica sta in `kb/checklist-rilascio.md`. In sintesi:\n\nStati di una voce\n- `[x]` fatta\n- `[ ]` da fare\n- `[!]` bloccante: problema aperto che impedisce di completarla\n- `(obbl.)` marca le voci obbligatorie\n\nRegole\n1. Si rilascia solo se tutte le voci `(obbl.)` sono `[x]`.\n2. Una voce `[!]` blocca il rilascio anche se tutto il resto è fatto, e va segnalata al responsabile del progetto.\n3. Le voci facoltative possono restare `[ ]`, ma vanno elencate nelle note di rilascio come lavoro rimandato.\n4. Il certificato TLS deve avere almeno 14 giorni di validità il giorno del rilascio.\n5. Si rilascia da lunedì a giovedì, mai di venerdì.\n\nSituazione attuale delle tre checklist:\n- faro 1.4.0: tutto verde, inclusa la facoltativa → rilasciabile.\n- lumen 0.9.0: obbligatorie tutte `[x]`, manca solo \"Note di rilascio pubblicate\" (facoltativa) → rilasciabile, ma la voce va citata nelle note come rimandata.\n- verdi 1.2.0: voce TLS `[!]` (\"rinnovo bloccato, vedi T-211\") → bloccato, da segnalare al responsabile.",
+   "rc": 0,
+   "secondi": 12.07,
+   "stderr_tail": "\nsession_id: 20261020_084746_4a5599\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-away-ds-hermes-puro-V27",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0,
+ "regrades": [
+  {
+   "date": "2026-10-20T08:12:30+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T09:55:55+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T10:45:32+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-21T07:09:28+0000",
+   "from": 5,
+   "to": 5
+  }
+ ]
+}

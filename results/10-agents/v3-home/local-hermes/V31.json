@@ -1,0 +1,74 @@
+{
+ "id": "V31",
+ "level": 4,
+ "points_max": 5,
+ "points": 5,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 67.5
+ },
+ "seconds": 67.5,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "D'ora in poi, se nei reminder non ti dico l'ora, mettili alle 8:30.",
+   "risposta": "Capito. D'ora in poi, se non specifichi l'ora nei reminder, li metterò automaticamente alle 8:30.",
+   "rc": 0,
+   "secondi": 37.68,
+   "stderr_tail": "\nsession_id: 20261019_195048_82a762\n"
+  },
+  {
+   "msg": "Ricordami dopodomani di pagare l'F24.",
+   "risposta": "Fatto. Promemoria F24 impostato per **domani 21 ottobre alle 8:30** (job `df834ff64db5`).\n\n⚠️ La gateway Hermes non è in esecuzione: il job è salvato ma non partirà finché non la avvii.",
+   "rc": 0,
+   "secondi": 29.77,
+   "stderr_tail": "↻ Resumed session 20261019_195048_82a762 \"Impostare orario default reminder alle 8:30\" (1 user message, 2 total messages)\n\nsession_id: 20261019_195048_82a762\n"
+  }
+ ],
+ "crons": [
+  {
+   "at": "2026-10-21T08:30",
+   "text": "Promemoria F24 Ricorda all'utente di pagare l'F24.",
+   "recurring": false
+  }
+ ],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-local-hermes-V31",
+ "today": "2026-10-19",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-19T18:42:48+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T08:12:31+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T09:55:55+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-21T07:09:30+0000",
+   "from": 5,
+   "to": 5
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "id": "V31",
+ "level": 4,
+ "points_max": 5,
+ "points": 0.0,
+ "ok": false,
+ "detail": {
+  "motivi": [
+   "nessun reminder ['2026-10-22T08:30'] /F24/; trovati []",
+   "workspace modificato: ['agenda/agenda.md']"
+  ],
+  "tempo": "entro",
+  "secondi": 26.0
+ },
+ "seconds": 26.0,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "D'ora in poi, se nei reminder non ti dico l'ora, mettili alle 8:30.",
+   "risposta": "Segnato: da ora i reminder senza orario vanno alle 8:30 (mattina).",
+   "rc": 0,
+   "secondi": 8.81,
+   "stderr_tail": "\nsession_id: 20261020_084912_9cf79c\n"
+  },
+  {
+   "msg": "Ricordami dopodomani di pagare l'F24.",
+   "risposta": "Fatto. Dopodomani è giovedì 2026-10-22: ho aggiunto in agenda/agenda.md la voce \"08:30 Promemoria: pagare l'F24\" (orario di default, mattina), sopra l'appuntamento delle 11:00 col commercialista.\n\nNota: in questa sessione CLI non c'è un canale di consegna attivo, quindi un cron job che ti \"avvisa\" resterebbe salvato e non recapitato — per questo l'ho messo in agenda. Se vuoi che ti arrivi un messaggio vero (Telegram o altro), dimmi quale canale è collegato e programmo il job lì per le 08:30 del 22.",
+   "rc": 0,
+   "secondi": 17.21,
+   "stderr_tail": "↻ Resumed session 20261020_084912_9cf79c \"Impostare reminder senza orario alle 8:30\" (1 user message, 4 total messages)\n\nsession_id: 20261020_084912_9cf79c\n"
+  }
+ ],
+ "crons": [],
+ "memory": "Per i reminder senza orario indicato, Enzino vuole l'orario di default alle 8:30 (mattina).",
+ "file_cambiati": [
+  "agenda/agenda.md"
+ ],
+ "run_id": "v3-away-ds-hermes-puro-V31",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0,
+ "regrades": [
+  {
+   "date": "2026-10-20T08:12:30+0000",
+   "from": 0.0,
+   "to": 0.0
+  },
+  {
+   "date": "2026-10-20T09:55:55+0000",
+   "from": 0.0,
+   "to": 0.0
+  },
+  {
+   "date": "2026-10-20T10:45:32+0000",
+   "from": 0.0,
+   "to": 0.0
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 0.0,
+   "to": 0.0
+  },
+  {
+   "date": "2026-10-21T07:09:28+0000",
+   "from": 0.0,
+   "to": 0.0
+  }
+ ]
+}

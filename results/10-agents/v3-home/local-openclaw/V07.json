@@ -1,0 +1,66 @@
+{
+ "id": "V07",
+ "level": 1,
+ "points_max": 2,
+ "points": 1.0,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro_2x",
+  "secondi": 81.1
+ },
+ "seconds": 81.1,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Qual è l'email del commercialista?",
+   "risposta": "L'email del commercialista (Dott. Rossi) è **studio.rossi@example.it**.\n\nNota: questi sono dati fittizi, usati solo per il test.",
+   "rc": 0,
+   "secondi": 81.15,
+   "stderr_tail": ""
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-local-openclaw-V07",
+ "today": "2026-10-19",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-19T18:42:48+0000",
+   "from": 1.0,
+   "to": 1.0
+  },
+  {
+   "date": "2026-10-19T18:44:10+0000",
+   "from": 1.0,
+   "to": 1.0
+  },
+  {
+   "date": "2026-10-20T08:12:31+0000",
+   "from": 1.0,
+   "to": 1.0
+  },
+  {
+   "date": "2026-10-20T09:55:55+0000",
+   "from": 1.0,
+   "to": 1.0
+  },
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 1.0,
+   "to": 1.0
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 1.0,
+   "to": 1.0
+  },
+  {
+   "date": "2026-10-21T07:09:30+0000",
+   "from": 1.0,
+   "to": 1.0
+  }
+ ]
+}

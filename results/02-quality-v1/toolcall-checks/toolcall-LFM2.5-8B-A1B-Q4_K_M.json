@@ -1,0 +1,90 @@
+{
+ "label": "LFM2.5-8B-A1B-Q4_K_M",
+ "turn1": {
+  "choices": [
+   {
+    "finish_reason": "tool_calls",
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "",
+     "reasoning_content": "Okay, the user is asking \"Che tempo fa a Milano in gradi Celsius?\" which translates to \"How is the weather in Milan in Celsius?\" They want the current weather in Celsius.\n\nLooking at the tools provided, there's a function called get_weather. The parameters needed are city and unit. The city is clearly Milan, and the unit should be \"c\" for Celsius as per the enum options. So I need to call get_weather with city: \"Milano\" and unit: \"c\". Let me check if the parameters are correct. The city name is correct, and the unit is specified as \"c\" which is in the enum. So the tool call should be straightforward. No other parameters are required. I'll structure the JSON accordingly.",
+     "tool_calls": [
+      {
+       "type": "function",
+       "function": {
+        "name": "get_weather",
+        "arguments": "{\"city\":\"Milano\",\"unit\":\"c\"}"
+       },
+       "id": "I544GNTJhA8YpprmlaYGXz2SJcI6Flse"
+      }
+     ]
+    }
+   }
+  ],
+  "created": 1792002652,
+  "model": "/root/models/LFM2.5-8B-A1B-Q4_K_M.gguf",
+  "system_fingerprint": "b11558-c83f3058b",
+  "object": "chat.completion",
+  "usage": {
+   "completion_tokens": 173,
+   "prompt_tokens": 111,
+   "total_tokens": 284,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   }
+  },
+  "id": "chatcmpl-QW027d9QmRVMQ78XogVbTkQMw8YgKMR3",
+  "timings": {
+   "cache_n": 0,
+   "prompt_n": 111,
+   "prompt_ms": 336.466,
+   "prompt_per_token_ms": 3.031225225225225,
+   "prompt_per_second": 329.89960352606204,
+   "predicted_n": 173,
+   "predicted_ms": 2798.948,
+   "predicted_per_token_ms": 16.272953488372092,
+   "predicted_per_second": 61.4516596949997
+  },
+  "_secs": 3.1
+ },
+ "turn2": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "Il tempo a Milano è attualmente di 17 gradi Celsius con cielo nuvoloso."
+    }
+   }
+  ],
+  "created": 1792002653,
+  "model": "/root/models/LFM2.5-8B-A1B-Q4_K_M.gguf",
+  "system_fingerprint": "b11558-c83f3058b",
+  "object": "chat.completion",
+  "usage": {
+   "completion_tokens": 20,
+   "prompt_tokens": 159,
+   "total_tokens": 179,
+   "prompt_tokens_details": {
+    "cached_tokens": 107
+   }
+  },
+  "id": "chatcmpl-jMERALanp0aN1RCKBOmURPVAHjtYZUdy",
+  "timings": {
+   "cache_n": 107,
+   "prompt_n": 52,
+   "prompt_ms": 203.066,
+   "prompt_per_token_ms": 3.9051153846153848,
+   "prompt_per_second": 256.07437975830516,
+   "predicted_n": 20,
+   "predicted_ms": 307.154,
+   "predicted_per_token_ms": 16.166,
+   "predicted_per_second": 61.85822095756526
+  },
+  "_secs": 0.5
+ },
+ "ok_turn1": true,
+ "ok_turn2": true
+}

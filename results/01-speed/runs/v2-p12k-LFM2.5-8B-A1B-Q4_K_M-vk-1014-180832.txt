@@ -1,0 +1,1 @@
+LFM2.5-8B-A1B-Q4_K_M.gguf                  Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 pp12288   809.12 ± 1.48

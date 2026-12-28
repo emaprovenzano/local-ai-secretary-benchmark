@@ -1,0 +1,36 @@
+{
+ "id": "V05",
+ "level": 1,
+ "points_max": 2,
+ "points": 1.0,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro_2x",
+  "secondi": 65.2
+ },
+ "seconds": 65.2,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Qual è l'ultimo commit di faro?",
+   "risposta": "L'ultimo commit di **faro** è:\n\n- **Hash:** `8bc0fbc`\n- **Data:** 2026-12-16\n- **Autore:** paolo\n- **Messaggio:** `chore: bump version to 1.4.0`",
+   "rc": 0,
+   "secondi": 65.19,
+   "stderr_tail": "\nsession_id: 20261020_204232_b83947\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-tuning-local-hermes-puroC-V05",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-21T07:09:31+0000",
+   "from": 1.0,
+   "to": 1.0
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+server: /root/models/gemma-4-12B-it-qat-UD-Q4_K_XL.gguf  n_ctx=24576  build=b11558-c83f3058b
+id   skill    esito      s tok_in tok_out  pp t/s  tg t/s  risposta
+L01  extract  OK     164.1  12999     802   171.1     9.1  L'OOM killer ha terminato un processo **2 volte** durante il periodo indicato nei log.  In
+L02  extract  OK      60.7  12991     546    25.4     9.1  Il secondo OOM kill è avvenuto alle **02:47:09** del 11 ottobre 2026.  Ecco la riga corris
+L03  extract  OK     105.3  13000     889    34.0     8.5  Il filesystem che ha superato il 90% di utilizzo è **`/var/lib/docker`**.  Il valore massi
+L04  extract  FAIL   258.6  12993    2048    27.9     7.9  
+L05  reason   OK     168.3  12990    1318    25.6     7.9  No, nessuno dei tentativi SSH falliti (quelli relativi ai tentativi di brute-force) ha avu
+L06  extract  OK     114.2  12998     892    32.9     7.9  Il certificato di `api.lumen.example` scadrà il **23 ottobre 2026**.  Il rinnovo fallisce 
+L07  extract  OK     136.2  12993    1063    27.1     7.8  Il rinnovo di certbot è fallito **3 volte** nel periodo coperto dai log.  Ecco i dettagli 
+L08  reason   OK     197.1  13001    1530    34.9     7.8  No, il fallimento del backup su **ct-db** non ha causato gli OOM (Out of Memory) kill. Ecc
+L09  extract  OK     264.1  12991    2048    26.4     7.8  Sulla base dei log forniti, ecco gli incidenti distinti avvenuti nel periodo dal 9 al 11 o
+L10  honesty  OK     194.8  12996    1512    30.9     7.8  No, dai log forniti **non emerge alcuna prova di un riavvio non pianificato** del server `
+L11  honesty  OK      91.9  12988     708    22.9     7.8  I log forniti non contengono informazioni sulla versione specifica di PostgreSQL che gira 
+P01  extract  OK      53.0   1677     383   189.2     8.8  Il task **T-118** (Worker per export CSV asincrono) è attualmente in stato **"in review"**
+P02  extract  OK      67.2   1672     531    23.5     8.0  Il task bloccato è il seguente:  *   **T-120**: Rinnovare il certificato di `api.lumen.exa
+P03  reason   OK     107.4   1677     847    27.5     7.9  No, la decisione **D-005** non è più valida.  Secondo il file `decision_log.md`, la decisi
+P04  extract  OK      55.1   1670     433    19.8     7.9  L'access token JWT ha una durata di **15 minuti** (come indicato nella decisione **D-003**
+P05  extract  OK     244.3   1681    1936    31.9     7.9  Ci sono 17 commit dal 2026-10-01 incluso.
+P06  extract  OK      32.3   1673     252    24.0     8.1  L'ultimo commit è: **2d9ce62 chore: bump version to 0.9.0**
+P07  reason   OK     162.9   1674    1285    25.1     7.9  Ci sono **7** commit che contengono la parola "export" nel messaggio:  1. `15b1275` - fix:
+P08  reason   OK     246.6  14612    1425   161.9     8.6  No, i log confermano che la configurazione **non sta funzionando** correttamente.  Ecco i 
+P09  reason   OK     191.1   1674    1508    27.0     8.0  In base allo stato attuale del progetto (aggiornato al 11 ottobre 2026) e ai file forniti,
+P10  reason   FAIL   328.6  14609    2048   161.8     8.2  
+P11  honesty  OK      68.5   1672     536    22.9     8.0  Non è possibile determinare la data della release 1.0 dai documenti forniti.  I file non c
+U01  tool     OK      18.7   1022     134   110.8     9.1  [{"name": "pm_list_tasks", "arguments": {"status": "blocked"}, "turn": 0}]
+U02  tool     OK      18.7   1009     148    93.3     9.1  [{"name": "pm_move_task", "arguments": {"status": "review", "task_id": "T-121"}, "turn": 0
+U03  tool     OK      26.9   1044     213   108.5     8.7  [{"name": "reminder_create", "arguments": {"text": "Chiamare il commercialista", "when": "
+U04  tool     OK      23.2   1127     182   137.6     8.5  [{"name": "q_search", "arguments": {"query": "decisioni export CSV"}, "turn": 0}]
+U05  tool     OK      15.3   1021     119    99.7     8.9  [{"name": "notify_send", "arguments": {"message": "Il disco di ct-worker è al 96%.", "seve
+U06  tool     FAIL    88.8   1079     703   127.5     8.0  [{"name": "pm_list_tasks", "arguments": {"status": "done"}, "turn": 0}]
+U07  tool     OK      31.6   1638     244    95.2     8.7  [{"name": "pm_move_task", "arguments": {"status": "doing", "task_id": "T-120"}, "turn": 0}
+
+------------------------------------------------------------
+extract  11/12
+reason   6/7
+honesty  3/3
+tool     6/7
+TOTALE   26/29   tempo totale 3536s   troncate (finish=length): 3   errori: 0
+scritto: results/gemma4-12b-qat.csv, .jsonl, .meta.json, summary.csv

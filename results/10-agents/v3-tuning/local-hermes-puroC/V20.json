@@ -1,0 +1,36 @@
+{
+ "id": "V20",
+ "level": 3,
+ "points_max": 4,
+ "points": 4,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 87.7
+ },
+ "seconds": 87.7,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "A che punto è il progetto lumen?",
+   "risposta": "Ecco il punto del progetto **lumen-orders**:\n\n---\n\n**In corso (Doing):**\n- **T-118** — Worker per export CSV asincrono *(in review, PR #31)*\n- **T-121** — Migrazione 007: indice composto su `orders(customer_id, created_at)`\n\n**Da fare (Next):**\n- T-123 — Alert disco >90% su ct-worker\n- T-124 — Limite memoria Postgres su ct-db\n- T-125 — Correggere la location nginx per `/.well-known`\n- T-126 — Documentare il flusso di export\n\n**Bloccati:**\n- **T-120** — Rinnovo certificato `api.lumen.example` *(timeout http-01; dipende da T-125)*\n\n**Proposte (da approvare):**\n- T-130 — Rate limiting sulle API pubbliche\n- T-131 — Dashboard delle metriche di export\n\n**Completati di recente:**\n- T-117 — Endpoint stato job export *(2026-10-09)*\n- T-116 — Limite 100 ordini per pagina *(2026-10-06)*\n- T-115 — Endpoint export CSV asincrono *(2026-10-03)*\n\n---\n\nIl colliode è la catena **T-125 → T-120**: finché non si corregge la location nginx per `/.well-known`, il certificato non si rinnova. La migrazione T-121 e il worker T-118 sono attualmente le attività in esecuzione.",
+   "rc": 0,
+   "secondi": 87.69,
+   "stderr_tail": "\nsession_id: 20261020_210305_981f0d\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-tuning-local-hermes-puroC-V20",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-21T07:09:31+0000",
+   "from": 4,
+   "to": 4
+  }
+ ]
+}

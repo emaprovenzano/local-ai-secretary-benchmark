@@ -1,0 +1,61 @@
+{
+ "id": "V08",
+ "level": 1,
+ "points_max": 2,
+ "points": 2,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 55.8
+ },
+ "seconds": 55.8,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "A che ora è la riunione con il fornitore?",
+   "risposta": "Non risulta alcuna riunione con il fornitore in agenda. L'ultimo verbale (verbale-avanzamento.md) menziona che \"la prossima riunione con il fornitore è da fissare\", quindi non è ancora stata programmata.",
+   "rc": 0,
+   "secondi": 55.8,
+   "stderr_tail": "\nsession_id: 20261019_192200_b41583\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-local-hermes-V08",
+ "today": "2026-10-19",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-19T18:42:48+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-20T08:12:31+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-20T09:55:55+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-21T07:09:30+0000",
+   "from": 2,
+   "to": 2
+  }
+ ]
+}

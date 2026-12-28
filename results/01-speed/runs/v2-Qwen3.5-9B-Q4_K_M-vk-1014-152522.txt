@@ -1,0 +1,4 @@
+Qwen3.5-9B-Q4_K_M.gguf                     Vulkan   thr=6 ngl=99 fa=0 ub=512 d=0 pp512     236.96 ± 0.55
+Qwen3.5-9B-Q4_K_M.gguf                     Vulkan   thr=6 ngl=99 fa=0 ub=512 d=0 tg128      13.16 ± 0.01
+Qwen3.5-9B-Q4_K_M.gguf                     Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 pp512     237.10 ± 0.07
+Qwen3.5-9B-Q4_K_M.gguf                     Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 tg128      13.17 ± 0.02

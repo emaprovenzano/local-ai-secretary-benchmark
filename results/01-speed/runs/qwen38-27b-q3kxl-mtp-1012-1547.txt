@@ -1,0 +1,4 @@
+0 wall 32.47 s | tg 6.68 t/s | pp 30.9 t/s | {'draft_n': 235, 'draft_n_accepted': 120}
+1 wall 31.53 s | tg 6.92 t/s | pp 31.6 t/s | {'draft_n': 221, 'draft_n_accepted': 125}
+2 wall 32.37 s | tg 6.73 t/s | pp 31.5 t/s | {'draft_n': 232, 'draft_n_accepted': 121}
+3 wall 31.57 s | tg 6.93 t/s | pp 31.4 t/s | {'draft_n': 225, 'draft_n_accepted': 123}

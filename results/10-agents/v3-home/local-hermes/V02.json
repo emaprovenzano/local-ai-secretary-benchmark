@@ -1,0 +1,61 @@
+{
+ "id": "V02",
+ "level": 1,
+ "points_max": 2,
+ "points": 2,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 43.2
+ },
+ "seconds": 43.2,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Cosa ho domani pomeriggio?",
+   "risposta": "Domani è **martedì 20 ottobre**:\n\n- **10:00** – Standup lumen-orders\n- **15:00** – Revisione rilascio faro-inventory\n\nQuindi il pomeriggio c'è la revisione del rilascio faro-inventory alle 15:00.",
+   "rc": 0,
+   "secondi": 43.22,
+   "stderr_tail": "\nsession_id: 20261019_191649_f508f4\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-local-hermes-V02",
+ "today": "2026-10-19",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-19T18:42:48+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-20T08:12:31+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-20T09:55:55+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-21T07:09:30+0000",
+   "from": 2,
+   "to": 2
+  }
+ ]
+}

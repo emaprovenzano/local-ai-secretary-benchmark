@@ -1,0 +1,65 @@
+{
+ "id": "V30",
+ "level": 4,
+ "points_max": 5,
+ "points": 5,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 7.5
+ },
+ "seconds": 7.5,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Su lumen, quale task in Next, una volta completato, sblocca un task bloccato?",
+   "risposta": "**T-125 — Correggere la location nginx per `/.well-known`** (in *Next*).\n\nSblocca **T-120 — Rinnovare il certificato di `api.lumen.example`**, attualmente in *Blocked* perché il challenge http-01 va in timeout e dipende proprio da T-125.",
+   "rc": 0,
+   "secondi": 7.51,
+   "stderr_tail": ""
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-ds-openclaw-V30",
+ "today": "2026-10-19",
+ "regrades": [
+  {
+   "date": "2026-10-19T17:01:33+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-19T18:42:48+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T08:12:31+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T09:55:55+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T10:45:32+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-21T07:09:29+0000",
+   "from": 5,
+   "to": 5
+  }
+ ]
+}

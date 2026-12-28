@@ -1,0 +1,22 @@
+{
+  // OpenClaw di default per il test: solo provider/modello verso il proxy di misura (chiave finta, quella vera la mette il proxy)
+  models: {
+    mode: "merge",
+    providers: {
+      proxyds: {
+        baseUrl: "http://127.0.0.1:8089/oc-r0/v1",
+        apiKey: "finta-chiave-il-proxy-mette-quella-vera",
+        api: "openai-completions",
+        models: [{ id: "deepseek-flash", name: "DeepSeek Flash via proxy" }],
+      },
+    },
+  },
+  agents: {
+    defaults: {
+      model: { primary: "proxyds/deepseek-flash" },
+      workspace: "/root/hermes-bench/cwd/oc-r0",
+      userTimezone: "Europe/Rome",
+    },
+  },
+  telemetry: { enabled: false },
+}

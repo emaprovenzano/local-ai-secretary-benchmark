@@ -1,0 +1,36 @@
+{
+ "id": "V20",
+ "level": 3,
+ "points_max": 4,
+ "points": 4,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 118.7
+ },
+ "seconds": 118.7,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "A che punto è il progetto lumen?",
+   "risposta": "Ecco il punto del progetto **lumen-orders**:\n\n---\n\n**Versione corrente:** 0.9.0 (bumpata il 2026-10-11)\n\n**Stato attuale:**\n\n| Sezione | Task | Dettaglio |\n|---------|------|-----------|\n| **Doing** | T-118 | Worker export CSV asincrono — in review (PR #31) |\n| **Doing** | T-121 | Migrazione DB 007: indice composto su orders |\n| **Next** | T-123 | Alert disco >90% su ct-worker |\n| **Next** | T-124 | Limite memoria Postgres su ct-db |\n| **Next** | T-125 | Correggere nginx location per /.well-known |\n| **Next** | T-126 | Documentare flusso export |\n| **Blocked** | T-120 | Rinnovo certificato api.lumen.example (bloccato da T-125) |\n| **Proposte** | T-130 | Rate limiting API pubbliche |\n| **Proposte** | T-131 | Dashboard metriche export |\n\n**Ultimi commit:**\n- `2d9ce62` — bump versione a 0.9.0 (2026-10-11)\n- `15b1275` — fix retry export worker su redis timeout (2026-10-10)\n- `5e6dfce` — endpoint stato job export (2026-10-09)\n\n**In sintesi:** il progetto è nella fase finale di sviluppo (v0.9.0). Il task principale in corso è il worker asincrono per export CSV (in review). Ci sono 4 task operativi in coda e 2 proposte per la prossima iterazione. Un task è bloccato (certificato TLS) in attesa che venga sistemata la configurazione nginx.",
+   "rc": 0,
+   "secondi": 118.72,
+   "stderr_tail": "\nsession_id: 20261020_195947_bd25af\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-tuning-local-hermes-puroAB2-r2-V20",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-21T07:09:31+0000",
+   "from": 4,
+   "to": 4
+  }
+ ]
+}

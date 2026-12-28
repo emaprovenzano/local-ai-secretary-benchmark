@@ -1,0 +1,45 @@
+== controlli preliminari: qwen3.6-35b-a3b-nothink-cnt rep 1
+OK   voce 'qwen3.6-35b-a3b-nothink-cnt' in models-conteggi.json
+OK   rep 1 tra le ripetizioni previste [0, 1, 2]
+OK   sampling/request_extra senza chiavi riservate
+OK   sha256 in models.json = models.sha256 per Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf
+   sha256 del gguf dalla cache (.gguf_sha256.json)
+OK   sha256 del file gguf = models.sha256 (a832b9689925f1bd)
+OK   serve.sh presente: /root/bench/serve.sh
+OK   nessun llama-* attivo
+OK   validate_64k.py v2-64k/ TUTTO OK
+OK   v2-64k/MANIFEST.sha256 corretto (27 file)
+OK   file di output assente
+
+== 2026-10-21 12:27:42 avvio qwen3.6-35b-a3b-nothink-cnt rep 1  (managed_server=True, 15 domande da fare su 15)
+avvio: bash /root/bench/serve.sh Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf 65536
+server pronto in 16s: pid llama-server 21958, process group 21889
+server: /root/models/Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf  n_ctx=65536  slots=1  build=b11558-c83f3058b
+uid     skill    esito       s tok_in tok_out cache_n  pp t/s  tg t/s  risposta
+s1-L01  extract  OK      291.0  93870     114   46856    93.0    16.6  [{"name": "file_grep", "arguments": {"file": "logs/infra.log", "pattern": "Out of memory: 
+s1-L03  extract  OK       23.9  46798     322   46282   109.4    16.7  Il filesystem che ha superato il 90% di utilizzo è **/var/lib/docker** (sul nodo `ct-worke
+s1-L04  extract  OK       13.8  93739     131   93144    72.3    16.7  [{"name": "file_count_by", "arguments": {"file": "logs/infra.log", "pattern": "Failed pass
+s1-L07  extract  OK       24.8 140862     282  140052    97.1    16.7  [{"name": "file_grep", "arguments": {"file": "logs/infra.log", "pattern": "Renewal failed 
+s1-L09  extract  OK       73.9  46792    1161   46282   112.8    16.7  Analizzando il file `logs/infra.log`, sono stati rilevati i seguenti incidenti distinti (e
+s2-L01  extract  OK      303.0  94061     269   46907   102.4    16.7  [{"name": "file_grep", "arguments": {"file": "logs/infra.log", "pattern": "Out of memory: 
+s2-L03  extract  OK       28.1  46848     391   46332   109.5    16.7  Il filesystem che ha superato il 90% di utilizzo è **/srv/uploads** (sul nodo `app01`).  I
+s2-L04  extract  OK       14.2  93839     142   93243    73.1    16.7  [{"name": "file_count_by", "arguments": {"file": "logs/infra.log", "pattern": "Failed pass
+s2-L07  extract  OK       18.7  94274     155   93237   108.5    16.7  [{"name": "file_grep", "arguments": {"file": "logs/infra.log", "pattern": "Renewal failed 
+s2-L09  extract  OK       66.1  46842    1028   46332   109.6    16.7  Analizzando il file `logs/infra.log`, emergono tre incidenti distinti (o classi di inciden
+s3-L01  extract  OK      310.9  97766     119   48804    94.6    16.5  [{"name": "file_grep", "arguments": {"file": "logs/infra.log", "pattern": "Out of memory: 
+s3-L03  extract  OK        9.0  48746      69   48230   105.4    16.5  Il filesystem che ha superato il 90% di utilizzo è **/var/lib/postgresql** (sul nodo `pg`)
+s3-L04  extract  OK       18.0  97631     198   97035    71.6    16.5  [{"name": "file_count_by", "arguments": {"file": "logs/infra.log", "pattern": "Failed pass
+s3-L07  extract  OK       22.2  97950     223   97033   100.2    16.5  [{"name": "file_grep", "arguments": {"file": "logs/infra.log", "pattern": "Renewal failed 
+s3-L09  extract  FAIL     57.6  48740     876   48230   106.9    16.6  Analizzando il file `logs/infra.log`, emergono 3 distinti tipi di incidenti critici o anom
+stop server: kill 21958
+server fermato, nessun llama-* residuo
+scritto: summary.csv (qwen3.6-35b-a3b-nothink-cnt r1)
+
+------------------------------------------------------------
+extract  14/15
+scenario s1: 5/5
+scenario s2: 5/5
+scenario s3: 4/5
+TOTALE   14/15   tempo 1275s   troncate: 0   errori: 0   tok_in 1188758  tok_out 5480
+RUN UFFICIALE: sì   completo: sì
+scritto: qwen3.6-35b-a3b-nothink-cnt.r1.jsonl, qwen3.6-35b-a3b-nothink-cnt.r1.meta.json, qwen3.6-35b-a3b-nothink-cnt.r1.console.log

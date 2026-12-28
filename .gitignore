@@ -1,0 +1,13 @@
+# working copy rebuilt by reproduce/materialize.py
+_workdir/
+# python
+__pycache__/
+*.pyc
+# transient files written by long runs
+.progress.json
+*.tmp
+# never commit secrets or model files
+*.gguf
+.secrets/
+*.key
+.env

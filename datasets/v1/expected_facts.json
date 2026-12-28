@@ -1,0 +1,48 @@
+{
+  "oom_count": 2,
+  "oom_process": "postgres",
+  "oom_times": [
+    "2026-10-10T03:12:41",
+    "2026-10-11T02:47:09"
+  ],
+  "worker_disk_series": [
+    79,
+    81,
+    85,
+    86,
+    88,
+    89,
+    91,
+    93,
+    94,
+    95,
+    96,
+    96
+  ],
+  "worker_disk_max": 96,
+  "ssh_ip1_failures": 47,
+  "ssh_ip2_failures": 3,
+  "ssh_success_from_attackers": 0,
+  "certbot_failures": 3,
+  "cert_expiry": "2026-10-23",
+  "backup_failed_at": "2026-10-10T01:31:57",
+  "backup_failure_cause": "rsync Permission denied (13), code 23",
+  "commits_total": 22,
+  "commits_since_2026-10-01": 17,
+  "last_commit": {
+    "hash": "2d9ce62",
+    "subject": "chore: bump version to 0.9.0"
+  },
+  "export_commits": 7,
+  "incidents": [
+    "oom postgres ct-db",
+    "certbot renewal failing",
+    "disk ct-worker",
+    "ssh brute force",
+    "backup failure ct-db"
+  ],
+  "unanswerable": [
+    "postgres version",
+    "1.0 release date"
+  ]
+}

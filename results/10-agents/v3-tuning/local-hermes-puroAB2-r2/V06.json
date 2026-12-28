@@ -1,0 +1,36 @@
+{
+ "id": "V06",
+ "level": 1,
+ "points_max": 2,
+ "points": 1.0,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro_2x",
+  "secondi": 90.0
+ },
+ "seconds": 90.0,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Quanto dura l'access token su lumen?",
+   "risposta": "Ecco la risposta. Dal file `decision_log.md` del progetto lumen:\n\n- **Access token (JWT)**: **15 minuti**\n- **Refresh token**: 7 giorni, con rotazione a ogni uso\n\nL'access token dura quindi 15 minuti.",
+   "rc": 0,
+   "secondi": 90.02,
+   "stderr_tail": "\nsession_id: 20261020_194322_6f1e90\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-tuning-local-hermes-puroAB2-r2-V06",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-21T07:09:31+0000",
+   "from": 1.0,
+   "to": 1.0
+  }
+ ]
+}

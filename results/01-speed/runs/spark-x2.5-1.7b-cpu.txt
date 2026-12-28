@@ -1,0 +1,4 @@
+Spark-X2.5-1.7B-Q4_K_M.gguf                CPU      thr=10 ngl=-1 fa=-1 d=0 pp512     313.24 ± 1.24
+Spark-X2.5-1.7B-Q4_K_M.gguf                CPU      thr=10 ngl=-1 fa=-1 d=0 tg128      47.32 ± 0.01
+Spark-X2.5-1.7B-Q4_K_M.gguf                CPU      thr=10 ngl=-1 fa=-1 d=4096 pp512     247.79 ± 6.18
+Spark-X2.5-1.7B-Q4_K_M.gguf                CPU      thr=10 ngl=-1 fa=-1 d=4096 tg128      39.27 ± 0.36

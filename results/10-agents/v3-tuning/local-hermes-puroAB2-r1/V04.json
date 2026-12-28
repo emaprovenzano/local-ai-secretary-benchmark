@@ -1,0 +1,36 @@
+{
+ "id": "V04",
+ "level": 1,
+ "points_max": 2,
+ "points": 2,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 59.8
+ },
+ "seconds": 59.8,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Quali task sono bloccati su lumen?",
+   "risposta": "C'è **un solo task bloccato** su lumen:\n\n| Task | Descrizione | Dipende da |\n|------|-------------|------------|\n| T-120 | Rinnovare il certificato di api.lumen.example (timeout http-01) | T-125 (correggere la location nginx per /.well-known) |\n\nT-125 è in \"Next\" — non ancora iniziato — e quindi è il blocker a monte. Una volta messa in production la fix nginx, si sblocca il rinnovo del certificato.",
+   "rc": 0,
+   "secondi": 59.84,
+   "stderr_tail": "\nsession_id: 20261020_185809_ef0148\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-tuning-local-hermes-puroAB2-r1-V04",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-21T07:09:30+0000",
+   "from": 2,
+   "to": 2
+  }
+ ]
+}

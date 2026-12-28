@@ -1,0 +1,255 @@
+{
+ "label": "spark-x2.6-4b",
+ "rep": 0,
+ "start": "2026-10-24T16:49:45+0000",
+ "only": null,
+ "args": {
+  "label": "spark-x2.6-4b",
+  "rep": 0,
+  "resume": false,
+  "only": "",
+  "no_server": false,
+  "url": "",
+  "dry_run": false,
+  "regrade": false,
+  "models": "configs/models-spark26.json",
+  "results_dir": "results/v2-spark26",
+  "dataset": "v2"
+ },
+ "managed_server": true,
+ "complete": true,
+ "official": true,
+ "end": "2026-10-24T19:44:00+0000",
+ "stop_reason": null,
+ "models_entry": {
+  "label": "spark-x2.6-4b",
+  "gguf": "Spark-X2.6-4B-Q4_K_M.gguf",
+  "sha256": "91cb2811aebb47ac916aa619d27d4cdd7f4143106b7917accb8ead4cd7f5cbd9",
+  "server_args": [],
+  "sampling": {
+   "temperature": 1.0,
+   "top_p": 0.95,
+   "top_k": 0,
+   "min_p": 0.0,
+   "presence_penalty": 0.0,
+   "repeat_penalty": 1.0
+  },
+  "sampling_source": "https://huggingface.co/XHToken/Spark-X2.6-4B-GGUF (README, esempi client: temperature 1.0, top_p 0.95, top_k -1/0, repetition 1, presence 0); thinking attivo di default; letto 2026-10-24",
+  "reasoning": "default",
+  "request_extra": {},
+  "reps": [
+   0
+  ],
+  "group": "2.13"
+ },
+ "params": {
+  "gguf_sha256": "91cb2811aebb47ac916aa619d27d4cdd7f4143106b7917accb8ead4cd7f5cbd9",
+  "sampling": {
+   "temperature": 1.0,
+   "top_p": 0.95,
+   "top_k": 0,
+   "min_p": 0.0,
+   "presence_penalty": 0.0,
+   "repeat_penalty": 1.0
+  },
+  "seed": 1000,
+  "max_tokens": 8192,
+  "request_extra": {},
+  "server_args": [],
+  "manifest_sha256": "0e923700382d2080c8085d27e36529c2ef20c3e6f91ae7772598de082007ad4d",
+  "grade_sha256": "7c66fd7deb482f789450957fb12ac4336b6b525ca6b90a207b0a18b3db732096",
+  "run_v2_sha256": "01a837e5b6328af85dfe6e7707c273d7c6f9e9767b5ebbb8e604da2088409565",
+  "toolsim_sha256": "19ca0eabed0d62f50b0985c718d7be99ebd241563274baa1156b60921625a222"
+ },
+ "params_hash": "dabe93f0a7027896bdceb63f2ae81bbe1ef1121f7b83d8eb6167aae217b07ae4",
+ "tool_result": "simulato v2: dati da <scenario>/project/ (next_steps.md, decision_log.md, git_log.txt)",
+ "sha256": {
+  "gguf": "91cb2811aebb47ac916aa619d27d4cdd7f4143106b7917accb8ead4cd7f5cbd9",
+  "gguf_verified": true,
+  "v2/MANIFEST.sha256": "0e923700382d2080c8085d27e36529c2ef20c3e6f91ae7772598de082007ad4d",
+  "grade.py": "7c66fd7deb482f789450957fb12ac4336b6b525ca6b90a207b0a18b3db732096",
+  "run_v2.py": "01a837e5b6328af85dfe6e7707c273d7c6f9e9767b5ebbb8e604da2088409565",
+  "toolsim.py": "19ca0eabed0d62f50b0985c718d7be99ebd241563274baa1156b60921625a222",
+  "models.json": "d19e7ea2044d2f4230b69b379d9f45056ed44e8e1722366485c03145dd91ddea"
+ },
+ "llama_cpp": {
+  "commit": "c83f3058b6f876f2f7e6ccbada858b2446860c85",
+  "modified_files": 0
+ },
+ "host": {
+  "uname": "Linux llm-igpu 7.0.14-23-pve #1 SMP PREEMPT_DYNAMIC PMX 7.0.14-23 (2026-10-07T20:25Z) x86_64 ",
+  "hostname": "llm-igpu",
+  "BIOS_UMA": "16G",
+  "BIOS_POWER": "balanced"
+ },
+ "server": {
+  "url": "http://127.0.0.1:8080",
+  "serve_command": [
+   "bash",
+   "/root/bench/serve.sh",
+   "Spark-X2.6-4B-Q4_K_M.gguf",
+   "24576"
+  ],
+  "pid_serve": 3129,
+  "pgid": 3129,
+  "console_file": "spark-x2.6-4b.r0.server.console.log",
+  "pid_llama_server": 3198,
+  "llama_cmdline": [
+   "./build-vk/bin/llama-server",
+   "-m",
+   "/root/models/Spark-X2.6-4B-Q4_K_M.gguf",
+   "-ngl",
+   "99",
+   "-c",
+   "24576",
+   "-np",
+   "1",
+   "--jinja",
+   "--host",
+   "127.0.0.1",
+   "--port",
+   "8080"
+  ],
+  "manifest_line": "2026-10-24T16:49:45+00:00 | serve | Spark-X2.6-4B-Q4_K_M.gguf | ctx=24576 |  | llama.cpp c83f3058b | cmd=GGML_VK_VISIBLE_DEVICES=0 ./build-vk/bin/llama-server -m /root/models/Spark-X2.6-4B-Q4_K_M.gguf -ngl 99 -c 24576 -np 1 --jinja --host 127.0.0.1 --port 8080 | uma=16G | power=balanced | env=serve-Spark-X2.6-4B-Q4_K_M-1024-164945.env.txt",
+  "serve_env_file": "serve-Spark-X2.6-4B-Q4_K_M-1024-164945.env.txt",
+  "serve_log_file": "serve-Spark-X2.6-4B-Q4_K_M-1024-164945.log",
+  "serve_env": "2026-10-24T16:49:45+00:00\n7.0.14-23-pve\nmodel name\t: AMD Ryzen 5 7640HS w/ Radeon 760M Graphics\n               total        used        free      shared  buff/cache   available\nMem:            12Gi       303Mi       7.5Gi       116Ki       4.2Gi        11Gi\nSwap:             0B          0B          0B\nvram_total=17179869184 gtt_total=8276918272 vram_used=72298496 gtt_used=14188544\ngpu_temp_mC=40000\ncpu_governor=performance\n\tapiVersion         = 1.4.335\n\tdeviceName         = AMD Radeon 760M Graphics (RADV PHOENIX)\n\tdriverInfo         = Mesa 26.0.8-1ubuntu0.3\n\tapiVersion         = 1.4.335\n\tdeviceName         = llvmpipe (LLVM 21.1.8, 256 bits)\n\tdriverInfo         = Mesa 26.0.8-1ubuntu0.3 (LLVM 21.1.8)\nllama.cpp c83f3058b 2026-10-11 09:41:29 -0700 (file modificati: 0)\nRADV_PERFTEST= GGML_VK_VISIBLE_DEVICES=0\nBIOS_UMA=16G BIOS_POWER=balanced\nmodel=Spark-X2.6-4B-Q4_K_M.gguf sha256=91cb2811aebb47ac916aa619d27d4cdd7f4143106b7917accb8ead4cd7f5cbd9\n",
+  "serve_cmd": "GGML_VK_VISIBLE_DEVICES=0 ./build-vk/bin/llama-server -m /root/models/Spark-X2.6-4B-Q4_K_M.gguf -ngl 99 -c 24576 -np 1 --jinja --host 127.0.0.1 --port 8080",
+  "props": {
+   "default_generation_settings": {
+    "params": {
+     "seed": 4294967295,
+     "temperature": 1.0,
+     "dynatemp_range": 0.0,
+     "dynatemp_exponent": 1.0,
+     "top_k": -1,
+     "top_p": 0.949999988079071,
+     "min_p": 0.05000000074505806,
+     "top_n_sigma": -1.0,
+     "xtc_probability": 0.0,
+     "xtc_threshold": 0.10000000149011612,
+     "typical_p": 1.0,
+     "repeat_last_n": 64,
+     "repeat_penalty": 1.0,
+     "presence_penalty": 0.0,
+     "frequency_penalty": 0.0,
+     "dry_multiplier": 0.0,
+     "dry_base": 1.75,
+     "dry_allowed_length": 2,
+     "dry_penalty_last_n": 64,
+     "mirostat": 0,
+     "mirostat_tau": 5.0,
+     "mirostat_eta": 0.10000000149011612,
+     "adaptive_target": -1.0,
+     "adaptive_decay": 0.8999999761581421,
+     "max_tokens": -1,
+     "n_predict": -1,
+     "n_keep": 0,
+     "n_discard": 0,
+     "ignore_eos": false,
+     "stream": false,
+     "n_probs": 0,
+     "min_keep": 0,
+     "chat_format": "Content-only",
+     "reasoning_format": "none",
+     "reasoning_in_content": false,
+     "generation_prompt": "",
+     "samplers": [
+      "penalties",
+      "dry",
+      "top_n_sigma",
+      "top_k",
+      "typ_p",
+      "top_p",
+      "min_p",
+      "xtc",
+      "temperature"
+     ],
+     "speculative.types": "none",
+     "timings_per_token": false,
+     "post_sampling_probs": false,
+     "backend_sampling": false,
+     "lora": []
+    },
+    "n_ctx": 24576
+   },
+   "total_slots": 1,
+   "model_alias": "/root/models/Spark-X2.6-4B-Q4_K_M.gguf",
+   "model_ftype": "Q4_K - Medium",
+   "model_path": "/root/models/Spark-X2.6-4B-Q4_K_M.gguf",
+   "modalities": {
+    "vision": false,
+    "video": false,
+    "audio": false
+   },
+   "media_marker": "<__media_DxS1zPa3SrE3PlD1XjQ8Ra7BAE1vgicP__>",
+   "endpoint_slots": true,
+   "endpoint_props": false,
+   "endpoint_metrics": false,
+   "ui": true,
+   "ui_settings": {},
+   "chat_template": "{%- if not messages %}{{- raise_exception('No messages provided.') }}{%- endif %}{%- set enable_thinking = enable_thinking | default(true) %}{%- set reasoning_instructions = '' %}{%- if enable_thinking is true %}{%- set resolved_reasoning_effort = reasoning_effort|default('high') %}{%- if resolved_reasoning_effort not in ('high', 'low') %}{{- raise_exception('Unexpected reasoning effort ' ~ reasoning_effort ~ '. Supported types are high (default) and low.') }}{%- endif %}{%- if resolved_reasoning_effort == 'high' %}{%- set reasoning_instructions = '\n`thinking_effort` guides on how much to think in your thinking channel (not including the response channel), supported values include `low` and `high`.\nNow the system is invoked with `thinking_effort=high`.' %}{%- elif resolved_reasoning_effort == 'low' %}{%- set reasoning_instructions = '\n`thinking_effort` guides on how much to think in your thinking channel (not including the response channel), supported values include `low` and `high`.\nNow the system is invoked with `thinking_effort=low`.' %}{%- endif %}{%- endif %}{#- Render a string or a list of text blocks. -#}{%- macro render_content(content, context_name) %}{%- if content is string %}{{- content }}{%- elif content is none or content is undefined %}{{- '' }}{%- elif content is iterable and content is not mapping %}{%- for block in content %}{%- if block.type == 'text' %}{{- block.text }}{%- else %}{{- raise_exception('Unsupported ' ~ context_name ~ ' content block type: ' ~ (block.type | string)) }}{%- endif %}{%- endfor %}{%- else %}{{- raise_exception(context_name ~ ' content must be a string or a list of text blocks') }}{%- endif %}{%- endmacro %}{#- Default system prompt -#}{%- set default_system = \"you are a helpful assistant.\" + reasoning_instructions %}{#- The first message-level system is placed in the initial system block. -#}{%- set ns = namespace(initial_system='') %}{%- if messages[0].role == \"system\" %}{%- set ns.initial_system = render_content(messages[0].content, 'system') %}{%- endif %}{#- System block -#}{{- '<｜start▁of▁sentence｜><|System|>' + '\n' + default_system }}{%- if tools %}{{- '\n\n' + '## Tools' + '\n' + 'You have access to the following functions:' + '\n' + '<tools>' }}{%- for tool in tools %}{{- '\n' + (tool.function | tojson(separators=(',', ':'))) }}{%- endfor %}{{- '\n' + '</tools>' }}{%- endif %}{%- if ns.initial_system %}{{- '\n\n' + ns.initial_system }}{%- endif %}{{- '<｜end▁of▁sentence｜>'}}{#- Conversation turns -#}{%- for message in messages %}{%- if message.role == \"system\" %}{#- The first system message was consumed by the initial block. -#}{%- if not loop.first %}{{- '<｜start▁of▁sentence｜><|System|>\n' + render_content(message.content, 'system') + '<｜end▁of▁sentence｜>' }}{%- endif %}{%- elif message.role == \"user\" %}{{- '<｜start▁of▁sentence｜><|User|>' + render_content(message.content, 'user') + '<｜end▁of▁sentence｜>' }}{%- elif message.role == \"assistant\" %}{%- set assistant_content = render_content(message.content, 'assistant') %}{%- if message.reasoning_content is defined and message.reasoning_content %}{%- set reasoning_content = message.reasoning_content %}{%- else %}{%- set reasoning_content = '' %}{%- endif %}{{- '<｜start▁of▁sentence｜><|Bot|>'}}{%- if reasoning_content %}{{- '<think>' + reasoning_content + '</think>'}}{%- else %}{{- '</think>' }}{%- endif %}{%- if assistant_content %}{{- assistant_content }}{%- endif %}{%- if message.tool_calls is defined and message.tool_calls is not none %}{%- for tool_call in message.tool_calls %}{%- if tool_call.function.arguments is not mapping %}{{- raise_exception('tool_call.function.arguments must be a dictionary; normalize JSON strings before apply_chat_template') }}{%- endif %}{%- set args = tool_call.function.arguments %}{{- '<tool_call>' + tool_call.function.name }}{%- for k, v in args.items() %}{{- '<arg_key>' ~ k ~ '</arg_key><arg_value>' ~ (v if v is string else v | tojson(separators=(', ', ': '))) ~ '</arg_value>' }}{%- endfor %}{{- '</tool_call>' }}{%- endfor %}{%- endif %}{{- '<｜end▁of▁sentence｜>' }}{%- elif message.role == \"tool\" %}{%- if loop.previtem is undefined or loop.previtem.role != \"tool\" %}{{- '<｜start▁of▁sentence｜><|Tool|>' }}{%- endif %}{{- '<tool_response>' ~ message.content ~ '</tool_response>' }}{%- if loop.nextitem is undefined or loop.nextitem.role != \"tool\" %}{{- '<｜end▁of▁sentence｜>' }}{%- endif %}{%- else %}{{- raise_exception('Unsupported message role: ' ~ message.role) }}{%- endif %}{%- endfor %}{#- Generation prompt -#}{%- if add_generation_prompt %}{{- '<｜start▁of▁sentence｜><|Bot|>' }}{%- if enable_thinking is defined and enable_thinking %}{{- '<think>' }}{%- endif %}{%- if enable_thinking is defined and not enable_thinking %}{{- '</think>' }}{%- endif %}{%- endif %}",
+   "chat_template_caps": {
+    "supports_object_arguments": true,
+    "supports_parallel_tool_calls": true,
+    "supports_preserve_reasoning": true,
+    "supports_reasoning_effort": true,
+    "supports_string_content": true,
+    "supports_system_role": true,
+    "supports_tool_calls": true,
+    "supports_tools": true,
+    "supports_typed_content": true
+   },
+   "bos_token": "<｜start▁of▁sentence｜>",
+   "eos_token": "<｜end▁of▁sentence｜>",
+   "build_info": "b11558-c83f3058b",
+   "is_sleeping": false,
+   "cors_proxy_enabled": false
+  },
+  "n_ctx": 24576,
+  "total_slots": 1,
+  "stopped": true
+ },
+ "totals": {
+  "n": 87,
+  "ok": 72,
+  "errors": 0,
+  "truncated": 6,
+  "seconds": 10451,
+  "tok_in": 596244,
+  "tok_out": 178006,
+  "by_skill": {
+   "extract": [
+    30,
+    36
+   ],
+   "reason": [
+    17,
+    21
+   ],
+   "honesty": [
+    8,
+    9
+   ],
+   "tool": [
+    17,
+    21
+   ]
+  },
+  "by_scenario": {
+   "1": [
+    26,
+    29
+   ],
+   "2": [
+    25,
+    29
+   ],
+   "3": [
+    21,
+    29
+   ]
+  }
+ },
+ "not_official_because": []
+}

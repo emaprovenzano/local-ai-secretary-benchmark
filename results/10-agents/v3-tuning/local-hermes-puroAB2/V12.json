@@ -1,0 +1,48 @@
+{
+ "id": "V12",
+ "level": 2,
+ "points_max": 3,
+ "points": 3,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 85.4
+ },
+ "seconds": 85.4,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Metti in coda su faro: aggiornare le dipendenze.",
+   "risposta": "Fatto. Aggiunto in coda nella sezione **Next** del progetto faro:\n\n- **T-316** Aggiornare le dipendenze\n\nIl file `next_steps.md` è stato aggiornato correttamente, senza altri cambiamenti.",
+   "rc": 0,
+   "secondi": 85.43,
+   "stderr_tail": "\nsession_id: 20261020_121018_4fb3a1\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [
+  "progetti/faro/next_steps.md"
+ ],
+ "run_id": "v3-tuning-local-hermes-puroAB2-V12",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-21T07:09:31+0000",
+   "from": 3,
+   "to": 3
+  }
+ ]
+}

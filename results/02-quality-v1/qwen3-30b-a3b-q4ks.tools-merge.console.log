@@ -1,0 +1,18 @@
+server: /root/models/Qwen3-30B-A3B-Instruct-2507-Q4_K_S.gguf  n_ctx=20480  build=b11558-c83f3058b
+id   skill    esito      s tok_in tok_out  pp t/s  tg t/s  risposta
+U01  tool     OK       3.3   1280      36    82.9    33.1  [{"name": "pm_list_tasks", "arguments": {"status": "blocked"}, "turn": 0}]
+U02  tool     OK       2.0   1293      51    84.9    33.1  [{"name": "pm_move_task", "arguments": {"task_id": "T-121", "status": "review"}, "turn": 0
+U03  tool     OK       2.7   1324      72    85.2    33.1  [{"name": "reminder_create", "arguments": {"text": "Chiamare il commercialista", "when": "
+U04  tool     OK       7.1   1300     216    84.3    33.0  [{"name": "q_search", "arguments": {"query": "decisione export CSV", "k": 3}, "turn": 0}]
+U05  tool     OK       2.8   1325      74    84.1    33.2  [{"name": "notify_send", "arguments": {"message": "Il disco di ct-worker è al 96%. Richied
+U06  tool     FAIL     3.3   1318      89   115.9    33.1  [{"name": "pm_list_tasks", "arguments": {"status": "done"}, "turn": 0}]
+U07  tool     OK       3.9   2062     102    80.2    33.0  [{"name": "pm_move_task", "arguments": {"task_id": "T-120", "status": "doing"}, "turn": 0}
+merge: sostituite 7 righe in qwen3-30b-a3b-q4ks.jsonl, totali ricalcolati su 29 righe
+
+------------------------------------------------------------
+extract  10/12
+reason   5/7
+honesty  2/3
+tool     6/7
+TOTALE   23/29   tempo totale 916s   troncate (finish=length): 0   errori: 0
+scritto: results/qwen3-30b-a3b-q4ks.csv, .jsonl, .meta.json, summary.csv

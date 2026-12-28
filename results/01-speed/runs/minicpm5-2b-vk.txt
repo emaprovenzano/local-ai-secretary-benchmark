@@ -1,0 +1,4 @@
+MiniCPM5-2B-Q4_K_M.gguf                    Vulkan   thr=6 ngl=99 fa=-1 d=0 pp512     864.09 ± 0.28
+MiniCPM5-2B-Q4_K_M.gguf                    Vulkan   thr=6 ngl=99 fa=-1 d=0 tg128      47.90 ± 0.04
+MiniCPM5-2B-Q4_K_M.gguf                    Vulkan   thr=6 ngl=99 fa=-1 d=4096 pp512     534.44 ± 18.42
+MiniCPM5-2B-Q4_K_M.gguf                    Vulkan   thr=6 ngl=99 fa=-1 d=4096 tg128      42.26 ± 0.02

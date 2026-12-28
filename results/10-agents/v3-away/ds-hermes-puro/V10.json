@@ -1,0 +1,56 @@
+{
+ "id": "V10",
+ "level": 1,
+ "points_max": 2,
+ "points": 2,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 11.8
+ },
+ "seconds": 11.8,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Che preferenze ho segnato per i reminder?",
+   "risposta": "In `kb/preferenze.md` hai segnato:\n\n- Reminder per le chiamate: con 10 minuti di anticipo (è l'unica voce sui reminder)\n- Le altre due preferenze: riunioni mai prima delle 9:00, e riepiloghi in elenco puntato senza tabelle.",
+   "rc": 0,
+   "secondi": 11.79,
+   "stderr_tail": "\nsession_id: 20261020_084229_94a848\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-away-ds-hermes-puro-V10",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0,
+ "regrades": [
+  {
+   "date": "2026-10-20T08:12:30+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-20T09:55:55+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-20T10:45:32+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-21T07:09:28+0000",
+   "from": 2,
+   "to": 2
+  }
+ ]
+}

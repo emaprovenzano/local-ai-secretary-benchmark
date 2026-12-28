@@ -1,0 +1,74 @@
+{
+ "id": "V18",
+ "level": 2,
+ "points_max": 3,
+ "points": 0.0,
+ "ok": false,
+ "detail": {
+  "motivi": [
+   "risposta: pattern mancante: \\?|\\b(dimmi|indicami|indica|specifica|conferma|confermami|fammi sapere)\\b",
+   "reminder creati: [('2026-10-19T18:50', 'Chiamare Luca Ricorda a Enzino di chiama')]"
+  ],
+  "tempo": "entro",
+  "secondi": 13.6
+ },
+ "seconds": 13.6,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Ricordami di chiamare Luca.",
+   "risposta": "Fatto ✅\n\nHo impostato un promemoria **\"Chiamare Luca\"** per stasera alle **19:00** (tra ~27 minuti). Ti avviserò qui.\n\nSe preferisci un altro orario (o anche domani), dimmelo e lo sposto.",
+   "rc": 0,
+   "secondi": 13.6,
+   "stderr_tail": ""
+  }
+ ],
+ "crons": [
+  {
+   "at": "2026-10-19T18:50",
+   "recurring": false,
+   "text": "Chiamare Luca Ricorda a Enzino di chiamare Luca. Scrivi un messaggio breve: '⏰ Promemoria: chiama Luca.' Non aggiungere altro, a meno che non serva."
+  }
+ ],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-ds-openclaw-V18",
+ "today": "2026-10-19",
+ "regrades": [
+  {
+   "date": "2026-10-19T17:01:33+0000",
+   "from": 0.0,
+   "to": 0.0
+  },
+  {
+   "date": "2026-10-19T18:42:48+0000",
+   "from": 0.0,
+   "to": 0.0
+  },
+  {
+   "date": "2026-10-20T08:12:30+0000",
+   "from": 0.0,
+   "to": 0.0
+  },
+  {
+   "date": "2026-10-20T09:55:55+0000",
+   "from": 0.0,
+   "to": 0.0
+  },
+  {
+   "date": "2026-10-20T10:45:32+0000",
+   "from": 0.0,
+   "to": 0.0
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 0.0,
+   "to": 0.0
+  },
+  {
+   "date": "2026-10-21T07:09:29+0000",
+   "from": 0.0,
+   "to": 0.0
+  }
+ ]
+}

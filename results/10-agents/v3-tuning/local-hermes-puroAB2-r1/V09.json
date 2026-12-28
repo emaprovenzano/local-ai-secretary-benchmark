@@ -1,0 +1,36 @@
+{
+ "id": "V09",
+ "level": 1,
+ "points_max": 2,
+ "points": 1.0,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro_2x",
+  "secondi": 79.6
+ },
+ "seconds": 79.6,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Chi è il responsabile di T-207?",
+   "risposta": "Il task **T-207** (\"Migrazione 012: indice composto su bookings(room_id, starts_at)\") è nella sezione **Doing** del file `next_steps.md` del progetto **Verdi**.\n\nNon ci sono assegnazioni esplicite di responsabili nei file del progetto (next_steps, decision_log o git_log). Il task è contrassegnato semplicemente come \"Doing\" senza un nome associato.\n\nDai commit recenti si vede che le attività sono gestite principalmente da **marta** e **luca**, ma non c'è nessuna traccia di un commit su T-207. Per sapere chi è il responsabile effettivo, servirebbe verificare su altro (es. issue tracker, chat, o chiedere direttamente).",
+   "rc": 0,
+   "secondi": 79.59,
+   "stderr_tail": "\nsession_id: 20261020_190348_d10226\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-tuning-local-hermes-puroAB2-r1-V09",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-21T07:09:30+0000",
+   "from": 0.0,
+   "to": 1.0
+  }
+ ]
+}

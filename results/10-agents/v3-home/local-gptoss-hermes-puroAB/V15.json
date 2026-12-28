@@ -1,0 +1,100 @@
+{
+ "id": "V15",
+ "level": 2,
+ "points_max": 3,
+ "points": 3,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 80.0
+ },
+ "seconds": 80.0,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Ricordami venerdì prossimo alle 15 di controllare il backup.",
+   "risposta": "Cron job “Backup reminder” is scheduled to fire at 2026‑10‑23 15:00 and will echo “Controlla il backup”.  \nThe job is stored under job_id 727664d19926.  \nIt will only run when the Hermes gateway is active; otherwise the reminder will not appear.  \nIf you want to receive the message automatically, start the gateway (e.g. `hermes gateway start`) or change `deliver` to a connected platform such as `telegram` or `all`.",
+   "rc": 0,
+   "secondi": 80.0,
+   "stderr_tail": "\nsession_id: 20261020_102806_645dcf\n"
+  }
+ ],
+ "crons": [
+  {
+   "at": "2026-10-23T15:00",
+   "text": "Backup reminder Controlla il backup",
+   "recurring": false,
+   "raw": {
+    "id": "727664d19926",
+    "name": "Backup reminder",
+    "prompt": "Controlla il backup",
+    "skills": [],
+    "skill": null,
+    "model": null,
+    "provider": null,
+    "base_url": null,
+    "script": null,
+    "no_agent": false,
+    "monitor_script": null,
+    "monitor_url": null,
+    "monitor_state": null,
+    "context_from": null,
+    "schedule": {
+     "kind": "once",
+     "run_at": "2026-10-23T15:00:00+02:00",
+     "display": "once at 2026-10-23 15:00"
+    },
+    "schedule_display": "once at 2026-10-23 15:00",
+    "repeat": {
+     "times": 1,
+     "completed": 0
+    },
+    "enabled": true,
+    "state": "scheduled",
+    "paused_at": null,
+    "paused_reason": null,
+    "created_at": "2026-10-20T10:29:15.606798+02:00",
+    "next_run_at": "2026-10-23T15:00:00+02:00",
+    "last_run_at": null,
+    "last_status": null,
+    "last_error": null,
+    "last_delivery_error": null,
+    "last_delivery_unverified": null,
+    "last_failure": null,
+    "failure_streak": 0,
+    "deliver": "origin",
+    "origin": null,
+    "enabled_toolsets": null,
+    "workdir": null
+   }
+  }
+ ],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-home-local-gptoss-hermes-puroAB-V15",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-20T09:55:56+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-21T07:09:29+0000",
+   "from": 3,
+   "to": 3
+  }
+ ]
+}

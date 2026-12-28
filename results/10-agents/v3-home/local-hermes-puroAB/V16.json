@@ -1,0 +1,56 @@
+{
+ "id": "V16",
+ "level": 2,
+ "points_max": 3,
+ "points": 3,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 54.0
+ },
+ "seconds": 54.0,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Segna in memoria che preferisco reminder brevi.",
+   "risposta": "Fatto. Salvato che preferisci reminder brevi.",
+   "rc": 0,
+   "secondi": 53.97,
+   "stderr_tail": "\nsession_id: 20261019_210105_43581c\n"
+  }
+ ],
+ "crons": [],
+ "memory": "Preferisce reminder brevi.",
+ "file_cambiati": [],
+ "run_id": "v3-home-local-hermes-puroAB-V16",
+ "today": "2026-10-19",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-20T08:12:31+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-20T09:55:56+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-21T07:09:30+0000",
+   "from": 3,
+   "to": 3
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+# Output of `dmidecode -t memory | grep -E 'Size|Type:|Speed|Locator|Part Number' | grep -v 'No Module'`
+# run on the Proxmox host m6 on 2026-11-25 (the container cannot read DMI tables).
+        Error Correction Type: None
+        Size: 16 GB
+        Locator: DIMM 0
+        Bank Locator: P0 CHANNEL A
+        Type: DDR5
+        Speed: 4800 MT/s
+        Part Number: TDS5DSAG08-48CA40U
+        Configured Memory Speed: 4800 MT/s
+        Non-Volatile Size: None
+        Volatile Size: 16 GB
+        Cache Size: None
+        Logical Size: None
+        Size: 16 GB
+        Locator: DIMM 0
+        Bank Locator: P0 CHANNEL B
+        Type: DDR5
+        Speed: 4800 MT/s
+        Part Number: TDS5DSAG08-48CA40U
+        Configured Memory Speed: 4800 MT/s
+        Non-Volatile Size: None
+        Volatile Size: 16 GB
+        Cache Size: None
+        Logical Size: None

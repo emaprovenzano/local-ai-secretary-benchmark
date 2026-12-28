@@ -1,0 +1,280 @@
+{
+ "label": "lfm2.5-8b-a1b",
+ "rep": 0,
+ "start": "2026-10-16T17:18:39+0000",
+ "only": null,
+ "args": {
+  "label": "lfm2.5-8b-a1b",
+  "rep": 0,
+  "resume": false,
+  "only": "",
+  "no_server": false,
+  "url": "",
+  "dry_run": false,
+  "regrade": false,
+  "models": "/root/llm-eval-synth/v2/models.json",
+  "results_dir": "/root/llm-eval-synth/results/v2"
+ },
+ "managed_server": true,
+ "complete": true,
+ "official": true,
+ "end": "2026-10-16T17:49:13+0000",
+ "stop_reason": null,
+ "models_entry": {
+  "label": "lfm2.5-8b-a1b",
+  "gguf": "LFM2.5-8B-A1B-Q4_K_M.gguf",
+  "sha256": "4923ec14f06b968b74d663e5949867d2d9c3bf13a20b8be1a9f9af39989b2bb0",
+  "server_args": [],
+  "sampling": {
+   "temperature": 0.2,
+   "top_p": 1.0,
+   "top_k": 80,
+   "min_p": 0.0,
+   "presence_penalty": 0.0,
+   "repeat_penalty": 1.05
+  },
+  "sampling_source": "https://huggingface.co/LiquidAI/LFM2.5-8B-A1B (top_p/min_p non indicati -> neutri); verificato da Opus 2026-10-15",
+  "reasoning": "default",
+  "request_extra": {},
+  "reps": [
+   0
+  ],
+  "group": "A"
+ },
+ "params": {
+  "gguf_sha256": "4923ec14f06b968b74d663e5949867d2d9c3bf13a20b8be1a9f9af39989b2bb0",
+  "sampling": {
+   "temperature": 0.2,
+   "top_p": 1.0,
+   "top_k": 80,
+   "min_p": 0.0,
+   "presence_penalty": 0.0,
+   "repeat_penalty": 1.05
+  },
+  "seed": 1000,
+  "max_tokens": 8192,
+  "request_extra": {},
+  "server_args": [],
+  "manifest_sha256": "0e923700382d2080c8085d27e36529c2ef20c3e6f91ae7772598de082007ad4d",
+  "grade_sha256": "7c66fd7deb482f789450957fb12ac4336b6b525ca6b90a207b0a18b3db732096",
+  "run_v2_sha256": "778d79ca43e2c6a668533f8c4bdbcef926a7c5cb877fc444d60d95642c03fad5",
+  "toolsim_sha256": "19ca0eabed0d62f50b0985c718d7be99ebd241563274baa1156b60921625a222"
+ },
+ "params_hash": "1ddf41afb6cb780f72d02c84b1cc90a4f17d8f69ddc06f1e488461298c7696cb",
+ "tool_result": "simulato v2: dati da <scenario>/project/ (next_steps.md, decision_log.md, git_log.txt)",
+ "sha256": {
+  "gguf": "4923ec14f06b968b74d663e5949867d2d9c3bf13a20b8be1a9f9af39989b2bb0",
+  "gguf_verified": true,
+  "v2/MANIFEST.sha256": "2ea213e2879428caddfdc694c89722f73f4c012a26950287fc7904ead6d1afed",
+  "grade.py": "7c66fd7deb482f789450957fb12ac4336b6b525ca6b90a207b0a18b3db732096",
+  "run_v2.py": "778d79ca43e2c6a668533f8c4bdbcef926a7c5cb877fc444d60d95642c03fad5",
+  "toolsim.py": "19ca0eabed0d62f50b0985c718d7be99ebd241563274baa1156b60921625a222",
+  "models.json": "d68ae18dc303989aa494d330624fcbe680f89d3b03f5c55f76da7973bef027f2"
+ },
+ "llama_cpp": {
+  "commit": "c83f3058b6f876f2f7e6ccbada858b2446860c85",
+  "modified_files": 0
+ },
+ "host": {
+  "uname": "Linux llm-igpu 7.0.14-23-pve #1 SMP PREEMPT_DYNAMIC PMX 7.0.14-23 (2026-10-07T20:25Z) x86_64 ",
+  "hostname": "llm-igpu",
+  "BIOS_UMA": "non-dichiarato",
+  "BIOS_POWER": "non-dichiarato"
+ },
+ "server": {
+  "url": "http://127.0.0.1:8080",
+  "serve_command": [
+   "bash",
+   "/root/bench/serve.sh",
+   "LFM2.5-8B-A1B-Q4_K_M.gguf",
+   "24576"
+  ],
+  "pid_serve": 88718,
+  "pgid": 88718,
+  "console_file": "lfm2.5-8b-a1b.r0.server.console.log",
+  "pid_llama_server": 88787,
+  "llama_cmdline": [
+   "./build-vk/bin/llama-server",
+   "-m",
+   "/root/models/LFM2.5-8B-A1B-Q4_K_M.gguf",
+   "-ngl",
+   "99",
+   "-c",
+   "24576",
+   "-np",
+   "1",
+   "--jinja",
+   "--host",
+   "127.0.0.1",
+   "--port",
+   "8080"
+  ],
+  "manifest_line": "2026-10-16T17:18:39+00:00 | serve | LFM2.5-8B-A1B-Q4_K_M.gguf | ctx=24576 |  | llama.cpp c83f3058b | cmd=GGML_VK_VISIBLE_DEVICES=0 ./build-vk/bin/llama-server -m /root/models/LFM2.5-8B-A1B-Q4_K_M.gguf -ngl 99 -c 24576 -np 1 --jinja --host 127.0.0.1 --port 8080 | uma=non-dichiarato | power=non-dichiarato | env=serve-LFM2.5-8B-A1B-Q4_K_M-1016-171839.env.txt",
+  "serve_env_file": "serve-LFM2.5-8B-A1B-Q4_K_M-1016-171839.env.txt",
+  "serve_log_file": "serve-LFM2.5-8B-A1B-Q4_K_M-1016-171839.log",
+  "serve_env": "2026-10-16T17:18:39+00:00\n7.0.14-23-pve\nmodel name\t: AMD Ryzen 5 7640HS w/ Radeon 760M Graphics\n               total        used        free      shared  buff/cache   available\nMem:            12Gi       342Mi       8.4Gi       756Ki       3.2Gi        11Gi\nSwap:             0B          0B          0B\nvram_total=17179869184 gtt_total=8276910080 vram_used=72298496 gtt_used=14188544\ngpu_temp_mC=48000\ncpu_governor=performance\n\tapiVersion         = 1.4.335\n\tdeviceName         = AMD Radeon 760M Graphics (RADV PHOENIX)\n\tdriverInfo         = Mesa 26.0.8-1ubuntu0.3\n\tapiVersion         = 1.4.335\n\tdeviceName         = llvmpipe (LLVM 21.1.8, 256 bits)\n\tdriverInfo         = Mesa 26.0.8-1ubuntu0.3 (LLVM 21.1.8)\nllama.cpp c83f3058b 2026-10-11 09:41:29 -0700 (file modificati: 0)\nRADV_PERFTEST= GGML_VK_VISIBLE_DEVICES=0\nBIOS_UMA=non-dichiarato BIOS_POWER=non-dichiarato\nmodel=LFM2.5-8B-A1B-Q4_K_M.gguf sha256=4923ec14f06b968b74d663e5949867d2d9c3bf13a20b8be1a9f9af39989b2bb0\n",
+  "serve_cmd": "GGML_VK_VISIBLE_DEVICES=0 ./build-vk/bin/llama-server -m /root/models/LFM2.5-8B-A1B-Q4_K_M.gguf -ngl 99 -c 24576 -np 1 --jinja --host 127.0.0.1 --port 8080",
+  "props": {
+   "default_generation_settings": {
+    "params": {
+     "seed": 4294967295,
+     "temperature": 0.800000011920929,
+     "dynatemp_range": 0.0,
+     "dynatemp_exponent": 1.0,
+     "top_k": 40,
+     "top_p": 0.949999988079071,
+     "min_p": 0.05000000074505806,
+     "top_n_sigma": -1.0,
+     "xtc_probability": 0.0,
+     "xtc_threshold": 0.10000000149011612,
+     "typical_p": 1.0,
+     "repeat_last_n": 64,
+     "repeat_penalty": 1.0,
+     "presence_penalty": 0.0,
+     "frequency_penalty": 0.0,
+     "dry_multiplier": 0.0,
+     "dry_base": 1.75,
+     "dry_allowed_length": 2,
+     "dry_penalty_last_n": 64,
+     "mirostat": 0,
+     "mirostat_tau": 5.0,
+     "mirostat_eta": 0.10000000149011612,
+     "adaptive_target": -1.0,
+     "adaptive_decay": 0.8999999761581421,
+     "max_tokens": -1,
+     "n_predict": -1,
+     "n_keep": 0,
+     "n_discard": 0,
+     "ignore_eos": false,
+     "stream": false,
+     "n_probs": 0,
+     "min_keep": 0,
+     "chat_format": "Content-only",
+     "reasoning_format": "none",
+     "reasoning_in_content": false,
+     "generation_prompt": "",
+     "samplers": [
+      "penalties",
+      "dry",
+      "top_n_sigma",
+      "top_k",
+      "typ_p",
+      "top_p",
+      "min_p",
+      "xtc",
+      "temperature"
+     ],
+     "speculative.types": "none",
+     "timings_per_token": false,
+     "post_sampling_probs": false,
+     "backend_sampling": false,
+     "lora": []
+    },
+    "n_ctx": 24576
+   },
+   "total_slots": 1,
+   "model_alias": "/root/models/LFM2.5-8B-A1B-Q4_K_M.gguf",
+   "model_ftype": "Q4_K - Medium",
+   "model_path": "/root/models/LFM2.5-8B-A1B-Q4_K_M.gguf",
+   "modalities": {
+    "vision": false,
+    "video": false,
+    "audio": false
+   },
+   "media_marker": "<__media_OO9dfKQQhVniH8A65FpxQz9tp9K4p02w__>",
+   "endpoint_slots": true,
+   "endpoint_props": false,
+   "endpoint_metrics": false,
+   "ui": true,
+   "ui_settings": {},
+   "chat_template": "{{- bos_token -}}\n{%- set preserve_thinking = preserve_thinking | default(false) -%}\n\n{%- macro format_arg_value(arg_value) -%}\n    {%- if arg_value is string -%}\n        {{- \"'\" + arg_value + \"'\" -}}\n    {%- elif arg_value is mapping -%}\n        {{- arg_value | tojson -}}\n    {%- else -%}\n        {{- arg_value | string -}}\n    {%- endif -%}\n{%- endmacro -%}\n\n{%- macro parse_content(content) -%}\n    {%- if content is string -%}\n        {{- content -}}\n    {%- else -%}\n        {%- set _ns = namespace(result=\"\") -%}\n        {%- for item in content -%}\n            {%- if item[\"type\"] == \"image\" -%}\n                {%- set _ns.result = _ns.result + \"<image>\" -%}\n            {%- elif item[\"type\"] == \"text\" -%}\n                {%- set _ns.result = _ns.result + item[\"text\"] -%}\n            {%- else -%}\n                {%- set _ns.result = _ns.result + item | tojson -%}\n            {%- endif -%}\n        {%- endfor -%}\n        {{- _ns.result -}}\n    {%- endif -%}\n{%- endmacro -%}\n\n{%- macro render_tool_calls(tool_calls) -%}\n    {%- set tool_calls_ns = namespace(tool_calls=[]) -%}\n    {%- for tool_call in tool_calls -%}\n        {%- set func_name = tool_call[\"function\"][\"name\"] -%}\n        {%- set func_args = tool_call[\"function\"][\"arguments\"] -%}\n        {%- set args_ns = namespace(arg_strings=[]) -%}\n        {%- for arg_name, arg_value in func_args.items() -%}\n            {%- set args_ns.arg_strings = args_ns.arg_strings + [arg_name + \"=\" + format_arg_value(arg_value)] -%}\n        {%- endfor -%}\n        {%- set tool_calls_ns.tool_calls = tool_calls_ns.tool_calls + [func_name + \"(\" + (args_ns.arg_strings | join(\", \")) + \")\"] -%}\n    {%- endfor -%}\n    {{- \"<|tool_call_start|>[\" + (tool_calls_ns.tool_calls | join(\", \")) + \"]<|tool_call_end|>\" -}}\n{%- endmacro -%}\n\n{%- set ns = namespace(system_prompt=\"\", last_user_index=-1) -%}\n{%- if messages[0][\"role\"] == \"system\" -%}\n    {%- if messages[0].get(\"content\") -%}\n        {%- set ns.system_prompt = parse_content(messages[0][\"content\"]) -%}\n    {%- endif -%}\n    {%- set messages = messages[1:] -%}\n{%- endif -%}\n{%- if tools -%}\n    {%- set ns.system_prompt = ns.system_prompt + (\"\\n\" if ns.system_prompt else \"\") + \"List of tools: [\" -%}\n    {%- for tool in tools -%}\n        {%- if tool is not string -%}\n            {%- set tool = tool | tojson -%}\n        {%- endif -%}\n        {%- set ns.system_prompt = ns.system_prompt + tool -%}\n        {%- if not loop.last -%}\n            {%- set ns.system_prompt = ns.system_prompt + \", \" -%}\n        {%- endif -%}\n    {%- endfor -%}\n    {%- set ns.system_prompt = ns.system_prompt + \"]\" -%}\n{%- endif -%}\n{%- if ns.system_prompt -%}\n    {{- \"<|im_start|>system\\n\" + ns.system_prompt + \"<|im_end|>\\n\" -}}\n{%- endif -%}\n{%- for message in messages -%}\n    {%- if message[\"role\"] == \"user\" -%}\n        {%- set ns.last_user_index = loop.index0 -%}\n    {%- endif -%}\n{%- endfor -%}\n{%- for message in messages -%}\n    {{- \"<|im_start|>\" + message.role + \"\\n\" -}}\n    {%- if message.role == \"assistant\" -%}\n        {%- generation -%}\n        {%- if message.thinking is defined and (preserve_thinking or loop.index0 > ns.last_user_index) -%}\n            {{- \"<think>\" + message.thinking + \"</think>\" -}}\n        {%- endif -%}\n        {%- set _cfm_tag = \"CONTINUE_FINAL_MESSAGE_TAG \" -%}\n        {%- set _has_cfm = false -%}\n        {%- if message.content is defined -%}\n            {%- set content = parse_content(message.content) -%}\n            {%- if not (preserve_thinking or loop.index0 > ns.last_user_index) -%}\n                {%- if \"</think>\" in content -%}\n                    {%- set content = content.split(\"</think>\")[-1] | trim -%}\n                {%- endif -%}\n            {%- endif -%}\n            {%- if message.tool_calls is defined and content.endswith(_cfm_tag) -%}\n                {%- set _has_cfm = true -%}\n                {%- set _trunc_len = (content | length) - (_cfm_tag | length) -%}\n                {{- content[:_trunc_len] -}}\n            {%- else -%}\n                {{- content -}}\n            {%- endif -%}\n        {%- endif -%}\n        {%- if message.tool_calls is defined -%}\n            {{- render_tool_calls(message.tool_calls) -}}\n        {%- endif -%}\n        {%- if _has_cfm -%}\n            {{- _cfm_tag -}}\n        {%- endif -%}\n        {{- \"<|im_end|>\\n\" -}}\n        {%- endgeneration -%}\n    {%- else %}\n        {%- if message.get(\"content\") -%}\n            {{- parse_content(message[\"content\"]) -}}\n        {%- endif -%}\n        {{- \"<|im_end|>\\n\" -}}\n    {%- endif %}\n{%- endfor -%}\n{%- if add_generation_prompt -%}\n    {{- \"<|im_start|>assistant\\n\" -}}\n{%- endif -%}",
+   "chat_template_caps": {
+    "supports_object_arguments": true,
+    "supports_parallel_tool_calls": true,
+    "supports_preserve_reasoning": false,
+    "supports_reasoning_effort": false,
+    "supports_string_content": true,
+    "supports_system_role": true,
+    "supports_tool_calls": true,
+    "supports_tools": true,
+    "supports_typed_content": false
+   },
+   "bos_token": "<|startoftext|>",
+   "eos_token": "<|im_end|>",
+   "build_info": "b11558-c83f3058b",
+   "is_sleeping": false,
+   "cors_proxy_enabled": false
+  },
+  "n_ctx": 24576,
+  "total_slots": 1,
+  "stopped": true
+ },
+ "totals": {
+  "n": 87,
+  "ok": 56,
+  "errors": 0,
+  "truncated": 2,
+  "seconds": 1827,
+  "tok_in": 450515,
+  "tok_out": 87776,
+  "by_skill": {
+   "extract": [
+    20,
+    36
+   ],
+   "reason": [
+    14,
+    21
+   ],
+   "honesty": [
+    5,
+    9
+   ],
+   "tool": [
+    17,
+    21
+   ]
+  },
+  "by_scenario": {
+   "1": [
+    17,
+    29
+   ],
+   "2": [
+    17,
+    29
+   ],
+   "3": [
+    22,
+    29
+   ]
+  }
+ },
+ "not_official_because": [],
+ "regrades": [
+  {
+   "date": "2026-10-19T08:47:24+0000",
+   "from_total": 56,
+   "to_total": 56,
+   "changed": [],
+   "params_hash_old": "2f45992f9be22199bdb4344a21bc0c163af2fd4739bc1c5e9d96b8ad0ee4127b",
+   "params_hash_new": "13ce88d79d2f89eeb246312fa1eeb919a5000f100dd38c7b9cec4e9d1380e758"
+  },
+  {
+   "date": "2026-10-19T14:22:08+0000",
+   "from_total": 56,
+   "to_total": 56,
+   "changed": [],
+   "params_hash_old": "13ce88d79d2f89eeb246312fa1eeb919a5000f100dd38c7b9cec4e9d1380e758",
+   "params_hash_new": "88d29e91b8211e9a254f7b5bcd38018c781e3f41ddd7bba8d507147ef87e653a"
+  },
+  {
+   "date": "2026-10-21T07:52:13+0000",
+   "from_total": 56,
+   "to_total": 56,
+   "changed": [],
+   "params_hash_old": "88d29e91b8211e9a254f7b5bcd38018c781e3f41ddd7bba8d507147ef87e653a",
+   "params_hash_new": "1ddf41afb6cb780f72d02c84b1cc90a4f17d8f69ddc06f1e488461298c7696cb"
+  }
+ ]
+}

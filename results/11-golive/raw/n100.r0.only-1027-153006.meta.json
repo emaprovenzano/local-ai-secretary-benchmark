@@ -1,0 +1,13 @@
+{
+ "arm": "n100",
+ "rep": 0,
+ "inizio": "2026-10-27 15:30:06",
+ "today": "2026-10-27",
+ "dataset_sha256": "f95a9ca03cf7dee335280c172aff5dce43b19d829d751446eb7401c9c852120c",
+ "grader_sha256": "35936d1f4c17d41f05c5fb4401e0de9004229c45e590e31acf4155ddd4594f65",
+ "runner_sha256": "c409efa387209adede74fc6a0df4cb7926077812821404e4ecea9025d6a49bc3",
+ "hermes": [
+  "Hermes Agent v0.22.2 (2026.9.24) \u00b7 stable \u00b7 local d923a5eb487a"
+ ],
+ "config_sha256": "e9f562edede253b2e4481af194ceeff91d9dadb0b2d0bd9d27ea7221afc3a4cd"
+}

@@ -1,0 +1,5 @@
+rigradua s1-U06: 0 -> 1, -
+rigradua s2-P11: 0 -> 1, -
+qwen3.6-35b-a3b r0: 85 -> 87 su 87 (2 righe cambiate)
+scritto: qwen3.6-35b-a3b.r0.jsonl, qwen3.6-35b-a3b.r0.meta.json
+scritto: summary.csv (qwen3.6-35b-a3b r0)

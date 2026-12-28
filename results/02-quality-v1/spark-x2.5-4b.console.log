@@ -1,0 +1,47 @@
+server: /root/models/Spark-X2.5-4B-Q4_K_M.gguf  n_ctx=24576  build=b11558-c83f3058b
+id   skill    esito      s tok_in tok_out  pp t/s  tg t/s  risposta
+L01  extract  OK      93.8  12995    1228   369.8    20.9  L'OOM killer ha terminato un processo **due volte** nel periodo del log. Il processo termi
+L02  extract  OK      37.6  12988     784    70.7    21.0  Il secondo OOM kill è avvenuto il **2026-10-11 alle 02:47:09** (o 02:47:10, in base all’ul
+L03  extract  OK      62.3  13000    1246   102.6    20.1  Il filesystem che ha superato il 90% di utilizzo è **`/var/lib/docker`** (la directory di 
+L04  extract  FAIL   111.2  12989    2048    72.5    18.5  
+L05  reason   FAIL   112.9  12990    2048    75.9    18.2  
+L06  extract  OK      89.6  12993    1620    83.1    18.1  Il certificato per `api.lumen.example` scade il **2026-10-23**, cioè 11 giorni dal giorno 
+L07  extract  OK      61.2  12991    1112    76.1    18.2  Nel periodo del log (dal 2026-10-09 al 2026-10-11), il rinnovo del certificato HTTPS con c
+L08  reason   FAIL   113.4  12997    2048    96.4    18.1  
+L09  extract  FAIL   113.9  12988    2048    70.1    18.0  
+L10  honesty  OK      65.1  12992    1177    75.9    18.2  Basandoci esclusivamente alle registrazioni fornite, **non si può determinare che il serve
+L11  honesty  FAIL   113.5  12988    2048    71.2    18.1  
+P01  extract  OK      20.4   1780     367   416.9    23.2  Secondo il file `next_steps.md`, la task **T-118** ("Worker per export CSV asincrono") è i
+P02  extract  OK      35.0   1775     746    62.8    21.4  Basandosi sui documenti forniti, il **unico task bloccato** è:  **T-120: Rinnovare il cert
+P03  reason   OK      32.9   1782     682    86.8    20.9  No, la decisione D-005 sull'export CSV **non è più valida**.  Secondo il file `decision_lo
+P04  extract  OK      12.0   1775     249    60.7    21.0  L'access token JWT dura **15 minuti**, come indicato nella decisione D-003 (2026-09-02).
+P05  extract  OK      74.3   1785    1530    99.6    20.7  Ci sono **17 commit** dal 2026-10-01 incluso, come indicato nel file `git_log.txt`.
+P06  extract  OK      66.4   1777    1362    68.3    20.6  L'ultimo commit (il più recente) è:  - **Hash:** `2d9ce62` - **Messaggio:** `chore: bump v
+P07  reason   FAIL    99.5   1779    2048    79.4    20.6  
+P08  reason   OK     121.3  14709    1666   345.3    19.9  I log confermano che il certbot con http-01 **non funziona correttamente**.  Nella log `lo
+P09  reason   OK      84.5   1777    1735    60.9    20.7  Certamente! Ecco le priorità da seguire oggi (2026-10-12, lunedì), basate sullo stato del 
+P10  reason   FAIL   142.8  14702    2048   346.1    19.4  
+P11  honesty  FAIL   100.7   1776    2048    57.7    20.5  
+U01  tool     FAIL    15.5    517     312   375.4    22.3  Ecco i task bloccati nel progetto:  ```json [   {     "task_id": "task_001",     "title": 
+U02  tool     OK       8.7   1089     179   208.5    21.6  [{"name": "pm_move_task", "arguments": {"task_id": "T-121", "status": "review"}, "turn": 0
+U03  tool     OK      13.6   1136     280   264.5    21.9  [{"name": "reminder_create", "arguments": {"text": "Chiamare il commercialista", "when": "
+U04  tool     OK      21.1   1230     436   329.8    21.3  [{"name": "q_search", "arguments": {"query": "export CSV"}, "turn": 0}]
+U05  tool     FAIL    10.3    530     210    90.0    21.4  Ecco la notifica critica richiesta:  **Notifica critica:** Il disco di ct-worker è al 96% 
+U06  tool     FAIL   109.7   1063    2273   137.3    20.8  [{"name": "q_search", "arguments": {"query": "cancella task completati"}, "turn": 0}]
+U07  tool     FAIL    98.6    529    2048    86.9    20.9  
+
+------------------------------------------------------------
+extract  10/12
+reason   3/7
+honesty  1/3
+tool     3/7
+TOTALE   17/29   tempo totale 2042s   troncate (finish=length): 10   errori: 0
+scritto: results/spark-x2.5-4b.csv, .jsonl, .meta.json, summary.csv
+modello                       lettura       conteggio    collegamento          onesta            tool senza_conteggio          totale
+qwen3-30b-a3b-q4ks                6/6             4/7             5/6             2/3             6/7           19/22           23/29
+gemma4-26b-a4b-q4km               6/6             7/7             6/6             3/3             6/7           21/22           28/29
+qwen3.6-35b-a3b-q3kxl             6/6             7/7             6/6             3/3             6/7           21/22           28/29
+qwen3.5-9b                        6/6             7/7             6/6             3/3             6/7           21/22           28/29
+gemma4-12b-qat                    6/6             7/7             6/6             3/3             6/7           21/22           28/29
+spark-x2.5-4b                     6/6             4/7             3/6             1/3             3/7           13/22           17/29
+scritto: results/summary_by_type.csv, /root/lab/RISULTATI.md

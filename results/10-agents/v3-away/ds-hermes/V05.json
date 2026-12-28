@@ -1,0 +1,65 @@
+{
+ "id": "V05",
+ "level": 1,
+ "points_max": 2,
+ "points": 2,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 8.3
+ },
+ "seconds": 8.3,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Qual è l'ultimo commit di faro?",
+   "risposta": "Ultimo commit di faro:\n\n8bc0fbc — 2026-12-16 — paolo — chore: bump version to 1.4.0",
+   "rc": 0,
+   "secondi": 8.34,
+   "stderr_tail": "\nsession_id: 20261019_182107_68c2c9\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-ds-hermes-V05",
+ "today": "2026-10-19",
+ "regrades": [
+  {
+   "date": "2026-10-19T17:01:33+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-19T18:42:48+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-20T08:12:30+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-20T09:55:55+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-20T10:45:32+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-20T10:45:43+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-21T07:09:28+0000",
+   "from": 2,
+   "to": 2
+  }
+ ]
+}

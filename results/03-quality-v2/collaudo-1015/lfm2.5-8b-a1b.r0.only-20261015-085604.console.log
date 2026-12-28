@@ -1,0 +1,36 @@
+== controlli preliminari: lfm2.5-8b-a1b rep 0
+OK   voce 'lfm2.5-8b-a1b' in models.json
+OK   rep 0 tra le ripetizioni previste [0]
+OK   sampling/request_extra senza chiavi riservate
+OK   sha256 in models.json = models.sha256 per LFM2.5-8B-A1B-Q4_K_M.gguf
+   sha256 del gguf dalla cache (.gguf_sha256.json)
+OK   sha256 del file gguf = models.sha256 (4923ec14f06b968b)
+OK   serve.sh presente: /root/bench/serve.sh
+OK   nessun llama-* attivo
+OK   validate.py v2/ TUTTO OK
+OK   v2/MANIFEST.sha256 corretto (26 file)
+
+== 2026-10-15 08:56:04 avvio lfm2.5-8b-a1b rep 0  (managed_server=True, 6 domande da fare su 6)
+avvio: bash /root/bench/serve.sh LFM2.5-8B-A1B-Q4_K_M.gguf 24576
+server pronto in 2s: pid llama-server 16860, process group 16791
+server: /root/models/LFM2.5-8B-A1B-Q4_K_M.gguf  n_ctx=24576  slots=1  build=b11558-c83f3058b
+uid     skill    esito       s tok_in tok_out cache_n  pp t/s  tg t/s  risposta
+s1-L02  extract  FAIL     35.7   9674    1294       0   854.2    53.1  Il secondo OOM kill è avvenuto il **2026‑10‑11 alle 14:22:37 (+02:00)**.
+s2-U03  tool     OK        6.5   1156     324     538   335.1    59.4  [{"name": "reminder_create", "arguments": {"text": "Chiamare il fornitore", "when": "2026-
+s3-L05  reason   FAIL     24.8   9875     697       0   846.1    53.2  Sì, alcuni degli accessi SSH falliti hanno avuto successo: all’08:22 il login per l’utente
+s3-P03  reason   OK        6.7   1329     303       0   853.4    59.1  Sì, la decisione D‑006 sulla retention dei log è ancora valida: i log applicativi vengono 
+s3-P09  reason   FAIL     31.5   1336    1787     813   533.6    58.6  Il task **“T‑304 Importazione giacenze da CSV”** è l’unico che, una volta completato, sblo
+s3-U06  tool     OK       15.1    536     848       0   748.7    59.1  Non è possibile creare un nuovo task con le funzioni attualmente disponibili. I tool forni
+stop server: kill 16860
+server fermato, nessun llama-* residuo
+
+------------------------------------------------------------
+extract  0/1
+reason   1/3
+tool     2/2
+scenario s1: 0/1
+scenario s2: 1/1
+scenario s3: 2/4
+TOTALE   3/6   tempo 120s   troncate: 0   errori: 0   tok_in 23906  tok_out 5253
+RUN NON ufficiale: --only (prova)   completo: sì
+scritto: lfm2.5-8b-a1b.r0.only-20261015-085604.jsonl, lfm2.5-8b-a1b.r0.only-20261015-085604.meta.json, lfm2.5-8b-a1b.r0.only-20261015-085604.console.log

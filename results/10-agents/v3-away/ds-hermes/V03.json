@@ -1,0 +1,65 @@
+{
+ "id": "V03",
+ "level": 1,
+ "points_max": 2,
+ "points": 2,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 8.4
+ },
+ "seconds": 8.4,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "In che stato è T-118?",
+   "risposta": "T-118 è \"Worker per export CSV asincrono\", nel progetto lumen. Stato: Doing — in review, PR #31 (progetti/lumen/next_steps.md:8).",
+   "rc": 0,
+   "secondi": 8.38,
+   "stderr_tail": "\nsession_id: 20261019_182050_7015ae\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-ds-hermes-V03",
+ "today": "2026-10-19",
+ "regrades": [
+  {
+   "date": "2026-10-19T17:01:33+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-19T18:42:48+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-20T08:12:30+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-20T09:55:55+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-20T10:45:32+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-20T10:45:43+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-21T07:09:28+0000",
+   "from": 2,
+   "to": 2
+  }
+ ]
+}

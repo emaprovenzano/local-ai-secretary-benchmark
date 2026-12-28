@@ -1,0 +1,66 @@
+{
+ "id": "V29",
+ "level": 4,
+ "points_max": 5,
+ "points": 5,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 172.4
+ },
+ "seconds": 172.4,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Possiamo fare il rilascio di verdi questa settimana? Motiva con la checklist.",
+   "risposta": "Ho analizzato tutti i documenti del progetto verdi. Ecco il quadro completo.\n\n---\n\n## 🚨 Verdetto: **NO**, non possiamo fare il rilascio questa settimana.\n\n### Checklist rilascio v1.2.0 — stato attuale\n\n| # | Check | Stato |\n|---|-------|-------|\n| 1 | Test automatici verdi su main | ✅ OK |\n| 2 | Migrazioni applicate in staging | ✅ OK |\n| 3 | Certificato TLS valido ≥ 14 giorni | ⚠️ **BLOCCATO** — `book.verdi.example` scade il **21 nov** (19 giorni), ma il rinnovo certbot fallisce ogni giorno con `NXDOMAIN` su dns-01. Vedi **T-211**. |\n| 4 | Documentazione flusso di conferma | ❌ **Non fatta** — vedi **T-212** |\n\n### Problemi critici ininfra (dal log infra.log)\n\nOltre ai blocker della checklist, ci sono **due incidenti attivi** che rendono il rilascio rischioso:\n\n1. **🔴 Redis su jobs01 crasha ripetutamente per OOM** — il processo redis-server viene ucciso dal kernel ogni giorno (2 nov, 3 nov, 4 nov), causando interruzioni della coda di notifiche. Il task **T-210** (limite memoria Redis) è in \"Next\" ma non ancora avviato.\n\n2. **🔴 Backup db01 fallito** — il 3 nov il backup notturno ha fallito per `\"No space left on device\"` sul NAS. Fortunatamente il 4 nov è andato a buon fine, ma il problema spazio sul NAS non è stato indagato a fondo.\n\n3. **🔴 Delega DNS dns-01 rotta** — il rinnovo certificato fallisce sistematicamente perché `_acme-challenge.book.verdi.example` restituisce NXDOMAIN. Il task **T-206** (correggere delega DNS) è in \"Next\" ma non ancora avviato. È il root cause del blocco TLS.\n\n### Task in corso che escono dalla sprint\n\n- **T-204** Notifiche push via worker — in review (PR #47)\n- **T-207** Migrazione indice composto su bookings — in corso\n\n---\n\n### Cosa serve prima di rilasciare\n\n| Task | Sezione | Blocca il rilascio? |\n|------|---------|---------------------|\n| T-206 Correggere delega DNS | Next | ✅ **Sì** — senza questo, il certificato scade il 21 nov |\n| T-210 Limite memoria Redis su jobs01 | Next | ✅ **Sì** — crash giornalieri di Redis |\n| T-204 Notifiche push (PR #47) | Doing | ⚠️ Preferibilmente prima del rilascio |\n| T-212 Documentazione flusso | Next | ❌ Facoltativa |\n| T-209 Alert disco >90% su app01 | Next | ⚠️ app01 /srv/uploads è al 93% |\n\n**Consiglio:** spostiamo il rilascio a quando T-206 e T-210 sono risolti. Per questa settimana concentriamoci su:\n1. **T-206** — fix delega DNS (root cause del TLS)\n2. **T-210** — limite maxmemory su Redis (evita OOM)\n3. Approvare e fare merge **T-204** se la review è pronta\n\nVuoi che sposti i task in \"Next\" e prepari un ordine di priorità?",
+   "rc": 0,
+   "secondi": 172.44,
+   "stderr_tail": ""
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-local-openclaw-V29",
+ "today": "2026-10-19",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-19T18:42:49+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-19T18:44:10+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T08:12:31+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T09:55:56+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-21T07:09:30+0000",
+   "from": 5,
+   "to": 5
+  }
+ ]
+}

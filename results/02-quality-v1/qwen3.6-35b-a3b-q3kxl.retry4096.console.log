@@ -1,0 +1,19 @@
+server: /root/models/Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf  n_ctx=20480  build=b11558-c83f3058b
+id   skill    esito      s tok_in tok_out  pp t/s  tg t/s  risposta
+L03  extract  OK     153.6  12590    2872   198.6    19.0  Il filesystem che ha superato il 90% di utilizzo è `/var/lib/docker`. Il valore massimo re
+L04  extract  FAIL   234.3  12583    4096   193.0    17.7  
+L08  reason   OK     155.5  12591    2707   196.0    17.7  **No, il fallimento del backup non ha causato gli OOM kill.** I due eventi sono indipenden
+L09  extract  OK     236.6  12584    4096   196.5    17.5  Ecco l'elenco degli incidenti distinti rilevati nei log dal 9 al 11 ottobre 2026, organizz
+P05  extract  OK     133.1   1650    2468   259.5    18.9  Secondo il `git_log.txt` fornito, ci sono **17 commit** dal 2026-10-01 incluso.
+P07  reason   OK     134.6   1643    2493   258.4    18.8  Nella cronologia fornita, ci sono **7 commit** che contengono la parola `export` nel messa
+P09  reason   OK     120.7   1642    2222   258.4    18.7  Ecco le priorità operative per oggi (2026-10-12), ordinate per impatto, dipendenze e stato
+P10  reason   FAIL   239.9  14171    4096    23.2    17.1  Ecco la mappatura tra gli incidenti rilevati nei log (`infra.log` periodo 09–11/10/2026) e
+merge: sostituite 8 righe in qwen3.6-35b-a3b-q3kxl.jsonl, totali ricalcolati su 29 righe
+
+------------------------------------------------------------
+extract  11/12
+reason   6/7
+honesty  2/3
+tool     6/7
+TOTALE   25/29   tempo totale 2378s   troncate (finish=length): 3   errori: 0
+scritto: results/qwen3.6-35b-a3b-q3kxl.csv, .jsonl, .meta.json, summary.csv

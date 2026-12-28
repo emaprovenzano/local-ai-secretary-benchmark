@@ -1,0 +1,35 @@
+== controlli preliminari: lfm2.5-8b-a1b rep 0
+OK   voce 'lfm2.5-8b-a1b' in models.json
+OK   rep 0 tra le ripetizioni previste [0]
+OK   sampling/request_extra senza chiavi riservate
+OK   sha256 in models.json = models.sha256 per LFM2.5-8B-A1B-Q4_K_M.gguf
+   sha256 del gguf dalla cache (.gguf_sha256.json)
+OK   sha256 del file gguf = models.sha256 (4923ec14f06b968b)
+OK   serve.sh presente: /root/bench/serve.sh
+OK   nessun llama-* attivo
+OK   validate.py v2/ TUTTO OK
+OK   v2/MANIFEST.sha256 corretto (26 file)
+
+== 2026-10-15 09:33:15 avvio lfm2.5-8b-a1b rep 0  (managed_server=True, 6 domande da fare su 6)
+avvio: bash /root/bench/serve.sh LFM2.5-8B-A1B-Q4_K_M.gguf 24576
+server pronto in 2s: pid llama-server 19920, process group 19851
+server: /root/models/LFM2.5-8B-A1B-Q4_K_M.gguf  n_ctx=24576  slots=1  build=b11558-c83f3058b
+uid     skill    esito       s tok_in tok_out cache_n  pp t/s  tg t/s  risposta
+s1-P01  extract  OK        5.2   1403     211       0   861.7    59.2  Il task T‑118 è attualmente in revisione e corrisponde alla pull request n° 31.
+s1-P02  extract  OK       10.8   1400     605     887   856.7    59.0  I task bloccati attualmente sono:  - **T‑120 – Rinnovare il certificato di api.lumen.examp
+s1-P03  reason   OK        8.5   1405     467     887   830.5    58.9  No, la decisione **D‑005** non è più valida. Essa è stata superata dalla successiva decisi
+s1-P04  extract  OK        4.2   1400     214     889   844.8    59.0  L'access token JWT ha una durata di **15 minuti**. Il refresh token, invece, è valido per 
+
+interrotto da SIGTERM: ferma server e salva
+stop server: kill 19920
+server fermato, nessun llama-* residuo
+
+------------------------------------------------------------
+extract  3/3
+reason   1/1
+scenario s1: 4/4
+TOTALE   4/4   tempo 29s   troncate: 0   errori: 0   tok_in 5608  tok_out 1497
+RUN NON ufficiale: --only (prova); 4 righe su 6   completo: no
+STOP: interrotto da SIGTERM
+Per riprendere: python3 scripts/run_v2.py lfm2.5-8b-a1b --rep 0 --resume
+scritto: lfm2.5-8b-a1b.r0.only-20261015-093315.jsonl, lfm2.5-8b-a1b.r0.only-20261015-093315.meta.json, lfm2.5-8b-a1b.r0.only-20261015-093315.console.log

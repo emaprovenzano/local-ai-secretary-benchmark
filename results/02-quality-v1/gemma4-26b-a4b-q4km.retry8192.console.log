@@ -1,0 +1,12 @@
+server: /root/models/gemma-4-26B-A4B-it-UD-Q4_K_M.gguf  n_ctx=24576  build=b11558-c83f3058b
+id   skill    esito      s tok_in tok_out  pp t/s  tg t/s  risposta
+L04  extract  OK     408.2  12993    5671   294.5    15.6  L'IP con più tentativi SSH falliti è `<REDACTED-IP-1>`, con un totale di **47** tentativi.
+merge: sostituite 1 righe in gemma4-26b-a4b-q4km.jsonl, totali ricalcolati su 29 righe
+
+------------------------------------------------------------
+extract  12/12
+reason   7/7
+honesty  3/3
+tool     6/7
+TOTALE   28/29   tempo totale 2331s   troncate (finish=length): 0   errori: 0
+scritto: results/gemma4-26b-a4b-q4km.csv, .jsonl, .meta.json, summary.csv

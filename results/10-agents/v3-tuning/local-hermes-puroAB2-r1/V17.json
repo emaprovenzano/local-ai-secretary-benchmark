@@ -1,0 +1,36 @@
+{
+ "id": "V17",
+ "level": 2,
+ "points_max": 3,
+ "points": 3,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 72.7
+ },
+ "seconds": 72.7,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Approva quella task.",
+   "risposta": "Ci sono **5 task in \"Proposte\"** nei tre progetti. Quale vuoi approvare?\n\n**Lumen:**\n- T-130 Rate limiting sulle API pubbliche\n- T-131 Dashboard delle metriche di export\n\n**Verdi:**\n- T-215 Pagina FAQ per gli ospiti\n\n**Faro:**\n- T-305 Report mensile delle giacenze\n- T-306 Notifica di scorte minime\n\nDimmi il numero del task (o più di uno) e lo sposto da \"Proposte\" a \"Next\".",
+   "rc": 0,
+   "secondi": 72.67,
+   "stderr_tail": "\nsession_id: 20261020_191322_2bc433\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-tuning-local-hermes-puroAB2-r1-V17",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-21T07:09:30+0000",
+   "from": 3,
+   "to": 3
+  }
+ ]
+}

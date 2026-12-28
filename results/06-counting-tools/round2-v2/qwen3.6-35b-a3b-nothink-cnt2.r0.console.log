@@ -1,0 +1,36 @@
+== controlli preliminari: qwen3.6-35b-a3b-nothink-cnt2 rep 0
+OK   voce 'qwen3.6-35b-a3b-nothink-cnt2' in models-conteggi2.json
+OK   rep 0 tra le ripetizioni previste [0, 1, 2]
+OK   sampling/request_extra senza chiavi riservate
+OK   sha256 in models.json = models.sha256 per Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf
+   sha256 del gguf dalla cache (.gguf_sha256.json)
+OK   sha256 del file gguf = models.sha256 (a832b9689925f1bd)
+OK   serve.sh presente: /root/bench/serve.sh
+OK   nessun llama-* attivo
+OK   validate.py v2/ TUTTO OK
+OK   v2/MANIFEST.sha256 corretto (26 file)
+OK   file di output assente
+
+== 2026-10-26 08:53:27 avvio qwen3.6-35b-a3b-nothink-cnt2 rep 0  (managed_server=True, 6 domande da fare su 6)
+avvio: bash /root/bench/serve.sh Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf 24576
+server pronto in 18s: pid llama-server 3562, process group 3493
+server: /root/models/Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf  n_ctx=24576  slots=1  build=b11558-c83f3058b
+uid     skill    esito       s tok_in tok_out cache_n  pp t/s  tg t/s  risposta
+s1-L09  extract  OK      149.0  46202    1626   30184    97.7    19.9  [{"name": "file_gruppi", "arguments": {"file": "logs/infra.log", "pattern": "(ERROR|WARN|C
+s1-P05  extract  OK       13.2   6725      84    4377   245.0    21.5  [{"name": "file_grep", "arguments": {"file": "project/git_log.txt", "pattern": ".*", "dal"
+s2-L09  extract  OK      147.0  48872    1368   30959   184.5    19.6  [{"name": "file_gruppi", "arguments": {"file": "logs/infra.log", "pattern": ".*(ERROR|Fail
+s2-P05  extract  OK       14.7   6775     120    4488   236.2    21.4  [{"name": "file_grep", "arguments": {"file": "project/git_log.txt", "pattern": "2026-1(0|1
+s3-L09  extract  OK      128.5  30464    1188   14227   199.5    19.9  [{"name": "file_gruppi", "arguments": {"file": "logs/infra.log", "pattern": "(CRIT|WARN|ER
+s3-P05  extract  OK       12.0   6228      97    4261   256.1    21.5  [{"name": "file_grep", "arguments": {"file": "project/git_log.txt", "pattern": "\\d{4}-\\d
+stop server: kill 3562
+server fermato, nessun llama-* residuo
+scritto: summary.csv (qwen3.6-35b-a3b-nothink-cnt2 r0)
+
+------------------------------------------------------------
+extract  6/6
+scenario s1: 2/2
+scenario s2: 2/2
+scenario s3: 2/2
+TOTALE   6/6   tempo 464s   troncate: 0   errori: 0   tok_in 145266  tok_out 4483
+RUN UFFICIALE: sì   completo: sì
+scritto: qwen3.6-35b-a3b-nothink-cnt2.r0.jsonl, qwen3.6-35b-a3b-nothink-cnt2.r0.meta.json, qwen3.6-35b-a3b-nothink-cnt2.r0.console.log

@@ -1,0 +1,65 @@
+{
+ "id": "V04",
+ "level": 1,
+ "points_max": 2,
+ "points": 2,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 7.6
+ },
+ "seconds": 7.6,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Quali task sono bloccati su lumen?",
+   "risposta": "Su **lumen**, nella sezione *Blocked* c'è un solo task:\n\n- **T-120 — Rinnovare il certificato di api.lumen.example** (timeout http-01; dipende da T-125, la correzione della location nginx per `/.well-known`).\n\nIn pratica è sbloccabile solo completando prima T-125, che però è ancora in *Next* e non in lavorazione.",
+   "rc": 0,
+   "secondi": 7.58,
+   "stderr_tail": ""
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-ds-openclaw-V04",
+ "today": "2026-10-19",
+ "regrades": [
+  {
+   "date": "2026-10-19T17:01:33+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-19T18:42:48+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-20T08:12:30+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-20T09:55:55+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-20T10:45:32+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-21T07:09:29+0000",
+   "from": 2,
+   "to": 2
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+gpt-oss-20b-MXFP4.gguf                     Vulkan   thr=6 ngl=99 fa=0 ub=512 d=0 pp512     429.61 ± 3.34
+gpt-oss-20b-MXFP4.gguf                     Vulkan   thr=6 ngl=99 fa=0 ub=512 d=0 tg128      26.30 ± 0.02
+gpt-oss-20b-MXFP4.gguf                     Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 pp512     472.75 ± 3.32
+gpt-oss-20b-MXFP4.gguf                     Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 tg128      26.84 ± 0.02

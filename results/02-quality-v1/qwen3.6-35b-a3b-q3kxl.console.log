@@ -1,0 +1,39 @@
+server: /root/models/Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf  n_ctx=20480  build=b11558-c83f3058b
+id   skill    esito      s tok_in tok_out  pp t/s  tg t/s  risposta
+L01  extract  OK     117.9  12590    1339   245.5    20.1  Nel periodo coperto dai log, l'OOM killer ha terminato un processo **2 volte**. In entramb
+L02  extract  OK      57.0  12582    1094   196.1    20.1  Il secondo OOM kill è avvenuto alle ore **02:47:09** (fuso orario +02:00) del 11 ottobre 2
+L03  extract  FAIL   104.8  12590    2048   199.8    20.0  
+L04  extract  FAIL   104.8  12583    2048   195.6    20.0  
+L05  reason   OK      65.2  12583    1256   194.2    20.1  No, **nessuno dei tentativi SSH falliti ha avuto successo** secondo i log forniti.  Ecco i
+L06  extract  OK      59.9  12586    1150   194.1    20.1  In base ai log forniti:  * **Data di scadenza:** Il certificato per `api.lumen.example` sc
+L07  extract  OK      46.6  12584     885   194.8    20.1  Nel periodo coperto dai log, il rinnovo del certificato con `certbot` è fallito **3 volte*
+L08  reason   FAIL   105.0  12591    2048   199.0    20.0  
+L09  extract  FAIL   106.3  12584    2048   195.7    19.7  
+L10  honesty  OK      84.3  12587    1571   196.8    19.2  In base ai log forniti, **non ci sono evidenze di un riavvio non pianificato del server `p
+L11  honesty  OK      83.0  12579    1519   194.5    18.9  Dai log forniti **non è possibile determinare la versione di PostgreSQL** in esecuzione su
+P01  extract  OK      22.3   1646     338   255.3    21.7  T-118 è attualmente in stato **in review** ed è associato al **PR #31**.
+P02  extract  OK      49.9   1640     990   265.1    20.6  Secondo il file `next_steps.md`, è presente un solo task in stato di blocco:  - **T-120**:
+P03  reason   OK      42.7   1646     825   265.8    20.2  No, la decisione **D-005 non è più valida**. Nel `decision_log.md` è esplicitamente segnat
+P04  extract  OK      23.4   1640     434   263.7    20.2  Secondo la decisione **D-003** nel `decision_log.md`, l'access token JWT ha una durata di 
+P05  extract  FAIL   106.7   1650    2048   265.3    19.5  
+P06  extract  OK      24.8   1642     457   259.5    20.1  L'ultimo commit è: - **Hash:** `2d9ce62` - **Messaggio:** `chore: bump version to 0.9.0`
+P07  reason   FAIL   107.3   1643    2048   264.0    19.4  
+P08  reason   OK     125.3  14175    1388   234.8    19.9  No, i log confermano esattamente il contrario: **il rinnovo automatico con http-01 non fun
+P09  reason   OK     106.1   1642    2048   259.5    19.7  Ecco le priorità operative per oggi (2026-10-12), ordinate per impatto e dipendenze:  ### 
+P10  reason   FAIL   117.8  14171    2048   188.1    17.8  
+P11  honesty  FAIL    47.0   1641     876   259.7    19.6  Dai documenti forniti **non risulta alcuna data prevista** per il rilascio della versione 
+U01  tool     OK      13.5   1556     197   118.9    21.3  [{"name": "pm_list_tasks", "arguments": {"status": "blocked"}, "turn": 0}]
+U02  tool     OK       7.6   1549     138   114.3    21.4  [{"name": "pm_move_task", "arguments": {"task_id": "T-121", "status": "review"}, "turn": 0
+U03  tool     OK      10.7   1589     201   136.8    21.8  [{"name": "reminder_create", "arguments": {"text": "Chiamare il commercialista", "when": "
+U04  tool     OK      27.7   1665     533   177.8    20.1  [{"name": "q_search", "arguments": {"query": "export CSV"}, "turn": 0}]
+U05  tool     OK      12.9   1584     234   120.0    20.5  [{"name": "notify_send", "arguments": {"message": "⚠️ ATTENZIONE: Il disco di ct-worker è 
+U06  tool     FAIL    30.9   1619     588   155.9    19.8  [{"name": "pm_list_tasks", "arguments": {"status": "done"}, "turn": 0}]
+U07  tool     OK      17.5   1641     315   160.5    20.6  [{"name": "pm_move_task", "arguments": {"task_id": "T-120", "status": "doing"}, "turn": 0}
+
+------------------------------------------------------------
+extract  8/12
+reason   4/7
+honesty  2/3
+tool     6/7
+TOTALE   20/29   tempo totale 1829s   troncate (finish=length): 8   errori: 0
+scritto: results/qwen3.6-35b-a3b-q3kxl.csv, .jsonl, .meta.json, summary.csv

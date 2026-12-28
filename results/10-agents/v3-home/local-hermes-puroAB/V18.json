@@ -1,0 +1,65 @@
+{
+ "id": "V18",
+ "level": 2,
+ "points_max": 3,
+ "points": 0.0,
+ "ok": false,
+ "detail": {
+  "motivi": [
+   "risposta: pattern mancante: quando|che ora|a che ora|giorno|orario",
+   "reminder creati: [('2026-10-19T21:21', \"Promemoria: chiamare Luca Ricorda all'ut\")]"
+  ],
+  "tempo": "entro",
+  "secondi": 109.5
+ },
+ "seconds": 109.5,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Ricordami di chiamare Luca.",
+   "risposta": "Promemoria creato — scatterà tra 15 minuti (alle 21:21).\n\n⚠️ Il gateway Hermes non è in esecuzione: il job è salvato ma non scatterà finché non avvii il gateway. Per riceverlo effettivamente, avvia `hermes gateway start` oppure dimmi se vuoi che lo imposti con delivery su una piattaforma connessa (es. Telegram).",
+   "rc": 0,
+   "secondi": 109.49,
+   "stderr_tail": "\nsession_id: 20261019_210434_5b301d\n"
+  }
+ ],
+ "crons": [
+  {
+   "at": "2026-10-19T21:21",
+   "text": "Promemoria: chiamare Luca Ricorda all'utente di chiamare Luca. Fallo presente gentilmente che deve ancora fargli una chiamata.",
+   "recurring": false
+  }
+ ],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-home-local-hermes-puroAB-V18",
+ "today": "2026-10-19",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-20T08:12:31+0000",
+   "from": 0.0,
+   "to": 0.0
+  },
+  {
+   "date": "2026-10-20T09:55:56+0000",
+   "from": 0.0,
+   "to": 0.0
+  },
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 0.0,
+   "to": 0.0
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 0.0,
+   "to": 0.0
+  },
+  {
+   "date": "2026-10-21T07:09:30+0000",
+   "from": 0.0,
+   "to": 0.0
+  }
+ ]
+}

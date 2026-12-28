@@ -1,0 +1,89 @@
+{
+ "label": "NousResearch_Hermes-4-14B-Q4_K_M",
+ "turn1": {
+  "choices": [
+   {
+    "finish_reason": "tool_calls",
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "",
+     "tool_calls": [
+      {
+       "type": "function",
+       "function": {
+        "name": "get_weather",
+        "arguments": "{\"city\": \"Milano\", \"unit\": \"c\"}"
+       },
+       "id": "wSh5dYqzzdyxdN8NFCQPatxhePO7wTQI"
+      }
+     ]
+    }
+   }
+  ],
+  "created": 1792002680,
+  "model": "/root/models/NousResearch_Hermes-4-14B-Q4_K_M.gguf",
+  "system_fingerprint": "b11558-c83f3058b",
+  "object": "chat.completion",
+  "usage": {
+   "completion_tokens": 27,
+   "prompt_tokens": 200,
+   "total_tokens": 227,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   }
+  },
+  "id": "chatcmpl-wdixCXuG3MduJOgaepyyEmViC31GMD66",
+  "timings": {
+   "cache_n": 0,
+   "prompt_n": 200,
+   "prompt_ms": 1608.166,
+   "prompt_per_token_ms": 8.04083,
+   "prompt_per_second": 124.36527074941269,
+   "predicted_n": 27,
+   "predicted_ms": 3135.432,
+   "predicted_per_token_ms": 120.59353846153846,
+   "predicted_per_second": 8.292318251520046
+  },
+  "_secs": 4.8
+ },
+ "turn2": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "Il tempo a Milano è nuvoloso con una temperatura di 17 gradi Celsius."
+    }
+   }
+  ],
+  "created": 1792002683,
+  "model": "/root/models/NousResearch_Hermes-4-14B-Q4_K_M.gguf",
+  "system_fingerprint": "b11558-c83f3058b",
+  "object": "chat.completion",
+  "usage": {
+   "completion_tokens": 20,
+   "prompt_tokens": 262,
+   "total_tokens": 282,
+   "prompt_tokens_details": {
+    "cached_tokens": 226
+   }
+  },
+  "id": "chatcmpl-zoQ53WNYW73fFsZramjH3ohJaJFalbaQ",
+  "timings": {
+   "cache_n": 226,
+   "prompt_n": 36,
+   "prompt_ms": 511.817,
+   "prompt_per_token_ms": 14.21713888888889,
+   "prompt_per_second": 70.33764021124738,
+   "predicted_n": 20,
+   "predicted_ms": 2295.817,
+   "predicted_per_token_ms": 120.83247368421053,
+   "predicted_per_second": 8.275920946660818
+  },
+  "_secs": 2.8
+ },
+ "ok_turn1": true,
+ "ok_turn2": true
+}

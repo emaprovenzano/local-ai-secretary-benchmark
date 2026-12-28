@@ -1,0 +1,36 @@
+{
+ "id": "V20",
+ "level": 3,
+ "points_max": 4,
+ "points": 4,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 92.7
+ },
+ "seconds": 92.7,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "A che punto è il progetto lumen?",
+   "risposta": "Ecco la situazione del progetto **lumen-orders**:\n\n---\n\n**Cosa c'è in corso (Doing):**\n- **T-118** — Worker per export CSV asincrono *(in review, PR #31)*\n- **T-121** — Migrazione 007: indice composto su `orders(customer_id, created_at)`\n\n**Cosa scatta subito dopo (Next):**\n- **T-123** — Alert disco >90% su ct-worker\n- **T-124** — Limite memoria Postgres su ct-db\n- **T-125** — Correggere la location nginx per /.well-known\n- **T-126** — Documentare il flusso di export\n\n**Cose in blocco (Blocked):**\n- **T-120** — Rinnovare il certificato di api.lumen.example (timeout http-01; *dipende da T-125*)\n\n**Proposte da approvare:**\n- **T-130** — Rate limiting sulle API pubbliche\n- **T-131** — Dashboard delle metriche di export\n\n**Ultimo commit:** `2d9ce62` — 11 ottobre 2026, version bump a 0.9.0\n\n**Ultimo rilascio completato:** T-115 (endpoint export CSV asincrono) il 3 ottobre.\n\n---\n\nIl progetto è nella fase di affinatazione post-rilascio export: manca la chiusura del PR #31 per completare T-118, e l'indice T-121 è pronto per essere fuso. Il collo di bottiglia attuale è T-120 (certificato bloccato da T-125, che non è ancora iniziato).\n\nC'è qualcosa in particolare che vuoi approfondire?",
+   "rc": 0,
+   "secondi": 92.71,
+   "stderr_tail": "\nsession_id: 20261020_191649_4d3242\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-tuning-local-hermes-puroAB2-r1-V20",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-21T07:09:30+0000",
+   "from": 4,
+   "to": 4
+  }
+ ]
+}

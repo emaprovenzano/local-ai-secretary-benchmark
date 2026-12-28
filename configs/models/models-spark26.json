@@ -1,0 +1,14 @@
+[
+ {
+  "label": "spark-x2.6-4b",
+  "gguf": "Spark-X2.6-4B-Q4_K_M.gguf",
+  "sha256": "91cb2811aebb47ac916aa619d27d4cdd7f4143106b7917accb8ead4cd7f5cbd9",
+  "server_args": [],
+  "sampling": {"temperature": 1.0, "top_p": 0.95, "top_k": 0, "min_p": 0.0, "presence_penalty": 0.0, "repeat_penalty": 1.0},
+  "sampling_source": "https://huggingface.co/XHToken/Spark-X2.6-4B-GGUF (README, esempi client: temperature 1.0, top_p 0.95, top_k -1/0, repetition 1, presence 0); thinking attivo di default; letto 2026-10-24",
+  "reasoning": "default",
+  "request_extra": {},
+  "reps": [0],
+  "group": "2.13"
+ }
+]

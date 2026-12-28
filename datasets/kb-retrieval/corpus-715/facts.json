@@ -1,0 +1,968 @@
+{
+ "servizi": {
+  "Nimbus": {
+   "porta": 5474,
+   "ct": 131,
+   "versione": "1.16.4",
+   "giorni": 60,
+   "resp": "Elena Fontana",
+   "db": "nessun database",
+   "w": {
+    "porta": 0,
+    "ct": 0,
+    "versione": 1,
+    "giorni": 1,
+    "resp": 0
+   }
+  },
+  "Cerbero": {
+   "porta": 5105,
+   "ct": 151,
+   "versione": "4.0.9",
+   "giorni": 7,
+   "resp": "Chiara Longo",
+   "db": "SQLite",
+   "w": {
+    "porta": 0,
+    "ct": 1,
+    "versione": 0,
+    "giorni": 0,
+    "resp": 0
+   }
+  },
+  "Tramonto": {
+   "porta": 8393,
+   "ct": 116,
+   "versione": "9.11.3",
+   "giorni": 30,
+   "resp": "Chiara Longo",
+   "db": "nessun database",
+   "w": {
+    "porta": 0,
+    "ct": 0,
+    "versione": 1,
+    "giorni": 0,
+    "resp": 0
+   }
+  },
+  "Girasole": {
+   "porta": 3842,
+   "ct": 231,
+   "versione": "5.5.5",
+   "giorni": 14,
+   "resp": "Sara Colombo",
+   "db": "SQLite",
+   "w": {
+    "porta": 1,
+    "ct": 1,
+    "versione": 1,
+    "giorni": 1,
+    "resp": 1
+   }
+  },
+  "Falco": {
+   "porta": 3604,
+   "ct": 314,
+   "versione": "4.4.4",
+   "giorni": 60,
+   "resp": "Marco Bellini",
+   "db": "PostgreSQL",
+   "w": {
+    "porta": 0,
+    "ct": 0,
+    "versione": 0,
+    "giorni": 1,
+    "resp": 1
+   }
+  },
+  "Ginepro": {
+   "porta": 7540,
+   "ct": 341,
+   "versione": "4.20.5",
+   "giorni": 7,
+   "resp": "Chiara Longo",
+   "db": "PostgreSQL",
+   "w": {
+    "porta": 1,
+    "ct": 0,
+    "versione": 0,
+    "giorni": 0,
+    "resp": 0
+   }
+  },
+  "Lanterna": {
+   "porta": 7893,
+   "ct": 211,
+   "versione": "8.12.8",
+   "giorni": 7,
+   "resp": "Andrea Riva",
+   "db": "PostgreSQL",
+   "w": {
+    "porta": 0,
+    "ct": 1,
+    "versione": 0,
+    "giorni": 0,
+    "resp": 0
+   }
+  },
+  "Mistral": {
+   "porta": 6680,
+   "ct": 352,
+   "versione": "7.13.4",
+   "giorni": 21,
+   "resp": "Paolo Greco",
+   "db": "nessun database",
+   "w": {
+    "porta": 1,
+    "ct": 0,
+    "versione": 0,
+    "giorni": 1,
+    "resp": 1
+   }
+  },
+  "Orchidea": {
+   "porta": 9201,
+   "ct": 120,
+   "versione": "7.10.9",
+   "giorni": 21,
+   "resp": "Luca Moretti",
+   "db": "SQLite",
+   "w": {
+    "porta": 0,
+    "ct": 1,
+    "versione": 0,
+    "giorni": 1,
+    "resp": 1
+   }
+  },
+  "Pegaso": {
+   "porta": 5634,
+   "ct": 110,
+   "versione": "1.15.6",
+   "giorni": 60,
+   "resp": "Elena Fontana",
+   "db": "SQLite",
+   "w": {
+    "porta": 1,
+    "ct": 0,
+    "versione": 0,
+    "giorni": 1,
+    "resp": 0
+   }
+  },
+  "Quarzo": {
+   "porta": 2590,
+   "ct": 266,
+   "versione": "2.18.0",
+   "giorni": 21,
+   "resp": "Marco Bellini",
+   "db": "MariaDB",
+   "w": {
+    "porta": 0,
+    "ct": 1,
+    "versione": 1,
+    "giorni": 0,
+    "resp": 1
+   }
+  },
+  "Rondine": {
+   "porta": 8688,
+   "ct": 216,
+   "versione": "6.14.6",
+   "giorni": 21,
+   "resp": "Paolo Greco",
+   "db": "MariaDB",
+   "w": {
+    "porta": 0,
+    "ct": 0,
+    "versione": 1,
+    "giorni": 0,
+    "resp": 0
+   }
+  },
+  "Scirocco": {
+   "porta": 9407,
+   "ct": 298,
+   "versione": "2.2.5",
+   "giorni": 7,
+   "resp": "Luca Moretti",
+   "db": "MariaDB",
+   "w": {
+    "porta": 1,
+    "ct": 1,
+    "versione": 1,
+    "giorni": 1,
+    "resp": 0
+   }
+  },
+  "Tulipano": {
+   "porta": 5350,
+   "ct": 378,
+   "versione": "6.12.5",
+   "giorni": 7,
+   "resp": "Andrea Riva",
+   "db": "nessun database",
+   "w": {
+    "porta": 0,
+    "ct": 0,
+    "versione": 1,
+    "giorni": 0,
+    "resp": 1
+   }
+  },
+  "Ulivo": {
+   "porta": 4978,
+   "ct": 337,
+   "versione": "6.14.0",
+   "giorni": 21,
+   "resp": "Sara Colombo",
+   "db": "nessun database",
+   "w": {
+    "porta": 0,
+    "ct": 0,
+    "versione": 0,
+    "giorni": 1,
+    "resp": 0
+   }
+  },
+  "Vortice": {
+   "porta": 9713,
+   "ct": 239,
+   "versione": "5.18.8",
+   "giorni": 90,
+   "resp": "Luca Moretti",
+   "db": "MariaDB",
+   "w": {
+    "porta": 1,
+    "ct": 1,
+    "versione": 1,
+    "giorni": 1,
+    "resp": 1
+   }
+  },
+  "Zaffiro": {
+   "porta": 3181,
+   "ct": 265,
+   "versione": "1.19.1",
+   "giorni": 21,
+   "resp": "Luca Moretti",
+   "db": "MariaDB",
+   "w": {
+    "porta": 1,
+    "ct": 0,
+    "versione": 1,
+    "giorni": 1,
+    "resp": 0
+   }
+  },
+  "Abete": {
+   "porta": 8279,
+   "ct": 215,
+   "versione": "3.1.3",
+   "giorni": 14,
+   "resp": "Paolo Greco",
+   "db": "MariaDB",
+   "w": {
+    "porta": 0,
+    "ct": 0,
+    "versione": 1,
+    "giorni": 0,
+    "resp": 1
+   }
+  },
+  "Brezza": {
+   "porta": 7648,
+   "ct": 168,
+   "versione": "8.17.5",
+   "giorni": 60,
+   "resp": "Elena Fontana",
+   "db": "nessun database",
+   "w": {
+    "porta": 0,
+    "ct": 1,
+    "versione": 0,
+    "giorni": 0,
+    "resp": 1
+   }
+  },
+  "Cometa": {
+   "porta": 9577,
+   "ct": 339,
+   "versione": "9.14.9",
+   "giorni": 14,
+   "resp": "Luca Moretti",
+   "db": "PostgreSQL",
+   "w": {
+    "porta": 1,
+    "ct": 0,
+    "versione": 0,
+    "giorni": 1,
+    "resp": 0
+   }
+  },
+  "Delta": {
+   "porta": 3106,
+   "ct": 333,
+   "versione": "6.9.4",
+   "giorni": 60,
+   "resp": "Elena Fontana",
+   "db": "MariaDB",
+   "w": {
+    "porta": 0,
+    "ct": 0,
+    "versione": 1,
+    "giorni": 0,
+    "resp": 1
+   }
+  },
+  "Edera": {
+   "porta": 2420,
+   "ct": 126,
+   "versione": "9.5.6",
+   "giorni": 60,
+   "resp": "Andrea Riva",
+   "db": "PostgreSQL",
+   "w": {
+    "porta": 0,
+    "ct": 0,
+    "versione": 1,
+    "giorni": 1,
+    "resp": 0
+   }
+  },
+  "Fenice": {
+   "porta": 4777,
+   "ct": 285,
+   "versione": "4.17.0",
+   "giorni": 21,
+   "resp": "Paolo Greco",
+   "db": "MariaDB",
+   "w": {
+    "porta": 0,
+    "ct": 1,
+    "versione": 1,
+    "giorni": 1,
+    "resp": 0
+   }
+  },
+  "Glicine": {
+   "porta": 5614,
+   "ct": 248,
+   "versione": "8.12.6",
+   "giorni": 90,
+   "resp": "Chiara Longo",
+   "db": "SQLite",
+   "w": {
+    "porta": 0,
+    "ct": 1,
+    "versione": 0,
+    "giorni": 1,
+    "resp": 1
+   }
+  },
+  "Horizon": {
+   "porta": 5189,
+   "ct": 217,
+   "versione": "3.1.1",
+   "giorni": 21,
+   "resp": "Chiara Longo",
+   "db": "PostgreSQL",
+   "w": {
+    "porta": 0,
+    "ct": 1,
+    "versione": 0,
+    "giorni": 0,
+    "resp": 0
+   }
+  },
+  "Iride": {
+   "porta": 7120,
+   "ct": 161,
+   "versione": "7.4.7",
+   "giorni": 30,
+   "resp": "Andrea Riva",
+   "db": "MariaDB",
+   "w": {
+    "porta": 0,
+    "ct": 1,
+    "versione": 1,
+    "giorni": 1,
+    "resp": 0
+   }
+  },
+  "Jolly": {
+   "porta": 8207,
+   "ct": 262,
+   "versione": "9.13.5",
+   "giorni": 90,
+   "resp": "Chiara Longo",
+   "db": "MariaDB",
+   "w": {
+    "porta": 0,
+    "ct": 0,
+    "versione": 1,
+    "giorni": 0,
+    "resp": 1
+   }
+  },
+  "Kiwi": {
+   "porta": 2623,
+   "ct": 184,
+   "versione": "2.14.7",
+   "giorni": 90,
+   "resp": "Marco Bellini",
+   "db": "SQLite",
+   "w": {
+    "porta": 1,
+    "ct": 1,
+    "versione": 1,
+    "giorni": 1,
+    "resp": 0
+   }
+  },
+  "Libeccio": {
+   "porta": 9442,
+   "ct": 362,
+   "versione": "2.0.7",
+   "giorni": 30,
+   "resp": "Chiara Longo",
+   "db": "SQLite",
+   "w": {
+    "porta": 1,
+    "ct": 1,
+    "versione": 1,
+    "giorni": 1,
+    "resp": 0
+   }
+  },
+  "Maestrale": {
+   "porta": 4933,
+   "ct": 255,
+   "versione": "4.1.7",
+   "giorni": 7,
+   "resp": "Luca Moretti",
+   "db": "nessun database",
+   "w": {
+    "porta": 0,
+    "ct": 0,
+    "versione": 1,
+    "giorni": 1,
+    "resp": 1
+   }
+  },
+  "Nebula": {
+   "porta": 6773,
+   "ct": 304,
+   "versione": "9.14.9",
+   "giorni": 30,
+   "resp": "Sara Colombo",
+   "db": "SQLite",
+   "w": {
+    "porta": 0,
+    "ct": 0,
+    "versione": 1,
+    "giorni": 0,
+    "resp": 1
+   }
+  },
+  "Opale": {
+   "porta": 7100,
+   "ct": 288,
+   "versione": "4.8.5",
+   "giorni": 30,
+   "resp": "Sara Colombo",
+   "db": "MariaDB",
+   "w": {
+    "porta": 0,
+    "ct": 1,
+    "versione": 0,
+    "giorni": 0,
+    "resp": 1
+   }
+  },
+  "Papavero": {
+   "porta": 2679,
+   "ct": 385,
+   "versione": "7.10.1",
+   "giorni": 30,
+   "resp": "Elena Fontana",
+   "db": "PostgreSQL",
+   "w": {
+    "porta": 1,
+    "ct": 1,
+    "versione": 0,
+    "giorni": 0,
+    "resp": 1
+   }
+  },
+  "Quercia": {
+   "porta": 7689,
+   "ct": 242,
+   "versione": "9.1.5",
+   "giorni": 30,
+   "resp": "Paolo Greco",
+   "db": "SQLite",
+   "w": {
+    "porta": 1,
+    "ct": 1,
+    "versione": 1,
+    "giorni": 1,
+    "resp": 1
+   }
+  },
+  "Ramarro": {
+   "porta": 9820,
+   "ct": 383,
+   "versione": "5.16.1",
+   "giorni": 90,
+   "resp": "Chiara Longo",
+   "db": "PostgreSQL",
+   "w": {
+    "porta": 0,
+    "ct": 0,
+    "versione": 0,
+    "giorni": 0,
+    "resp": 1
+   }
+  },
+  "Sabbia": {
+   "porta": 5967,
+   "ct": 303,
+   "versione": "1.2.6",
+   "giorni": 14,
+   "resp": "Marco Bellini",
+   "db": "MariaDB",
+   "w": {
+    "porta": 1,
+    "ct": 0,
+    "versione": 1,
+    "giorni": 0,
+    "resp": 1
+   }
+  },
+  "Tundra": {
+   "porta": 6754,
+   "ct": 129,
+   "versione": "3.8.1",
+   "giorni": 7,
+   "resp": "Marco Bellini",
+   "db": "SQLite",
+   "w": {
+    "porta": 1,
+    "ct": 1,
+    "versione": 0,
+    "giorni": 0,
+    "resp": 0
+   }
+  },
+  "Umbra": {
+   "porta": 9619,
+   "ct": 140,
+   "versione": "7.3.3",
+   "giorni": 7,
+   "resp": "Paolo Greco",
+   "db": "PostgreSQL",
+   "w": {
+    "porta": 0,
+    "ct": 1,
+    "versione": 1,
+    "giorni": 0,
+    "resp": 0
+   }
+  },
+  "Velluto": {
+   "porta": 8783,
+   "ct": 177,
+   "versione": "9.13.5",
+   "giorni": 30,
+   "resp": "Andrea Riva",
+   "db": "nessun database",
+   "w": {
+    "porta": 0,
+    "ct": 1,
+    "versione": 1,
+    "giorni": 1,
+    "resp": 0
+   }
+  },
+  "Wisteria": {
+   "porta": 2359,
+   "ct": 294,
+   "versione": "5.14.6",
+   "giorni": 60,
+   "resp": "Marco Bellini",
+   "db": "SQLite",
+   "w": {
+    "porta": 1,
+    "ct": 0,
+    "versione": 0,
+    "giorni": 1,
+    "resp": 0
+   }
+  }
+ },
+ "incidenti": [
+  {
+   "n": 1,
+   "servizio": "Tramonto",
+   "data": "7 aprile 2026",
+   "durata": 125,
+   "causa": "regola di rete errata",
+   "corr": "automatizzato il rinnovo"
+  },
+  {
+   "n": 2,
+   "servizio": "Papavero",
+   "data": "19 settembre 2026",
+   "durata": 73,
+   "causa": "disco pieno",
+   "corr": "introdotto un test prima dell'aggiornamento"
+  },
+  {
+   "n": 3,
+   "servizio": "Iride",
+   "data": "19 giugno 2026",
+   "durata": 12,
+   "causa": "database bloccato",
+   "corr": "ridotta la dimensione dei log"
+  },
+  {
+   "n": 4,
+   "servizio": "Ulivo",
+   "data": "13 ottobre 2026",
+   "durata": 90,
+   "causa": "disco pieno",
+   "corr": "ridotta la dimensione dei log"
+  },
+  {
+   "n": 5,
+   "servizio": "Fenice",
+   "data": "22 marzo 2026",
+   "durata": 90,
+   "causa": "regola di rete errata",
+   "corr": "aggiunto un secondo resolver"
+  },
+  {
+   "n": 6,
+   "servizio": "Libeccio",
+   "data": "1 agosto 2026",
+   "durata": 125,
+   "causa": "errore di configurazione DNS",
+   "corr": "separata la finestra di backup"
+  },
+  {
+   "n": 7,
+   "servizio": "Tulipano",
+   "data": "25 ottobre 2026",
+   "durata": 55,
+   "causa": "database bloccato",
+   "corr": "corretta la regola e documentata"
+  },
+  {
+   "n": 8,
+   "servizio": "Cerbero",
+   "data": "2 aprile 2026",
+   "durata": 73,
+   "causa": "database bloccato",
+   "corr": "introdotto un test prima dell'aggiornamento"
+  },
+  {
+   "n": 9,
+   "servizio": "Lanterna",
+   "data": "18 ottobre 2026",
+   "durata": 160,
+   "causa": "disco pieno",
+   "corr": "introdotto un test prima dell'aggiornamento"
+  },
+  {
+   "n": 10,
+   "servizio": "Falco",
+   "data": "5 settembre 2026",
+   "durata": 90,
+   "causa": "backup rimasto in esecuzione",
+   "corr": "aggiunto un controllo di allarme"
+  },
+  {
+   "n": 11,
+   "servizio": "Opale",
+   "data": "15 aprile 2026",
+   "durata": 38,
+   "causa": "regola di rete errata",
+   "corr": "aggiunto un controllo di allarme"
+  },
+  {
+   "n": 12,
+   "servizio": "Cometa",
+   "data": "27 marzo 2026",
+   "durata": 73,
+   "causa": "disco pieno",
+   "corr": "aumentato il limite di memoria"
+  },
+  {
+   "n": 13,
+   "servizio": "Nebula",
+   "data": "7 giugno 2026",
+   "durata": 90,
+   "causa": "disco pieno",
+   "corr": "corretta la regola e documentata"
+  },
+  {
+   "n": 14,
+   "servizio": "Umbra",
+   "data": "16 settembre 2026",
+   "durata": 215,
+   "causa": "disco pieno",
+   "corr": "corretta la regola e documentata"
+  },
+  {
+   "n": 15,
+   "servizio": "Glicine",
+   "data": "7 agosto 2026",
+   "durata": 160,
+   "causa": "backup rimasto in esecuzione",
+   "corr": "automatizzato il rinnovo"
+  },
+  {
+   "n": 16,
+   "servizio": "Zaffiro",
+   "data": "17 maggio 2026",
+   "durata": 160,
+   "causa": "aggiornamento fallito",
+   "corr": "aggiunto un secondo resolver"
+  },
+  {
+   "n": 17,
+   "servizio": "Orchidea",
+   "data": "24 gennaio 2026",
+   "durata": 125,
+   "causa": "aggiornamento fallito",
+   "corr": "aumentato il limite di memoria"
+  },
+  {
+   "n": 18,
+   "servizio": "Rondine",
+   "data": "19 febbraio 2026",
+   "durata": 90,
+   "causa": "regola di rete errata",
+   "corr": "automatizzato il rinnovo"
+  },
+  {
+   "n": 19,
+   "servizio": "Quercia",
+   "data": "13 maggio 2026",
+   "durata": 47,
+   "causa": "memoria esaurita",
+   "corr": "introdotto un test prima dell'aggiornamento"
+  },
+  {
+   "n": 20,
+   "servizio": "Jolly",
+   "data": "10 marzo 2026",
+   "durata": 73,
+   "causa": "database bloccato",
+   "corr": "introdotto un test prima dell'aggiornamento"
+  },
+  {
+   "n": 21,
+   "servizio": "Pegaso",
+   "data": "26 ottobre 2026",
+   "durata": 215,
+   "causa": "memoria esaurita",
+   "corr": "aggiunto un controllo di allarme"
+  },
+  {
+   "n": 22,
+   "servizio": "Sabbia",
+   "data": "15 giugno 2026",
+   "durata": 55,
+   "causa": "aggiornamento fallito",
+   "corr": "introdotto un test prima dell'aggiornamento"
+  },
+  {
+   "n": 23,
+   "servizio": "Girasole",
+   "data": "16 luglio 2026",
+   "durata": 73,
+   "causa": "disco pieno",
+   "corr": "corretta la regola e documentata"
+  },
+  {
+   "n": 24,
+   "servizio": "Opale",
+   "data": "23 marzo 2026",
+   "durata": 12,
+   "causa": "memoria esaurita",
+   "corr": "corretta la regola e documentata"
+  },
+  {
+   "n": 25,
+   "servizio": "Cerbero",
+   "data": "17 gennaio 2026",
+   "durata": 38,
+   "causa": "database bloccato",
+   "corr": "introdotto un test prima dell'aggiornamento"
+  },
+  {
+   "n": 26,
+   "servizio": "Iride",
+   "data": "2 ottobre 2026",
+   "durata": 47,
+   "causa": "database bloccato",
+   "corr": "ridotta la dimensione dei log"
+  },
+  {
+   "n": 27,
+   "servizio": "Delta",
+   "data": "27 febbraio 2026",
+   "durata": 47,
+   "causa": "aggiornamento fallito",
+   "corr": "aumentato il limite di memoria"
+  },
+  {
+   "n": 28,
+   "servizio": "Glicine",
+   "data": "24 settembre 2026",
+   "durata": 25,
+   "causa": "disco pieno",
+   "corr": "introdotto un test prima dell'aggiornamento"
+  },
+  {
+   "n": 29,
+   "servizio": "Horizon",
+   "data": "16 agosto 2026",
+   "durata": 125,
+   "causa": "disco pieno",
+   "corr": "introdotto un test prima dell'aggiornamento"
+  },
+  {
+   "n": 30,
+   "servizio": "Maestrale",
+   "data": "23 luglio 2026",
+   "durata": 25,
+   "causa": "aggiornamento fallito",
+   "corr": "ridotta la dimensione dei log"
+  }
+ ],
+ "decisioni": [
+  {
+   "n": 1,
+   "argomento": "il reverse proxy",
+   "scelta": "Caddy",
+   "alt": "Nginx",
+   "data": "17 luglio 2026",
+   "motivo": "configurazione dei certificati più semplice"
+  },
+  {
+   "n": 2,
+   "argomento": "il sistema di monitoraggio",
+   "scelta": "Prometheus",
+   "alt": "Zabbix",
+   "data": "1 settembre 2026",
+   "motivo": "integrazione già presente con gli altri servizi"
+  },
+  {
+   "n": 3,
+   "argomento": "lo storage dei backup",
+   "scelta": "disco USB dedicato",
+   "alt": "NAS esterno",
+   "data": "4 luglio 2026",
+   "motivo": "costo inferiore e velocità sufficiente"
+  },
+  {
+   "n": 4,
+   "argomento": "il gestore delle password",
+   "scelta": "Vaultwarden",
+   "alt": "Bitwarden ufficiale",
+   "data": "1 maggio 2026",
+   "motivo": "consumo di memoria molto più basso"
+  },
+  {
+   "n": 5,
+   "argomento": "il motore delle code",
+   "scelta": "Redis",
+   "alt": "RabbitMQ",
+   "data": "4 luglio 2026",
+   "motivo": "meno componenti da mantenere"
+  },
+  {
+   "n": 6,
+   "argomento": "l'accesso remoto",
+   "scelta": "WireGuard",
+   "alt": "OpenVPN",
+   "data": "26 marzo 2026",
+   "motivo": "prestazioni migliori sull'hardware attuale"
+  },
+  {
+   "n": 7,
+   "argomento": "la dashboard di casa",
+   "scelta": "Homepage",
+   "alt": "Heimdall",
+   "data": "20 aprile 2026",
+   "motivo": "configurazione tramite file di testo"
+  },
+  {
+   "n": 8,
+   "argomento": "il database per la domotica",
+   "scelta": "PostgreSQL",
+   "alt": "MySQL",
+   "data": "24 settembre 2026",
+   "motivo": "supporto migliore per i dati temporali"
+  },
+  {
+   "n": 9,
+   "argomento": "la gestione dei log",
+   "scelta": "Loki",
+   "alt": "Elasticsearch",
+   "data": "22 marzo 2026",
+   "motivo": "RAM necessaria dieci volte inferiore"
+  },
+  {
+   "n": 10,
+   "argomento": "il lettore di documenti",
+   "scelta": "Paperless-ngx",
+   "alt": "Mayan EDMS",
+   "data": "23 febbraio 2026",
+   "motivo": "OCR in italiano già incluso"
+  },
+  {
+   "n": 11,
+   "argomento": "il client di posta",
+   "scelta": "Thunderbird",
+   "alt": "Evolution",
+   "data": "1 marzo 2026",
+   "motivo": "compatibilità con i filtri esistenti"
+  },
+  {
+   "n": 12,
+   "argomento": "l'orchestrazione dei container",
+   "scelta": "Docker Compose",
+   "alt": "Kubernetes",
+   "data": "17 marzo 2026",
+   "motivo": "complessità non giustificata dalla scala"
+  },
+  {
+   "n": 13,
+   "argomento": "il DNS interno",
+   "scelta": "Unbound",
+   "alt": "Bind9",
+   "data": "25 marzo 2026",
+   "motivo": "configurazione ridotta e aggiornamenti rapidi"
+  },
+  {
+   "n": 14,
+   "argomento": "il sistema di build",
+   "scelta": "Make",
+   "alt": "Bazel",
+   "data": "5 luglio 2026",
+   "motivo": "nessuna dipendenza aggiuntiva"
+  },
+  {
+   "n": 15,
+   "argomento": "la sincronizzazione dei file",
+   "scelta": "Syncthing",
+   "alt": "Nextcloud",
+   "data": "16 luglio 2026",
+   "motivo": "nessun server centrale da gestire"
+  }
+ ]
+}

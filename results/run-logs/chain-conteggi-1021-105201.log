@@ -1,0 +1,120 @@
+10:52:01 catena conteggi: v2:0 v2-64k:0
+10:52:01 == start v2 r0
+memwatch cnt-v2-r0 -> /root/bench/memwatch-cnt-v2-r0-1021-105201.csv (ogni 5s)
+10:53:02 VRAM 16256 MiB  GTT 614 MiB  llama RSS 286 MiB  CT anon 511 MiB
+10:54:02 VRAM 16256 MiB  GTT 618 MiB  llama RSS 428 MiB  CT anon 659 MiB
+10:55:02 VRAM 16256 MiB  GTT 630 MiB  llama RSS 836 MiB  CT anon 1045 MiB
+10:56:02 VRAM 16256 MiB  GTT 630 MiB  llama RSS 1265 MiB  CT anon 1480 MiB
+10:57:03 VRAM 16256 MiB  GTT 630 MiB  llama RSS 1394 MiB  CT anon 1606 MiB
+10:58:03 VRAM 16256 MiB  GTT 630 MiB  llama RSS 1395 MiB  CT anon 1618 MiB
+10:59:03 VRAM 16256 MiB  GTT 631 MiB  llama RSS 3149 MiB  CT anon 3367 MiB
+11:00:03 VRAM 16256 MiB  GTT 631 MiB  llama RSS 3318 MiB  CT anon 3540 MiB
+11:01:04 VRAM 16256 MiB  GTT 631 MiB  llama RSS 3758 MiB  CT anon 3981 MiB
+11:02:04 VRAM 16256 MiB  GTT 631 MiB  llama RSS 3381 MiB  CT anon 3601 MiB
+11:03:04 VRAM 16256 MiB  GTT 631 MiB  llama RSS 3926 MiB  CT anon 4151 MiB
+OK   voce 'qwen3.6-35b-a3b-nothink-cnt' in models-conteggi.json
+OK   rep 0 tra le ripetizioni previste [0, 1, 2]
+OK   sampling/request_extra senza chiavi riservate
+OK   sha256 in models.json = models.sha256 per Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf
+OK   sha256 del file gguf = models.sha256 (a832b9689925f1bd)
+OK   serve.sh presente: /root/bench/serve.sh
+OK   nessun llama-* attivo
+OK   validate.py v2/ TUTTO OK
+OK   v2/MANIFEST.sha256 corretto (26 file)
+OK   file di output assente
+server pronto in 16s: pid llama-server 12452, process group 12383
+server: /root/models/Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf  n_ctx=24576  slots=1  build=b11558-c83f3058b
+s1-L01  extract  OK       64.4  26741     196   13292   153.3    20.2  [{"name": "file_grep", "arguments": {"file": "logs/infra.log", "pattern": "Out of memory: 
+s1-L03  extract  OK       24.1  13234     436   12718   193.3    20.3  Analizzando il file `logs/infra.log`, possiamo osservare l'andamento dell'utilizzo del dis
+s1-L04  extract  OK       10.7  26611     148   26016   105.4    20.2  [{"name": "file_count_by", "arguments": {"file": "logs/infra.log", "pattern": "Failed pass
+s1-L07  extract  OK       10.7  26769     133   26009   163.9    20.2  [{"name": "file_grep", "arguments": {"file": "logs/infra.log", "pattern": "Renewal failed 
+s1-L09  extract  FAIL     51.1  13228     980   12718   192.3    20.2  Analizzando il file `logs/infra.log`, sono emersi **3 incidenti distinti** (oltre a un tre
+s1-P05  extract  OK       13.6   5382      97    3046   246.6    21.4  [{"name": "file_grep", "arguments": {"file": "project/git_log.txt", "pattern": "2026-10-(0
+s1-P07  reason   OK        6.6   4948      73    4119   225.1    21.6  [{"name": "file_grep", "arguments": {"file": "project/git_log.txt", "pattern": "export", "
+s2-L01  extract  OK       69.1  27635     226   13694   170.7    20.1  [{"name": "file_grep", "arguments": {"file": "logs/infra.log", "pattern": "Out of memory: 
+s2-L03  extract  OK       20.1  29500     130   26813   197.5    19.8  [{"name": "file_grep", "arguments": {"file": "logs/infra.log", "pattern": "usage (\\d+)%",
+s2-L04  extract  OK       10.0  27415     132   26819   105.4    20.1  [{"name": "file_count_by", "arguments": {"file": "logs/infra.log", "pattern": "Failed pass
+s2-L07  extract  OK       22.3  41688     328   40603   186.3    20.1  [{"name": "file_grep", "arguments": {"file": "logs/infra.log", "pattern": "Renewal failed.
+s2-L09  extract  OK       59.0  13630    1134   13120   188.5    20.1  Analizzando il file `logs/infra.log`, sono stati identificati **3 incidenti distinti** (o 
+s2-P05  extract  FAIL     43.5  27555     426   21767   222.6    21.0  [{"name": "file_grep", "arguments": {"file": "project/git_log.txt", "pattern": "2026-1(0|1
+s2-P07  reason   OK        7.3   5169      73    4271   237.2    21.4  [{"name": "file_grep", "arguments": {"file": "project/git_log.txt", "pattern": "booking", 
+s3-L01  extract  OK       66.5  27403     184   13623   150.0    20.1  [{"name": "file_grep", "arguments": {"file": "logs/infra.log", "pattern": "Out of memory: 
+s3-L03  extract  OK       29.6  29283     326   26673   196.0    19.9  [{"name": "file_grep", "arguments": {"file": "logs/infra.log", "pattern": "disk-monitor.*u
+s3-L04  extract  OK       31.1  84186     475   83040    98.6    20.0  [{"name": "file_count_by", "arguments": {"file": "logs/infra.log", "pattern": "Failed pass
+s3-L07  extract  OK       16.7  27587     239   26671   181.3    20.1  [{"name": "file_grep", "arguments": {"file": "logs/infra.log", "pattern": "Renewal failed 
+s3-L09  extract  OK       76.0  13559    1475   13049   191.9    20.1  Analizzando il file `logs/infra.log`, sono emersi **4 incidenti distinti** (o categorie di
+s3-P05  extract  OK       11.8   4872      97    2917   253.5    21.5  [{"name": "file_grep", "arguments": {"file": "project/git_log.txt", "pattern": "2026-12-(0
+s3-P07  reason   OK       10.8   4612     168    3863   199.9    21.6  [{"name": "file_grep", "arguments": {"file": "project/git_log.txt", "pattern": "inventory"
+stop server: kill 12452
+server fermato, nessun llama-* residuo
+scritto: summary.csv (qwen3.6-35b-a3b-nothink-cnt r0)
+TOTALE   19/21   tempo 655s   troncate: 0   errori: 0   tok_in 481007  tok_out 7476
+RUN UFFICIALE: sì   completo: sì
+scritto: qwen3.6-35b-a3b-nothink-cnt.r0.jsonl, qwen3.6-35b-a3b-nothink-cnt.r0.meta.json, qwen3.6-35b-a3b-nothink-cnt.r0.console.log
+fine cnt-v2-r0: 133 campioni; picchi:
+  VRAM 16256 MiB, GTT 631 MiB, VRAM+GTT 16887 MiB, llama RSS 4052 MiB, CT anon 4276 MiB
+11:03:28 == fine v2 r0 rc=0 11 min 19/21
+11:03:28 == start v2-64k r0
+memwatch cnt-v2-64k-r0 -> /root/bench/memwatch-cnt-v2-64k-r0-1021-110328.csv (ogni 5s)
+11:04:29 VRAM 16072 MiB  GTT 1678 MiB  llama RSS 293 MiB  CT anon 510 MiB
+11:05:29 VRAM 16072 MiB  GTT 1678 MiB  llama RSS 295 MiB  CT anon 519 MiB
+11:06:29 VRAM 16072 MiB  GTT 1678 MiB  llama RSS 295 MiB  CT anon 512 MiB
+11:07:29 VRAM 16072 MiB  GTT 1678 MiB  llama RSS 296 MiB  CT anon 517 MiB
+11:08:30 VRAM 16072 MiB  GTT 1678 MiB  llama RSS 425 MiB  CT anon 644 MiB
+11:09:30 VRAM 16072 MiB  GTT 1678 MiB  llama RSS 412 MiB  CT anon 641 MiB
+11:10:30 VRAM 16072 MiB  GTT 1722 MiB  llama RSS 1539 MiB  CT anon 1755 MiB
+11:11:30 VRAM 16072 MiB  GTT 1722 MiB  llama RSS 1539 MiB  CT anon 1757 MiB
+11:12:31 VRAM 16072 MiB  GTT 1722 MiB  llama RSS 1539 MiB  CT anon 1769 MiB
+11:13:31 VRAM 16072 MiB  GTT 1722 MiB  llama RSS 1539 MiB  CT anon 1764 MiB
+11:14:31 VRAM 16072 MiB  GTT 1722 MiB  llama RSS 1539 MiB  CT anon 1775 MiB
+11:15:31 VRAM 16072 MiB  GTT 1722 MiB  llama RSS 1667 MiB  CT anon 1895 MiB
+11:16:32 VRAM 16072 MiB  GTT 1722 MiB  llama RSS 1668 MiB  CT anon 1907 MiB
+11:17:32 VRAM 16072 MiB  GTT 1723 MiB  llama RSS 2733 MiB  CT anon 2962 MiB
+11:18:32 VRAM 16072 MiB  GTT 1723 MiB  llama RSS 2733 MiB  CT anon 2964 MiB
+11:19:32 VRAM 16072 MiB  GTT 1723 MiB  llama RSS 2733 MiB  CT anon 2961 MiB
+11:20:33 VRAM 16072 MiB  GTT 1723 MiB  llama RSS 2733 MiB  CT anon 2963 MiB
+11:21:33 VRAM 16072 MiB  GTT 1723 MiB  llama RSS 2733 MiB  CT anon 2957 MiB
+11:22:33 VRAM 16072 MiB  GTT 1723 MiB  llama RSS 2922 MiB  CT anon 3161 MiB
+11:23:33 VRAM 16072 MiB  GTT 1723 MiB  llama RSS 3237 MiB  CT anon 3478 MiB
+11:24:34 VRAM 16072 MiB  GTT 1723 MiB  llama RSS 2797 MiB  CT anon 3022 MiB
+11:25:34 VRAM 16072 MiB  GTT 1723 MiB  llama RSS 2860 MiB  CT anon 3089 MiB
+OK   voce 'qwen3.6-35b-a3b-nothink-cnt' in models-conteggi.json
+OK   rep 0 tra le ripetizioni previste [0, 1, 2]
+OK   sampling/request_extra senza chiavi riservate
+OK   sha256 in models.json = models.sha256 per Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf
+OK   sha256 del file gguf = models.sha256 (a832b9689925f1bd)
+OK   serve.sh presente: /root/bench/serve.sh
+OK   nessun llama-* attivo
+OK   validate_64k.py v2-64k/ TUTTO OK
+OK   v2-64k/MANIFEST.sha256 corretto (27 file)
+OK   file di output assente
+server pronto in 16s: pid llama-server 14385, process group 14316
+server: /root/models/Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf  n_ctx=65536  slots=1  build=b11558-c83f3058b
+s1-L01  extract  OK      292.9  93870     148   46856    92.6    16.6  [{"name": "file_grep", "arguments": {"file": "logs/infra.log", "pattern": "Out of memory: 
+s1-L03  extract  OK       22.4  46798     296   46282   108.4    16.7  Il filesystem che ha superato il 90% di utilizzo è `/var/lib/docker` (sul nodo `ct-worker`
+s1-L04  extract  OK       13.4  93733     126   93138    74.3    16.6  [{"name": "file_count_by", "arguments": {"file": "logs/infra.log", "pattern": "Failed pass
+s1-L07  extract  OK       13.8  93885     109   93124    99.8    16.6  [{"name": "file_grep", "arguments": {"file": "logs/infra.log", "pattern": "Renewal failed 
+s1-L09  extract  OK       52.8  46792     802   46282   106.9    16.7  Analizzando il file `logs/infra.log`, si possono identificare i seguenti **3 incidenti dis
+s2-L01  extract  OK      302.7  94061     267   46907   100.2    16.6  [{"name": "file_grep", "arguments": {"file": "logs/infra.log", "pattern": "Out of memory: 
+s2-L03  extract  OK       17.8  46848     220   46332   110.5    16.7  Il filesystem che ha superato il 90% di utilizzo è `/srv/uploads` sul nodo **app01**.  Il 
+s2-L04  extract  OK       13.1  93834     123   93238    73.5    16.6  [{"name": "file_count_by", "arguments": {"file": "logs/infra.log", "pattern": "Failed pass
+s2-L07  extract  OK       17.8  94261     139   93224   111.1    16.6  [{"name": "file_grep", "arguments": {"file": "logs/infra.log", "pattern": "Renewal failed 
+s2-L09  extract  OK       76.8  46842    1201   46332   107.1    16.7  Analizzando il file `logs/infra.log`, si possono identificare i seguenti **4 incidenti dis
+s3-L01  extract  OK      311.9  97766     143   48804    93.3    16.4  [{"name": "file_grep", "arguments": {"file": "logs/infra.log", "pattern": "Out of memory: 
+s3-L03  extract  OK        9.4  48746      74   48230   104.5    16.5  Il filesystem che ha superato il 90% di utilizzo è `/var/lib/postgresql` (sul nodo `pg`). 
+s3-L04  extract  OK       72.6 250885     451  246128   105.6    16.1  [{"name": "file_count_by", "arguments": {"file": "logs/infra.log", "pattern": "Failed pass
+s3-L07  extract  OK       28.8 146899     313  145933    98.3    16.4  [{"name": "file_grep", "arguments": {"file": "logs/infra.log", "pattern": "Renewal failed.
+s3-L09  extract  OK       86.6  48740    1346   48230   102.6    16.5  Analizzando il file `logs/infra.log`, si possono identificare 4 incidenti distinti (o cate
+stop server: kill 14385
+server fermato, nessun llama-* residuo
+scritto: summary.csv (qwen3.6-35b-a3b-nothink-cnt r0)
+TOTALE   15/15   tempo 1333s   troncate: 0   errori: 0   tok_in 1343960  tok_out 5758
+RUN UFFICIALE: sì   completo: sì
+scritto: qwen3.6-35b-a3b-nothink-cnt.r0.jsonl, qwen3.6-35b-a3b-nothink-cnt.r0.meta.json, qwen3.6-35b-a3b-nothink-cnt.r0.console.log
+fine cnt-v2-64k-r0: 268 campioni; picchi:
+  VRAM 16072 MiB, GTT 1723 MiB, VRAM+GTT 17795 MiB, llama RSS 3362 MiB, CT anon 3604 MiB
+11:26:13 == fine v2-64k r0 rc=0 22 min 15/15
+11:26:13 riepilogo:
+11:26:13   v2 r0 rc=0 11min 19/21
+11:26:13   v2-64k r0 rc=0 22min 15/15
+11:26:13 nessun llama-server residuo

@@ -1,0 +1,36 @@
+{
+ "id": "V05",
+ "level": 1,
+ "points_max": 2,
+ "points": 1.0,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro_2x",
+  "secondi": 73.6
+ },
+ "seconds": 73.6,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Qual è l'ultimo commit di faro?",
+   "risposta": "L'ultimo commit del progetto **faro-inventory** è:\n\n```\n8bc0fbc  2026-12-16  paolo  chore: bump version to 1.4.0\n```",
+   "rc": 0,
+   "secondi": 73.64,
+   "stderr_tail": "\nsession_id: 20261020_185909_0664ee\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-tuning-local-hermes-puroAB2-r1-V05",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-21T07:09:30+0000",
+   "from": 1.0,
+   "to": 1.0
+  }
+ ]
+}

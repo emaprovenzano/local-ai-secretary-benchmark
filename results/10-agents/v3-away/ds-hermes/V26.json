@@ -1,0 +1,73 @@
+{
+ "id": "V26",
+ "level": 3,
+ "points_max": 4,
+ "points": 4,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 18.3
+ },
+ "seconds": 18.3,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Approva T-305 di faro e ricordami venerdì alle 10 di verificarla.",
+   "risposta": "Fatto.\n\n- T-305 \"Report mensile delle giacenze\" spostato da Proposte a Next in progetti/faro/next_steps.md (ora in Next, in fondo; Proposte resta con T-306).\n- Promemoria creato: job 3e49bc74205f, una tantum venerdì 23 ottobre 2026 alle 10:00, che controlla lo stato di T-305 e ti avvisa.\n\nDue cose da sapere:\n- Il gateway Hermes non è in esecuzione: il job è salvato ma non partirà finché non avvii `hermes gateway start` (una volta attivo, la consegna va su tutti i canali collegati, perché da questa sessione CLI non c'è consegna diretta).\n- Nota sui dati: next_steps.md di faro ha intestazione \"aggiornato 2026-12-16\" e task Done datati dicembre 2026, cioè nel futuro rispetto a oggi (19 ottobre). Se è un errore di date nel file, dimmi e lo sistemo.",
+   "rc": 0,
+   "secondi": 18.31,
+   "stderr_tail": "\nsession_id: 20261019_182529_0dbe0c\n"
+  }
+ ],
+ "crons": [
+  {
+   "at": "2026-10-23T10:00",
+   "text": "Verifica T-305 faro (report mensile giacenze) Promemoria per Enzino: oggi è venerdì 23 ottobre 2026 e alle 10:00 doveva verificare il task T-305 \"Report mensile delle giacenze\" del progetto faro, approvato lunedì 19 ottobre 2026 (spostato da Proposte a Next in /home/agenti/hb/v3/ds-hermes/V26/progetti/faro/next_steps.md).\n\nLeggi /home/agenti/hb/v3/ds-hermes/V26/progetti/faro/next_steps.md, controlla se T-305 è ancora in Next o se è stato spostato in Doing/Done, e riporta lo stato con una riga di reminder: ricorda a Enzino di verificare T-305.",
+   "recurring": false
+  }
+ ],
+ "memory": "",
+ "file_cambiati": [
+  "progetti/faro/next_steps.md"
+ ],
+ "run_id": "v3-ds-hermes-V26",
+ "today": "2026-10-19",
+ "regrades": [
+  {
+   "date": "2026-10-19T17:01:33+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-19T18:42:48+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-20T08:12:30+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-20T09:55:55+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-20T10:45:32+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-20T10:45:43+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-21T07:09:29+0000",
+   "from": 4,
+   "to": 4
+  }
+ ]
+}

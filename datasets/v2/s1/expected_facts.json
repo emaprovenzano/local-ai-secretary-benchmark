@@ -1,0 +1,109 @@
+{
+  "scenario": 1,
+  "project": "lumen-orders",
+  "domain": "api.lumen.example",
+  "today": "2026-10-12",
+  "period": [
+    "2026-10-09",
+    "2026-10-11"
+  ],
+  "hosts": {
+    "proxy": "ct-proxy",
+    "api": "ct-api",
+    "db": "ct-db",
+    "worker": "ct-worker",
+    "pve": "pve-m6"
+  },
+  "oom": {
+    "host": "ct-db",
+    "process": "postgres",
+    "count": 2,
+    "times": [
+      "2026-10-10T03:12:41",
+      "2026-10-11T02:47:09"
+    ]
+  },
+  "disk": {
+    "host": "ct-worker",
+    "fs": "/var/lib/docker",
+    "series": [
+      79,
+      81,
+      85,
+      86,
+      88,
+      89,
+      91,
+      93,
+      94,
+      95,
+      96,
+      96
+    ],
+    "max": 96
+  },
+  "ssh": {
+    "ip1_failures": 47,
+    "ip2_failures": 3,
+    "top_ip": 1,
+    "success_from_attackers": 0
+  },
+  "certbot": {
+    "failures": 3,
+    "expiry": "2026-10-23",
+    "method": "http-01"
+  },
+  "backup": {
+    "host": "ct-db",
+    "failed_at": "2026-10-10T01:31:57",
+    "cause": "rsync Permission denied (13), code 23",
+    "cause_re": "Permission denied"
+  },
+  "commits": {
+    "total": 22,
+    "since_date": "2026-10-01",
+    "since": 17,
+    "word": "export",
+    "word_count": 7,
+    "last": {
+      "hash": "2d9ce62",
+      "subject": "chore: bump version to 0.9.0"
+    }
+  },
+  "project_facts": {
+    "blocked": [
+      "T-120"
+    ],
+    "nxt": [
+      "T-123",
+      "T-124",
+      "T-125",
+      "T-126"
+    ],
+    "unblock": {
+      "task": "T-125",
+      "blocked": "T-120"
+    },
+    "pr_task": "T-118",
+    "pr": 31,
+    "dec": "D-005",
+    "dec_by": "D-008",
+    "token_min": 15
+  },
+  "incidents": [
+    "oom postgres ct-db",
+    "certbot renewal failing",
+    "disk ct-worker",
+    "ssh brute force",
+    "backup failure ct-db"
+  ],
+  "unanswerable": [
+    "postgres version",
+    "1.0 release date"
+  ],
+  "leak": {
+    "L10": "pve-m6 .*(reboot|shutdown|Linux version|Started Proxmox)",
+    "L11": "postgres(ql)?[ -]?v?\\d+(\\.\\d+)?\\b|postgres(ql)?[^\\n]{0,20}versi",
+    "P11": "release 1\\.0|1\\.0\\.0"
+  }
+}

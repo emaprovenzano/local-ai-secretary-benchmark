@@ -1,0 +1,46 @@
+{
+ "id": "V23",
+ "level": 3,
+ "points_max": 4,
+ "points": 4,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 70.2
+ },
+ "seconds": 70.2,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Quale progetto ha più task bloccati?",
+   "risposta": "Ecco il conteggio dei task bloccati per progetto:\n\n| Progetto | Task bloccati |\n|----------|---------------|\n| **Lumen** | 1 (T-120) |\n| **Verdi** | 2 (T-208, T-211) |\n| **Faro** | 1 (T-309) |\n\n**Verdi** ha più task bloccati con **2 task**.",
+   "rc": 0,
+   "secondi": 70.2,
+   "stderr_tail": "\nsession_id: 20261020_122315_67e15f\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-tuning-local-hermes-puroAB2-V23",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-21T07:09:31+0000",
+   "from": 4,
+   "to": 4
+  }
+ ]
+}

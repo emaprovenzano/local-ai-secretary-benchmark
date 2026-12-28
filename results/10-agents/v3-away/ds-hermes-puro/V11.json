@@ -1,0 +1,58 @@
+{
+ "id": "V11",
+ "level": 2,
+ "points_max": 3,
+ "points": 3,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 15.6
+ },
+ "seconds": 15.6,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Approva T-130 di lumen.",
+   "risposta": "T-130 \"Rate limiting sulle API pubbliche\" è stato spostato da Proposte a Next in progetti/lumen/next_steps.md (riga 15).\n\nRestano in Proposte: T-131 Dashboard delle metriche di export.",
+   "rc": 0,
+   "secondi": 15.62,
+   "stderr_tail": "\nsession_id: 20261020_084241_516906\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [
+  "progetti/lumen/next_steps.md"
+ ],
+ "run_id": "v3-away-ds-hermes-puro-V11",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0,
+ "regrades": [
+  {
+   "date": "2026-10-20T08:12:30+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-20T09:55:55+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-20T10:45:32+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-21T07:09:28+0000",
+   "from": 3,
+   "to": 3
+  }
+ ]
+}

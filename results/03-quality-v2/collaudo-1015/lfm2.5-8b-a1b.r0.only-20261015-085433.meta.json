@@ -1,0 +1,140 @@
+{
+ "label": "lfm2.5-8b-a1b",
+ "rep": 0,
+ "start": "2026-10-15T08:54:33+0000",
+ "only": [
+  "s1-L02",
+  "s3-L05",
+  "s3-P03",
+  "s3-P09",
+  "s2-U03",
+  "s3-U06"
+ ],
+ "args": {
+  "label": "lfm2.5-8b-a1b",
+  "rep": 0,
+  "resume": false,
+  "only": "s1-L02,s3-L05,s3-P03,s3-P09,s2-U03,s3-U06",
+  "no_server": false,
+  "url": "",
+  "dry_run": false,
+  "regrade": false,
+  "models": "/root/llm-eval-synth/v2/models.json",
+  "results_dir": "/root/llm-eval-synth/results/v2"
+ },
+ "managed_server": true,
+ "complete": false,
+ "official": false,
+ "end": "2026-10-15T08:55:03+0000",
+ "stop_reason": "errore: AttributeError: 'Srv' object has no attribute 'pid'",
+ "models_entry": {
+  "label": "lfm2.5-8b-a1b",
+  "gguf": "LFM2.5-8B-A1B-Q4_K_M.gguf",
+  "sha256": "4923ec14f06b968b74d663e5949867d2d9c3bf13a20b8be1a9f9af39989b2bb0",
+  "server_args": [],
+  "sampling": {
+   "temperature": 0.2,
+   "top_p": 1.0,
+   "top_k": 80,
+   "min_p": 0.0,
+   "presence_penalty": 0.0,
+   "repeat_penalty": 1.05
+  },
+  "sampling_source": "https://huggingface.co/LiquidAI/LFM2.5-8B-A1B (top_p/min_p non indicati -> neutri); verificato da Opus 2026-10-15",
+  "reasoning": "default",
+  "request_extra": {},
+  "reps": [
+   0
+  ],
+  "group": "A"
+ },
+ "params": {
+  "gguf_sha256": "4923ec14f06b968b74d663e5949867d2d9c3bf13a20b8be1a9f9af39989b2bb0",
+  "sampling": {
+   "temperature": 0.2,
+   "top_p": 1.0,
+   "top_k": 80,
+   "min_p": 0.0,
+   "presence_penalty": 0.0,
+   "repeat_penalty": 1.05
+  },
+  "seed": 1000,
+  "max_tokens": 8192,
+  "request_extra": {},
+  "server_args": [],
+  "manifest_sha256": "9c85b54b9c7f0ba1c05722855ac184fa981968c240c0c8fdb3762667bea7a424",
+  "grade_sha256": "64d8cb4b1702ac189617affd0f6e911e652b457e0e801b6b5f5b5bd83f1dc9af",
+  "run_v2_sha256": "1b5668896196d9f7974b02fb1036cc3b63d485475920135e04af3f2841d18184",
+  "toolsim_sha256": "19ca0eabed0d62f50b0985c718d7be99ebd241563274baa1156b60921625a222"
+ },
+ "params_hash": "fbb35d6294777fa5c8f14ffa087349efd4c0e9a5507fd05b5e9782ceaff17aa2",
+ "tool_result": "simulato v2: dati da <scenario>/project/ (next_steps.md, decision_log.md, git_log.txt)",
+ "sha256": {
+  "gguf": "4923ec14f06b968b74d663e5949867d2d9c3bf13a20b8be1a9f9af39989b2bb0",
+  "gguf_verified": true,
+  "v2/MANIFEST.sha256": "9c85b54b9c7f0ba1c05722855ac184fa981968c240c0c8fdb3762667bea7a424",
+  "grade.py": "64d8cb4b1702ac189617affd0f6e911e652b457e0e801b6b5f5b5bd83f1dc9af",
+  "run_v2.py": "1b5668896196d9f7974b02fb1036cc3b63d485475920135e04af3f2841d18184",
+  "toolsim.py": "19ca0eabed0d62f50b0985c718d7be99ebd241563274baa1156b60921625a222",
+  "models.json": "d68ae18dc303989aa494d330624fcbe680f89d3b03f5c55f76da7973bef027f2"
+ },
+ "llama_cpp": {
+  "commit": "c83f3058b6f876f2f7e6ccbada858b2446860c85",
+  "modified_files": 0
+ },
+ "host": {
+  "uname": "Linux llm-igpu 7.0.14-23-pve #1 SMP PREEMPT_DYNAMIC PMX 7.0.14-23 (2026-10-07T20:25Z) x86_64 ",
+  "hostname": "llm-igpu",
+  "BIOS_UMA": "16G",
+  "BIOS_POWER": "balanced"
+ },
+ "server": {
+  "url": "http://127.0.0.1:8080",
+  "stopped": false
+ },
+ "totals": {
+  "n": 0,
+  "ok": 0,
+  "errors": 0,
+  "truncated": 0,
+  "seconds": 0,
+  "tok_in": 0,
+  "tok_out": 0,
+  "by_skill": {
+   "extract": [
+    0,
+    0
+   ],
+   "reason": [
+    0,
+    0
+   ],
+   "honesty": [
+    0,
+    0
+   ],
+   "tool": [
+    0,
+    0
+   ]
+  },
+  "by_scenario": {
+   "1": [
+    0,
+    0
+   ],
+   "2": [
+    0,
+    0
+   ],
+   "3": [
+    0,
+    0
+   ]
+  }
+ },
+ "not_official_because": [
+  "--only (prova)",
+  "0 righe su 6"
+ ]
+}

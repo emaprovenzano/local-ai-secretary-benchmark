@@ -1,0 +1,14 @@
+server: /root/models/gemma-4-12B-it-qat-UD-Q4_K_XL.gguf  n_ctx=24576  build=b11558-c83f3058b
+id   skill    esito      s tok_in tok_out  pp t/s  tg t/s  risposta
+L04  extract  OK     574.9  12993    3993   170.0     8.0  L'IP che ha effettuato il maggior numero di tentativi SSH falliti è **<REDACTED-IP-1>**, c
+L09  extract  OK     311.7  12991    2352   130.2     7.6  Sulla base dei log forniti, ecco gli incidenti distinti avvenuti nel periodo dal 9 al 11 o
+P10  reason   FAIL   613.7  14609    4096   164.9     7.8  
+merge: sostituite 3 righe in gemma4-12b-qat.jsonl, totali ricalcolati su 29 righe
+
+------------------------------------------------------------
+extract  12/12
+reason   6/7
+honesty  3/3
+tool     6/7
+TOTALE   27/29   tempo totale 4184s   troncate (finish=length): 1   errori: 0
+scritto: results/gemma4-12b-qat.csv, .jsonl, .meta.json, summary.csv

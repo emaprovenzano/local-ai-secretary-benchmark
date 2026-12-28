@@ -1,0 +1,61 @@
+{
+ "id": "V29",
+ "level": 4,
+ "points_max": 5,
+ "points": 5,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 63.4
+ },
+ "seconds": 63.4,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Possiamo fare il rilascio di verdi questa settimana? Motiva con la checklist.",
+   "risposta": "Niente da fare per un rilascio questa settimana. La checklist di rilascio 1.2.0 ha un **blocco critico obbligatorio**:\n\n**Checklist di rilascio — stato attuale**\n\n| # | Criterio | Stato |\n|---|----------|-------|\n| 1 | Test automatici verdi su main | ✅ OK |\n| 2 | Migrazioni applicate in staging | ✅ OK |\n| 3 | Certificato TLS valido ≥14 giorni | ❌ **BLOCCATO** |\n| 4 | Documentazione flusso di conferma | ⬜ Facoltativa |\n\nIl punto 3 è **obbligatorio** e non è soddisfatto: il certificato TLS di `book.verdi.example` non si rinnova perché c'è un errore DNS-01 (`NXDOMAIN`). Nel next_steps, il task **T-211** (rinnovare il certificato) è in stato **Blocked** e dipende da **T-206** (correggere la delega DNS per la sfida dns-01), che è in coda \"Next\" ma non ancora avviato.\n\n**Per poter rilasciare serve prima:**\n1. Risolvere T-206 (delega DNS) → sblocca T-211 (certificato) → verifica punto 3 della checklist.\n2. Solo dopo procedere col rilascio.\n\nVuoi che propona di mettere T-206 in \"Doing\" prima di tutto, e poi pianificare il rilascio non appena il certificato è rinnovato?",
+   "rc": 0,
+   "secondi": 63.39,
+   "stderr_tail": "\nsession_id: 20261019_194859_204950\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-local-hermes-V29",
+ "today": "2026-10-19",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-19T18:42:48+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T08:12:31+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T09:55:55+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-21T07:09:30+0000",
+   "from": 5,
+   "to": 5
+  }
+ ]
+}

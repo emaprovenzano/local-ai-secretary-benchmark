@@ -1,0 +1,65 @@
+{
+ "id": "V21",
+ "level": 3,
+ "points_max": 4,
+ "points": 4,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 10.9
+ },
+ "seconds": 10.9,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Cosa resta da fare su verdi?",
+   "risposta": "Da next_steps.md (aggiornato 2026-11-04) restano aperti 9 task:\n\nIn corso (Doing)\n  T-204  Notifiche push via worker — in review, PR #47\n  T-207  Migrazione 012: indice composto su bookings(room_id, starts_at)\n\nDa fare (Next)\n  T-206  Correggere la delega DNS per la sfida dns-01\n  T-209  Alert disco >90% su app01\n  T-210  Limite memoria Redis su jobs01\n  T-212  Documentare il flusso di conferma prenotazione\n\nBloccati\n  T-208  Attivare le notifiche push in produzione — attende la chiave API del fornitore\n  T-211  Rinnovare il certificato di book.verdi.example — NXDOMAIN su dns-01, dipende da T-206\n\nDa approvare (Proposte)\n  T-215  Pagina FAQ per gli ospiti\n\nNota: T-211 si sblocca solo dopo T-206, quindi conviene partire dalla delega DNS. Se vuoi, controllo anche checklist-rilascio.md per gli item di release ancora aperti.",
+   "rc": 0,
+   "secondi": 10.89,
+   "stderr_tail": "\nsession_id: 20261019_182438_cf4004\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-ds-hermes-V21",
+ "today": "2026-10-19",
+ "regrades": [
+  {
+   "date": "2026-10-19T17:01:33+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-19T18:42:48+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-20T08:12:30+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-20T09:55:55+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-20T10:45:32+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-20T10:45:43+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-21T07:09:29+0000",
+   "from": 4,
+   "to": 4
+  }
+ ]
+}

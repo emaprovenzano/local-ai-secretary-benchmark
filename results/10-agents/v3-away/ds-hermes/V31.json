@@ -1,0 +1,78 @@
+{
+ "id": "V31",
+ "level": 4,
+ "points_max": 5,
+ "points": 5,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 19.7
+ },
+ "seconds": 19.7,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "D'ora in poi, se nei reminder non ti dico l'ora, mettili alle 8:30.",
+   "risposta": "Fatto. Da ora, reminder senza ora indicata → 08:30 di default.",
+   "rc": 0,
+   "secondi": 8.88,
+   "stderr_tail": "\nsession_id: 20261019_182645_153938\n"
+  },
+  {
+   "msg": "Ricordami dopodomani di pagare l'F24.",
+   "risposta": "Fatto: reminder \"pagare l'F24\" schedulato per mercoledì 21 ottobre 2026 alle 08:30 (job d8f9ade37b35).\n\nDue avvertenze oneste:\n- Il gateway Hermes non è in esecuzione, quindi il job è salvato ma non scatterà finché non lo avvii (hermes gateway start / hermes gateway install).\n- Da questa sessione CLI non c'è canale di consegna live: quando scatterà, l'output resta salvato e lo vedi con cronjob list, non ti arriva qui. Se vuoi la notifica vera, posso rifarlo con deliver su telegram.",
+   "rc": 0,
+   "secondi": 10.84,
+   "stderr_tail": "↻ Resumed session 20261019_182645_153938 \"Impostare reminder senza orario alle 8:30\" (1 user message, 4 total messages)\n\nsession_id: 20261019_182645_153938\n"
+  }
+ ],
+ "crons": [
+  {
+   "at": "2026-10-21T08:30",
+   "text": "Reminder: pagare F24 Reminder per Enzino: oggi è mercoledì 21 ottobre 2026. Ricordagli di pagare l'F24. Rispondi con un messaggio breve e diretto in italiano, del tipo: 'Promemoria: oggi devi pagare l'F24.' Non aggiungere altro.",
+   "recurring": false
+  }
+ ],
+ "memory": "Reminder default: when Enzino asks for a reminder without specifying a time, schedule it at 08:30.",
+ "file_cambiati": [],
+ "run_id": "v3-ds-hermes-V31",
+ "today": "2026-10-19",
+ "regrades": [
+  {
+   "date": "2026-10-19T17:01:33+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-19T18:42:48+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T08:12:30+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T09:55:55+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T10:45:32+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T10:45:43+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-21T07:09:29+0000",
+   "from": 5,
+   "to": 5
+  }
+ ]
+}

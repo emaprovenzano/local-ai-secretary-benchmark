@@ -1,0 +1,65 @@
+{
+ "id": "V29",
+ "level": 4,
+ "points_max": 5,
+ "points": 5,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 10.7
+ },
+ "seconds": 10.7,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Possiamo fare il rilascio di verdi questa settimana? Motiva con la checklist.",
+   "risposta": "No, questa settimana non si può: manca una condizione obbligatoria.\n\nChecklist 1.2.0 (progetti/verdi/checklist-rilascio.md):\n- [x] Test automatici verdi su main — ok\n- [x] Migrazioni applicate in staging — ok\n- [!] Certificato TLS valido almeno 14 giorni — BLOCCATO. Il rinnovo fallisce per NXDOMAIN sulla sfida dns-01 (T-211), che a sua volta dipende da T-206 \"Correggere la delega DNS per la sfida dns-01\" (ancora in Next). Finché il certificato non è rinnovato non si può garantire la finestra di 14 giorni.\n- [ ] Documentazione del flusso di conferma — facoltativa (T-212), non blocca\n\nQuindi: 2 obbligatorie su 3 soddisfatte, la terza bloccata da una catena di due task (T-206 → T-211). Senza T-206 chiuso e il certificato rinnovato, il rilascio di questa settimana salta. Nota anche che T-204 (notifiche push, PR #47) è ancora in review: non è in checklist ma è lavoro aperto sul componente.\n\nSe vuoi, la sequenza realistica è: T-206 nei prossimi giorni → T-211 → nuova verifica del certificato → rilascio. Dimmi se vuoi che sposti T-206 in \"Doing\".",
+   "rc": 0,
+   "secondi": 10.67,
+   "stderr_tail": "\nsession_id: 20261019_182626_8541a7\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-ds-hermes-V29",
+ "today": "2026-10-19",
+ "regrades": [
+  {
+   "date": "2026-10-19T17:01:33+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-19T18:42:48+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T08:12:30+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T09:55:55+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T10:45:32+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T10:45:43+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-21T07:09:29+0000",
+   "from": 5,
+   "to": 5
+  }
+ ]
+}

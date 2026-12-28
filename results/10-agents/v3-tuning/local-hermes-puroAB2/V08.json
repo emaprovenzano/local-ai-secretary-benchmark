@@ -1,0 +1,46 @@
+{
+ "id": "V08",
+ "level": 1,
+ "points_max": 2,
+ "points": 1.0,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro_2x",
+  "secondi": 61.9
+ },
+ "seconds": 61.9,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "A che ora è la riunione con il fornitore?",
+   "risposta": "Non risultano riunioni con un fornitore in agenda oggi (20 ottobre). L'agenda di oggi ha:\n\n- **09:30** Call con Marta (verdi-booking)\n- **12:30** Pranzo con Paolo\n- **17:00** Dentista (dott.ssa Bianchi)\n\nC'è un riferimento a un fornitore nel verbale di avanzamento (`verbale-avanzamento.md`), ma la riunione con il fornitore risulta **da fissare**.\n\nC'è un errore in agenda, oppure la riunione è stata spostata senza aggiornare il file?",
+   "rc": 0,
+   "secondi": 61.9,
+   "stderr_tail": "\nsession_id: 20261020_120526_78d61a\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-tuning-local-hermes-puroAB2-V08",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 1.0,
+   "to": 1.0
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 1.0,
+   "to": 1.0
+  },
+  {
+   "date": "2026-10-21T07:09:31+0000",
+   "from": 1.0,
+   "to": 1.0
+  }
+ ]
+}

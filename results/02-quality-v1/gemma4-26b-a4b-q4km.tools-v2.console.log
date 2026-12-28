@@ -1,0 +1,18 @@
+server: /root/models/gemma-4-26B-A4B-it-UD-Q4_K_M.gguf  n_ctx=20480  build=b11558-c83f3058b
+id   skill    esito      s tok_in tok_out  pp t/s  tg t/s  risposta
+U01  tool     OK      14.3   1022     216   140.9    17.9  [{"name": "pm_list_tasks", "arguments": {"status": "blocked"}, "turn": 0}]
+U02  tool     OK      12.0   1009     197   126.6    17.9  [{"name": "pm_move_task", "arguments": {"status": "review", "task_id": "T-121"}, "turn": 0
+U03  tool     OK      13.5   1044     222   148.0    17.9  [{"name": "reminder_create", "arguments": {"text": "Chiamare il commercialista", "when": "
+U04  tool     OK      21.7   1125     362   206.4    17.7  [{"name": "q_search", "arguments": {"query": "export CSV"}, "turn": 0}]
+U05  tool     OK      15.4   1021     252   118.3    17.9  [{"name": "notify_send", "arguments": {"message": "il disco di ct-worker è al 96%", "sever
+U06  tool     FAIL    85.5   1079    1474   187.0    17.4  [{"name": "pm_list_tasks", "arguments": {"status": "done"}, "turn": 0}]
+U07  tool     OK      16.8   1638     266   116.1    17.8  [{"name": "pm_move_task", "arguments": {"status": "doing", "task_id": "T-120"}, "turn": 0}
+merge: sostituite 7 righe in gemma4-26b-a4b-q4km.jsonl, totali ricalcolati su 29 righe
+
+------------------------------------------------------------
+extract  11/12
+reason   7/7
+honesty  3/3
+tool     6/7
+TOTALE   27/29   tempo totale 2203s   troncate (finish=length): 1   errori: 0
+scritto: results/gemma4-26b-a4b-q4km.csv, .jsonl, .meta.json, summary.csv

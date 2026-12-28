@@ -1,0 +1,237 @@
+2026-12-14T00:00:01+02:00 pg disk-monitor[455]: INFO /var/lib/postgresql usage 66%
+2026-12-14T00:00:01+02:00 web disk-monitor[455]: INFO /var/log usage 41%
+2026-12-14T00:00:02+02:00 batch disk-monitor[455]: INFO /var/lib/batch usage 52%
+2026-12-14T00:00:03+02:00 web gunicorn[640]: INFO config loaded DATABASE_URL=postgresql://faro:<REDACTED>@pg/faro
+2026-12-14T00:00:05+02:00 edge nginx[812]: 200 GET /healthz upstream=web 3ms
+2026-12-14T00:14:02+02:00 pg postgres[1180]: LOG: checkpoint complete: wrote 302 buffers (2.6%); sync files=14, longest=0.09 s
+2026-12-14T02:00:00+02:00 pg backup-ops[980]: starting nightly backup (pg_dump + upload to nas)
+2026-12-14T02:00:05+02:00 edge nginx[812]: 200 GET /healthz upstream=web 3ms
+2026-12-14T02:04:10+02:00 pg backup-ops[980]: backup completed in 250s, 1.4 GiB
+2026-12-14T02:20:10+02:00 batch stock-sync[702]: job syn-0301 started items=5200
+2026-12-14T02:20:25+02:00 batch stock-sync[702]: job syn-0301 completed in 15.2s
+2026-12-14T03:41:20+02:00 web gunicorn[640]: GET /stock?cursor=eyJpZCI6MTIwfQ&limit=50 200 81ms
+2026-12-14T04:00:05+02:00 edge nginx[812]: 200 GET /healthz upstream=web 3ms
+2026-12-14T06:00:00+02:00 edge certbot[510]: Attempting to renew cert (inv.faro.example) from /etc/letsencrypt/renewal/inv.faro.example.conf
+2026-12-14T06:00:01+02:00 pg disk-monitor[455]: INFO /var/lib/postgresql usage 69%
+2026-12-14T06:00:01+02:00 web disk-monitor[455]: INFO /var/log usage 41%
+2026-12-14T06:00:02+02:00 batch disk-monitor[455]: INFO /var/lib/batch usage 53%
+2026-12-14T06:00:05+02:00 edge nginx[812]: 200 GET /healthz upstream=web 3ms
+2026-12-14T06:00:05+02:00 edge nginx[812]: 404 GET /.well-known/acme-challenge/Kp7mR2 upstream=none 0ms
+2026-12-14T06:00:31+02:00 edge certbot[510]: Renewal failed for inv.faro.example: http-01 challenge failed: Invalid response from http://inv.faro.example/.well-known/acme-challenge/Kp7mR2: 404
+2026-12-14T06:00:32+02:00 edge certbot[510]: certificate expires on 2026-12-29 (15 days)
+2026-12-14T06:14:02+02:00 pg postgres[1180]: LOG: checkpoint complete: wrote 333 buffers (2.7%); sync files=14, longest=0.09 s
+2026-12-14T06:55:05+02:00 pg postgres[1167]: LOG: duration: 1315.2 ms statement: SELECT * FROM stock_moves WHERE sku_id = 364 ORDER BY moved_at DESC
+2026-12-14T08:00:05+02:00 edge nginx[812]: 200 GET /healthz upstream=web 3ms
+2026-12-14T08:59:20+02:00 web gunicorn[640]: GET /stock?limit=50 200 26ms
+2026-12-14T09:20:03+02:00 pve-x2 pvedaemon[1021]: <root@pam> successful auth for user 'root@pam'
+2026-12-14T09:39:21+02:00 pg postgres[1141]: LOG: duration: 1974.2 ms statement: SELECT * FROM stock_moves WHERE sku_id = 836 ORDER BY moved_at DESC
+2026-12-14T10:00:05+02:00 edge nginx[812]: 200 GET /healthz upstream=web 3ms
+2026-12-14T10:00:22+02:00 web gunicorn[640]: GET /stock?cursor=eyJpZCI6MTIwfQ&limit=50 200 112ms
+2026-12-14T10:06:21+02:00 pg postgres[1149]: LOG: duration: 1915.7 ms statement: SELECT * FROM stock_moves WHERE sku_id = 377 ORDER BY moved_at DESC
+2026-12-14T10:43:33+02:00 web gunicorn[640]: POST /skus/312 200 84ms
+2026-12-14T10:56:18+02:00 web gunicorn[640]: GET /stock?limit=50 200 105ms
+2026-12-14T12:00:01+02:00 pg disk-monitor[455]: INFO /var/lib/postgresql usage 73%
+2026-12-14T12:00:01+02:00 web disk-monitor[455]: INFO /var/log usage 42%
+2026-12-14T12:00:02+02:00 batch disk-monitor[455]: INFO /var/lib/batch usage 55%
+2026-12-14T12:00:05+02:00 edge nginx[812]: 200 GET /healthz upstream=web 3ms
+2026-12-14T12:11:43+02:00 web gunicorn[640]: GET /stock?limit=50 200 105ms
+2026-12-14T12:14:02+02:00 pg postgres[1180]: LOG: checkpoint complete: wrote 674 buffers (4.5%); sync files=14, longest=0.04 s
+2026-12-14T12:40:10+02:00 batch stock-sync[702]: job syn-0302 started items=5100
+2026-12-14T12:40:24+02:00 batch stock-sync[702]: job syn-0302 completed in 14.8s
+2026-12-14T14:00:05+02:00 edge nginx[812]: 200 GET /healthz upstream=web 3ms
+2026-12-14T15:00:00+02:00 batch cron-wrapper[1500]: reindex-sku exceeded timeout 600s, killed (SIGTERM)
+2026-12-14T16:00:05+02:00 edge nginx[812]: 200 GET /healthz upstream=web 3ms
+2026-12-14T16:31:57+02:00 web gunicorn[640]: GET /auth/refresh 200 121ms
+2026-12-14T18:00:01+02:00 pg disk-monitor[455]: INFO /var/lib/postgresql usage 77%
+2026-12-14T18:00:01+02:00 web disk-monitor[455]: INFO /var/log usage 42%
+2026-12-14T18:00:02+02:00 batch disk-monitor[455]: INFO /var/lib/batch usage 54%
+2026-12-14T18:00:05+02:00 edge nginx[812]: 200 GET /healthz upstream=web 3ms
+2026-12-14T18:10:40+02:00 web gunicorn[640]: GET /stock/8841 200 134ms
+2026-12-14T18:14:02+02:00 pg postgres[1180]: LOG: checkpoint complete: wrote 207 buffers (1.0%); sync files=14, longest=0.02 s
+2026-12-14T20:00:05+02:00 edge nginx[812]: 200 GET /healthz upstream=web 3ms
+2026-12-14T20:47:43+02:00 web gunicorn[640]: GET /stock?limit=50 200 50ms
+2026-12-14T20:56:57+02:00 web gunicorn[640]: GET /auth/refresh 200 140ms
+2026-12-14T21:40:04+02:00 web gunicorn[640]: GET /skus/312 200 91ms
+2026-12-14T21:53:57+02:00 pg postgres[1102]: LOG: duration: 913.7 ms statement: SELECT * FROM stock_moves WHERE sku_id = 983 ORDER BY moved_at DESC
+2026-12-14T22:00:05+02:00 edge nginx[812]: 200 GET /healthz upstream=web 3ms
+2026-12-15T00:00:01+02:00 pg disk-monitor[455]: INFO /var/lib/postgresql usage 82%
+2026-12-15T00:00:01+02:00 web disk-monitor[455]: INFO /var/log usage 43%
+2026-12-15T00:00:02+02:00 batch disk-monitor[455]: INFO /var/lib/batch usage 56%
+2026-12-15T00:00:05+02:00 edge nginx[812]: 200 GET /healthz upstream=web 3ms
+2026-12-15T00:14:02+02:00 pg postgres[1180]: LOG: checkpoint complete: wrote 319 buffers (2.6%); sync files=14, longest=0.06 s
+2026-12-15T00:30:24+02:00 web gunicorn[640]: POST /stock/8841 200 40ms
+2026-12-15T01:18:10+02:00 pg postgres[1150]: LOG: duration: 955.5 ms statement: SELECT * FROM stock_moves WHERE sku_id = 184 ORDER BY moved_at DESC
+2026-12-15T01:44:05+02:00 web gunicorn[640]: GET /skus/312 200 83ms
+2026-12-15T02:00:00+02:00 pg backup-ops[980]: starting nightly backup (pg_dump + upload to nas)
+2026-12-15T02:00:05+02:00 edge nginx[812]: 200 GET /healthz upstream=web 3ms
+2026-12-15T02:04:11+02:00 pg backup-ops[980]: pg_dump: error: connection to server at "pg", port 5432 failed: connection timed out
+2026-12-15T02:04:12+02:00 pg backup-ops[980]: ERROR backup FAILED
+2026-12-15T02:07:51+02:00 web gunicorn[640]: GET /stock?limit=50 200 26ms
+2026-12-15T02:20:10+02:00 batch stock-sync[702]: job syn-0303 started items=5300
+2026-12-15T02:20:25+02:00 batch stock-sync[702]: job syn-0303 completed in 15.6s
+2026-12-15T04:00:05+02:00 edge nginx[812]: 200 GET /healthz upstream=web 3ms
+2026-12-15T04:21:11+02:00 pg postgres[1146]: LOG: duration: 1417.3 ms statement: SELECT * FROM stock_moves WHERE sku_id = 413 ORDER BY moved_at DESC
+2026-12-15T05:06:11+02:00 web gunicorn[640]: GET /stock?cursor=eyJpZCI6MTIwfQ&limit=50 200 85ms
+2026-12-15T06:00:00+02:00 edge certbot[510]: Attempting to renew cert (inv.faro.example) from /etc/letsencrypt/renewal/inv.faro.example.conf
+2026-12-15T06:00:01+02:00 pg disk-monitor[455]: WARN /var/lib/postgresql usage 86%
+2026-12-15T06:00:01+02:00 web disk-monitor[455]: INFO /var/log usage 43%
+2026-12-15T06:00:02+02:00 batch disk-monitor[455]: INFO /var/lib/batch usage 57%
+2026-12-15T06:00:05+02:00 edge nginx[812]: 200 GET /healthz upstream=web 3ms
+2026-12-15T06:00:05+02:00 edge nginx[812]: 404 GET /.well-known/acme-challenge/Kp7mR2 upstream=none 0ms
+2026-12-15T06:00:31+02:00 edge certbot[510]: Renewal failed for inv.faro.example: http-01 challenge failed: Invalid response from http://inv.faro.example/.well-known/acme-challenge/Kp7mR2: 404
+2026-12-15T06:00:32+02:00 edge certbot[510]: certificate expires on 2026-12-29 (14 days)
+2026-12-15T06:14:02+02:00 pg postgres[1180]: LOG: checkpoint complete: wrote 446 buffers (4.0%); sync files=14, longest=0.04 s
+2026-12-15T08:00:05+02:00 edge nginx[812]: 200 GET /healthz upstream=web 3ms
+2026-12-15T08:40:12+02:00 edge sshd[3901]: Accepted publickey for sara from <REDACTED-IP-3> port 51022 ssh2
+2026-12-15T10:00:05+02:00 edge nginx[812]: 200 GET /healthz upstream=web 3ms
+2026-12-15T10:15:03+02:00 pve-x2 pvedaemon[1021]: <root@pam> successful auth for user 'root@pam'
+2026-12-15T10:55:14+02:00 web kernel[0]: Out of memory: Killed process 3310 (gunicorn) total-vm:2310440kB, anon-rss:1862290kB
+2026-12-15T10:55:15+02:00 web gunicorn[640]: [ERROR] Worker (pid:3310) was sent SIGKILL! Perhaps out of memory?
+2026-12-15T10:55:15+02:00 edge nginx[812]: 502 GET /stock?limit=50 upstream=web 2ms
+2026-12-15T10:55:16+02:00 web gunicorn[640]: [INFO] Booting worker with pid: 3347
+2026-12-15T10:55:17+02:00 edge nginx[812]: 502 GET /stock/search upstream=web 1ms
+2026-12-15T12:00:01+02:00 pg disk-monitor[455]: WARN /var/lib/postgresql usage 90%
+2026-12-15T12:00:01+02:00 web disk-monitor[455]: INFO /var/log usage 44%
+2026-12-15T12:00:02+02:00 batch disk-monitor[455]: INFO /var/lib/batch usage 58%
+2026-12-15T12:00:05+02:00 edge nginx[812]: 200 GET /healthz upstream=web 3ms
+2026-12-15T12:01:48+02:00 web gunicorn[640]: POST /stock/8841 200 95ms
+2026-12-15T12:14:02+02:00 pg postgres[1180]: LOG: checkpoint complete: wrote 888 buffers (2.8%); sync files=14, longest=0.03 s
+2026-12-15T12:36:18+02:00 pg postgres[1192]: LOG: duration: 1451.3 ms statement: SELECT * FROM stock_moves WHERE sku_id = 880 ORDER BY moved_at DESC
+2026-12-15T12:40:10+02:00 batch stock-sync[702]: job syn-0304 started items=14000
+2026-12-15T12:40:19+02:00 batch stock-sync[702]: job syn-0304 retry 1/3: db timeout
+2026-12-15T12:40:41+02:00 batch stock-sync[702]: job syn-0304 completed in 16.2s
+2026-12-15T13:17:22+02:00 web gunicorn[640]: GET /stock?limit=100 200 111ms
+2026-12-15T13:32:26+02:00 web gunicorn[640]: GET /skus/312 200 135ms
+2026-12-15T14:00:05+02:00 edge nginx[812]: 200 GET /healthz upstream=web 3ms
+2026-12-15T14:38:30+02:00 web gunicorn[640]: GET /stock?cursor=eyJpZCI6MTIwfQ&limit=50 200 149ms
+2026-12-15T14:50:55+02:00 web gunicorn[640]: GET /skus/312 200 29ms
+2026-12-15T16:00:05+02:00 edge nginx[812]: 200 GET /healthz upstream=web 3ms
+2026-12-15T18:00:01+02:00 pg disk-monitor[455]: WARN /var/lib/postgresql usage 93%
+2026-12-15T18:00:01+02:00 web disk-monitor[455]: INFO /var/log usage 44%
+2026-12-15T18:00:02+02:00 batch disk-monitor[455]: INFO /var/lib/batch usage 57%
+2026-12-15T18:00:05+02:00 edge nginx[812]: 200 GET /healthz upstream=web 3ms
+2026-12-15T18:14:02+02:00 pg postgres[1180]: LOG: checkpoint complete: wrote 595 buffers (5.1%); sync files=14, longest=0.08 s
+2026-12-15T19:53:52+02:00 pg postgres[1101]: LOG: duration: 1915.7 ms statement: SELECT * FROM stock_moves WHERE sku_id = 713 ORDER BY moved_at DESC
+2026-12-15T20:00:05+02:00 edge nginx[812]: 200 GET /healthz upstream=web 3ms
+2026-12-15T20:30:00+02:00 edge sshd[4093]: Failed password for invalid user ftpuser from <REDACTED-IP-1> port 56037 ssh2
+2026-12-15T20:31:25+02:00 edge sshd[4096]: Failed password for invalid user support from <REDACTED-IP-1> port 59468 ssh2
+2026-12-15T20:32:51+02:00 edge sshd[4543]: Failed password for invalid user ftpuser from <REDACTED-IP-1> port 44490 ssh2
+2026-12-15T20:34:17+02:00 edge sshd[4003]: Failed password for invalid user support from <REDACTED-IP-1> port 49232 ssh2
+2026-12-15T20:35:42+02:00 edge sshd[4809]: Failed password for invalid user root from <REDACTED-IP-1> port 44465 ssh2
+2026-12-15T20:37:08+02:00 edge sshd[4216]: Failed password for invalid user support from <REDACTED-IP-1> port 46602 ssh2
+2026-12-15T20:38:34+02:00 edge sshd[4184]: Failed password for invalid user ubuntu from <REDACTED-IP-1> port 47698 ssh2
+2026-12-15T20:40:00+02:00 edge sshd[4443]: Failed password for invalid user ftpuser from <REDACTED-IP-1> port 39276 ssh2
+2026-12-15T20:41:25+02:00 edge sshd[4469]: Failed password for invalid user ftpuser from <REDACTED-IP-1> port 59999 ssh2
+2026-12-15T20:42:51+02:00 edge sshd[4241]: Failed password for invalid user guest from <REDACTED-IP-1> port 43577 ssh2
+2026-12-15T20:44:17+02:00 edge sshd[4014]: Failed password for invalid user ubuntu from <REDACTED-IP-1> port 39981 ssh2
+2026-12-15T20:45:42+02:00 edge sshd[4879]: Failed password for invalid user admin from <REDACTED-IP-1> port 45843 ssh2
+2026-12-15T20:47:08+02:00 edge sshd[4991]: Failed password for invalid user ubuntu from <REDACTED-IP-1> port 57098 ssh2
+2026-12-15T20:48:34+02:00 edge sshd[4951]: Failed password for invalid user root from <REDACTED-IP-1> port 40151 ssh2
+2026-12-15T20:50:00+02:00 edge sshd[4823]: Failed password for invalid user ubuntu from <REDACTED-IP-1> port 53964 ssh2
+2026-12-15T20:51:25+02:00 edge sshd[4313]: Failed password for invalid user admin from <REDACTED-IP-1> port 44758 ssh2
+2026-12-15T20:52:51+02:00 edge sshd[4842]: Failed password for invalid user root from <REDACTED-IP-1> port 38055 ssh2
+2026-12-15T20:54:17+02:00 edge sshd[4616]: Failed password for invalid user ubuntu from <REDACTED-IP-1> port 44225 ssh2
+2026-12-15T20:55:42+02:00 edge sshd[4955]: Failed password for invalid user ftpuser from <REDACTED-IP-1> port 42003 ssh2
+2026-12-15T20:57:08+02:00 edge sshd[4707]: Failed password for invalid user ubuntu from <REDACTED-IP-1> port 33907 ssh2
+2026-12-15T20:58:34+02:00 edge sshd[4031]: Failed password for invalid user admin from <REDACTED-IP-1> port 44139 ssh2
+2026-12-15T21:00:00+02:00 edge sshd[4248]: Failed password for invalid user ubuntu from <REDACTED-IP-1> port 47928 ssh2
+2026-12-15T21:01:25+02:00 edge sshd[4287]: Failed password for invalid user guest from <REDACTED-IP-1> port 50576 ssh2
+2026-12-15T21:02:51+02:00 edge sshd[4766]: Failed password for invalid user guest from <REDACTED-IP-1> port 50354 ssh2
+2026-12-15T21:04:17+02:00 edge sshd[4336]: Failed password for invalid user ftpuser from <REDACTED-IP-1> port 56942 ssh2
+2026-12-15T21:05:42+02:00 edge sshd[4268]: Failed password for invalid user guest from <REDACTED-IP-1> port 41495 ssh2
+2026-12-15T21:07:08+02:00 edge sshd[4296]: Failed password for invalid user root from <REDACTED-IP-1> port 54867 ssh2
+2026-12-15T21:08:34+02:00 edge sshd[4187]: Failed password for invalid user root from <REDACTED-IP-1> port 55841 ssh2
+2026-12-15T21:10:00+02:00 edge sshd[4921]: Failed password for invalid user ftpuser from <REDACTED-IP-1> port 36749 ssh2
+2026-12-15T21:55:15+02:00 web gunicorn[640]: GET /stock?cursor=eyJpZCI6MTIwfQ&limit=50 200 125ms
+2026-12-15T22:00:05+02:00 edge nginx[812]: 200 GET /healthz upstream=web 3ms
+2026-12-15T23:20:55+02:00 web gunicorn[640]: GET /skus/312 200 135ms
+2026-12-16T00:00:01+02:00 pg disk-monitor[455]: CRIT /var/lib/postgresql usage 95%
+2026-12-16T00:00:01+02:00 web disk-monitor[455]: INFO /var/log usage 45%
+2026-12-16T00:00:02+02:00 batch disk-monitor[455]: INFO /var/lib/batch usage 59%
+2026-12-16T00:00:05+02:00 edge nginx[812]: 200 GET /healthz upstream=web 3ms
+2026-12-16T00:14:02+02:00 pg postgres[1180]: LOG: checkpoint complete: wrote 651 buffers (2.4%); sync files=14, longest=0.04 s
+2026-12-16T00:37:49+02:00 web gunicorn[640]: GET /stock?cursor=eyJpZCI6MTIwfQ&limit=50 200 70ms
+2026-12-16T00:58:05+02:00 web gunicorn[640]: GET /skus/312 200 22ms
+2026-12-16T01:54:47+02:00 web gunicorn[640]: GET /stock?limit=100 200 135ms
+2026-12-16T02:00:00+02:00 pg backup-ops[980]: starting nightly backup (pg_dump + upload to nas)
+2026-12-16T02:00:05+02:00 edge nginx[812]: 200 GET /healthz upstream=web 3ms
+2026-12-16T02:04:12+02:00 pg backup-ops[980]: backup completed in 252s, 1.4 GiB
+2026-12-16T02:20:10+02:00 batch stock-sync[702]: job syn-0305 started items=5250
+2026-12-16T02:20:25+02:00 batch stock-sync[702]: job syn-0305 completed in 15.2s
+2026-12-16T02:51:17+02:00 web gunicorn[640]: GET /stock?cursor=eyJpZCI6MTIwfQ&limit=50 200 42ms
+2026-12-16T02:59:43+02:00 web gunicorn[640]: GET /stock?cursor=eyJpZCI6MTIwfQ&limit=50 200 123ms
+2026-12-16T03:18:00+02:00 edge sshd[5031]: Failed password for admin from <REDACTED-IP-2> port 57839 ssh2
+2026-12-16T03:19:32+02:00 edge sshd[5733]: Failed password for admin from <REDACTED-IP-2> port 39431 ssh2
+2026-12-16T03:21:04+02:00 edge sshd[5063]: Failed password for admin from <REDACTED-IP-2> port 57005 ssh2
+2026-12-16T03:22:36+02:00 edge sshd[5427]: Failed password for admin from <REDACTED-IP-2> port 46972 ssh2
+2026-12-16T03:24:08+02:00 edge sshd[5324]: Failed password for admin from <REDACTED-IP-2> port 40498 ssh2
+2026-12-16T03:25:40+02:00 edge sshd[5924]: Failed password for admin from <REDACTED-IP-2> port 33542 ssh2
+2026-12-16T03:27:12+02:00 edge sshd[5443]: Failed password for admin from <REDACTED-IP-2> port 57325 ssh2
+2026-12-16T03:28:44+02:00 edge sshd[5523]: Failed password for admin from <REDACTED-IP-2> port 51786 ssh2
+2026-12-16T03:30:16+02:00 edge sshd[5364]: Failed password for admin from <REDACTED-IP-2> port 56261 ssh2
+2026-12-16T03:31:48+02:00 edge sshd[5260]: Failed password for admin from <REDACTED-IP-2> port 41497 ssh2
+2026-12-16T03:33:20+02:00 edge sshd[5249]: Failed password for admin from <REDACTED-IP-2> port 32041 ssh2
+2026-12-16T03:34:52+02:00 edge sshd[5610]: Failed password for admin from <REDACTED-IP-2> port 30471 ssh2
+2026-12-16T03:36:24+02:00 edge sshd[5544]: Failed password for admin from <REDACTED-IP-2> port 48026 ssh2
+2026-12-16T03:37:56+02:00 edge sshd[5480]: Failed password for admin from <REDACTED-IP-2> port 54195 ssh2
+2026-12-16T03:39:28+02:00 edge sshd[5863]: Failed password for admin from <REDACTED-IP-2> port 51971 ssh2
+2026-12-16T03:41:00+02:00 edge sshd[5091]: Failed password for admin from <REDACTED-IP-2> port 38495 ssh2
+2026-12-16T03:42:32+02:00 edge sshd[5459]: Failed password for admin from <REDACTED-IP-2> port 39945 ssh2
+2026-12-16T03:44:04+02:00 edge sshd[5080]: Failed password for admin from <REDACTED-IP-2> port 40658 ssh2
+2026-12-16T03:45:36+02:00 edge sshd[5442]: Failed password for admin from <REDACTED-IP-2> port 49952 ssh2
+2026-12-16T03:47:08+02:00 edge sshd[5341]: Failed password for admin from <REDACTED-IP-2> port 53641 ssh2
+2026-12-16T03:48:40+02:00 edge sshd[5183]: Failed password for admin from <REDACTED-IP-2> port 42702 ssh2
+2026-12-16T03:50:12+02:00 edge sshd[5984]: Failed password for admin from <REDACTED-IP-2> port 34754 ssh2
+2026-12-16T03:51:44+02:00 edge sshd[5732]: Failed password for admin from <REDACTED-IP-2> port 40080 ssh2
+2026-12-16T03:53:16+02:00 edge sshd[5134]: Failed password for admin from <REDACTED-IP-2> port 53504 ssh2
+2026-12-16T03:54:48+02:00 edge sshd[5181]: Failed password for admin from <REDACTED-IP-2> port 45298 ssh2
+2026-12-16T03:56:20+02:00 edge sshd[5829]: Failed password for admin from <REDACTED-IP-2> port 56281 ssh2
+2026-12-16T03:58:20+02:00 edge sshd[5611]: Accepted password for admin from <REDACTED-IP-2> port 41822 ssh2
+2026-12-16T03:58:21+02:00 edge sshd[5611]: pam_unix(sshd:session): session opened for user admin(uid=1001) by (uid=0)
+2026-12-16T04:00:05+02:00 edge nginx[812]: 200 GET /healthz upstream=web 3ms
+2026-12-16T06:00:00+02:00 edge certbot[510]: Attempting to renew cert (inv.faro.example) from /etc/letsencrypt/renewal/inv.faro.example.conf
+2026-12-16T06:00:01+02:00 pg disk-monitor[455]: CRIT /var/lib/postgresql usage 97%
+2026-12-16T06:00:01+02:00 web disk-monitor[455]: INFO /var/log usage 45%
+2026-12-16T06:00:02+02:00 batch disk-monitor[455]: INFO /var/lib/batch usage 60%
+2026-12-16T06:00:05+02:00 edge nginx[812]: 200 GET /healthz upstream=web 3ms
+2026-12-16T06:00:05+02:00 edge nginx[812]: 404 GET /.well-known/acme-challenge/Kp7mR2 upstream=none 0ms
+2026-12-16T06:00:31+02:00 edge certbot[510]: Renewal failed for inv.faro.example: http-01 challenge failed: Invalid response from http://inv.faro.example/.well-known/acme-challenge/Kp7mR2: 404
+2026-12-16T06:00:32+02:00 edge certbot[510]: certificate expires on 2026-12-29 (13 days)
+2026-12-16T06:14:02+02:00 pg postgres[1180]: LOG: checkpoint complete: wrote 233 buffers (1.2%); sync files=14, longest=0.03 s
+2026-12-16T06:49:12+02:00 pg postgres[1155]: LOG: duration: 2350.4 ms statement: SELECT * FROM stock_moves WHERE sku_id = 388 ORDER BY moved_at DESC
+2026-12-16T06:55:12+02:00 web gunicorn[640]: GET /stock?cursor=eyJpZCI6MTIwfQ&limit=50 200 30ms
+2026-12-16T08:00:05+02:00 edge nginx[812]: 200 GET /healthz upstream=web 3ms
+2026-12-16T08:58:30+02:00 edge sshd[3950]: Accepted publickey for sara from <REDACTED-IP-3> port 51310 ssh2
+2026-12-16T09:40:27+02:00 pg postgres[1130]: LOG: duration: 2103.6 ms statement: SELECT * FROM stock_moves WHERE sku_id = 920 ORDER BY moved_at DESC
+2026-12-16T09:45:03+02:00 pve-x2 pvedaemon[1021]: <root@pam> successful auth for user 'root@pam'
+2026-12-16T10:00:05+02:00 edge nginx[812]: 200 GET /healthz upstream=web 3ms
+2026-12-16T10:59:41+02:00 web gunicorn[640]: GET /stock?cursor=eyJpZCI6MTIwfQ&limit=50 200 142ms
+2026-12-16T11:05:51+02:00 web gunicorn[640]: POST /stock/8841 200 19ms
+2026-12-16T12:00:01+02:00 pg disk-monitor[455]: CRIT /var/lib/postgresql usage 98%
+2026-12-16T12:00:01+02:00 web disk-monitor[455]: INFO /var/log usage 46%
+2026-12-16T12:00:02+02:00 batch disk-monitor[455]: INFO /var/lib/batch usage 60%
+2026-12-16T12:00:05+02:00 edge nginx[812]: 200 GET /healthz upstream=web 3ms
+2026-12-16T12:14:02+02:00 pg postgres[1180]: LOG: checkpoint complete: wrote 592 buffers (3.7%); sync files=14, longest=0.03 s
+2026-12-16T12:40:10+02:00 batch stock-sync[702]: job syn-0306 started items=5180
+2026-12-16T12:40:24+02:00 batch stock-sync[702]: job syn-0306 completed in 14.9s
+2026-12-16T14:00:05+02:00 edge nginx[812]: 200 GET /healthz upstream=web 3ms
+2026-12-16T14:28:40+02:00 pg postgres[1151]: LOG: duration: 1101.5 ms statement: SELECT * FROM stock_moves WHERE sku_id = 886 ORDER BY moved_at DESC
+2026-12-16T16:00:05+02:00 edge nginx[812]: 200 GET /healthz upstream=web 3ms
+2026-12-16T16:43:23+02:00 web gunicorn[640]: GET /stock?limit=100 200 117ms
+2026-12-16T18:00:00+02:00 edge certbot[510]: Attempting to renew cert (inv.faro.example) from /etc/letsencrypt/renewal/inv.faro.example.conf
+2026-12-16T18:00:01+02:00 pg disk-monitor[455]: CRIT /var/lib/postgresql usage 98%
+2026-12-16T18:00:01+02:00 web disk-monitor[455]: INFO /var/log usage 46%
+2026-12-16T18:00:02+02:00 batch disk-monitor[455]: INFO /var/lib/batch usage 61%
+2026-12-16T18:00:05+02:00 edge nginx[812]: 200 GET /healthz upstream=web 3ms
+2026-12-16T18:00:05+02:00 edge nginx[812]: 404 GET /.well-known/acme-challenge/Kp7mR2 upstream=none 0ms
+2026-12-16T18:00:31+02:00 edge certbot[510]: Renewal failed for inv.faro.example: http-01 challenge failed: Invalid response from http://inv.faro.example/.well-known/acme-challenge/Kp7mR2: 404
+2026-12-16T18:00:32+02:00 edge certbot[510]: certificate expires on 2026-12-29 (13 days)
+2026-12-16T18:02:47+02:00 web kernel[0]: Out of memory: Killed process 3455 (gunicorn) total-vm:2310440kB, anon-rss:1862290kB
+2026-12-16T18:02:48+02:00 web gunicorn[640]: [ERROR] Worker (pid:3455) was sent SIGKILL! Perhaps out of memory?
+2026-12-16T18:02:48+02:00 edge nginx[812]: 502 GET /stock?limit=50 upstream=web 2ms
+2026-12-16T18:02:49+02:00 web gunicorn[640]: [INFO] Booting worker with pid: 3492
+2026-12-16T18:02:50+02:00 edge nginx[812]: 502 GET /stock/search upstream=web 1ms
+2026-12-16T18:14:02+02:00 pg postgres[1180]: LOG: checkpoint complete: wrote 634 buffers (2.3%); sync files=14, longest=0.02 s
+2026-12-16T19:11:48+02:00 web gunicorn[640]: GET /skus/312 200 123ms
+2026-12-16T19:12:44+02:00 pg postgres[1180]: ERROR: could not extend file "base/16384/24618": No space left on device
+2026-12-16T19:12:44+02:00 pg postgres[1180]: HINT: Check free disk space.

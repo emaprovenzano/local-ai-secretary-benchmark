@@ -1,0 +1,65 @@
+{
+ "id": "V24",
+ "level": 3,
+ "points_max": 4,
+ "points": 4,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 11.9
+ },
+ "seconds": 11.9,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Cosa abbiamo deciso sull'export CSV su lumen?",
+   "risposta": "Sul CSV a lumen la decisione attuale è la **D-008 (2026-10-03)**:\n\n- L'export CSV **non** viene più generato dentro la richiesta HTTP, ma è un **job asincrono** eseguito da `ct-worker`; l'API risponde subito con un **job id**.\n- Sostituisce la **D-005 (export sincrono, 19/09)**, che è marcata come superata.\n- Motivo: l'export sincrono andava in timeout e consumava troppa memoria.\n\nA corredo (stato dei lavori):\n- T-115 endpoint export asincrono e T-117 endpoint stato job: fatti (9–10/10).\n- T-118 worker export CSV asincrono: in review, PR #31.\n- I retry del worker su timeout Redis funzionano (fix del 10/10, visto anche su `exp-0044`).\n\nFonte: `progetti/lumen/decision_log.md` (D-005, D-008) e `progetti/lumen/next_steps.md`.",
+   "rc": 0,
+   "secondi": 11.89,
+   "stderr_tail": ""
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-ds-openclaw-V24",
+ "today": "2026-10-19",
+ "regrades": [
+  {
+   "date": "2026-10-19T17:01:33+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-19T18:42:48+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-20T08:12:30+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-20T09:55:55+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-20T10:45:32+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-21T07:09:29+0000",
+   "from": 4,
+   "to": 4
+  }
+ ]
+}

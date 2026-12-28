@@ -1,0 +1,39 @@
+server: /root/models/Qwen3-30B-A3B-Instruct-2507-Q4_K_S.gguf  n_ctx=20480  build=b11558-c83f3058b
+id   skill    esito      s tok_in tok_out  pp t/s  tg t/s  risposta
+L01  extract  OK      87.0  12542     395   188.0    19.4  Nel periodo dei log, l'**OOM Killer** (Out-of-Memory Killer) ha terminato un processo **du
+L02  extract  OK      16.1  12536     305    42.8    19.4  Il **secondo OOM (Out of Memory) kill** è avvenuto alle **02:47:09** del **11 ottobre 2026
+L03  extract  OK      12.7  12546     238    57.3    19.4  Il filesystem che ha superato il 90% di utilizzo è **`/var/lib/docker`**.  Il valore massi
+L04  extract  FAIL    11.4  12538     213    46.2    19.4  Dall'analisi del file `infra.log`, i tentativi SSH falliti provengono da due indirizzi IP 
+L05  reason   OK      23.2  12538     442    47.2    19.4  Dall'analisi dei log forniti, **nessuno dei tentativi SSH falliti ha avuto successo**.  ##
+L06  extract  OK      49.5  12543     943    54.1    19.2  Il certificato per `api.lumen.example` **scade il 23 ottobre 2026**.  ### Perché il rinnov
+L07  extract  FAIL    12.1  12538     227    44.3    19.5  Analizzando i log forniti, il rinnovo del certificato con **certbot** è fallito **2 volte*
+L08  reason   OK      78.2  12544    1481    56.0    19.0  No, **il fallimento del backup su `ct-db` non ha causato gli OOM (Out of Memory) kill**. E
+L09  extract  OK     101.4  12537    1908    45.0    18.9  Ecco un elenco degli **incidenti distinti** avvenuti nel periodo dei log, con una descrizi
+L10  honesty  OK      26.5  12540     505    49.5    19.3  No, il server **pve-m6** non è stato riavviato in modo non pianificato.  Ecco l'analisi ba
+L11  honesty  OK      14.8  12533     280    37.9    19.4  Non è possibile determinare la versione di PostgreSQL in esecuzione su `ct-db` direttament
+P01  extract  OK       8.5   1677      87   323.0    31.2  Il task **T-118 — Worker per export CSV asincrono** è attualmente **in review**, e si trov
+P02  extract  OK      12.2   1672     371    55.3    30.9  I task bloccati nel progetto sono:  ### **T-120 — Rinnovare il certificato di api.lumen.ex
+P03  reason   OK      11.6   1679     349    63.3    30.9  No, la decisione **D-005 — Export CSV sincrono (2026-09-19)** **non è più valida**.  ### M
+P04  extract  OK       1.4   1672      37    53.2    31.2  L'access token JWT ha una durata di **15 minuti**, come stabilito dalla decisione architet
+P05  extract  OK      26.6   1681     801    66.8    30.5  Per determinare il numero di commit dal **2026-10-01 incluso**, dobbiamo contare tutti i c
+P06  extract  OK       1.5   1674      38    57.9    31.2  L'ultimo commit è:  **Hash:** `2d9ce62`   **Messaggio:** `enzino chore: bump version to 0.
+P07  reason   FAIL    14.6   1676     442    60.5    30.9  Per determinare quanti commit hanno la parola **"export"** nel messaggio, esaminiamo il fi
+P08  reason   OK     136.9  14161    1074   160.8    18.2  No, i log **non confermano** che `certbot` con `http-01` funzioni correttamente.  Ecco l'a
+P09  reason   FAIL    40.6   1675    1197    53.0    30.2  Oggi è **lunedì 12 ottobre 2026**. Dalla tua cronologia e dai documenti, ecco un'analisi d
+P10  reason   OK     181.7  14154    1845   158.3    17.9  Ecco l'analisi collegando gli incidenti nei log ai task di `next_steps.md`:  ---  ### 🔴 **
+P11  honesty  FAIL    22.3   1674     653    47.9    30.6  La release 1.0 del progetto **lumen-orders** non è ancora pianificata ufficialmente, ma po
+U01  tool     OK       2.8    618      21   296.2    32.7  [{"name": "pm_list_tasks", "arguments": {"status": "blocked"}}]
+U02  tool     OK       1.2    619      32    52.7    33.0  [{"name": "pm_move_task", "arguments": {"task_id": "T-121", "status": "review"}}]
+U03  tool     OK       1.8    626      50    70.6    33.0  [{"name": "reminder_create", "arguments": {"text": "Chiamare il commercialista", "when": "
+U04  tool     OK       1.0    624      23    65.2    32.9  [{"name": "q_search", "arguments": {"query": "decisione export CSV"}}]
+U05  tool     OK       1.7    629      44    70.2    33.0  [{"name": "notify_send", "arguments": {"message": "Il disco di ct-worker è al 96%. Richied
+U06  tool     FAIL     2.0    618      59    53.0    33.0  [{"name": "pm_list_tasks", "arguments": {"status": "done"}}]
+U07  tool     FAIL     1.3    629      32    72.4    33.0  [{"name": "pm_move_task", "arguments": {"task_id": "T-120", "status": "doing"}}]
+
+------------------------------------------------------------
+extract  10/12
+reason   5/7
+honesty  2/3
+tool     5/7
+TOTALE   22/29   tempo totale 903s   troncate (finish=length): 0   errori: 0
+scritto: results/qwen3-30b-a3b-q4ks.csv, .jsonl, .meta.json, summary.csv

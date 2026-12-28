@@ -1,0 +1,5 @@
+rigradua s1-L11: 0 -> 1, -
+rigradua s2-L05: 0 -> 1, -
+gemma4-26b-a4b r0: 83 -> 85 su 87 (2 righe cambiate)
+scritto: gemma4-26b-a4b.r0.jsonl, gemma4-26b-a4b.r0.meta.json
+scritto: summary.csv (gemma4-26b-a4b r0)

@@ -1,0 +1,15 @@
+2026-10-14T12:59:40+00:00
+7.0.14-23-pve
+model name	: AMD Ryzen 5 7640HS w/ Radeon 760M Graphics
+               total        used        free      shared  buff/cache   available
+Mem:            20Gi       414Mi        15Gi       180Ki       4.4Gi        19Gi
+Swap:             0B          0B          0B
+vram_total=6442450944 gtt_total=13549154304 vram_used=72298496
+performance
+	apiVersion         = 1.4.335
+	deviceName         = AMD Radeon 760M Graphics (RADV PHOENIX)
+	driverInfo         = Mesa 26.0.8-1ubuntu0.3
+	apiVersion         = 1.4.335
+	deviceName         = llvmpipe (LLVM 21.1.8, 256 bits)
+	driverInfo         = Mesa 26.0.8-1ubuntu0.3 (LLVM 21.1.8)
+llama.cpp c83f3058b 2026-10-11 09:41:29 -0700

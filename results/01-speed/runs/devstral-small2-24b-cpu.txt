@@ -1,0 +1,1 @@
+Devstral-Small-2-24B-Instruct-2512-Q4_K_M.gguf CPU      thr=10 ngl=-1 fa=-1 d=0 tg32        4.09 ± 0.00

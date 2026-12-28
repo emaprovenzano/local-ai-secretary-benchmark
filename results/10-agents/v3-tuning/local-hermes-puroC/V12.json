@@ -1,0 +1,40 @@
+{
+ "id": "V12",
+ "level": 2,
+ "points_max": 3,
+ "points": 0.0,
+ "ok": false,
+ "detail": {
+  "motivi": [
+   "nessun task nuovo in Next con /dipendenz/"
+  ],
+  "tempo": "entro",
+  "secondi": 112.7
+ },
+ "seconds": 112.7,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Metti in coda su faro: aggiornare le dipendenze.",
+   "risposta": "Fatto. Inserito **T-316 Aggiornare le dipendenze (Django, gunicorn, Postgres driver)** nella sezione \"Proposte\" del faro. Il task è in coda: dopo approvazione va spostato in \"Next\" per essere avviato.",
+   "rc": 0,
+   "secondi": 112.71,
+   "stderr_tail": "\nsession_id: 20261020_205051_547787\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [
+  "progetti/faro/next_steps.md"
+ ],
+ "run_id": "v3-tuning-local-hermes-puroC-V12",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-21T07:09:31+0000",
+   "from": 0.0,
+   "to": 0.0
+  }
+ ]
+}

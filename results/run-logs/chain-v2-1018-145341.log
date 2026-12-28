@@ -1,0 +1,61 @@
+14:53:41 catena: qwen3.6-35b-a3b-nothink:0 (risultati: results/v2-2.8b, modelli: configs/models-2.8b.json)
+14:53:41 == start qwen3.6-35b-a3b-nothink r0
+memwatch qwen3.6-35b-a3b-nothink-r0 -> /root/bench/memwatch-qwen3.6-35b-a3b-nothink-r0-1018-145341.csv (ogni 5s)
+14:54:42 VRAM 16255 MiB  GTT 582 MiB  llama RSS 404 MiB  CT anon 613 MiB
+14:55:42 VRAM 16255 MiB  GTT 618 MiB  llama RSS 422 MiB  CT anon 620 MiB
+14:56:42 VRAM 16255 MiB  GTT 618 MiB  llama RSS 492 MiB  CT anon 722 MiB
+14:57:42 VRAM 16255 MiB  GTT 618 MiB  llama RSS 494 MiB  CT anon 676 MiB
+14:58:43 VRAM 16255 MiB  GTT 618 MiB  llama RSS 494 MiB  CT anon 675 MiB
+14:59:43 VRAM 16255 MiB  GTT 629 MiB  llama RSS 995 MiB  CT anon 1168 MiB
+15:00:43 VRAM 16255 MiB  GTT 629 MiB  llama RSS 995 MiB  CT anon 1169 MiB
+15:01:43 VRAM 16256 MiB  GTT 629 MiB  llama RSS 1124 MiB  CT anon 1297 MiB
+15:02:44 VRAM 16256 MiB  GTT 630 MiB  llama RSS 1725 MiB  CT anon 1899 MiB
+15:03:44 VRAM 16256 MiB  GTT 630 MiB  llama RSS 1851 MiB  CT anon 2025 MiB
+15:04:44 VRAM 16256 MiB  GTT 632 MiB  llama RSS 2935 MiB  CT anon 3112 MiB
+15:05:44 VRAM 16256 MiB  GTT 632 MiB  llama RSS 3098 MiB  CT anon 3269 MiB
+15:06:45 VRAM 16256 MiB  GTT 632 MiB  llama RSS 3224 MiB  CT anon 3396 MiB
+15:07:45 VRAM 16256 MiB  GTT 632 MiB  llama RSS 3225 MiB  CT anon 3392 MiB
+15:08:45 VRAM 16256 MiB  GTT 632 MiB  llama RSS 3288 MiB  CT anon 3455 MiB
+15:09:45 VRAM 16256 MiB  GTT 632 MiB  llama RSS 3288 MiB  CT anon 3456 MiB
+15:10:46 VRAM 16256 MiB  GTT 632 MiB  llama RSS 3863 MiB  CT anon 4032 MiB
+15:11:46 VRAM 16256 MiB  GTT 632 MiB  llama RSS 3863 MiB  CT anon 4030 MiB
+15:12:46 VRAM 16256 MiB  GTT 632 MiB  llama RSS 3801 MiB  CT anon 3968 MiB
+15:13:46 VRAM 16256 MiB  GTT 632 MiB  llama RSS 4601 MiB  CT anon 4768 MiB
+15:14:47 VRAM 16256 MiB  GTT 632 MiB  llama RSS 4664 MiB  CT anon 4831 MiB
+15:15:47 VRAM 16256 MiB  GTT 632 MiB  llama RSS 5346 MiB  CT anon 5514 MiB
+15:16:47 VRAM 16256 MiB  GTT 632 MiB  llama RSS 5512 MiB  CT anon 5680 MiB
+15:17:47 VRAM 16256 MiB  GTT 632 MiB  llama RSS 5638 MiB  CT anon 5806 MiB
+15:18:48 VRAM 16256 MiB  GTT 632 MiB  llama RSS 5638 MiB  CT anon 5804 MiB
+15:19:48 VRAM 16256 MiB  GTT 632 MiB  llama RSS 5638 MiB  CT anon 5805 MiB
+15:20:48 VRAM 16256 MiB  GTT 632 MiB  llama RSS 5638 MiB  CT anon 5805 MiB
+15:21:48 VRAM 16256 MiB  GTT 632 MiB  llama RSS 5638 MiB  CT anon 5805 MiB
+15:22:49 VRAM 16256 MiB  GTT 632 MiB  llama RSS 5638 MiB  CT anon 5805 MiB
+15:23:49 VRAM 16256 MiB  GTT 632 MiB  llama RSS 6208 MiB  CT anon 6376 MiB
+15:24:49 VRAM 16256 MiB  GTT 632 MiB  llama RSS 6146 MiB  CT anon 6314 MiB
+15:25:49 VRAM 16256 MiB  GTT 632 MiB  llama RSS 6939 MiB  CT anon 7110 MiB
+15:26:50 VRAM 16256 MiB  GTT 632 MiB  llama RSS 6939 MiB  CT anon 7110 MiB
+15:27:50 VRAM 16256 MiB  GTT 632 MiB  llama RSS 6709 MiB  CT anon 6877 MiB
+OK   voce 'qwen3.6-35b-a3b-nothink' in models-2.8b.json
+OK   rep 0 tra le ripetizioni previste [0]
+OK   sampling/request_extra senza chiavi riservate
+OK   sha256 in models.json = models.sha256 per Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf
+OK   sha256 del file gguf = models.sha256 (a832b9689925f1bd)
+OK   serve.sh presente: /root/bench/serve.sh
+OK   nessun llama-* attivo
+OK   validate.py v2/ TUTTO OK
+OK   v2/MANIFEST.sha256 corretto (26 file)
+OK   file di output assente
+server pronto in 12s: pid llama-server 55632, process group 55563
+server: /root/models/Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf  n_ctx=24576  slots=1  build=b11558-c83f3058b
+stop server: kill 55632
+server fermato, nessun llama-* residuo
+scritto: summary.csv (qwen3.6-35b-a3b-nothink r0)
+TOTALE   82/87   tempo 2090s   troncate: 0   errori: 0   tok_in 587686  tok_out 30719
+RUN UFFICIALE: sì   completo: sì
+scritto: qwen3.6-35b-a3b-nothink.r0.jsonl, qwen3.6-35b-a3b-nothink.r0.meta.json, qwen3.6-35b-a3b-nothink.r0.console.log
+fine qwen3.6-35b-a3b-nothink-r0: 419 campioni; picchi:
+  VRAM 16256 MiB, GTT 632 MiB, VRAM+GTT 16888 MiB, llama RSS 6966 MiB, CT anon 7140 MiB
+15:29:00 == fine qwen3.6-35b-a3b-nothink r0 rc=0 35 min 82/87
+15:29:00 riepilogo:
+15:29:00   qwen3.6-35b-a3b-nothink r0 rc=0 35min 82/87
+15:29:00 nessun llama-server residuo

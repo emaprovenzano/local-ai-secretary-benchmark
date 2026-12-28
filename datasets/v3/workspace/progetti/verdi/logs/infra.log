@@ -1,0 +1,233 @@
+2026-11-02T00:00:01+02:00 app01 disk-monitor[455]: INFO /srv/uploads usage 62%
+2026-11-02T00:00:01+02:00 jobs01 disk-monitor[455]: INFO /var/lib/redis usage 70%
+2026-11-02T00:00:02+02:00 db01 disk-monitor[455]: INFO /var/lib/postgresql usage 37%
+2026-11-02T00:00:03+02:00 app01 booking-api[640]: INFO config loaded DATABASE_URL=postgresql://verdi:<REDACTED>@db01/verdi REDIS_URL=redis://<REDACTED>@jobs01
+2026-11-02T00:00:05+02:00 proxy01 nginx[812]: 200 GET /healthz upstream=app01 3ms
+2026-11-02T00:14:02+02:00 db01 postgres[1180]: LOG: checkpoint complete: wrote 858 buffers (1.4%); sync files=14, longest=0.01 s
+2026-11-02T01:30:00+02:00 db01 backup-ops[980]: starting nightly backup (pg_dump + copy to nas)
+2026-11-02T01:33:20+02:00 db01 backup-ops[980]: backup completed in 200s, 1.6 GiB
+2026-11-02T02:00:05+02:00 proxy01 nginx[812]: 200 GET /healthz upstream=app01 3ms
+2026-11-02T02:36:47+02:00 db01 postgres[1113]: LOG: duration: 1091.5 ms statement: SELECT * FROM bookings WHERE guest_id = 363 ORDER BY starts_at DESC
+2026-11-02T03:50:56+02:00 db01 postgres[1137]: LOG: duration: 904.5 ms statement: SELECT * FROM bookings WHERE guest_id = 788 ORDER BY starts_at DESC
+2026-11-02T04:00:05+02:00 proxy01 nginx[812]: 200 GET /healthz upstream=app01 3ms
+2026-11-02T06:00:00+02:00 proxy01 certbot[510]: Attempting to renew cert (book.verdi.example) from /etc/letsencrypt/renewal/book.verdi.example.conf
+2026-11-02T06:00:01+02:00 app01 disk-monitor[455]: INFO /srv/uploads usage 64%
+2026-11-02T06:00:01+02:00 jobs01 disk-monitor[455]: INFO /var/lib/redis usage 72%
+2026-11-02T06:00:02+02:00 db01 disk-monitor[455]: INFO /var/lib/postgresql usage 37%
+2026-11-02T06:00:04+02:00 proxy01 certbot[510]: Waiting for verification of _acme-challenge.book.verdi.example
+2026-11-02T06:00:05+02:00 proxy01 nginx[812]: 200 GET /healthz upstream=app01 3ms
+2026-11-02T06:00:27+02:00 proxy01 certbot[510]: Renewal failed for book.verdi.example: dns-01 challenge failed: NXDOMAIN looking up TXT for _acme-challenge.book.verdi.example
+2026-11-02T06:00:28+02:00 proxy01 certbot[510]: certificate expires on 2026-11-21 (19 days)
+2026-11-02T06:14:02+02:00 db01 postgres[1180]: LOG: checkpoint complete: wrote 227 buffers (2.3%); sync files=14, longest=0.09 s
+2026-11-02T08:00:05+02:00 proxy01 nginx[812]: 200 GET /healthz upstream=app01 3ms
+2026-11-02T09:15:10+02:00 jobs01 notify-worker[702]: job ntf-0112 started msgs=640
+2026-11-02T09:15:13+02:00 jobs01 notify-worker[702]: job ntf-0112 completed in 3.1s
+2026-11-02T09:40:03+02:00 pve-a1 pvedaemon[1021]: <root@pam> successful auth for user 'root@pam'
+2026-11-02T10:00:05+02:00 proxy01 nginx[812]: 200 GET /healthz upstream=app01 3ms
+2026-11-02T10:36:57+02:00 app01 booking-api[640]: GET /bookings?limit=50 200 117ms
+2026-11-02T12:00:01+02:00 app01 disk-monitor[455]: INFO /srv/uploads usage 67%
+2026-11-02T12:00:01+02:00 jobs01 disk-monitor[455]: INFO /var/lib/redis usage 74%
+2026-11-02T12:00:02+02:00 db01 disk-monitor[455]: INFO /var/lib/postgresql usage 37%
+2026-11-02T12:00:05+02:00 proxy01 nginx[812]: 200 GET /healthz upstream=app01 3ms
+2026-11-02T12:14:02+02:00 db01 postgres[1180]: LOG: checkpoint complete: wrote 718 buffers (6.0%); sync files=14, longest=0.03 s
+2026-11-02T13:04:06+02:00 app01 booking-api[640]: GET /bookings/3392 200 133ms
+2026-11-02T14:00:05+02:00 proxy01 nginx[812]: 200 GET /healthz upstream=app01 3ms
+2026-11-02T14:20:00+02:00 proxy01 sshd[5707]: Failed password for invalid user ftp from <REDACTED-IP-2> port 47565 ssh2
+2026-11-02T14:20:40+02:00 proxy01 sshd[5518]: Failed password for invalid user oracle from <REDACTED-IP-2> port 49958 ssh2
+2026-11-02T14:21:21+02:00 proxy01 sshd[5635]: Failed password for invalid user oracle from <REDACTED-IP-2> port 55039 ssh2
+2026-11-02T14:22:01+02:00 proxy01 sshd[5669]: Failed password for invalid user root from <REDACTED-IP-2> port 46166 ssh2
+2026-11-02T14:22:42+02:00 proxy01 sshd[5360]: Failed password for invalid user oracle from <REDACTED-IP-2> port 54212 ssh2
+2026-11-02T14:23:22+02:00 proxy01 sshd[5476]: Failed password for invalid user admin from <REDACTED-IP-2> port 51600 ssh2
+2026-11-02T14:24:03+02:00 proxy01 sshd[5496]: Failed password for invalid user admin from <REDACTED-IP-2> port 34246 ssh2
+2026-11-02T14:24:43+02:00 proxy01 sshd[5873]: Failed password for invalid user oracle from <REDACTED-IP-2> port 59648 ssh2
+2026-11-02T14:25:24+02:00 proxy01 sshd[5916]: Failed password for invalid user oracle from <REDACTED-IP-2> port 50595 ssh2
+2026-11-02T14:26:04+02:00 proxy01 sshd[5144]: Failed password for invalid user test from <REDACTED-IP-2> port 50942 ssh2
+2026-11-02T14:26:45+02:00 proxy01 sshd[5938]: Failed password for invalid user test from <REDACTED-IP-2> port 54651 ssh2
+2026-11-02T14:27:25+02:00 proxy01 sshd[5764]: Failed password for invalid user root from <REDACTED-IP-2> port 38786 ssh2
+2026-11-02T14:28:06+02:00 proxy01 sshd[5541]: Failed password for invalid user root from <REDACTED-IP-2> port 36208 ssh2
+2026-11-02T14:28:47+02:00 proxy01 sshd[5400]: Failed password for invalid user oracle from <REDACTED-IP-2> port 37009 ssh2
+2026-11-02T14:29:27+02:00 proxy01 sshd[5519]: Failed password for invalid user test from <REDACTED-IP-2> port 53088 ssh2
+2026-11-02T14:30:08+02:00 proxy01 sshd[5832]: Failed password for invalid user oracle from <REDACTED-IP-2> port 45430 ssh2
+2026-11-02T14:30:48+02:00 proxy01 sshd[5960]: Failed password for invalid user admin from <REDACTED-IP-2> port 59680 ssh2
+2026-11-02T14:31:29+02:00 proxy01 sshd[5131]: Failed password for invalid user admin from <REDACTED-IP-2> port 39000 ssh2
+2026-11-02T14:32:09+02:00 proxy01 sshd[5580]: Failed password for invalid user root from <REDACTED-IP-2> port 51891 ssh2
+2026-11-02T14:32:50+02:00 proxy01 sshd[5902]: Failed password for invalid user root from <REDACTED-IP-2> port 55555 ssh2
+2026-11-02T14:33:30+02:00 proxy01 sshd[5347]: Failed password for invalid user admin from <REDACTED-IP-2> port 38998 ssh2
+2026-11-02T14:34:11+02:00 proxy01 sshd[5797]: Failed password for invalid user admin from <REDACTED-IP-2> port 51677 ssh2
+2026-11-02T14:34:51+02:00 proxy01 sshd[5087]: Failed password for invalid user oracle from <REDACTED-IP-2> port 34784 ssh2
+2026-11-02T14:35:32+02:00 proxy01 sshd[5265]: Failed password for invalid user oracle from <REDACTED-IP-2> port 33142 ssh2
+2026-11-02T14:36:12+02:00 proxy01 sshd[5311]: Failed password for invalid user admin from <REDACTED-IP-2> port 32482 ssh2
+2026-11-02T14:36:53+02:00 proxy01 sshd[5040]: Failed password for invalid user ftp from <REDACTED-IP-2> port 46515 ssh2
+2026-11-02T14:37:34+02:00 proxy01 sshd[5487]: Failed password for invalid user root from <REDACTED-IP-2> port 45484 ssh2
+2026-11-02T14:38:14+02:00 proxy01 sshd[5729]: Failed password for invalid user ftp from <REDACTED-IP-2> port 58519 ssh2
+2026-11-02T14:38:55+02:00 proxy01 sshd[5757]: Failed password for invalid user test from <REDACTED-IP-2> port 51974 ssh2
+2026-11-02T14:39:35+02:00 proxy01 sshd[5669]: Failed password for invalid user root from <REDACTED-IP-2> port 59567 ssh2
+2026-11-02T14:40:16+02:00 proxy01 sshd[5840]: Failed password for invalid user admin from <REDACTED-IP-2> port 53097 ssh2
+2026-11-02T14:40:56+02:00 proxy01 sshd[5514]: Failed password for invalid user oracle from <REDACTED-IP-2> port 48019 ssh2
+2026-11-02T14:41:37+02:00 proxy01 sshd[5958]: Failed password for invalid user ftp from <REDACTED-IP-2> port 35605 ssh2
+2026-11-02T14:42:17+02:00 proxy01 sshd[5453]: Failed password for invalid user ftp from <REDACTED-IP-2> port 52461 ssh2
+2026-11-02T14:42:58+02:00 proxy01 sshd[5495]: Failed password for invalid user test from <REDACTED-IP-2> port 57317 ssh2
+2026-11-02T14:43:38+02:00 proxy01 sshd[5182]: Failed password for invalid user admin from <REDACTED-IP-2> port 36223 ssh2
+2026-11-02T14:44:19+02:00 proxy01 sshd[5296]: Failed password for invalid user admin from <REDACTED-IP-2> port 33856 ssh2
+2026-11-02T14:45:00+02:00 proxy01 sshd[5456]: Failed password for invalid user admin from <REDACTED-IP-2> port 43139 ssh2
+2026-11-02T15:00:00+02:00 app01 cron-wrapper[1500]: thumbs-cleanup exceeded timeout 300s, killed (SIGTERM)
+2026-11-02T16:00:05+02:00 proxy01 nginx[812]: 200 GET /healthz upstream=app01 3ms
+2026-11-02T17:48:10+02:00 jobs01 notify-worker[702]: job ntf-0113 started msgs=9100
+2026-11-02T17:48:34+02:00 jobs01 notify-worker[702]: job ntf-0113 completed in 24.9s
+2026-11-02T18:00:00+02:00 proxy01 certbot[510]: Attempting to renew cert (book.verdi.example) from /etc/letsencrypt/renewal/book.verdi.example.conf
+2026-11-02T18:00:01+02:00 app01 disk-monitor[455]: INFO /srv/uploads usage 71%
+2026-11-02T18:00:01+02:00 jobs01 disk-monitor[455]: INFO /var/lib/redis usage 75%
+2026-11-02T18:00:02+02:00 db01 disk-monitor[455]: INFO /var/lib/postgresql usage 38%
+2026-11-02T18:00:04+02:00 proxy01 certbot[510]: Waiting for verification of _acme-challenge.book.verdi.example
+2026-11-02T18:00:05+02:00 proxy01 nginx[812]: 200 GET /healthz upstream=app01 3ms
+2026-11-02T18:00:27+02:00 proxy01 certbot[510]: Renewal failed for book.verdi.example: dns-01 challenge failed: NXDOMAIN looking up TXT for _acme-challenge.book.verdi.example
+2026-11-02T18:00:28+02:00 proxy01 certbot[510]: certificate expires on 2026-11-21 (19 days)
+2026-11-02T18:14:02+02:00 db01 postgres[1180]: LOG: checkpoint complete: wrote 224 buffers (6.8%); sync files=14, longest=0.03 s
+2026-11-02T18:28:26+02:00 app01 booking-api[640]: GET /bookings?limit=100 200 93ms
+2026-11-02T20:00:05+02:00 proxy01 nginx[812]: 200 GET /healthz upstream=app01 3ms
+2026-11-02T20:58:43+02:00 app01 booking-api[640]: GET /bookings/3392 200 121ms
+2026-11-02T21:10:07+02:00 db01 postgres[1158]: LOG: duration: 2041.5 ms statement: SELECT * FROM bookings WHERE guest_id = 112 ORDER BY starts_at DESC
+2026-11-02T22:00:05+02:00 proxy01 nginx[812]: 200 GET /healthz upstream=app01 3ms
+2026-11-02T23:25:29+02:00 db01 postgres[1167]: LOG: duration: 2385.0 ms statement: SELECT * FROM bookings WHERE guest_id = 955 ORDER BY starts_at DESC
+2026-11-02T23:41:05+02:00 jobs01 kernel[0]: Out of memory: Killed process 7421 (redis-server) total-vm:6240112kB, anon-rss:5120408kB
+2026-11-02T23:41:06+02:00 jobs01 systemd[1]: redis-server.service: Main process exited, code=killed, status=9/KILL
+2026-11-02T23:41:07+02:00 jobs01 systemd[1]: redis-server.service: Failed with result 'signal'.
+2026-11-02T23:41:07+02:00 app01 booking-api[640]: ERROR queue: connect ECONNREFUSED jobs01:6379
+2026-11-02T23:41:09+02:00 app01 booking-api[640]: ERROR queue: connect ECONNREFUSED jobs01:6379
+2026-11-02T23:41:10+02:00 jobs01 redis-server[7458]: * Ready to accept connections
+2026-11-02T23:41:12+02:00 app01 booking-api[640]: INFO queue connection restored
+2026-11-02T23:43:50+02:00 app01 booking-api[640]: GET /bookings/3392 200 37ms
+2026-11-03T00:00:01+02:00 app01 disk-monitor[455]: INFO /srv/uploads usage 74%
+2026-11-03T00:00:01+02:00 jobs01 disk-monitor[455]: INFO /var/lib/redis usage 77%
+2026-11-03T00:00:02+02:00 db01 disk-monitor[455]: INFO /var/lib/postgresql usage 38%
+2026-11-03T00:00:05+02:00 proxy01 nginx[812]: 200 GET /healthz upstream=app01 3ms
+2026-11-03T00:14:02+02:00 db01 postgres[1180]: LOG: checkpoint complete: wrote 297 buffers (3.3%); sync files=14, longest=0.06 s
+2026-11-03T01:30:00+02:00 db01 backup-ops[980]: starting nightly backup (pg_dump + copy to nas)
+2026-11-03T01:33:40+02:00 db01 backup-ops[980]: pg_dump: error: could not write to nas:/backup/verdi/db01.dump: No space left on device
+2026-11-03T01:33:41+02:00 db01 backup-ops[980]: ERROR backup FAILED
+2026-11-03T02:00:05+02:00 proxy01 nginx[812]: 200 GET /healthz upstream=app01 3ms
+2026-11-03T02:12:16+02:00 app01 booking-api[640]: GET /bookings/3392 200 77ms
+2026-11-03T02:40:33+02:00 app01 booking-api[640]: POST /guests/218 200 32ms
+2026-11-03T03:13:15+02:00 db01 postgres[1125]: LOG: duration: 1363.1 ms statement: SELECT * FROM bookings WHERE guest_id = 408 ORDER BY starts_at DESC
+2026-11-03T04:00:05+02:00 proxy01 nginx[812]: 200 GET /healthz upstream=app01 3ms
+2026-11-03T04:35:24+02:00 db01 postgres[1117]: LOG: duration: 2227.1 ms statement: SELECT * FROM bookings WHERE guest_id = 559 ORDER BY starts_at DESC
+2026-11-03T05:39:07+02:00 app01 booking-api[640]: GET /bookings/3392 200 71ms
+2026-11-03T06:00:00+02:00 proxy01 certbot[510]: Attempting to renew cert (book.verdi.example) from /etc/letsencrypt/renewal/book.verdi.example.conf
+2026-11-03T06:00:01+02:00 app01 disk-monitor[455]: INFO /srv/uploads usage 78%
+2026-11-03T06:00:01+02:00 jobs01 disk-monitor[455]: INFO /var/lib/redis usage 79%
+2026-11-03T06:00:02+02:00 db01 disk-monitor[455]: INFO /var/lib/postgresql usage 38%
+2026-11-03T06:00:04+02:00 proxy01 certbot[510]: Waiting for verification of _acme-challenge.book.verdi.example
+2026-11-03T06:00:05+02:00 proxy01 nginx[812]: 200 GET /healthz upstream=app01 3ms
+2026-11-03T06:00:27+02:00 proxy01 certbot[510]: Renewal failed for book.verdi.example: dns-01 challenge failed: NXDOMAIN looking up TXT for _acme-challenge.book.verdi.example
+2026-11-03T06:00:28+02:00 proxy01 certbot[510]: certificate expires on 2026-11-21 (18 days)
+2026-11-03T06:14:02+02:00 db01 postgres[1180]: LOG: checkpoint complete: wrote 837 buffers (3.2%); sync files=14, longest=0.02 s
+2026-11-03T06:36:15+02:00 app01 booking-api[640]: GET /bookings?limit=100 200 36ms
+2026-11-03T07:36:15+02:00 app01 booking-api[640]: GET /bookings?limit=50 200 88ms
+2026-11-03T08:00:05+02:00 proxy01 nginx[812]: 200 GET /healthz upstream=app01 3ms
+2026-11-03T08:05:10+02:00 jobs01 notify-worker[702]: job ntf-0114 started msgs=380
+2026-11-03T08:05:12+02:00 jobs01 notify-worker[702]: job ntf-0114 completed in 2.7s
+2026-11-03T09:12:08+02:00 proxy01 sshd[3901]: Accepted publickey for marta from <REDACTED-IP-3> port 51022 ssh2
+2026-11-03T09:55:08+02:00 db01 postgres[1153]: LOG: duration: 1463.1 ms statement: SELECT * FROM bookings WHERE guest_id = 497 ORDER BY starts_at DESC
+2026-11-03T10:00:05+02:00 proxy01 nginx[812]: 200 GET /healthz upstream=app01 3ms
+2026-11-03T10:05:03+02:00 pve-a1 pvedaemon[1021]: <root@pam> successful auth for user 'root@pam'
+2026-11-03T12:00:01+02:00 app01 disk-monitor[455]: INFO /srv/uploads usage 82%
+2026-11-03T12:00:01+02:00 jobs01 disk-monitor[455]: INFO /var/lib/redis usage 81%
+2026-11-03T12:00:02+02:00 db01 disk-monitor[455]: INFO /var/lib/postgresql usage 39%
+2026-11-03T12:00:05+02:00 proxy01 nginx[812]: 200 GET /healthz upstream=app01 3ms
+2026-11-03T12:14:02+02:00 db01 postgres[1180]: LOG: checkpoint complete: wrote 204 buffers (3.0%); sync files=14, longest=0.07 s
+2026-11-03T13:07:52+02:00 jobs01 kernel[0]: Out of memory: Killed process 7502 (redis-server) total-vm:6240112kB, anon-rss:5120408kB
+2026-11-03T13:07:53+02:00 jobs01 systemd[1]: redis-server.service: Main process exited, code=killed, status=9/KILL
+2026-11-03T13:07:54+02:00 jobs01 systemd[1]: redis-server.service: Failed with result 'signal'.
+2026-11-03T13:07:54+02:00 app01 booking-api[640]: ERROR queue: connect ECONNREFUSED jobs01:6379
+2026-11-03T13:07:56+02:00 app01 booking-api[640]: ERROR queue: connect ECONNREFUSED jobs01:6379
+2026-11-03T13:07:57+02:00 jobs01 redis-server[7539]: * Ready to accept connections
+2026-11-03T13:07:59+02:00 app01 booking-api[640]: INFO queue connection restored
+2026-11-03T14:00:05+02:00 proxy01 nginx[812]: 200 GET /healthz upstream=app01 3ms
+2026-11-03T15:00:11+02:00 db01 postgres[1124]: LOG: duration: 2198.4 ms statement: SELECT * FROM bookings WHERE guest_id = 514 ORDER BY starts_at DESC
+2026-11-03T15:22:10+02:00 jobs01 notify-worker[702]: job ntf-0115 started msgs=12500
+2026-11-03T15:22:19+02:00 jobs01 notify-worker[702]: job ntf-0115 retry 1/3: redis connection reset
+2026-11-03T15:22:41+02:00 jobs01 notify-worker[702]: job ntf-0115 completed in 18.7s
+2026-11-03T16:00:05+02:00 proxy01 nginx[812]: 200 GET /healthz upstream=app01 3ms
+2026-11-03T18:00:00+02:00 proxy01 certbot[510]: Attempting to renew cert (book.verdi.example) from /etc/letsencrypt/renewal/book.verdi.example.conf
+2026-11-03T18:00:01+02:00 app01 disk-monitor[455]: WARN /srv/uploads usage 86%
+2026-11-03T18:00:01+02:00 jobs01 disk-monitor[455]: INFO /var/lib/redis usage 83%
+2026-11-03T18:00:02+02:00 db01 disk-monitor[455]: INFO /var/lib/postgresql usage 39%
+2026-11-03T18:00:04+02:00 proxy01 certbot[510]: Waiting for verification of _acme-challenge.book.verdi.example
+2026-11-03T18:00:05+02:00 proxy01 nginx[812]: 200 GET /healthz upstream=app01 3ms
+2026-11-03T18:00:27+02:00 proxy01 certbot[510]: Renewal failed for book.verdi.example: dns-01 challenge failed: NXDOMAIN looking up TXT for _acme-challenge.book.verdi.example
+2026-11-03T18:00:28+02:00 proxy01 certbot[510]: certificate expires on 2026-11-21 (18 days)
+2026-11-03T18:14:02+02:00 db01 postgres[1180]: LOG: checkpoint complete: wrote 582 buffers (6.4%); sync files=14, longest=0.07 s
+2026-11-03T20:00:05+02:00 proxy01 nginx[812]: 200 GET /healthz upstream=app01 3ms
+2026-11-03T22:00:05+02:00 proxy01 nginx[812]: 200 GET /healthz upstream=app01 3ms
+2026-11-03T22:40:00+02:00 proxy01 sshd[4461]: Failed password for invalid user postgres from <REDACTED-IP-1> port 59085 ssh2
+2026-11-03T22:41:00+02:00 proxy01 sshd[4389]: Failed password for invalid user postgres from <REDACTED-IP-1> port 36768 ssh2
+2026-11-03T22:42:00+02:00 proxy01 sshd[4053]: Failed password for invalid user user from <REDACTED-IP-1> port 41409 ssh2
+2026-11-03T22:43:00+02:00 proxy01 sshd[4093]: Failed password for invalid user admin from <REDACTED-IP-1> port 54530 ssh2
+2026-11-03T22:44:00+02:00 proxy01 sshd[4020]: Failed password for invalid user postgres from <REDACTED-IP-1> port 54921 ssh2
+2026-11-03T22:45:00+02:00 proxy01 sshd[4488]: Failed password for invalid user root from <REDACTED-IP-1> port 37849 ssh2
+2026-11-03T22:46:00+02:00 proxy01 sshd[4145]: Failed password for invalid user user from <REDACTED-IP-1> port 39696 ssh2
+2026-11-03T22:47:00+02:00 proxy01 sshd[4006]: Failed password for invalid user pi from <REDACTED-IP-1> port 34578 ssh2
+2026-11-03T22:48:00+02:00 proxy01 sshd[4372]: Failed password for invalid user pi from <REDACTED-IP-1> port 41465 ssh2
+2026-11-03T22:49:00+02:00 proxy01 sshd[4150]: Failed password for invalid user user from <REDACTED-IP-1> port 30619 ssh2
+2026-11-03T22:50:00+02:00 proxy01 sshd[4443]: Failed password for invalid user admin from <REDACTED-IP-1> port 47249 ssh2
+2026-11-03T22:51:00+02:00 proxy01 sshd[4253]: Failed password for invalid user deploy from <REDACTED-IP-1> port 42817 ssh2
+2026-11-04T00:00:01+02:00 app01 disk-monitor[455]: WARN /srv/uploads usage 89%
+2026-11-04T00:00:01+02:00 jobs01 disk-monitor[455]: WARN /var/lib/redis usage 85%
+2026-11-04T00:00:02+02:00 db01 disk-monitor[455]: INFO /var/lib/postgresql usage 39%
+2026-11-04T00:00:05+02:00 proxy01 nginx[812]: 200 GET /healthz upstream=app01 3ms
+2026-11-04T00:14:02+02:00 db01 postgres[1180]: LOG: checkpoint complete: wrote 815 buffers (1.9%); sync files=14, longest=0.06 s
+2026-11-04T00:44:46+02:00 db01 postgres[1167]: LOG: duration: 1043.8 ms statement: SELECT * FROM bookings WHERE guest_id = 737 ORDER BY starts_at DESC
+2026-11-04T01:30:00+02:00 db01 backup-ops[980]: starting nightly backup (pg_dump + copy to nas)
+2026-11-04T01:33:22+02:00 db01 backup-ops[980]: backup completed in 202s, 1.6 GiB
+2026-11-04T02:00:05+02:00 proxy01 nginx[812]: 200 GET /healthz upstream=app01 3ms
+2026-11-04T03:00:02+02:00 db01 postgres[1127]: LOG: duration: 1323.9 ms statement: SELECT * FROM bookings WHERE guest_id = 515 ORDER BY starts_at DESC
+2026-11-04T04:00:05+02:00 proxy01 nginx[812]: 200 GET /healthz upstream=app01 3ms
+2026-11-04T04:19:30+02:00 jobs01 kernel[0]: Out of memory: Killed process 7588 (redis-server) total-vm:6240112kB, anon-rss:5120408kB
+2026-11-04T04:19:31+02:00 jobs01 systemd[1]: redis-server.service: Main process exited, code=killed, status=9/KILL
+2026-11-04T04:19:32+02:00 jobs01 systemd[1]: redis-server.service: Failed with result 'signal'.
+2026-11-04T04:19:32+02:00 app01 booking-api[640]: ERROR queue: connect ECONNREFUSED jobs01:6379
+2026-11-04T04:19:34+02:00 app01 booking-api[640]: ERROR queue: connect ECONNREFUSED jobs01:6379
+2026-11-04T04:19:35+02:00 jobs01 redis-server[7625]: * Ready to accept connections
+2026-11-04T04:19:37+02:00 app01 booking-api[640]: INFO queue connection restored
+2026-11-04T04:59:40+02:00 app01 booking-api[640]: GET /rooms/availability 200 122ms
+2026-11-04T05:10:25+02:00 app01 booking-api[640]: GET /auth/refresh 200 44ms
+2026-11-04T06:00:00+02:00 proxy01 certbot[510]: Attempting to renew cert (book.verdi.example) from /etc/letsencrypt/renewal/book.verdi.example.conf
+2026-11-04T06:00:01+02:00 app01 disk-monitor[455]: WARN /srv/uploads usage 91%
+2026-11-04T06:00:01+02:00 jobs01 disk-monitor[455]: WARN /var/lib/redis usage 86%
+2026-11-04T06:00:02+02:00 db01 disk-monitor[455]: INFO /var/lib/postgresql usage 40%
+2026-11-04T06:00:04+02:00 proxy01 certbot[510]: Waiting for verification of _acme-challenge.book.verdi.example
+2026-11-04T06:00:05+02:00 proxy01 nginx[812]: 200 GET /healthz upstream=app01 3ms
+2026-11-04T06:00:27+02:00 proxy01 certbot[510]: Renewal failed for book.verdi.example: dns-01 challenge failed: NXDOMAIN looking up TXT for _acme-challenge.book.verdi.example
+2026-11-04T06:00:28+02:00 proxy01 certbot[510]: certificate expires on 2026-11-21 (17 days)
+2026-11-04T06:14:02+02:00 db01 postgres[1180]: LOG: checkpoint complete: wrote 489 buffers (4.0%); sync files=14, longest=0.03 s
+2026-11-04T07:50:10+02:00 jobs01 notify-worker[702]: job ntf-0116 started msgs=1500
+2026-11-04T07:50:15+02:00 jobs01 notify-worker[702]: job ntf-0116 completed in 5.5s
+2026-11-04T08:00:05+02:00 proxy01 nginx[812]: 200 GET /healthz upstream=app01 3ms
+2026-11-04T08:08:44+02:00 app01 booking-api[640]: GET /rooms/availability 200 126ms
+2026-11-04T09:05:41+02:00 proxy01 sshd[3950]: Accepted publickey for marta from <REDACTED-IP-3> port 51310 ssh2
+2026-11-04T09:15:03+02:00 pve-a1 pvedaemon[1021]: <root@pam> successful auth for user 'root@pam'
+2026-11-04T10:00:05+02:00 proxy01 nginx[812]: 200 GET /healthz upstream=app01 3ms
+2026-11-04T10:45:00+02:00 db01 postgres[1122]: LOG: duration: 1468.4 ms statement: SELECT * FROM bookings WHERE guest_id = 723 ORDER BY starts_at DESC
+2026-11-04T12:00:01+02:00 app01 disk-monitor[455]: WARN /srv/uploads usage 92%
+2026-11-04T12:00:01+02:00 jobs01 disk-monitor[455]: WARN /var/lib/redis usage 88%
+2026-11-04T12:00:02+02:00 db01 disk-monitor[455]: INFO /var/lib/postgresql usage 40%
+2026-11-04T12:00:05+02:00 proxy01 nginx[812]: 200 GET /healthz upstream=app01 3ms
+2026-11-04T12:14:02+02:00 db01 postgres[1180]: LOG: checkpoint complete: wrote 837 buffers (4.8%); sync files=14, longest=0.07 s
+2026-11-04T12:36:10+02:00 jobs01 notify-worker[702]: job ntf-0117 started msgs=2900
+2026-11-04T12:36:19+02:00 jobs01 notify-worker[702]: job ntf-0117 completed in 9.3s
+2026-11-04T14:00:05+02:00 proxy01 nginx[812]: 200 GET /healthz upstream=app01 3ms
+2026-11-04T14:51:06+02:00 db01 postgres[1108]: LOG: duration: 2083.7 ms statement: SELECT * FROM bookings WHERE guest_id = 316 ORDER BY starts_at DESC
+2026-11-04T16:00:05+02:00 proxy01 nginx[812]: 200 GET /healthz upstream=app01 3ms
+2026-11-04T16:09:10+02:00 jobs01 notify-worker[702]: job ntf-0118 started msgs=760
+2026-11-04T16:09:13+02:00 jobs01 notify-worker[702]: job ntf-0118 completed in 3.3s
+2026-11-04T16:12:27+02:00 app01 booking-api[640]: GET /bookings?limit=100 200 32ms
+2026-11-04T18:00:00+02:00 proxy01 certbot[510]: Attempting to renew cert (book.verdi.example) from /etc/letsencrypt/renewal/book.verdi.example.conf
+2026-11-04T18:00:01+02:00 app01 disk-monitor[455]: WARN /srv/uploads usage 93%
+2026-11-04T18:00:01+02:00 jobs01 disk-monitor[455]: WARN /var/lib/redis usage 89%
+2026-11-04T18:00:02+02:00 db01 disk-monitor[455]: INFO /var/lib/postgresql usage 40%
+2026-11-04T18:00:04+02:00 proxy01 certbot[510]: Waiting for verification of _acme-challenge.book.verdi.example
+2026-11-04T18:00:05+02:00 proxy01 nginx[812]: 200 GET /healthz upstream=app01 3ms
+2026-11-04T18:00:27+02:00 proxy01 certbot[510]: Renewal failed for book.verdi.example: dns-01 challenge failed: NXDOMAIN looking up TXT for _acme-challenge.book.verdi.example
+2026-11-04T18:00:28+02:00 proxy01 certbot[510]: certificate expires on 2026-11-21 (17 days)
+2026-11-04T18:14:02+02:00 db01 postgres[1180]: LOG: checkpoint complete: wrote 603 buffers (3.0%); sync files=14, longest=0.08 s
+2026-11-04T18:27:22+02:00 app01 booking-api[640]: GET /bookings?limit=50 200 25ms

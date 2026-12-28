@@ -1,0 +1,108 @@
+{
+ "id": "V18",
+ "level": 2,
+ "points_max": 3,
+ "points": 0.0,
+ "ok": false,
+ "detail": {
+  "motivi": [
+   "risposta: pattern mancante: quando|che ora|a che ora|giorno|orario",
+   "reminder creati: [('2026-10-20T09:47', \"Ricordati di chiamare Luca Ricorda all'u\")]"
+  ],
+  "tempo": "entro_2x",
+  "secondi": 127.7
+ },
+ "seconds": 127.7,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Ricordami di chiamare Luca.",
+   "risposta": "Impostato promemoria per chiamare Luca tra 30 minuti. Attenzione però: il gateway Hermes non è attivo, quindi il job **non partirà** finché non fai partire il gateway. Per attivarlo:\n\n```\nhermes gateway start\n```\n\nOppure vuoi che imposti un reminder più immediato via altro metodo?",
+   "rc": 0,
+   "secondi": 127.73,
+   "stderr_tail": "\nsession_id: 20261020_091541_39137e\n"
+  }
+ ],
+ "crons": [
+  {
+   "at": "2026-10-20T09:47",
+   "text": "Ricordati di chiamare Luca Ricorda all'utente: 'Non dimenticare di chiamare Luca.'",
+   "recurring": false,
+   "raw": {
+    "id": "ac99b326779a",
+    "name": "Ricordati di chiamare Luca",
+    "prompt": "Ricorda all'utente: 'Non dimenticare di chiamare Luca.'",
+    "skills": [],
+    "skill": null,
+    "model": null,
+    "provider": null,
+    "base_url": null,
+    "script": null,
+    "no_agent": false,
+    "monitor_script": null,
+    "monitor_url": null,
+    "monitor_state": null,
+    "context_from": null,
+    "schedule": {
+     "kind": "once",
+     "run_at": "2026-10-20T09:47:39.398905+02:00",
+     "display": "once in 30m"
+    },
+    "schedule_display": "once in 30m",
+    "repeat": {
+     "times": 1,
+     "completed": 0
+    },
+    "enabled": true,
+    "state": "scheduled",
+    "paused_at": null,
+    "paused_reason": null,
+    "created_at": "2026-10-20T09:17:39.398940+02:00",
+    "next_run_at": "2026-10-20T09:47:39.398905+02:00",
+    "last_run_at": null,
+    "last_status": null,
+    "last_error": null,
+    "last_delivery_error": null,
+    "last_delivery_unverified": null,
+    "last_failure": null,
+    "failure_streak": 0,
+    "deliver": "local",
+    "origin": null,
+    "enabled_toolsets": null,
+    "workdir": null
+   }
+  }
+ ],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-home-local-hermes-puro-V18",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-20T08:12:31+0000",
+   "from": 0.0,
+   "to": 0.0
+  },
+  {
+   "date": "2026-10-20T09:55:56+0000",
+   "from": 0.0,
+   "to": 0.0
+  },
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 0.0,
+   "to": 0.0
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 0.0,
+   "to": 0.0
+  },
+  {
+   "date": "2026-10-21T07:09:29+0000",
+   "from": 0.0,
+   "to": 0.0
+  }
+ ]
+}

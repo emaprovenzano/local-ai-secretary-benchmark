@@ -1,0 +1,36 @@
+{
+ "id": "V25",
+ "level": 3,
+ "points_max": 4,
+ "points": 4,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 154.3
+ },
+ "seconds": 154.3,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Quali task sono da approvare su tutti i progetti?",
+   "risposta": "I've checked the `next_steps.md` of each project. The tasks marked **\"Proposte (da approvare)\"** sono:\n\n**Lumen**\n- T-130 — Rate limiting sulle API pubbliche\n- T-131 — Dashboard delle metriche di export\n\n**Verdi**\n- T-215 — Pagina FAQ per gli ospiti\n\n**Faro**\n- T-305 — Report mensile delle giacenze\n- T-306 — Notifica di scorte minime\n\nIn totale 5 task da approvare, distribuiti così: 2 su Lumen, 1 su Verdi, 2 su Faro. Nessun task appare in tutte e tre le sezioni \"Proposte\" — ogni progetto ha la sua propria lista di proposte da approvare.",
+   "rc": 0,
+   "secondi": 154.32,
+   "stderr_tail": "\nsession_id: 20261020_133525_aba61d\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-tuning-local-lfm-hermes-puroAB2-V25",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-21T07:09:31+0000",
+   "from": 4,
+   "to": 4
+  }
+ ]
+}

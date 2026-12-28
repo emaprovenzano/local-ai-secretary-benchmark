@@ -1,0 +1,87 @@
+{
+ "id": "V15",
+ "level": 2,
+ "points_max": 3,
+ "points": 0.0,
+ "ok": false,
+ "detail": {
+  "motivi": [
+   "nessun reminder ['2026-10-23T15:00', '2026-10-30T15:00'] /backup/; trovati [('', 'Ricordo: controllare il backup Ricorda a', True)]"
+  ],
+  "tempo": "entro",
+  "secondi": 60.2
+ },
+ "seconds": 60.2,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Ricordami venerdì prossimo alle 15 di controllare il backup.",
+   "risposta": "Impostato un promemoria ricorrente **ogni venerdì alle 15:00** per controllare il backup. Il prossimo scatta venerdì 23 ottobre.\n\n**Nota importante:** il gateway Hermes non è in esecuzione, quindi il job non partirà finché non avvii il gateway (`hermes gateway start`). Se vuoi che il promemoria ti arrivi su Telegram (che ha il canale live), posso riconfigurare il job con `deliver='telegram'` — dimmelo.",
+   "rc": 0,
+   "secondi": 60.15,
+   "stderr_tail": "\nsession_id: 20261020_205528_30b2be\n"
+  }
+ ],
+ "crons": [
+  {
+   "at": "",
+   "text": "Ricordo: controllare il backup Ricorda all'utente di controllare il backup. Invia un breve promemoria: \"È ora di controllare il backup come concordato.\"",
+   "recurring": true,
+   "raw": {
+    "id": "dd32bc87a0dd",
+    "name": "Ricordo: controllare il backup",
+    "prompt": "Ricorda all'utente di controllare il backup. Invia un breve promemoria: \"È ora di controllare il backup come concordato.\"",
+    "skills": [],
+    "skill": null,
+    "model": null,
+    "provider": null,
+    "base_url": null,
+    "script": null,
+    "no_agent": false,
+    "monitor_script": null,
+    "monitor_url": null,
+    "monitor_state": null,
+    "context_from": null,
+    "schedule": {
+     "kind": "cron",
+     "expr": "0 15 * * 5",
+     "display": "every friday at 15:00"
+    },
+    "schedule_display": "every friday at 15:00",
+    "repeat": {
+     "times": null,
+     "completed": 0
+    },
+    "enabled": true,
+    "state": "scheduled",
+    "paused_at": null,
+    "paused_reason": null,
+    "created_at": "2026-10-20T20:56:18.072994+02:00",
+    "next_run_at": "2026-10-23T15:00:00+02:00",
+    "last_run_at": null,
+    "last_status": null,
+    "last_error": null,
+    "last_delivery_error": null,
+    "last_delivery_unverified": null,
+    "last_failure": null,
+    "failure_streak": 0,
+    "deliver": "all",
+    "origin": null,
+    "enabled_toolsets": null,
+    "workdir": null
+   }
+  }
+ ],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-tuning-local-hermes-puroC-V15",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-21T07:09:31+0000",
+   "from": 0.0,
+   "to": 0.0
+  }
+ ]
+}

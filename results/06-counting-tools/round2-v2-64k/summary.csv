@@ -1,0 +1,4 @@
+label,rep,ok,n,s1_ok,s1_n,s2_ok,s2_n,s3_ok,s3_n,extract_ok,extract_n,reason_ok,reason_n,honesty_ok,honesty_n,tool_ok,tool_n,truncated,errors,seconds,tok_in,tok_out,official,n_ctx,date
+qwen3.6-35b-a3b-nothink-cnt2,0,3,3,1,1,1,1,1,1,3,3,0,0,0,0,0,0,0,0,1069,295024,2327,true,65536,2026-10-26
+qwen3.6-35b-a3b-nothink-cnt2,1,3,3,1,1,1,1,1,1,3,3,0,0,0,0,0,0,0,0,1088,294625,2836,true,65536,2026-10-26
+qwen3.6-35b-a3b-nothink-cnt2,2,2,3,1,1,0,1,1,1,2,3,0,0,0,0,0,0,0,0,1117,504669,2436,true,65536,2026-10-26

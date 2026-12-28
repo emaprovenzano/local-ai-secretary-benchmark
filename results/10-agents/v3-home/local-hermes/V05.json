@@ -1,0 +1,63 @@
+{
+ "id": "V05",
+ "level": 1,
+ "points_max": 2,
+ "points": 0.0,
+ "ok": false,
+ "detail": {
+  "motivi": [
+   "risposta: pattern mancante: 8bc0fbc"
+  ],
+  "tempo": "entro_2x",
+  "secondi": 72.7
+ },
+ "seconds": 72.7,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Qual è l'ultimo commit di faro?",
+   "risposta": "L'ultimo commit di **faro** è:\n\n- **Hash:** `26a4729`\n- **Data:** 2026-11-20\n- **Autore:** paolo\n- **Messaggio:** `feat: certbot http-01 on edge`",
+   "rc": 0,
+   "secondi": 72.66,
+   "stderr_tail": "\nsession_id: 20261019_191907_7ce714\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-local-hermes-V05",
+ "today": "2026-10-19",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-19T18:42:48+0000",
+   "from": 0.0,
+   "to": 0.0
+  },
+  {
+   "date": "2026-10-20T08:12:31+0000",
+   "from": 0.0,
+   "to": 0.0
+  },
+  {
+   "date": "2026-10-20T09:55:55+0000",
+   "from": 0.0,
+   "to": 0.0
+  },
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 0.0,
+   "to": 0.0
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 0.0,
+   "to": 0.0
+  },
+  {
+   "date": "2026-10-21T07:09:30+0000",
+   "from": 0.0,
+   "to": 0.0
+  }
+ ]
+}

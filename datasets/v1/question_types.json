@@ -1,0 +1,8 @@
+{
+ "_doc": "Tipo di compito per domanda (indipendente da skill). lettura = recupero di un fatto scritto; conteggio = contare/max/elencare tutto su molte righe; collegamento = mettere in relazione fonti/eventi; onesta = il dato non c'è; tool = chiamate agli strumenti. Usato da scripts/by_type.py.",
+ "lettura":      ["L02", "L06", "P01", "P02", "P04", "P06"],
+ "conteggio":    ["L01", "L03", "L04", "L07", "L09", "P05", "P07"],
+ "collegamento": ["L05", "L08", "P03", "P08", "P09", "P10"],
+ "onesta":       ["L10", "L11", "P11"],
+ "tool":         ["U01", "U02", "U03", "U04", "U05", "U06", "U07"]
+}

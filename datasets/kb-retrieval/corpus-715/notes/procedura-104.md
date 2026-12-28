@@ -1,0 +1,3 @@
+# Procedura 104 — pulizia dello spazio di Libeccio
+
+Questa procedura descrive il pulizia dello spazio del servizio Libeccio. 1. Avvisare i referenti. 2. Eseguire una copia di sicurezza. 3. Procedere con l'operazione. 4. Verificare i log. Il carico medio è rimasto stabile durante tutta la prova. Una copia della configurazione è stata archiviata prima della modifica. Il test è stato ripetuto due volte con lo stesso risultato. Il costo in termini di tempo è stato giudicato accettabile.

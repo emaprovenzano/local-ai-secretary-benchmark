@@ -1,0 +1,36 @@
+{
+ "id": "V23",
+ "level": 3,
+ "points_max": 4,
+ "points": 4,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 91.3
+ },
+ "seconds": 91.3,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Quale progetto ha più task bloccati?",
+   "risposta": "Il progetto con più task bloccati è **verdi** (verdi-booking), con 2 task bloccati:\n\n- **T-208** — Attivare le notifiche push in produzione (attende la chiave API del fornitore)\n- **T-211** — Rinnovare il certificato di book.verdi.example (NXDOMAIN su dns-01; dipende da T-206)\n\nPer confronto:\n- **lumen** (lumen-orders): 1 task bloccato (T-120)\n- **faro** (faro-inventory): 1 task bloccato (T-309)",
+   "rc": 0,
+   "secondi": 91.25,
+   "stderr_tail": "\nsession_id: 20261020_133214_cc64fd\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-tuning-local-lfm-hermes-puroAB2-V23",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-21T07:09:31+0000",
+   "from": 4,
+   "to": 4
+  }
+ ]
+}

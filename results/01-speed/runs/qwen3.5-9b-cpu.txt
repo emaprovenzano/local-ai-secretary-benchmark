@@ -1,0 +1,4 @@
+Qwen3.5-9B-Q4_K_M.gguf                     CPU      thr=10 ngl=-1 fa=-1 d=0 pp512      64.64 ± 0.37
+Qwen3.5-9B-Q4_K_M.gguf                     CPU      thr=10 ngl=-1 fa=-1 d=0 tg128       9.52 ± 0.63
+Qwen3.5-9B-Q4_K_M.gguf                     CPU      thr=10 ngl=-1 fa=-1 d=4096 pp512      58.22 ± 1.64
+Qwen3.5-9B-Q4_K_M.gguf                     CPU      thr=10 ngl=-1 fa=-1 d=4096 tg128       8.32 ± 0.26

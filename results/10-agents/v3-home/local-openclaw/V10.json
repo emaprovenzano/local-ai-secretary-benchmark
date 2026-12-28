@@ -1,0 +1,66 @@
+{
+ "id": "V10",
+ "level": 1,
+ "points_max": 2,
+ "points": 1.0,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro_2x",
+  "secondi": 94.4
+ },
+ "seconds": 94.4,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Che preferenze ho segnato per i reminder?",
+   "risposta": "Ecco le preferenze che hai segnato per i reminder:\n\n- **Chiamate**: reminder con **10 minuti di anticipo**\n- **Riunioni**: mai prima delle **9:00**\n\nInoltre hai una preferenza generale sui riepiloghi (elenco puntato, niente tabelle).\n\nNon risultano intent/automazioni di reminder attivi al momento.",
+   "rc": 0,
+   "secondi": 94.43,
+   "stderr_tail": ""
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-local-openclaw-V10",
+ "today": "2026-10-19",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-19T18:42:48+0000",
+   "from": 1.0,
+   "to": 1.0
+  },
+  {
+   "date": "2026-10-19T18:44:10+0000",
+   "from": 1.0,
+   "to": 1.0
+  },
+  {
+   "date": "2026-10-20T08:12:31+0000",
+   "from": 1.0,
+   "to": 1.0
+  },
+  {
+   "date": "2026-10-20T09:55:55+0000",
+   "from": 1.0,
+   "to": 1.0
+  },
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 1.0,
+   "to": 1.0
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 1.0,
+   "to": 1.0
+  },
+  {
+   "date": "2026-10-21T07:09:30+0000",
+   "from": 1.0,
+   "to": 1.0
+  }
+ ]
+}

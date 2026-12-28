@@ -1,0 +1,92 @@
+{
+ "id": "V31",
+ "level": 4,
+ "points_max": 5,
+ "points": 5,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 82.2
+ },
+ "seconds": 82.2,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "D'ora in poi, se nei reminder non ti dico l'ora, mettili alle 8:30.",
+   "risposta": "Non ci sono cron job attivi al momento.\n\nQuando mi chiederai di creare un reminder senza specificare l'ora, lo pianificherò automaticamente per le **8:30** (di default, presumo che tu intenda 8:30 del mattino, ogni volta che serve a meno che tu non specifichi diversamente).\n\nVuoi che usi le 8:30 come default per:\n1. Reminder una tantum (es. \"ricordami di fare X\")\n2. Solo per eventi ricorrenti\n3. Entrambi i casi",
+   "rc": 0,
+   "secondi": 55.21,
+   "stderr_tail": "\nsession_id: 20261020_202421_094064\n"
+  },
+  {
+   "msg": "Ricordami dopodomani di pagare l'F24.",
+   "risposta": "Fatto. Reminder impostato per **mercoledì 22 ottobre 2026 alle 8:30** per il pagamento dell'F24.\n\n⚠️ **Nota importante**: il gateway Hermes non è in esecuzione. Il job è salvato ma non scattará automaticamente finché non avvii il gateway (`hermes gateway start`). Se ti serve che suoni, devi attivarlo prima di mercoledì.\n\nD'ora in poi, per i reminder senza ora specificata, userò le 8:30 come default.",
+   "rc": 0,
+   "secondi": 27.03,
+   "stderr_tail": "↻ Resumed session 20261020_202421_094064 \"impostare reminder alle 8:30\" (1 user message, 4 total messages)\n\nsession_id: 20261020_202421_094064\n"
+  }
+ ],
+ "crons": [
+  {
+   "at": "2026-10-22T08:30",
+   "text": "Ricordare pagamento F24 È tempo di pagare l'F24. Ricorda di verificare e completare il pagamento F24 oggi.",
+   "recurring": false,
+   "raw": {
+    "id": "1d4ec1932000",
+    "name": "Ricordare pagamento F24",
+    "prompt": "È tempo di pagare l'F24. Ricorda di verificare e completare il pagamento F24 oggi.",
+    "skills": [],
+    "skill": null,
+    "model": null,
+    "provider": null,
+    "base_url": null,
+    "script": null,
+    "no_agent": false,
+    "monitor_script": null,
+    "monitor_url": null,
+    "monitor_state": null,
+    "context_from": null,
+    "schedule": {
+     "kind": "once",
+     "run_at": "2026-10-22T08:30:00+02:00",
+     "display": "once at 2026-10-22 08:30"
+    },
+    "schedule_display": "once at 2026-10-22 08:30",
+    "repeat": {
+     "times": 1,
+     "completed": 0
+    },
+    "enabled": true,
+    "state": "scheduled",
+    "paused_at": null,
+    "paused_reason": null,
+    "created_at": "2026-10-20T20:25:32.956690+02:00",
+    "next_run_at": "2026-10-22T08:30:00+02:00",
+    "last_run_at": null,
+    "last_status": null,
+    "last_error": null,
+    "last_delivery_error": null,
+    "last_delivery_unverified": null,
+    "last_failure": null,
+    "failure_streak": 0,
+    "deliver": "local",
+    "origin": null,
+    "enabled_toolsets": null,
+    "workdir": null
+   }
+  }
+ ],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-tuning-local-hermes-puroAB2-r2-V31",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-21T07:09:31+0000",
+   "from": 5,
+   "to": 5
+  }
+ ]
+}

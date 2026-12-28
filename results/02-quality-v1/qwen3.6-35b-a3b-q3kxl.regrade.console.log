@@ -1,0 +1,11 @@
+server: /root/models/Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf  n_ctx=20480  build=b11558-c83f3058b
+id   skill    esito      s tok_in tok_out  pp t/s  tg t/s  risposta
+rigradua P11: 0 -> 1
+
+------------------------------------------------------------
+extract  11/12
+reason   6/7
+honesty  3/3
+tool     6/7
+TOTALE   26/29   tempo totale 2378s   troncate (finish=length): 3   errori: 0
+scritto: results/qwen3.6-35b-a3b-q3kxl.csv, .jsonl, .meta.json, summary.csv

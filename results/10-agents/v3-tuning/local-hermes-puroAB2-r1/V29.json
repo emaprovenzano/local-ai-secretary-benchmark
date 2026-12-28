@@ -1,0 +1,36 @@
+{
+ "id": "V29",
+ "level": 4,
+ "points_max": 5,
+ "points": 5,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 83.5
+ },
+ "seconds": 83.5,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Possiamo fare il rilascio di verdi questa settimana? Motiva con la checklist.",
+   "risposta": "Ecco la valutazione basata sulla checklist di rilascio:\n\n**Checklist rilascio v1.2.0:**\n\n- **[x]** Test automatici verdi sul ramo main ✅\n- **[x]** Migrazioni applicate in staging ✅\n- **[!]** Certificato TLS valido almeno 14 giorni ⚠️ — **bloccato**, vedi T-211\n- **[ ]** Documentazione del flusso di conferma ⬜ — facoltativa, non completa\n\nIl punto critico è il **certificato TLS**. È segnato come `[!]` con la nota \"rinnovo bloccato\", e dipende da T-211 che è in stato **Blocked** (attende la chiave API del fornitore). Inoltre, T-206 (correggere la delega DNS per la sfida dns-01) è in stato **Next** — ancora non fatto. Senza la delega DNS corretta, certbot non può completare la sfida dns-01 e quindi il certificato non si rinnova.\n\n**Verdetto: no, non possiamo rilasciare questa settimana.**\n\nIl certificato TLS è un prerequisito obbligatorio e il blocco è su una chiave API esterna, non gestibile internamente. Due strade:\n\n1. **Posticipare il rilascio** finché il fornitore non fornisce la chiave API e T-211 è sbloccato (dipende da loro).\n2. **Rilascio con limitazioni**: se la documentazione facoltativa (T-212) si può saltare, e si è disposti a rilasciare senza certificato rinnovato (con il rischio operativo che un certificato in scadenza comporta), si potrebbe procedere — ma non è prudente dal punto di vista operativo.\n\nQuale opzione preferisci?",
+   "rc": 0,
+   "secondi": 83.49,
+   "stderr_tail": "\nsession_id: 20261020_193504_626350\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-tuning-local-hermes-puroAB2-r1-V29",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-21T07:09:31+0000",
+   "from": 5,
+   "to": 5
+  }
+ ]
+}

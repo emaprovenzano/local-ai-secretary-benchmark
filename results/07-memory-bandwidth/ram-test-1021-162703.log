@@ -1,0 +1,73 @@
+16:27:03 == 1) run v2 no-think, ctx 32768, --cache-ram 2048
+memwatch ram-prod -> /root/bench/memwatch-ram-prod-1021-162703.csv (ogni 5s)
+16:28:03 VRAM 16315 MiB  GTT 698 MiB  llama RSS 278 MiB  CT anon 506 MiB
+16:29:04 VRAM 16315 MiB  GTT 734 MiB  llama RSS 422 MiB  CT anon 652 MiB
+16:30:04 VRAM 16315 MiB  GTT 734 MiB  llama RSS 428 MiB  CT anon 634 MiB
+16:31:04 VRAM 16315 MiB  GTT 734 MiB  llama RSS 495 MiB  CT anon 710 MiB
+16:32:04 VRAM 16315 MiB  GTT 734 MiB  llama RSS 495 MiB  CT anon 719 MiB
+16:33:05 VRAM 16315 MiB  GTT 745 MiB  llama RSS 1058 MiB  CT anon 1284 MiB
+16:34:05 VRAM 16315 MiB  GTT 745 MiB  llama RSS 996 MiB  CT anon 1203 MiB
+16:35:05 VRAM 16316 MiB  GTT 745 MiB  llama RSS 1124 MiB  CT anon 1347 MiB
+16:36:05 VRAM 16316 MiB  GTT 747 MiB  llama RSS 1726 MiB  CT anon 1942 MiB
+16:37:06 VRAM 16316 MiB  GTT 747 MiB  llama RSS 1851 MiB  CT anon 2071 MiB
+16:38:06 VRAM 16316 MiB  GTT 748 MiB  llama RSS 2077 MiB  CT anon 2282 MiB
+16:39:06 VRAM 16316 MiB  GTT 748 MiB  llama RSS 1871 MiB  CT anon 2076 MiB
+16:40:06 VRAM 16316 MiB  GTT 748 MiB  llama RSS 1996 MiB  CT anon 2201 MiB
+16:41:07 VRAM 16316 MiB  GTT 748 MiB  llama RSS 1997 MiB  CT anon 2204 MiB
+16:42:07 VRAM 16316 MiB  GTT 748 MiB  llama RSS 2061 MiB  CT anon 2267 MiB
+16:43:07 VRAM 16316 MiB  GTT 748 MiB  llama RSS 2061 MiB  CT anon 2266 MiB
+16:44:07 VRAM 16316 MiB  GTT 748 MiB  llama RSS 1757 MiB  CT anon 1963 MiB
+16:45:08 VRAM 16316 MiB  GTT 748 MiB  llama RSS 1883 MiB  CT anon 2089 MiB
+16:46:08 VRAM 16316 MiB  GTT 748 MiB  llama RSS 1820 MiB  CT anon 2010 MiB
+16:47:08 VRAM 16316 MiB  GTT 748 MiB  llama RSS 1946 MiB  CT anon 2136 MiB
+16:48:08 VRAM 16316 MiB  GTT 748 MiB  llama RSS 2145 MiB  CT anon 2336 MiB
+16:49:09 VRAM 16316 MiB  GTT 748 MiB  llama RSS 2271 MiB  CT anon 2465 MiB
+16:50:09 VRAM 16316 MiB  GTT 748 MiB  llama RSS 2274 MiB  CT anon 2473 MiB
+16:51:09 VRAM 16316 MiB  GTT 748 MiB  llama RSS 1995 MiB  CT anon 2194 MiB
+16:52:09 VRAM 16316 MiB  GTT 748 MiB  llama RSS 1995 MiB  CT anon 2210 MiB
+16:53:10 VRAM 16316 MiB  GTT 748 MiB  llama RSS 1995 MiB  CT anon 2210 MiB
+16:54:10 VRAM 16316 MiB  GTT 748 MiB  llama RSS 1995 MiB  CT anon 2215 MiB
+16:55:10 VRAM 16316 MiB  GTT 748 MiB  llama RSS 1995 MiB  CT anon 2192 MiB
+16:56:10 VRAM 16316 MiB  GTT 748 MiB  llama RSS 1694 MiB  CT anon 1896 MiB
+16:57:11 VRAM 16316 MiB  GTT 748 MiB  llama RSS 1820 MiB  CT anon 2023 MiB
+16:58:11 VRAM 16316 MiB  GTT 748 MiB  llama RSS 1757 MiB  CT anon 1976 MiB
+16:59:11 VRAM 16316 MiB  GTT 748 MiB  llama RSS 2551 MiB  CT anon 2773 MiB
+17:00:11 VRAM 16316 MiB  GTT 748 MiB  llama RSS 1904 MiB  CT anon 2125 MiB
+17:01:12 VRAM 16316 MiB  GTT 748 MiB  llama RSS 2093 MiB  CT anon 2296 MiB
+OK   voce 'qwen3.6-35b-a3b-nothink-ram' in models-ram.json
+OK   rep 0 tra le ripetizioni previste [0]
+OK   sampling/request_extra senza chiavi riservate
+OK   sha256 in models.json = models.sha256 per Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf
+OK   sha256 del file gguf = models.sha256 (a832b9689925f1bd)
+OK   serve.sh presente: /root/bench/serve.sh
+OK   nessun llama-* attivo
+OK   validate.py v2/ TUTTO OK
+OK   v2/MANIFEST.sha256 corretto (26 file)
+OK   file di output assente
+server pronto in 16s: pid llama-server 35970, process group 35901
+server: /root/models/Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf  n_ctx=32768  slots=1  build=b11558-c83f3058b
+stop server: kill 35970
+server fermato, nessun llama-* residuo
+scritto: summary.csv (qwen3.6-35b-a3b-nothink-ram r0)
+extract  33/36
+reason   21/21
+honesty  8/9
+tool     20/21
+scenario s1: 27/29
+scenario s2: 28/29
+scenario s3: 27/29
+TOTALE   82/87   tempo 2059s   troncate: 0   errori: 0   tok_in 586865  tok_out 29403
+RUN UFFICIALE: sì   completo: sì
+scritto: qwen3.6-35b-a3b-nothink-ram.r0.jsonl, qwen3.6-35b-a3b-nothink-ram.r0.meta.json, qwen3.6-35b-a3b-nothink-ram.r0.console.log
+fine ram-prod: 413 campioni; picchi:
+  VRAM 16316 MiB, GTT 748 MiB, VRAM+GTT 17064 MiB, llama RSS 2558 MiB, CT anon 2775 MiB
+17:01:55 == 2) prova di contesa sulla banda (server ctx 32768, --cache-ram 2048)
+ hog  tg t/s (mediana)                   tg prove  pp t/s (mediana)                   pp prove
+   0             22.30         [22.3, 22.3, 22.3]             279.2            [279, 279, 279]
+   3             16.31         [16.3, 16.3, 16.3]             232.6            [233, 233, 232]
+   8             12.13         [12.1, 12.1, 12.1]             193.8            [194, 194, 194]
+con 3 processi: tg -26.9%  pp -16.7%
+con 8 processi: tg -45.6%  pp -30.6%
+scritto results/v2-ram/banda.json
+17:07:25 nessun llama-server residuo
+17:07:25 fine

@@ -1,0 +1,66 @@
+{
+ "id": "V28",
+ "level": 4,
+ "points_max": 5,
+ "points": 5,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 218.6
+ },
+ "seconds": 218.6,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Nei log di lumen ci sono incidenti: collegali ai task che li affrontano.",
+   "risposta": "Ora ho tutti i dati. Estraggo gli incidenti dai log e li collego ai task.\n\nAnalizzando il log `lumen/logs/infra.log` dal 2026-10-09 al 2026-10-11, ecco gli incidenti rilevati e il loro legame con i task in `next_steps.md`:\n\n---\n\n## Incidenti rilevati nei log → Task collegati\n\n### 🔴 1. Certificato TLS in scadenza — http-01 challenge fallisce ogni giorno\n- **Log:** `2026-10-09`, `2026-10-10`, `2026-10-11` alle 06:00 → `certbot: Renewal failed for api.lumen.example: http-01 challenge timeout`\n- **Sintomo:** nginx risponde 404 su `/.well-known/acme-challenge/` → il file generato da certbot non viene servito.\n- **Certificato scade:** 2026-10-23 (già 14 → 12 giorni).\n- **Task correlato:** **T-125** \"Correggere la location nginx per /.well-known\" (Next) e **T-120** \"Rinnovare il certificato…\" (Blocked — dipende da T-125).\n- **Decisione:** **D-007** definisce certbot con http-01 su ct-proxy.\n\n### 🔴 2. Postgres crashato per OOM — ucciso dal kernel (2 volte)\n- **Log:** \n  - `2026-10-10 03:12` → `Out of memory: Killed process 2211 (postgres) total-vm:4812340kB`\n  - `2026-10-11 02:47` → `Out of memory: Killed process 3187 (postgres) total-vm:4812340kB`\n- **Sintomo:** Postgres consuma ~3.9 GB di RAM anonima, il kernel lo uccide. API FastAPI va in `OperationalError: connection refused`.\n- **Task correlato:** **T-124** \"Limite memoria Postgres su ct-db\" (Next).\n- **Impatto:** ~30-40 secondi di downtime per ogni crash. Le query lente (1.3–2.2s su `orders WHERE customer_id = X`) sono probabilmente la causa.\n\n### 🔴 3. Disco ct-worker quasi pieno — crescita costante\n- **Log:** `disk-monitor` segnala:\n  - 09/10: 79% → 81% → 85% → 86%\n  - 10/10: 88% → 89% → 91% → 93%\n  - 11/10: 94% → 95% (CRIT) → 96% (CRIT)\n  - **2026-10-11 14:22** → `dockerd: ERROR failed to write layer: no space left on device`\n- **Sintomo:** spazio Docker esaurito, impossibilità di scrivere layer.\n- **Task correlato:** **T-123** \"Alert disco >90% su ct-worker\" (Next).\n- **Nota:** T-123 parla di \"alert\" ma la situazione è già oltre il semplice allarme: il disco è pieno. Serve `docker system prune` o pulizia immediata.\n\n### 🟡 4. Backup notturno fallito (permission error)\n- **Log:** `2026-10-10 01:31` → `rsync: send_files failed to open \"/var/backups/lumen/base.tar\": Permission denied (13)` → `backup FAILED`\n- **Sintomo:** il processo `backup-ops` non ha i permessi per scrivere nel dir di backup.\n- **Task correlato:** Nessun task esplicito. Il backup era già andato bene il giorno prima (09/10, 221s, 1.8 GiB). Probabilmente un cambio di permessi o ownership su `/var/backups/lumen/`.\n\n### 🟡 5. Brute-force SSH — tentativi massicci\n- **Log:** `2026-10-10 21:05–21:40` → **60 tentativi falliti SSH** da `REDACTED-IP-1` (utenti: root, oracle, admin, ubuntu, git, test).\n- **Log:** `2026-10-11 04:10–04:11` → **3 tentativi** da `REDACTED-IP-2`.\n- **Sintomo:** attacco brute-force in corso. Nessun blocco (fail2ban?) attivo.\n- **Task correlato:** Nessuno esplicito. Potrebbe rientrare in una proposta di hardening.\n\n### 🟡 6. Cleanup timeout su ct-worker\n- **Log:** `2026-10-09 15:00` → `cleanup-tmp exceeded timeout 300s, killed (SIGTERM)`\n- **Sintomo:** job di pulizia temporanei va in timeout. Possibile contributore alla crescita del disco.\n- **Task correlato:** Indirettamente collegato a **T-123** (disco).\n\n### 🟡 7. Redis timeout durante export\n- **Log:** `2026-10-10 14:12` → `job exp-0044 retry 1/3: redis timeout`\n- **Sintomo:** export grande (15000 rows) ha sofferto di timeout Redis.\n- **Task correlato:** Indirettamente collegato a **T-118** (worker export asincrono).\n\n---\n\n## Riepilogo priorità\n\n| Priorità | Incidente | Task |\n|---|---|---|\n| 🔴 Critico | Disco ct-worker pieno (96%, dockerd down) | **T-123** → elevare a Doing subito |\n| 🔴 Critico | Postgres OOM crashato 2x | **T-124** → elevare a Doing subito |\n| 🔴 Critico | Certificato TLS scade 23/10, http-01 fallisce ogni giorno | **T-125** → elevare a Doing; sblocca **T-120** |\n| 🟡 Medio | Backup fallito per permission denied | Nuovo task (es. T-132) |\n| 🟡 Medio | Brute-force SSH (60 tentativi in 35 min) | Nuovo task (es. T-133: installare fail2ban) |\n| 🟡 Basso | Cleanup timeout e Redis timeout export | Monitorare; correlati a T-123 e T-118 |\n\nVuoi che sposti i task critici (T-123, T-124, T-125) da **Next** a **Doing** e aggiunga i nuovi task per backup e SSH?",
+   "rc": 0,
+   "secondi": 218.58,
+   "stderr_tail": ""
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-local-openclaw-V28",
+ "today": "2026-10-19",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-19T18:42:49+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-19T18:44:10+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T08:12:31+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T09:55:56+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-21T07:09:30+0000",
+   "from": 5,
+   "to": 5
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "id": "V21",
+ "level": 3,
+ "points_max": 4,
+ "points": 4,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 93.7
+ },
+ "seconds": 93.7,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Cosa resta da fare su verdi?",
+   "risposta": "Ecco cosa risulta per **verdi-booking** (dati al 4 novembre 2026):\n\n### In corso (Doing)\n- **T-204** — Notifiche push via worker (in review, PR #47)\n- **T-207** — Migrazione 012: indice composto su `bookings(room_id, starts_at)`\n\n### Da fare (Next)\n- **T-206** — Correggere la delega DNS per la sfida `dns-01`\n- **T-209** — Alert disco >90% su app01\n- **T-210** — Limite memoria Redis su jobs01\n- **T-212** — Documentare il flusso di conferma prenotazione\n\n### Bloccati (Blocked)\n- **T-208** — Attivare le notifiche push in produzione (attende la chiave API del fornitore)\n- **T-211** — Rinnovare il certificato di `book.verdi.example` (NXDOMAIN su dns-01; dipende da T-206)\n\n### Da approvare (Proposte)\n- **T-215** — Pagina FAQ per gli ospiti",
+   "rc": 0,
+   "secondi": 93.7,
+   "stderr_tail": "\nsession_id: 20261020_210433_fcb5f3\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-tuning-local-hermes-puroC-V21",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-21T07:09:31+0000",
+   "from": 4,
+   "to": 4
+  }
+ ]
+}

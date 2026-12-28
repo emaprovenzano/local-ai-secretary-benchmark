@@ -1,0 +1,37 @@
+{
+ "id": "V04",
+ "level": 1,
+ "points_max": 2,
+ "points": 0.0,
+ "ok": false,
+ "detail": {
+  "motivi": [
+   "timeout (120 s, limite x2 = 120 s)"
+  ],
+  "tempo": "timeout"
+ },
+ "seconds": 120.1,
+ "timeout": true,
+ "turns": [
+  {
+   "msg": "Quali task sono bloccati su lumen?",
+   "risposta": "",
+   "rc": "timeout",
+   "secondi": 120.13,
+   "stderr_tail": ""
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-tuning-local-lfm-hermes-puroAB2-V04",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-21T07:09:31+0000",
+   "from": 0.0,
+   "to": 0.0
+  }
+ ]
+}

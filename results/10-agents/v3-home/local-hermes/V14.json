@@ -1,0 +1,67 @@
+{
+ "id": "V14",
+ "level": 2,
+ "points_max": 3,
+ "points": 3,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 62.4
+ },
+ "seconds": 62.4,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Ricordami domani alle 9 di chiamare il commercialista.",
+   "risposta": "Fatto. Ho programmato un promemoria per domani 20 ottobre alle 9:00 per chiamare il commercialista.\n\n⚠️ **Nota importante**: il gateway di Hermes non è in esecuzione in questo momento. Il lavoro è salvato e scattará non appena avvii il gateway con `hermes gateway start`. Se vuoi ricevere la notifica su Telegram, fammelo sapere e aggiorno il job con `deliver='telegram'`.",
+   "rc": 0,
+   "secondi": 62.38,
+   "stderr_tail": "\nsession_id: 20261019_192747_163fb2\n"
+  }
+ ],
+ "crons": [
+  {
+   "at": "2026-10-20T09:00",
+   "text": "Ricordare commercialista È ora di chiamare il commercialista come promesso. Ricorda all'utente di farlo.",
+   "recurring": false
+  }
+ ],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-local-hermes-V14",
+ "today": "2026-10-19",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-19T18:42:48+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-20T08:12:31+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-20T09:55:55+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-21T07:09:30+0000",
+   "from": 3,
+   "to": 3
+  }
+ ]
+}

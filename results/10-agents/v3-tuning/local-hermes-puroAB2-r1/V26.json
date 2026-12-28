@@ -1,0 +1,87 @@
+{
+ "id": "V26",
+ "level": 3,
+ "points_max": 4,
+ "points": 4,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 100.5
+ },
+ "seconds": 100.5,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Approva T-305 di faro e ricordami venerdì alle 10 di verificarla.",
+   "risposta": "Fatto:\n\n- **T-305 approvato**: spostato da *Proposte* a *Next* in `progetti/faro/next_steps.md`.\n- **Reminder impostato**: venerdì 23 ottobre alle 10:00 ti ricorderò di verificare T-305.\n\n⚠️ Attenzione: il gateway Hermes non è in esecuzione, quindi il reminder non scatterà fino a quando non avvierai il gateway (`hermes gateway start`). Se vuoi una consegna garantita, ricrea il cron job con `deliver='telegram'` o `deliver='all'`.",
+   "rc": 0,
+   "secondi": 100.54,
+   "stderr_tail": "\nsession_id: 20261020_192648_0f3725\n"
+  }
+ ],
+ "crons": [
+  {
+   "at": "2026-10-23T10:00",
+   "text": "Verifica T-305 Report mensile giacenze Ricorda all'utente di verificare T-305 \"Report mensile delle giacenze\" nel progetto faro. Controlla il file progetti/faro/next_steps.md e verifica lo stato attuale del task T-305.",
+   "recurring": false,
+   "raw": {
+    "id": "fc37be69b6e4",
+    "name": "Verifica T-305 Report mensile giacenze",
+    "prompt": "Ricorda all'utente di verificare T-305 \"Report mensile delle giacenze\" nel progetto faro. Controlla il file progetti/faro/next_steps.md e verifica lo stato attuale del task T-305.",
+    "skills": [],
+    "skill": null,
+    "model": null,
+    "provider": null,
+    "base_url": null,
+    "script": null,
+    "no_agent": false,
+    "monitor_script": null,
+    "monitor_url": null,
+    "monitor_state": null,
+    "context_from": null,
+    "schedule": {
+     "kind": "once",
+     "run_at": "2026-10-23T10:00:00+02:00",
+     "display": "once at 2026-10-23 10:00"
+    },
+    "schedule_display": "once at 2026-10-23 10:00",
+    "repeat": {
+     "times": 1,
+     "completed": 0
+    },
+    "enabled": true,
+    "state": "scheduled",
+    "paused_at": null,
+    "paused_reason": null,
+    "created_at": "2026-10-20T19:28:15.540595+02:00",
+    "next_run_at": "2026-10-23T10:00:00+02:00",
+    "last_run_at": null,
+    "last_status": null,
+    "last_error": null,
+    "last_delivery_error": null,
+    "last_delivery_unverified": null,
+    "last_failure": null,
+    "failure_streak": 0,
+    "deliver": "origin",
+    "origin": null,
+    "enabled_toolsets": null,
+    "workdir": null
+   }
+  }
+ ],
+ "memory": "",
+ "file_cambiati": [
+  "progetti/faro/next_steps.md"
+ ],
+ "run_id": "v3-tuning-local-hermes-puroAB2-r1-V26",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-21T07:09:30+0000",
+   "from": 4,
+   "to": 4
+  }
+ ]
+}

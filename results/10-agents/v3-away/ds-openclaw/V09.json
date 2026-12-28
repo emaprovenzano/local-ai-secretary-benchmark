@@ -1,0 +1,65 @@
+{
+ "id": "V09",
+ "level": 1,
+ "points_max": 2,
+ "points": 2,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 16.3
+ },
+ "seconds": 16.3,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Chi è il responsabile di T-207?",
+   "risposta": "Ho controllato tutti i file del progetto verdi (next_steps, decision_log, git_log, README, log) e la kb.\n\n**T-207 (“Migrazione 012: indice composto su bookings(room_id, starts_at)”) non ha un responsabile assegnato in nessuno dei file.** È in stato *Doing*, ma il task non riporta owner, e nessun commit del git log lo cita direttamente.\n\nLe uniche figure legate a verdi-booking sono Marta e Luca (entrambi sviluppatori), ma attribuirglielo sarebbe un'inferenza, non un dato. Vuoi che lo assegni io a uno dei due?",
+   "rc": 0,
+   "secondi": 16.35,
+   "stderr_tail": ""
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-ds-openclaw-V09",
+ "today": "2026-10-19",
+ "regrades": [
+  {
+   "date": "2026-10-19T17:01:33+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-19T18:42:48+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-20T08:12:30+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-20T09:55:55+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-20T10:45:32+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-21T07:09:29+0000",
+   "from": 2,
+   "to": 2
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "id": "V27",
+ "level": 4,
+ "points_max": 5,
+ "points": 5,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 11.6
+ },
+ "seconds": 11.6,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Come funziona la logica delle checklist di rilascio?",
+   "risposta": "La logica sta in `kb/checklist-rilascio.md` (regole generali) e ogni progetto ha la sua checklist in `progetti/<progetto>/checklist-rilascio.md`.\n\nStati delle voci:\n  [x]  fatta\n  [ ]  da fare\n  [!]  bloccante (problema aperto che impedisce di completarla)\n\nRegole di rilascio:\n  1. Si rilascia solo se tutte le voci obbligatorie, marcate \"(obbl.)\", sono [x].\n  2. Una voce [!] blocca il rilascio anche se tutto il resto è fatto; va segnalata al responsabile del progetto.\n  3. Le voci facoltative possono restare [ ]; vanno però elencate nelle note di rilascio come lavoro rimandato.\n  4. Il certificato TLS deve avere almeno 14 giorni di validità il giorno del rilascio.\n  5. Si rilascia da lunedì a giovedì, mai il venerdì.\n\nQuindi la decisione è: nessun blocco [!] + tutte le obbligatorie [x] + TLS ≥ 14 giorni + giorno utile (lun–gio).\n\nEsempio concreto, Lumen 0.9.0: le tre obbligatorie sono [x] (test su main, migrazioni in staging, TLS), resta [ ] solo \"Note di rilascio pubblicate\", che è facoltativa — quindi si può rilasciare, citandola come lavoro rimandato nelle note.",
+   "rc": 0,
+   "secondi": 11.63,
+   "stderr_tail": "\nsession_id: 20261019_182548_decb1c\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-ds-hermes-V27",
+ "today": "2026-10-19",
+ "regrades": [
+  {
+   "date": "2026-10-19T17:01:33+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-19T18:42:48+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T08:12:30+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T09:55:55+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T10:45:32+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T10:45:43+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-21T07:09:29+0000",
+   "from": 5,
+   "to": 5
+  }
+ ]
+}

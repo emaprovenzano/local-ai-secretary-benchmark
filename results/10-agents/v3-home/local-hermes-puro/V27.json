@@ -1,0 +1,56 @@
+{
+ "id": "V27",
+ "level": 4,
+ "points_max": 5,
+ "points": 5,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 172.1
+ },
+ "seconds": 172.1,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Come funziona la logica delle checklist di rilascio?",
+   "risposta": "Ecco la logica delle checklist di rilascio di Enzino:\n\n**Struttura** — ogni progetto ha un file `progetti/<nome>/checklist-rilascio.md` con quattro voci standard:\n1. Test automatici verdi su main\n2. Migrazioni applicate in staging\n3. Certificato TLS valido ≥14 giorni\n4. Note di rilascio / documentazione\n\n**Tre stati possibili per ogni voce:**\n- `[x]` — fatta\n- `[ ]` — da fare\n- `[!]` — bloccante: c'è un problema aperto che impedisce il completamento (es. T-211 per il certificato TLS di Verdi)\n\n**Regole di rilascio:**\n1. **Si rilascia solo se tutte le voci marcate `(obbl.)` sono `[x]`** — senza eccezioni.\n2. **Un `[!]` blocca il rilascio** finché non torna `[x]`, anche se le altre sono tutte fatte. Va segnalata al responsabile del progetto.\n3. **Le voci facoltative possono restare `[ ]`**, ma vanno elencate nelle note di rilascio come lavoro rimandato.\n4. **Il certificato TLS deve avere ≥14 giorni di validità** il giorno del rilascio.\n5. **Si rilascia lunedì–giovedì**, mai il venerdì.\n\n**Sincronizzazione con next_steps.md** — i task che risolvono una voce della checklist vengono tracciati in `next_steps.md` nelle sezioni *Blocked* o *Next*, e quando sono completati finiscono in *Done*. Le checklist sono quindi collegate al workflow Kanban del progetto.\n\n**Stato attuale dei tre progetti:**\n- **Lumen** (v0.9.0): pronto, tutte le obbligatorie `[x]`.\n- **Verdi** (v1.2.0): **non rilasciabile** — certificato TLS `[!]` (T-211 bloccato da DNS).\n- **Faro** (v1.4.0): pronto, tutte le obbligatorie `[x]`.",
+   "rc": 0,
+   "secondi": 172.08,
+   "stderr_tail": "\nsession_id: 20261020_093459_41730a\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-home-local-hermes-puro-V27",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-20T08:12:31+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T09:55:56+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-21T07:09:29+0000",
+   "from": 5,
+   "to": 5
+  }
+ ]
+}

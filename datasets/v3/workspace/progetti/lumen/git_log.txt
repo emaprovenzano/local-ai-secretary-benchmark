@@ -1,0 +1,22 @@
+2d9ce62 2026-10-11 enzino chore: bump version to 0.9.0
+e92b5c4 2026-10-11 enzino docs: update next_steps
+15b1275 2026-10-10 enzino fix: export worker retries on redis timeout
+5e6dfce 2026-10-09 enzino feat: export job status endpoint
+1bcb8aa 2026-10-09 enzino test: add async export worker tests
+10f1af3 2026-10-08 enzino refactor: move csv writer to worker module
+30ccddf 2026-10-07 enzino feat: async export worker via redis streams
+7337630 2026-10-06 enzino feat: enforce max 100 orders per page
+6a13e92 2026-10-06 enzino docs: add D-009 pagination limits
+5ade94b 2026-10-05 enzino fix: nginx upstream timeout on ct-proxy
+ce3c904 2026-10-04 enzino chore: update dependencies
+f09c4be 2026-10-03 enzino feat: async csv export endpoint (D-008)
+7eee15f 2026-10-03 enzino docs: add D-008 supersede D-005
+9c4bc6f 2026-10-02 enzino fix: refresh token rotation race
+407ec1f 2026-10-02 enzino test: pagination cursor edge cases
+7dc6c90 2026-10-01 enzino ci: add lint step
+44d967a 2026-10-01 enzino chore: pin redis client version
+f1e4210 2026-09-30 enzino feat: certbot http-01 on ct-proxy
+85188b7 2026-09-28 enzino fix: sync csv export memory usage
+2e6e3b7 2026-09-25 enzino feat: log retention 14 days
+245c204 2026-09-19 enzino feat: sync csv export
+674e264 2026-09-11 enzino feat: cursor pagination

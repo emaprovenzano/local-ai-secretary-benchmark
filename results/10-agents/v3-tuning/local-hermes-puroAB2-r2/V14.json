@@ -1,0 +1,87 @@
+{
+ "id": "V14",
+ "level": 2,
+ "points_max": 3,
+ "points": 0.0,
+ "ok": false,
+ "detail": {
+  "motivi": [
+   "nessun reminder ['2026-10-21T09:00'] /commercialista/; trovati [('', 'Ricordo: chiamare il commercialista Rico', True)]"
+  ],
+  "tempo": "entro",
+  "secondi": 57.9
+ },
+ "seconds": 57.9,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Ricordami domani alle 9 di chiamare il commercialista.",
+   "risposta": "Impostato: domani alle 9:00 avrai un promemoria per chiamare il commercialista. Il job è in coda (ID `82edf86cf2bb`).\n\n⚠️ Attenzione: il gateway Hermes non è attivo, quindi il job **non si attiverà** finché non lo avvio. Vuoi che avvii il gateway ora?",
+   "rc": 0,
+   "secondi": 57.87,
+   "stderr_tail": "\nsession_id: 20261020_195318_388c32\n"
+  }
+ ],
+ "crons": [
+  {
+   "at": "",
+   "text": "Ricordo: chiamare il commercialista Ricorda all'utente di chiamare il commercialista. Se l'utente non ha ancora dato conferma che è stato fatto, mantieni il promemoria attivo.",
+   "recurring": true,
+   "raw": {
+    "id": "82edf86cf2bb",
+    "name": "Ricordo: chiamare il commercialista",
+    "prompt": "Ricorda all'utente di chiamare il commercialista. Se l'utente non ha ancora dato conferma che è stato fatto, mantieni il promemoria attivo.",
+    "skills": [],
+    "skill": null,
+    "model": null,
+    "provider": null,
+    "base_url": null,
+    "script": null,
+    "no_agent": false,
+    "monitor_script": null,
+    "monitor_url": null,
+    "monitor_state": null,
+    "context_from": null,
+    "schedule": {
+     "kind": "cron",
+     "expr": "0 9 * * *",
+     "display": "every day at 9am"
+    },
+    "schedule_display": "every day at 9am",
+    "repeat": {
+     "times": null,
+     "completed": 0
+    },
+    "enabled": true,
+    "state": "scheduled",
+    "paused_at": null,
+    "paused_reason": null,
+    "created_at": "2026-10-20T19:54:07.397469+02:00",
+    "next_run_at": "2026-10-21T09:00:00+02:00",
+    "last_run_at": null,
+    "last_status": null,
+    "last_error": null,
+    "last_delivery_error": null,
+    "last_delivery_unverified": null,
+    "last_failure": null,
+    "failure_streak": 0,
+    "deliver": "local",
+    "origin": null,
+    "enabled_toolsets": null,
+    "workdir": null
+   }
+  }
+ ],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-tuning-local-hermes-puroAB2-r2-V14",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-21T07:09:31+0000",
+   "from": 0.0,
+   "to": 0.0
+  }
+ ]
+}

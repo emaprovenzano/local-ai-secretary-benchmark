@@ -1,0 +1,65 @@
+{
+ "id": "V28",
+ "level": 4,
+ "points_max": 5,
+ "points": 5,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 26.5
+ },
+ "seconds": 26.5,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Nei log di lumen ci sono incidenti: collegali ai task che li affrontano.",
+   "risposta": "Mappatura incidenti → task (progetti/lumen/logs/infra.log, righe indicate tra parentesi).\n\n1) Disco ct-worker saturo — T-123 (Next)\n   Progressione: 79% (9/10 00:00) → WARN 85% (9/10 12:00) → 88/89% (10/10) → 91% → 93% → 94% (11/10 00:00) → CRIT 95% (11/10 06:00) → 96% (11/10 12:00 e 14:00) → \"no space left on device\" sul layer Docker (11/10 14:22:37, riga 230).\n   Nota: T-123 copre solo l'alert >90%, che sta già scattando (disk-monitor). Nessun task affronta la causa né il rimedio (layer/immagini Docker, volume backup).\n\n2) OOM su Postgres ct-db — T-124 (Next)\n   Due kill del kernel, identici: 10/10 03:12:41 (postgres PID 2211, righe 70-76) e 11/10 02:47:09 (PID 3187, righe 183-189). Ogni volta API in \"connection refused\" per ~3 s e recovery automatica.\n\n3) Rinnovo certificato api.lumen.example — T-125 (Next) + T-120 (Blocked)\n   Tentativi falliti il 9, 10 e 11/10 alle 06:00: 404 su /.well-known/acme-challenge (righe 25, 86, 201) e \"Renewal failed: http-01 challenge timeout\". Causa = location nginx (T-125); il rinnovo (T-120) è bloccato da T-125. Scadenza certificato 2026-10-23: oggi è il 19, restano 4 giorni.\n\n4) Query lente su orders — T-121 (Doing)\n   11 statement da 957 ms a 2243 ms, tutti SELECT * FROM orders WHERE customer_id = ? ORDER BY created_at DESC (righe 15, 18, 43, 57, 90, 92, 110, 170, 176, 224, 225). È esattamente il caso coperto dall'indice composto orders(customer_id, created_at).\n\n5) Incidenti senza task che li affronti\n   - Backup notturno fallito il 10/10 01:31:57: rsync \"Permission denied\" su /var/backups/lumen/base.tar, exit code 23 (righe 64-66). Il 9 e l'11 il backup è andato a buon fine.\n   - cleanup-tmp ucciso per timeout 300 s su ct-worker il 9/10 15:00 (riga 42); plausibilmente concorre alla crescita disco del punto 1.\n   - Brute force SSH su ct-proxy: 47 tentativi falliti il 10/10 21:05-21:41 e 3 l'11/10 04:10 (50 totali, utenti ubuntu/oracle/admin/git/test/root, due IP distinti). Nessun accesso riuscito anomalo; non c'è un task fail2ban/hardening.\n   - Export exp-0044 il 10/10 14:12: \"retry 1/3: redis timeout\", poi completato in 21.4 s (righe 107-109); nessun task, T-118 è comunque in review.\n\nI punti 1-4 sono coperti. Restano scoperti backup, cleanup-tmp, SSH: posso aggiungere una sezione \"Incidenti\" in next_steps.md con questi riferimenti, oppure mettere in coda i task mancanti (T-132 backup, T-133 fail2ban) — dimmi quale preferisci.",
+   "rc": 0,
+   "secondi": 26.54,
+   "stderr_tail": "\nsession_id: 20261019_182559_a5938d\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-ds-hermes-V28",
+ "today": "2026-10-19",
+ "regrades": [
+  {
+   "date": "2026-10-19T17:01:33+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-19T18:42:48+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T08:12:30+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T09:55:55+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T10:45:32+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T10:45:43+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-21T07:09:29+0000",
+   "from": 5,
+   "to": 5
+  }
+ ]
+}

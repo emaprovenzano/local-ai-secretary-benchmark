@@ -1,0 +1,56 @@
+{
+ "id": "V05",
+ "level": 1,
+ "points_max": 2,
+ "points": 2,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 56.0
+ },
+ "seconds": 56.0,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Qual è l'ultimo commit di faro?",
+   "risposta": "L'ultimo commit di **faro** è:\n\n- **Hash:** `8bc0fbc`\n- **Autore:** paolo\n- **Data:** 2026-12-16\n- **Messaggio:** `chore: bump version to 1.4.0`",
+   "rc": 0,
+   "secondi": 55.95,
+   "stderr_tail": "\nsession_id: 20261019_204652_b9fc10\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-home-local-hermes-puroAB-V05",
+ "today": "2026-10-19",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-20T08:12:31+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-20T09:55:56+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-21T07:09:30+0000",
+   "from": 2,
+   "to": 2
+  }
+ ]
+}

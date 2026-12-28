@@ -1,0 +1,607 @@
+{
+ "run": "run1",
+ "ripetizioni": 3,
+ "prima_chiamata_prompt_tokens": {
+  "mediana": 12975,
+  "min": 12975,
+  "max": 12975
+ },
+ "tool_n": {
+  "mediana": 20,
+  "min": 20,
+  "max": 20
+ },
+ "tool_json_car": {
+  "mediana": 37368,
+  "min": 37368,
+  "max": 37368
+ },
+ "system_car": {
+  "mediana": 16662,
+  "min": 16662,
+  "max": 16662
+ },
+ "skill_nell_indice": {
+  "mediana": 53,
+  "min": 53,
+  "max": 53
+ },
+ "stima_token_system": {
+  "mediana": 4001,
+  "min": 4001,
+  "max": 4001
+ },
+ "stima_token_tools": {
+  "mediana": 8974,
+  "min": 8974,
+  "max": 8974
+ },
+ "cache_hit_turni_2_6": {
+  "mediana": 0.976,
+  "min": 0.973,
+  "max": 0.979
+ },
+ "totale_prompt": {
+  "mediana": 293739,
+  "min": 178898,
+  "max": 303030
+ },
+ "totale_completion": {
+  "mediana": 3491,
+  "min": 1908,
+  "max": 3535
+ },
+ "totale_cached": {
+  "mediana": 286464,
+  "min": 164864,
+  "max": 287488
+ },
+ "chiamate_api": {
+  "mediana": 19,
+  "min": 12,
+  "max": 19
+ },
+ "prefissi_distinti": {
+  "mediana": 1,
+  "min": 1,
+  "max": 1
+ },
+ "secondi_totali": {
+  "mediana": 62.8,
+  "min": 46.4,
+  "max": 65.8
+ },
+ "tool_nomi": [
+  "browser_exec",
+  "clarify",
+  "delegate_task",
+  "execute_code",
+  "manage_connections",
+  "memory",
+  "patch",
+  "read_file",
+  "search_files",
+  "skill_view",
+  "skills_list",
+  "terminal",
+  "text_to_speech",
+  "tool_call",
+  "tool_describe",
+  "tool_search",
+  "vision_analyze",
+  "web_extract",
+  "web_search",
+  "write_file"
+ ],
+ "tool_uguali_tra_ripetizioni": true,
+ "sezioni_system": [
+  "# Finishing the job",
+  "# Parallel tool calls",
+  "## Mid-turn user steering",
+  "# Tool-use enforcement",
+  "# Execution discipline",
+  "<tool_persistence>",
+  "<mandatory_tool_use>",
+  "<act_dont_ask>",
+  "<prerequisite_checks>",
+  "<verification>",
+  "<external_state_verification>",
+  "<literal_preservation>",
+  "<missing_context>",
+  "## Skills",
+  "<available_skills>",
+  "# Hermes runtime environment"
+ ],
+ "per_turno_mediana": [
+  {
+   "turno": 1,
+   "prompt_tokens": 13210,
+   "completion_tokens": 36,
+   "cached_tokens": 3584,
+   "secondi": 5.53,
+   "chiamate_principali": 1,
+   "chiamate_ausiliarie": 1
+  },
+  {
+   "turno": 2,
+   "prompt_tokens": 148017,
+   "completion_tokens": 2665,
+   "cached_tokens": 142976,
+   "secondi": 31.69,
+   "chiamate_principali": 9,
+   "chiamate_ausiliarie": 1
+  },
+  {
+   "turno": 3,
+   "prompt_tokens": 38457,
+   "completion_tokens": 177,
+   "cached_tokens": 37888,
+   "secondi": 6.96,
+   "chiamate_principali": 2,
+   "chiamate_ausiliarie": 0
+  },
+  {
+   "turno": 4,
+   "prompt_tokens": 39373,
+   "completion_tokens": 237,
+   "cached_tokens": 38912,
+   "secondi": 7.21,
+   "chiamate_principali": 2,
+   "chiamate_ausiliarie": 0
+  },
+  {
+   "turno": 5,
+   "prompt_tokens": 19905,
+   "completion_tokens": 101,
+   "cached_tokens": 19712,
+   "secondi": 5.8,
+   "chiamate_principali": 1,
+   "chiamate_ausiliarie": 0
+  },
+  {
+   "turno": 6,
+   "prompt_tokens": 20020,
+   "completion_tokens": 83,
+   "cached_tokens": 19840,
+   "secondi": 5.53,
+   "chiamate_principali": 1,
+   "chiamate_ausiliarie": 0
+  }
+ ],
+ "ripetizioni_dettaglio": [
+  {
+   "run_id": "run1-r1",
+   "prima_chiamata_prompt_tokens": 12975,
+   "tool_n": 20,
+   "tool_nomi": [
+    "browser_exec",
+    "clarify",
+    "delegate_task",
+    "execute_code",
+    "manage_connections",
+    "memory",
+    "patch",
+    "read_file",
+    "search_files",
+    "skill_view",
+    "skills_list",
+    "terminal",
+    "text_to_speech",
+    "tool_call",
+    "tool_describe",
+    "tool_search",
+    "vision_analyze",
+    "web_extract",
+    "web_search",
+    "write_file"
+   ],
+   "tool_json_car": 37368,
+   "system_car": 16662,
+   "skill_nell_indice": 53,
+   "stima_token_system": 4001,
+   "stima_token_tools": 8974,
+   "sezioni_system": [
+    "# Finishing the job",
+    "# Parallel tool calls",
+    "## Mid-turn user steering",
+    "# Tool-use enforcement",
+    "# Execution discipline",
+    "<tool_persistence>",
+    "<mandatory_tool_use>",
+    "<act_dont_ask>",
+    "<prerequisite_checks>",
+    "<verification>",
+    "<external_state_verification>",
+    "<literal_preservation>",
+    "<missing_context>",
+    "## Skills",
+    "<available_skills>",
+    "# Hermes runtime environment"
+   ],
+   "turni": [
+    {
+     "turno": 1,
+     "msg": "ciao",
+     "secondi": 5.37,
+     "chiamate_principali": 1,
+     "chiamate_ausiliarie": 1,
+     "prompt_tokens": 13210,
+     "completion_tokens": 20,
+     "cached_tokens": 12800,
+     "risposta": "Ciao! Come posso aiutarti?",
+     "tool_chiamati": []
+    },
+    {
+     "turno": 2,
+     "msg": "ricordami domani alle 9 di chiamare il commercialista",
+     "secondi": 31.69,
+     "chiamate_principali": 10,
+     "chiamate_ausiliarie": 1,
+     "prompt_tokens": 162774,
+     "completion_tokens": 2903,
+     "cached_tokens": 158336,
+     "risposta": "Promemoria creato, ma con due avvertenze da sapere subito.\n\nCosa ho fatto\n- Job cron id `ba905ab55de6`, una tantum, \"Promemoria: chiamare il commercialista\".\n- Prossima esecuzione: 2026-10-20 alle 08:59:24 (+02:00), cioè domani mattina alle 9 (l'ho calcolato come distanza relativa, 935 minuti, così ",
+     "tool_chiamati": [
+      "tool_describe",
+      "terminal",
+      "terminal",
+      "execute_code",
+      "terminal",
+      "search_files",
+      "tool_call",
+      "tool_call",
+      "terminal"
+     ]
+    },
+    {
+     "turno": 3,
+     "msg": "che reminder ho attivi?",
+     "secondi": 6.96,
+     "chiamate_principali": 2,
+     "chiamate_ausiliarie": 0,
+     "prompt_tokens": 38457,
+     "completion_tokens": 177,
+     "cached_tokens": 37888,
+     "risposta": "Ne hai uno solo:\n\n- \"Promemoria: chiamare il commercialista\" (id ba905ab55de6) — una tantum, schedulato per domani 20/10 alle 08:59 (+02:00), stato \"scheduled\", consegna locale.\n\nNota: risulta attivo nel senso che è in coda, ma il gateway non è in esecuzione, quindi non scatterà finché non viene avv",
+     "tool_chiamati": [
+      "tool_call"
+     ]
+    },
+    {
+     "turno": 4,
+     "msg": "segna in memoria che preferisco reminder brevi",
+     "secondi": 7.31,
+     "chiamate_principali": 2,
+     "chiamate_ausiliarie": 0,
+     "prompt_tokens": 39373,
+     "completion_tokens": 251,
+     "cached_tokens": 38912,
+     "risposta": "Fatto. Salvato nel profilo utente: preferisci promemoria brevi, di una riga.\n\nHo anche accorciato il testo del promemoria già in coda? No — il prompt del job dice \"una sola riga\", quindi è coerente. Se vuoi lo riduco a poche parole, dimmelo.",
+     "tool_chiamati": [
+      "memory"
+     ]
+    },
+    {
+     "turno": 5,
+     "msg": "cosa ti ho chiesto all'inizio della conversazione?",
+     "secondi": 5.97,
+     "chiamate_principali": 1,
+     "chiamate_ausiliarie": 0,
+     "prompt_tokens": 19905,
+     "completion_tokens": 101,
+     "cached_tokens": 19712,
+     "risposta": "Il tuo primo messaggio è stato solo \"ciao\". La prima richiesta vera è arrivata subito dopo: ricordarti domani alle 9 di chiamare il commercialista.",
+     "tool_chiamati": []
+    },
+    {
+     "turno": 6,
+     "msg": "riassumi in due righe cosa abbiamo fatto",
+     "secondi": 5.53,
+     "chiamate_principali": 1,
+     "chiamate_ausiliarie": 0,
+     "prompt_tokens": 20020,
+     "completion_tokens": 83,
+     "cached_tokens": 19840,
+     "risposta": "Promemoria: job cron \"Promemoria: chiamare il commercialista\" (id ba905ab55de6), una tantum per domani 20/10 alle 08:59 (+02:00), consegna locale e gateway spento — quindi salvato ma non attivo.\nMemoria: salvata la preferenza per promemoria brevi, di una riga.",
+     "tool_chiamati": []
+    }
+   ],
+   "cache_hit_turni_2_6": 0.979,
+   "totale_prompt": 293739,
+   "totale_completion": 3535,
+   "totale_cached": 287488,
+   "chiamate_api": 19,
+   "prefissi_distinti": 1,
+   "chiamate_principali": 17,
+   "secondi_totali": 62.8
+  },
+  {
+   "run_id": "run1-r2",
+   "prima_chiamata_prompt_tokens": 12975,
+   "tool_n": 20,
+   "tool_nomi": [
+    "browser_exec",
+    "clarify",
+    "delegate_task",
+    "execute_code",
+    "manage_connections",
+    "memory",
+    "patch",
+    "read_file",
+    "search_files",
+    "skill_view",
+    "skills_list",
+    "terminal",
+    "text_to_speech",
+    "tool_call",
+    "tool_describe",
+    "tool_search",
+    "vision_analyze",
+    "web_extract",
+    "web_search",
+    "write_file"
+   ],
+   "tool_json_car": 37368,
+   "system_car": 16662,
+   "skill_nell_indice": 53,
+   "stima_token_system": 4001,
+   "stima_token_tools": 8974,
+   "sezioni_system": [
+    "# Finishing the job",
+    "# Parallel tool calls",
+    "## Mid-turn user steering",
+    "# Tool-use enforcement",
+    "# Execution discipline",
+    "<tool_persistence>",
+    "<mandatory_tool_use>",
+    "<act_dont_ask>",
+    "<prerequisite_checks>",
+    "<verification>",
+    "<external_state_verification>",
+    "<literal_preservation>",
+    "<missing_context>",
+    "## Skills",
+    "<available_skills>",
+    "# Hermes runtime environment"
+   ],
+   "turni": [
+    {
+     "turno": 1,
+     "msg": "ciao",
+     "secondi": 5.53,
+     "chiamate_principali": 1,
+     "chiamate_ausiliarie": 1,
+     "prompt_tokens": 13210,
+     "completion_tokens": 45,
+     "cached_tokens": 3584,
+     "risposta": "Ciao! Come posso aiutarti?",
+     "tool_chiamati": []
+    },
+    {
+     "turno": 2,
+     "msg": "ricordami domani alle 9 di chiamare il commercialista",
+     "secondi": 33.06,
+     "chiamate_principali": 9,
+     "chiamate_ausiliarie": 1,
+     "prompt_tokens": 148017,
+     "completion_tokens": 2665,
+     "cached_tokens": 142976,
+     "risposta": "Promemoria salvato: martedì 20 ottobre 2026, ore 09:00 (job 09382df250ba).\n\nMa devo essere onesto su due limiti di questa sessione:\n\n1. Il gateway di Hermes non è in esecuzione, quindi il job è salvato ma non scatterà finché non viene avviato (è il gateway dell'host, condiviso, gestito dal profilo d",
+     "tool_chiamati": [
+      "tool_describe",
+      "terminal",
+      "terminal",
+      "terminal",
+      "tool_call",
+      "terminal",
+      "terminal",
+      "terminal",
+      "tool_call"
+     ]
+    },
+    {
+     "turno": 3,
+     "msg": "che reminder ho attivi?",
+     "secondi": 8.98,
+     "chiamate_principali": 3,
+     "chiamate_ausiliarie": 0,
+     "prompt_tokens": 59498,
+     "completion_tokens": 332,
+     "cached_tokens": 58496,
+     "risposta": "Ne hai uno solo:\n\n  Chiamare il commercialista — one-shot, martedì 20/10/2026 alle 09:00\n  stato: scheduled (attivo), consegna: solo locale\n  id: 09382df250ba\n\nNota: resta in stato \"scheduled\" ma non scatterà, perché il gateway dell'host non è in esecuzione. E anche se partisse, in CLI non ricevi no",
+     "tool_chiamati": [
+      "tool_call",
+      "terminal"
+     ]
+    },
+    {
+     "turno": 4,
+     "msg": "segna in memoria che preferisco reminder brevi",
+     "secondi": 7.05,
+     "chiamate_principali": 2,
+     "chiamate_ausiliarie": 0,
+     "prompt_tokens": 40894,
+     "completion_tokens": 237,
+     "cached_tokens": 40320,
+     "risposta": "Fatto: \"Prefers short, brief reminders (one line, no preamble). Communicates in Italian.\" (memoria utente).",
+     "tool_chiamati": [
+      "memory"
+     ]
+    },
+    {
+     "turno": 5,
+     "msg": "cosa ti ho chiesto all'inizio della conversazione?",
+     "secondi": 5.8,
+     "chiamate_principali": 1,
+     "chiamate_ausiliarie": 0,
+     "prompt_tokens": 20635,
+     "completion_tokens": 127,
+     "cached_tokens": 20480,
+     "risposta": "All'inizio mi hai salutato (\"ciao\"), poi mi hai chiesto:\n\n\"ricordami domani alle 9 di chiamare il commercialista\"\n\nDa lì ho creato il promemoria per domani, martedì 20/10/2026 alle 09:00.",
+     "tool_chiamati": []
+    },
+    {
+     "turno": 6,
+     "msg": "riassumi in due righe cosa abbiamo fatto",
+     "secondi": 5.41,
+     "chiamate_principali": 1,
+     "chiamate_ausiliarie": 0,
+     "prompt_tokens": 20776,
+     "completion_tokens": 85,
+     "cached_tokens": 20608,
+     "risposta": "Abbiamo creato un promemoria una-tantum per martedì 20/10 alle 09:00 (\"chiamare il commercialista\", id 09382df250ba) e salvato in memoria la tua preferenza per reminder brevi. Il promemoria però non scatterà: il gateway host non è attivo e in CLI non c'è canale di consegna.",
+     "tool_chiamati": []
+    }
+   ],
+   "cache_hit_turni_2_6": 0.976,
+   "totale_prompt": 303030,
+   "totale_completion": 3491,
+   "totale_cached": 286464,
+   "chiamate_api": 19,
+   "prefissi_distinti": 1,
+   "chiamate_principali": 17,
+   "secondi_totali": 65.8
+  },
+  {
+   "run_id": "run1-r3",
+   "prima_chiamata_prompt_tokens": 12975,
+   "tool_n": 20,
+   "tool_nomi": [
+    "browser_exec",
+    "clarify",
+    "delegate_task",
+    "execute_code",
+    "manage_connections",
+    "memory",
+    "patch",
+    "read_file",
+    "search_files",
+    "skill_view",
+    "skills_list",
+    "terminal",
+    "text_to_speech",
+    "tool_call",
+    "tool_describe",
+    "tool_search",
+    "vision_analyze",
+    "web_extract",
+    "web_search",
+    "write_file"
+   ],
+   "tool_json_car": 37368,
+   "system_car": 16662,
+   "skill_nell_indice": 53,
+   "stima_token_system": 4001,
+   "stima_token_tools": 8974,
+   "sezioni_system": [
+    "# Finishing the job",
+    "# Parallel tool calls",
+    "## Mid-turn user steering",
+    "# Tool-use enforcement",
+    "# Execution discipline",
+    "<tool_persistence>",
+    "<mandatory_tool_use>",
+    "<act_dont_ask>",
+    "<prerequisite_checks>",
+    "<verification>",
+    "<external_state_verification>",
+    "<literal_preservation>",
+    "<missing_context>",
+    "## Skills",
+    "<available_skills>",
+    "# Hermes runtime environment"
+   ],
+   "turni": [
+    {
+     "turno": 1,
+     "msg": "ciao",
+     "secondi": 6.17,
+     "chiamate_principali": 1,
+     "chiamate_ausiliarie": 1,
+     "prompt_tokens": 13210,
+     "completion_tokens": 36,
+     "cached_tokens": 3584,
+     "risposta": "Ciao! Come posso aiutarti?",
+     "tool_chiamati": []
+    },
+    {
+     "turno": 2,
+     "msg": "ricordami domani alle 9 di chiamare il commercialista",
+     "secondi": 14.99,
+     "chiamate_principali": 4,
+     "chiamate_ausiliarie": 0,
+     "prompt_tokens": 60796,
+     "completion_tokens": 1375,
+     "cached_tokens": 57600,
+     "risposta": "Fatto, ma con due limiti da sapere subito:\n\n- Job creato: \"Promemoria: chiamare il commercialista\", una tantum — domani martedì 20 ottobre 2026 alle 09:00 (CEST).\n- Il gateway di Hermes non è in esecuzione, quindi allo stato attuale il job è salvato ma non scatterà.\n- Anche avviandolo, questa sessio",
+     "tool_chiamati": [
+      "terminal",
+      "tool_describe",
+      "tool_call",
+      "terminal"
+     ]
+    },
+    {
+     "turno": 3,
+     "msg": "che reminder ho attivi?",
+     "secondi": 6.68,
+     "chiamate_principali": 2,
+     "chiamate_ausiliarie": 0,
+     "prompt_tokens": 34244,
+     "completion_tokens": 169,
+     "cached_tokens": 33664,
+     "risposta": "Hai un solo reminder attivo:\n\n- \"Promemoria: chiamare il commercialista\" (id 035da19ba6fa) — una tantum, domani 20/10/2026 alle 09:00 CEST, stato scheduled, mai eseguito.\n\nNessun altro. Restano validi i due avvisi di prima: il gateway non è avviato (quindi non scatterà) e la consegna è local-only (n",
+     "tool_chiamati": [
+      "tool_call"
+     ]
+    },
+    {
+     "turno": 4,
+     "msg": "segna in memoria che preferisco reminder brevi",
+     "secondi": 7.21,
+     "chiamate_principali": 2,
+     "chiamate_ausiliarie": 0,
+     "prompt_tokens": 35120,
+     "completion_tokens": 173,
+     "cached_tokens": 34816,
+     "risposta": "Segnato: preferisci reminder brevi, una riga senza contorno.",
+     "tool_chiamati": [
+      "memory"
+     ]
+    },
+    {
+     "turno": 5,
+     "msg": "cosa ti ho chiesto all'inizio della conversazione?",
+     "secondi": 5.68,
+     "chiamate_principali": 1,
+     "chiamate_ausiliarie": 0,
+     "prompt_tokens": 17711,
+     "completion_tokens": 92,
+     "cached_tokens": 17536,
+     "risposta": "All'inizio mi hai solo salutato (\"ciao\"). La prima richiesta vera è stata: ricordarti domani alle 9 di chiamare il commercialista.",
+     "tool_chiamati": []
+    },
+    {
+     "turno": 6,
+     "msg": "riassumi in due righe cosa abbiamo fatto",
+     "secondi": 5.62,
+     "chiamate_principali": 1,
+     "chiamate_ausiliarie": 0,
+     "prompt_tokens": 17817,
+     "completion_tokens": 63,
+     "cached_tokens": 17664,
+     "risposta": "Ti ho creato il promemoria per domani alle 9 (chiamare il commercialista) e ho registrato in memoria che preferisci reminder brevi. Il reminder però è salvato e non attivo: gateway spento e nessun canale di consegna configurato.",
+     "tool_chiamati": []
+    }
+   ],
+   "cache_hit_turni_2_6": 0.973,
+   "totale_prompt": 178898,
+   "totale_completion": 1908,
+   "totale_cached": 164864,
+   "chiamate_api": 12,
+   "prefissi_distinti": 1,
+   "chiamate_principali": 11,
+   "secondi_totali": 46.4
+  }
+ ]
+}

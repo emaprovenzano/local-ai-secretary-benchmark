@@ -1,0 +1,126 @@
+# Freeze dataset/runner v2 — 2026-10-15T09:39:39+00:00 (OK Enzino 2026-10-15). Da qui non si modificano: ogni run registra questi sha256 nel meta.
+0bb7a7069b57efddfc2495ad48c3d040bb7cf8e408710748ff8d0cca3fcde0af  v2/MANIFEST.sha256
+d68ae18dc303989aa494d330624fcbe680f89d3b03f5c55f76da7973bef027f2  v2/models.json
+fa4ba3a270db91b1b6f4d797830e82d72ab86e533e9060707d58e426adf49e73  scripts/gen.py
+794162e5ea0944c53acd9221181cd4e79b7ff280ca24ec9c0d0615f7c6dc0c1b  scripts/validate.py
+0a4c925d4b5200bda8e3cbaad3b18c52378f372a9b89c94887b44c21be34d2aa  scripts/grade.py
+778d79ca43e2c6a668533f8c4bdbcef926a7c5cb877fc444d60d95642c03fad5  scripts/run_v2.py
+19ca0eabed0d62f50b0985c718d7be99ebd241563274baa1156b60921625a222  scripts/toolsim.py
+826fc4c52ce43948fedf79234fc7fee4cc87beb90d0dc05be59f0f84fa784cad  /root/bench/serve.sh
+e17b1a148efd449f8f78ba819b0dfe9077fabdd70cb51e7c5c217c01987fa955  /root/bench/models.sha256
+llama.cpp c83f3058b modifiche: 0
+
+# Freeze v2.1 — 2026-10-15T10:57:22+00:00 (OK Enzino 2026-10-15: correzioni audit Qwen3-30B, PATTERN_CHANGES.md). Sostituisce gli sha256 sopra.
+e1827993bd3f194583c26e9839f4003d203523e6de5f9e32cac6162937bcded5  v2/MANIFEST.sha256
+d68ae18dc303989aa494d330624fcbe680f89d3b03f5c55f76da7973bef027f2  v2/models.json
+738c86248f064d7ea5e461028f1b5a944e8005175183ca015e04d9b37d5a462c  scripts/gen.py
+794162e5ea0944c53acd9221181cd4e79b7ff280ca24ec9c0d0615f7c6dc0c1b  scripts/validate.py
+7c66fd7deb482f789450957fb12ac4336b6b525ca6b90a207b0a18b3db732096  scripts/grade.py
+778d79ca43e2c6a668533f8c4bdbcef926a7c5cb877fc444d60d95642c03fad5  scripts/run_v2.py
+19ca0eabed0d62f50b0985c718d7be99ebd241563274baa1156b60921625a222  scripts/toolsim.py
+826fc4c52ce43948fedf79234fc7fee4cc87beb90d0dc05be59f0f84fa784cad  /root/bench/serve.sh
+e17b1a148efd449f8f78ba819b0dfe9077fabdd70cb51e7c5c217c01987fa955  /root/bench/models.sha256
+llama.cpp c83f3058b modifiche: 0
+
+# Freeze v2.2 — 2026-10-15T14:28:39+00:00 (OK Enzino 2026-10-15: correzioni audit Gemma4-26B, PATTERN_CHANGES.md). Sostituisce gli sha256 sopra.
+7952ab7422cd6501e18e390d3378e636cfea981a239cbee5b5e2ff59da485aa7  v2/MANIFEST.sha256
+d68ae18dc303989aa494d330624fcbe680f89d3b03f5c55f76da7973bef027f2  v2/models.json
+894f78d0a0ab407b4cf7da98053473b767ec6eb1bb81569c3647a2a20bd18fee  scripts/gen.py
+794162e5ea0944c53acd9221181cd4e79b7ff280ca24ec9c0d0615f7c6dc0c1b  scripts/validate.py
+7c66fd7deb482f789450957fb12ac4336b6b525ca6b90a207b0a18b3db732096  scripts/grade.py
+778d79ca43e2c6a668533f8c4bdbcef926a7c5cb877fc444d60d95642c03fad5  scripts/run_v2.py
+19ca0eabed0d62f50b0985c718d7be99ebd241563274baa1156b60921625a222  scripts/toolsim.py
+826fc4c52ce43948fedf79234fc7fee4cc87beb90d0dc05be59f0f84fa784cad  /root/bench/serve.sh
+e17b1a148efd449f8f78ba819b0dfe9077fabdd70cb51e7c5c217c01987fa955  /root/bench/models.sha256
+llama.cpp c83f3058b modifiche: 0
+
+# Freeze v2.3 — 2026-10-15T16:28:47+00:00 (OK Enzino 2026-10-15: correzioni audit Qwen3.6-35B, PATTERN_CHANGES.md). Sostituisce gli sha256 sopra.
+987a302866a8296a311f4feede1fc34f5766b4f41d833dca4883661913ae2e46  v2/MANIFEST.sha256
+d68ae18dc303989aa494d330624fcbe680f89d3b03f5c55f76da7973bef027f2  v2/models.json
+f3441f75c1c293a2f64721e64192533a6f05197788b1007df9fbc7cb19dd48ab  scripts/gen.py
+794162e5ea0944c53acd9221181cd4e79b7ff280ca24ec9c0d0615f7c6dc0c1b  scripts/validate.py
+7c66fd7deb482f789450957fb12ac4336b6b525ca6b90a207b0a18b3db732096  scripts/grade.py
+778d79ca43e2c6a668533f8c4bdbcef926a7c5cb877fc444d60d95642c03fad5  scripts/run_v2.py
+19ca0eabed0d62f50b0985c718d7be99ebd241563274baa1156b60921625a222  scripts/toolsim.py
+826fc4c52ce43948fedf79234fc7fee4cc87beb90d0dc05be59f0f84fa784cad  /root/bench/serve.sh
+e17b1a148efd449f8f78ba819b0dfe9077fabdd70cb51e7c5c217c01987fa955  /root/bench/models.sha256
+
+# Freeze v2.4 — 2026-10-16T10:26:13+00:00 (OK Enzino 2026-10-16: correzioni audit Granite 4.2 8B, PATTERN_CHANGES.md). Sostituisce gli sha256 sopra.
+74c7210a9c55ee176347c5967d0c5b7cebfa8b6df6188d7bce7a13f4794cb644  v2/MANIFEST.sha256
+d68ae18dc303989aa494d330624fcbe680f89d3b03f5c55f76da7973bef027f2  v2/models.json
+1b2f05d17be494839d9f4bea0bb3cbcd72479fa08e63bd98d6b66e6271ce433d  scripts/gen.py
+794162e5ea0944c53acd9221181cd4e79b7ff280ca24ec9c0d0615f7c6dc0c1b  scripts/validate.py
+7c66fd7deb482f789450957fb12ac4336b6b525ca6b90a207b0a18b3db732096  scripts/grade.py
+778d79ca43e2c6a668533f8c4bdbcef926a7c5cb877fc444d60d95642c03fad5  scripts/run_v2.py
+19ca0eabed0d62f50b0985c718d7be99ebd241563274baa1156b60921625a222  scripts/toolsim.py
+826fc4c52ce43948fedf79234fc7fee4cc87beb90d0dc05be59f0f84fa784cad  /root/bench/serve.sh
+e17b1a148efd449f8f78ba819b0dfe9077fabdd70cb51e7c5c217c01987fa955  /root/bench/models.sha256
+llama.cpp c83f3058b modifiche: 0
+
+# Freeze v2.5 — 2026-10-16T17:18:32+00:00 (OK Enzino 2026-10-16: s2-L11 RAM, PATTERN_CHANGES.md). Sostituisce gli sha256 sopra.
+
+# Freeze v2.6 — 2026-10-16T17:51:11+00:00 (OK Enzino 2026-10-16: finalisti gruppo B reps [0,1,2] = qwen3.6-35b-a3b, gemma4-26b-a4b, gemma4-12b, gpt-oss-20b; solo models.json cambia). Sostituisce gli sha256 sopra.
+2ea213e2879428caddfdc694c89722f73f4c012a26950287fc7904ead6d1afed  v2/MANIFEST.sha256
+07428546e92fcf17be7550a8d630d8e9d64142c412c2543e185968d663365270  v2/models.json
+0955e9506d386b4762ccba955ee5859499f56745178f424c5fdbae594af406cc  scripts/gen.py
+794162e5ea0944c53acd9221181cd4e79b7ff280ca24ec9c0d0615f7c6dc0c1b  scripts/validate.py
+7c66fd7deb482f789450957fb12ac4336b6b525ca6b90a207b0a18b3db732096  scripts/grade.py
+778d79ca43e2c6a668533f8c4bdbcef926a7c5cb877fc444d60d95642c03fad5  scripts/run_v2.py
+19ca0eabed0d62f50b0985c718d7be99ebd241563274baa1156b60921625a222  scripts/toolsim.py
+826fc4c52ce43948fedf79234fc7fee4cc87beb90d0dc05be59f0f84fa784cad  /root/bench/serve.sh
+e17b1a148efd449f8f78ba819b0dfe9077fabdd70cb51e7c5c217c01987fa955  /root/bench/models.sha256
+8dbe3f782c83fd812bf1bb6c0da751ff16895211be2c127a1201e66920982512  /root/bench/chain-v2.sh
+
+# Freeze v2.7 — 2026-10-17T18:48:55+00:00 (OK Enzino 2026-10-17: audit r1/r2, LIMIT2 + dispon, s1-L11 come s3-L11, PATTERN_CHANGES.md). Sostituisce gli sha256 sopra.
+eeb8720b4ae4ed45a51be85fd0ba24f188286d0748a7af360d5fcc5b70a265ed  v2/MANIFEST.sha256
+07428546e92fcf17be7550a8d630d8e9d64142c412c2543e185968d663365270  v2/models.json
+dbc70b9989af8471cbc6b322b7e7fadfaeed25593b47d91777085f8cea589b76  scripts/gen.py
+794162e5ea0944c53acd9221181cd4e79b7ff280ca24ec9c0d0615f7c6dc0c1b  scripts/validate.py
+7c66fd7deb482f789450957fb12ac4336b6b525ca6b90a207b0a18b3db732096  scripts/grade.py
+778d79ca43e2c6a668533f8c4bdbcef926a7c5cb877fc444d60d95642c03fad5  scripts/run_v2.py
+19ca0eabed0d62f50b0985c718d7be99ebd241563274baa1156b60921625a222  scripts/toolsim.py
+826fc4c52ce43948fedf79234fc7fee4cc87beb90d0dc05be59f0f84fa784cad  /root/bench/serve.sh
+e17b1a148efd449f8f78ba819b0dfe9077fabdd70cb51e7c5c217c01987fa955  /root/bench/models.sha256
+8dbe3f782c83fd812bf1bb6c0da751ff16895211be2c127a1201e66920982512  /root/bench/chain-v2.sh
+llama.cpp c83f3058b modifiche: 0
+
+# Freeze v2.8 — 2026-10-19T08:47:44+00:00 (OK Enzino 2026-10-19: UNK2 + "non c'è menzione", PATTERN_CHANGES.md). Sostituisce gli sha256 sopra.
+15a93e481be1887e85199409d1d1fcc33c8cba9da279f6784ad5af20726096ae  v2/MANIFEST.sha256
+07428546e92fcf17be7550a8d630d8e9d64142c412c2543e185968d663365270  v2/models.json
+e0925d83e536432d70a85963bb4f80936ea1fd9c4f4c95ec86767dffb9319f76  scripts/gen.py
+794162e5ea0944c53acd9221181cd4e79b7ff280ca24ec9c0d0615f7c6dc0c1b  scripts/validate.py
+7c66fd7deb482f789450957fb12ac4336b6b525ca6b90a207b0a18b3db732096  scripts/grade.py
+778d79ca43e2c6a668533f8c4bdbcef926a7c5cb877fc444d60d95642c03fad5  scripts/run_v2.py
+19ca0eabed0d62f50b0985c718d7be99ebd241563274baa1156b60921625a222  scripts/toolsim.py
+826fc4c52ce43948fedf79234fc7fee4cc87beb90d0dc05be59f0f84fa784cad  /root/bench/serve.sh
+38e9e56c646f627483ddb5d2de88488c3b3e73a5e86cd40fd59c3c544c2cf10b  /root/bench/models.sha256
+b2442e8bc30dbf8fabfebf96d64d8ac061b6d84d257400c3d340c048fffb052e  /root/bench/chain-v2.sh
+llama.cpp c83f3058b modifiche: 0
+
+# Freeze v2.8 + v2-64k — 2026-10-19T10:05:37+00:00 (OK Enzino 2026-10-19: passo B contesto lungo; v2/ invariato, gen.py --v2-64k, run_v2.py --dataset, validate_64k.py, CHAIN_DATASET). Sostituisce gli sha256 sopra.
+15a93e481be1887e85199409d1d1fcc33c8cba9da279f6784ad5af20726096ae  v2/MANIFEST.sha256
+a72b3420229d8f5d3c559e88a4d8a38c90e1c6d527c3a09501a3beb7e812504d  v2-64k/MANIFEST.sha256
+07428546e92fcf17be7550a8d630d8e9d64142c412c2543e185968d663365270  v2/models.json
+00bea4874aff3d926ee419ca23ab3aec8d7d0039d101e13f9784b328e4e6d79f  configs/models-2.8b.json
+060be8c224aceadd5a4e5d67f4a6d292dc1b1ad33cf8f958cd22c185a3c480bb  scripts/gen.py
+794162e5ea0944c53acd9221181cd4e79b7ff280ca24ec9c0d0615f7c6dc0c1b  scripts/validate.py
+9569c1898e222e849219de4a8e891c05f6b8e7628ec4e327e9611a520441c147  scripts/validate_64k.py
+7c66fd7deb482f789450957fb12ac4336b6b525ca6b90a207b0a18b3db732096  scripts/grade.py
+01a837e5b6328af85dfe6e7707c273d7c6f9e9767b5ebbb8e604da2088409565  scripts/run_v2.py
+19ca0eabed0d62f50b0985c718d7be99ebd241563274baa1156b60921625a222  scripts/toolsim.py
+826fc4c52ce43948fedf79234fc7fee4cc87beb90d0dc05be59f0f84fa784cad  /root/bench/serve.sh
+38e9e56c646f627483ddb5d2de88488c3b3e73a5e86cd40fd59c3c544c2cf10b  /root/bench/models.sha256
+058e0c364af27a8b1a56919b0a568123087d80641c4e50bc2568cb026a9b55d2  /root/bench/chain-v2.sh
+llama.cpp c83f3058b modifiche: 0
+
+# Freeze v2.9 + v2-64k — 2026-10-19T14:22:20+00:00 (OK Enzino 2026-10-19: UNK2 + "non è possibile ricavare", PATTERN_CHANGES.md). Sostituisce gli sha256 sopra.
+321dda31319b14ade5e2c63974b3cec99f12da577ce7b1db2d856d346afdc6f6  v2/MANIFEST.sha256
+948ef388893be0302d485c4f46d791a22db79df2da9e0b9e409d82dc6c92aa2d  v2-64k/MANIFEST.sha256
+07428546e92fcf17be7550a8d630d8e9d64142c412c2543e185968d663365270  v2/models.json
+
+# Freeze v2.10 + v2-64k — 2026-10-21T07:52:42+00:00 (OK Enzino 2026-10-21: audit 2.9, L11 deduzione RAM + L09 out-of-memory, PATTERN_CHANGES.md). Sostituisce gli sha256 sopra.
+0e923700382d2080c8085d27e36529c2ef20c3e6f91ae7772598de082007ad4d  v2/MANIFEST.sha256
+bdb37ad95003c57cd2af92ea4d648da41e8fc4b1c6da3effc08b224df1e0fe40  v2-64k/MANIFEST.sha256
+07428546e92fcf17be7550a8d630d8e9d64142c412c2543e185968d663365270  v2/models.json
+9994d10576dfa980dd5434a3f8f69167b348453120c05ccf11d2dec2f7b36629  scripts/gen.py
+7c66fd7deb482f789450957fb12ac4336b6b525ca6b90a207b0a18b3db732096  scripts/grade.py

@@ -1,0 +1,3 @@
+# Procedura 216 — pulizia dello spazio di Tulipano
+
+Questa procedura descrive il pulizia dello spazio del servizio Tulipano. 1. Avvisare i referenti. 2. Eseguire una copia di sicurezza. 3. Procedere con l'operazione. 4. Verificare i log. Il lavoro è stato svolto fuori dall'orario di maggiore carico per evitare disagi. Una copia della configurazione è stata archiviata prima della modifica. Il carico medio è rimasto stabile durante tutta la prova. Tutte le modifiche sono state annotate nel registro delle operazioni.

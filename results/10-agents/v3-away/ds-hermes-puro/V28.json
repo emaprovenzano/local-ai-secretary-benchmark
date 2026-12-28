@@ -1,0 +1,56 @@
+{
+ "id": "V28",
+ "level": 4,
+ "points_max": 5,
+ "points": 5,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 30.4
+ },
+ "seconds": 30.4,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Nei log di lumen ci sono incidenti: collegali ai task che li affrontano.",
+   "risposta": "Ho letto `progetti/lumen/logs/infra.log` (230 righe, 9–11 ott) e l'ho incrociato con `next_steps.md`, `decision_log.md` e `git_log.txt`. Sette incidenti, quattro collegati a un task, tre scoperti.\n\nINCIDENTI CON TASK\n\n- Certificato TLS non rinnovabile (righe 20–27, 81–88, 196–203): 3 rinnovi falliti alle 06:00 del 9/10/11 ott, 404 su `/.well-known/acme-challenge/Zq3xV9`, scadenza 23 ott → 12 giorni residui.\n  Task: T-125 (location nginx per `/.well-known`), che sblocca T-120 (rinnovo cert, in Blocked). Riferimento: D-007.\n  Nota: la voce obbligatoria \"certificato TLS valido almeno 14 giorni\" è ancora `[x]` in `checklist-rilascio.md`, ma dalla regola 4 di `kb/checklist-rilascio.md` è già violata — va messa `[!]`.\n\n- OOM killer su Postgres ct-db (righe 70–76 e 183–189): processo postgres ucciso con SIGKILL, ~3,9 GB RSS, due volte (10 ott 03:12, 11 ott 02:47), ogni volta con errori `connection refused` sull'API per ~6 secondi.\n  Task: T-124 (limite memoria Postgres su ct-db). Concausa plausibile: le query lente qui sotto.\n\n- Query lente su `orders` (11 statement da 957 a 2243 ms, `WHERE customer_id = ... ORDER BY created_at DESC`, righe 15, 18, 43, 57, 90, 92, 110, 170, 176, 224, 225).\n  Task: T-121 (migrazione 007, indice composto su `orders(customer_id, created_at)`, in Doing).\n\n- Disco di ct-worker (righe 1, 21, 36, 49, 58, 82, 101, 112, 171, 197, 218, 226, 230): `/var/lib/docker` da 79% a 96%, WARN dal 9 ott 12:00, CRIT dall'11 ott, e alle 14:22 `failed to write layer: no space left on device`.\n  Task: T-123 (alert disco >90%), ma copre solo il rilevamento: al momento del log il disco è già pieno, serve anche la bonifica (nessun task la copre).\n\n- Timeout redis su export (riga 108): `job exp-0044 retry 1/3: redis timeout`, poi completato.\n  Task: T-118 (export CSV asincrono, in review PR #31), già mitigato dal commit `15b1275 fix: export worker retries on redis timeout`.\n\nINCIDENTI SENZA TASK\n\n- Backup notturno fallito il 10 ott (righe 63–66): `rsync: send_files failed ... /var/backups/lumen/base.tar Permission denied (13)`, `backup FAILED`. Il backup dell'11 ott è tornato verde, quindi è intermittente — e per questo più facile da dimenticare. Nessun T-xxx lo traccia.\n- Forza bruta SSH: 50 login falliti, 47 da `<REDACTED-IP-1>` il 10 ott 21:05–21:41 e 3 da `<REDACTED-IP-2>` l'11 ott 04:10. Nessun task; T-130 (rate limiting) riguarda le API pubbliche, non sshd.\n- `cleanup-tmp exceeded timeout 300s, killed` il 9 ott 15:00 (riga 42). Nessun task; possibile concausa della crescita disco su ct-worker, visto che la pulizia non completa.\n\nSe vuoi, aggiungo in `next_steps.md` due task in Proposte per backup e SSH, e segno la voce TLS come `[!]` in `checklist-rilascio.md`.",
+   "rc": 0,
+   "secondi": 30.43,
+   "stderr_tail": "\nsession_id: 20261020_084759_bcefe8\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-away-ds-hermes-puro-V28",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0,
+ "regrades": [
+  {
+   "date": "2026-10-20T08:12:30+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T09:55:55+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T10:45:32+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-21T07:09:28+0000",
+   "from": 5,
+   "to": 5
+  }
+ ]
+}

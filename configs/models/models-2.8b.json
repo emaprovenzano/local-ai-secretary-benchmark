@@ -1,0 +1,102 @@
+[
+ {
+  "label": "qwen3.6-35b-a3b-nothink",
+  "gguf": "Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf",
+  "sha256": "a832b9689925f1bd335bbe985cdfb06c36bf2cf268f4f8f6eceafa3ceb515617",
+  "server_args": [],
+  "sampling": {
+   "temperature": 0.7,
+   "top_p": 0.8,
+   "top_k": 20,
+   "min_p": 0.0,
+   "presence_penalty": 1.5,
+   "repeat_penalty": 1.0
+  },
+  "sampling_source": "https://huggingface.co/Qwen/Qwen3.6-35B-A3B (Instruct/non-thinking); verificato 2026-10-18",
+  "reasoning": "off",
+  "request_extra": {
+   "chat_template_kwargs": {
+    "enable_thinking": false
+   }
+  },
+  "reps": [
+   0
+  ],
+  "group": "2.8b"
+ },
+ {
+  "label": "qwen3.6-35b-a3b-rb1024",
+  "gguf": "Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf",
+  "sha256": "a832b9689925f1bd335bbe985cdfb06c36bf2cf268f4f8f6eceafa3ceb515617",
+  "server_args": [
+   "--reasoning-budget",
+   "1024"
+  ],
+  "sampling": {
+   "temperature": 1.0,
+   "top_p": 0.95,
+   "top_k": 20,
+   "min_p": 0.0,
+   "presence_penalty": 1.5,
+   "repeat_penalty": 1.0
+  },
+  "sampling_source": "https://huggingface.co/Qwen/Qwen3.6-35B-A3B (thinking, general tasks); verificato da Opus 2026-10-15",
+  "reasoning": "budget 1024",
+  "request_extra": {},
+  "reps": [
+   0
+  ],
+  "group": "2.8b"
+ },
+ {
+  "label": "qwen3.6-35b-a3b-rb2048",
+  "gguf": "Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf",
+  "sha256": "a832b9689925f1bd335bbe985cdfb06c36bf2cf268f4f8f6eceafa3ceb515617",
+  "server_args": [
+   "--reasoning-budget",
+   "2048"
+  ],
+  "sampling": {
+   "temperature": 1.0,
+   "top_p": 0.95,
+   "top_k": 20,
+   "min_p": 0.0,
+   "presence_penalty": 1.5,
+   "repeat_penalty": 1.0
+  },
+  "sampling_source": "https://huggingface.co/Qwen/Qwen3.6-35B-A3B (thinking, general tasks); verificato da Opus 2026-10-15",
+  "reasoning": "budget 2048",
+  "request_extra": {},
+  "reps": [
+   0
+  ],
+  "group": "2.8b"
+ },
+ {
+  "label": "minicpm-v4.7-35b-a3b",
+  "gguf": "MiniCPM-V-4_7-35B-A3B-IQ3_M.gguf",
+  "sha256": "eb388e89340364d211b1ab945af3a3030b972f9c2f088ad5e8d9675b95fd2352",
+  "server_args": [],
+  "sampling": {
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "top_k": 100,
+   "min_p": 0.0,
+   "presence_penalty": 0.0,
+   "repeat_penalty": 1.03
+  },
+  "sampling_source": "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B-gguf (Recommended Sampling Parameters, instruct mode); verificato 2026-10-19",
+  "reasoning": "off",
+  "request_extra": {
+   "chat_template_kwargs": {
+    "enable_thinking": false
+   }
+  },
+  "reps": [
+   0,
+   1,
+   2
+  ],
+  "group": "2.8b"
+ }
+]

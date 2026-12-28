@@ -1,0 +1,4 @@
+Qwen3.8-27B-UD-Q3_K_XL.gguf                Vulkan   thr=6 ngl=99 fa=0 ub=512 d=0 pp512      66.06 ± 0.18
+Qwen3.8-27B-UD-Q3_K_XL.gguf                Vulkan   thr=6 ngl=99 fa=0 ub=512 d=0 tg128       5.03 ± 0.31
+Qwen3.8-27B-UD-Q3_K_XL.gguf                Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 pp512      66.35 ± 0.21
+Qwen3.8-27B-UD-Q3_K_XL.gguf                Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 tg128       4.86 ± 0.43

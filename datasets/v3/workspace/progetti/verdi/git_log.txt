@@ -1,0 +1,25 @@
+386db6b 2026-11-04 marta fix: booking confirmation uses guest timezone
+fa31987 2026-11-04 luca docs: update next_steps
+ae4ca69 2026-11-03 marta feat: booking status endpoint
+c7b59df 2026-11-03 luca test: add push worker tests
+5475b32 2026-11-02 marta fix: push worker retries on redis timeout
+a68370a 2026-11-02 luca refactor: move sms sender to legacy module
+ce52359 2026-10-30 marta feat: push notifications via worker queue
+21dfcef 2026-10-29 luca docs: add D-009 push replaces sms
+bba9f14 2026-10-28 marta feat: booking cancellation with refund window
+2cc18f0 2026-10-27 luca test: overlapping booking edge cases
+ee2f4ea 2026-10-24 marta chore: update dependencies
+4dd17b2 2026-10-22 luca fix: nginx upstream timeout on proxy01
+5c081d0 2026-10-20 marta ci: add lint step
+66468a4 2026-10-20 luca chore: pin redis client version
+43f2b41 2026-10-19 marta feat: room availability endpoint
+3f07e38 2026-10-16 luca fix: booking overlap check inside transaction
+170c03c 2026-10-14 marta feat: booking list pagination
+781a14e 2026-10-12 luca feat: certbot dns-01 on proxy01
+aa0751e 2026-10-08 marta fix: refresh token rotation race
+de3a1c8 2026-10-05 luca feat: booking guest notes field
+1259211 2026-09-30 marta chore: set timezone to UTC
+56c82b5 2026-09-24 luca feat: booking creation endpoint
+f08cdd3 2026-09-18 marta feat: sms confirmation sender
+7bcac97 2026-09-10 luca feat: jwt authentication
+074b452 2026-09-02 marta feat: booking schema and migrations

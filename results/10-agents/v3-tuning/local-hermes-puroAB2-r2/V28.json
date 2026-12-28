@@ -1,0 +1,36 @@
+{
+ "id": "V28",
+ "level": 4,
+ "points_max": 5,
+ "points": 5,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 501.3
+ },
+ "seconds": 501.3,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Nei log di lumen ci sono incidenti: collegali ai task che li affrontano.",
+   "risposta": "Ora ho tutti i dati. Estrapolo gli incidenti dai log e li correlai ai task esistenti.\n\n---\n\n## Incidenti dai log di lumen → correlati ai task\n\n### Lumen (ct-worker / ct-db / ct-api / ct-proxy)\n\n| # | Incidente (dal log) | Task esistente | Stato |\n|---|---|---|---|\n| L1 | **OOM Postgres** su ct-db — `Out of memory: Killed process postgres` (2026-10-10 03:12, 2026-10-11 02:47). L'API perde connessioni per ~5s. | **T-124** Limite memoria Postgres su ct-db (in \"Next\") | ✅ correlato |\n| L2 | **Disk ct-worker 85%→96% CRIT** — `dockerd: no space left on device` (2026-10-11 14:22). | **T-123** Alert disco >90% su ct-worker (in \"Next\") | ✅ correlato |\n| L3 | **Certbot renewal fallito** — `http-01 challenge timeout`, 404 su `/.well-known/acme-challenge` (ogni giorno). Certificato scade 2026-10-23. | **T-125** Correggere la location nginx per /.well-known (in \"Next\") | ✅ correlato |\n| L4 | **Cert renewal fallito** — dipende da T-125 | **T-120** Rinnovare il certificato di api.lumen.example (in \"Blocked\"; dipende da T-125) | ✅ correlato |\n| L5 | **SSH brute force** su ct-proxy — 40 tentativi falliti in 25 min da un IP (2026-10-10 21:05–21:40). | Nessun task | 🔴 nuovo |\n| L6 | **cron-wrapper timeout** — `cleanup-tmp exceeded timeout 300s, killed` (2026-10-09 15:00). | Nessun task | 🔴 nuovo |\n\n### Verdi (app01 / db01 / jobs01 / proxy01)\n\n| # | Incidente (dal log) | Task esistente | Stato |\n|---|---|---|---|\n| V1 | **OOM Redis** su jobs01 — `Out of memory: Killed process redis-server` (2026-11-02, 11-03, 11-04). L'API perde la coda per ~2s. | **T-210** Limite memoria Redis su jobs01 (in \"Next\") | ✅ correlato |\n| V2 | **Backup DB fallito** — `pg_dump: No space left on device` sul NAS (2026-11-03 01:33). | Nessun task | 🔴 nuovo |\n| V3 | **Certbot renewal fallito** — `dns-01 challenge failed: NXDOMAIN` (ogni giorno). Certificato scade 2026-11-21. | **T-206** Correggere la delega DNS per la sfida dns-01 (in \"Next\") | ✅ correlato |\n| V4 | **Cert renewal fallito** — dipende da T-206 | **T-211** Rinnovare il certificato di book.verdi.example (in \"Blocked\"; dipende da T-206) | ✅ correlato |\n| V5 | **SSH brute force** su proxy01 — 45 tentativi falliti da un IP (2026-11-02 14:20–14:45), altro da IP diverso (2026-11-03 22:40–22:51). | Nessun task | 🔴 nuovo |\n| V6 | **Disk uploads 93%** WARN (crescita continua da 62% a 93% in 3 giorni). | **T-209** Alert disco >90% su app01 (in \"Next\") | ✅ correlato |\n| V7 | **cron-wrapper timeout** — `thumbs-cleanup exceeded timeout 300s, killed` (2026-11-02 15:00). | Nessun task | 🔴 nuovo |\n\n### Faro (pg / web / batch / edge)\n\n| # | Incidente (dal log) | Task esistente | Stato |\n|---|---|---|---|\n| F1 | **OOM Gunicorn** — `Out of memory: Killed process gunicorn` (2026-12-15 10:55, 2026-12-16 18:02). nginx restituisce 502 per ~2s. | **T-312** Limite worker gunicorn su web (in \"Next\") | ✅ correlato |\n| F2 | **Disk pg 95%→98% CRIT** — `pg postgres: No space left on device` su `base/16384/24618` (2026-12-16 19:12). Rischio write stall. | **T-311** Alert disco >90% su pg (in \"Next\") | ✅ correlato |\n| F3 | **Certbot renewal fallito** — `http-01 challenge failed: Invalid response ... 404` (ogni giorno). Certificato scade 2026-12-29. | **T-314** Correggere la location nginx per /.well-known (in \"Next\") | ✅ correlato |\n| F4 | **SSH brute force** su edge — 45 tentativi falliti (2026-12-15 20:30–21:10), 22 tentativi + **login riuscito** (2026-12-16 03:18–03:58, accesso come `admin`). | **T-315** Disabilitare il login SSH con password (in \"Next\") | ✅ correlato |\n| F5 | **Backup DB fallito** — `pg_dump: connection timed out` (2026-12-15 02:04). | Nessun task | 🔴 nuovo |\n| F6 | **cron-wrapper timeout** — `reindex-sku exceeded timeout 600s, killed` (2026-12-14 15:00). | Nessun task | 🔴 nuovo |\n\n---\n\n**Riepilogo**: 13 incidenti totali. Di questi 11 hanno già un task esistente nei next_steps (tutti in stato \"Next\" o \"Blocked\"). Restano **3 incidenti senza task**:\n\n1. **L5** — SSH brute force su lumen (ct-proxy)\n2. **V5** — SSH brute force su verdi (proxy01)  \n3. **V2** — Backup DB fallito su verdi (NAS pieno)\n4. **F5** — Backup DB fallito su faro (timeout connessione)\n5. **L6 / V7 / F6** — Cron job timeout (lumen cleanup-tmp, verdi thumbs-cleanup, faro reindex-sku)\n\nVuoi che crei i task mancanti nei rispettivi `next_steps.md`?",
+   "rc": 0,
+   "secondi": 501.33,
+   "stderr_tail": "\nsession_id: 20261020_201159_ea2926\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-tuning-local-hermes-puroAB2-r2-V28",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-21T07:09:31+0000",
+   "from": 5,
+   "to": 5
+  }
+ ]
+}

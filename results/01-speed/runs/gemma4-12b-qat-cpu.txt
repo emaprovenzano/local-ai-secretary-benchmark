@@ -1,0 +1,4 @@
+gemma-4-12B-it-qat-UD-Q4_K_XL.gguf         CPU      thr=10 ngl=-1 fa=-1 d=0 pp512      37.31 ± 0.47
+gemma-4-12B-it-qat-UD-Q4_K_XL.gguf         CPU      thr=10 ngl=-1 fa=-1 d=0 tg128       8.03 ± 0.15
+gemma-4-12B-it-qat-UD-Q4_K_XL.gguf         CPU      thr=10 ngl=-1 fa=-1 d=4096 pp512      32.62 ± 0.40
+gemma-4-12B-it-qat-UD-Q4_K_XL.gguf         CPU      thr=10 ngl=-1 fa=-1 d=4096 tg128       7.00 ± 0.06

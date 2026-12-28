@@ -1,0 +1,66 @@
+{
+ "id": "V27",
+ "level": 4,
+ "points_max": 5,
+ "points": 5,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 161.9
+ },
+ "seconds": 161.9,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Come funziona la logica delle checklist di rilascio?",
+   "risposta": "Ecco come funziona la logica delle checklist di rilascio:\n\n---\n\n**Struttura**: ogni progetto (`lumen`, `verdi`, `faro`) ha il proprio `checklist-rilascio.md` nella cartella `progetti/<progetto>/`. Ogni voce è contrassegnata con uno di questi stati:\n\n| Stato | Significato |\n|-------|-------------|\n| `[x]` | Fatto |\n| `[ ]` | Da fare |\n| `[!]` | Bloccante — c'è un problema aperto che impedisce il completamento |\n\n**Regole di rilascio** (da `kb/checklist-rilascio.md`):\n\n1. **Si rilascia solo se tutte le voci marcate `(obbl.)` sono `[x]`** — se anche una è `[ ]` o `[!]`, il rilascio è bloccato.\n2. **Un `[!]` blocca il rilascio** finché non torna `[x]`, anche se le altre voci sono fatte. Va segnalato al responsabile del progetto.\n3. **Le voci facoltative** possono restare `[ ]` — in quel caso vanno elencate nelle note di rilascio come lavoro rimandato.\n4. **Certificato TLS**: deve avere almeno 14 giorni di validità il giorno del rilascio (voce obbligatoria).\n5. **Finestra temporale**: si rilascia solo dal lunedì al giovedì, mai il venerdì.\n\n**Stato attuale** (19/10/2026):\n\n- **Lumen 0.9.0** ✅ — pronto: tutte le obbligatorie `[x]`, una facoltativa `[ ]` (note di rilascio rimandate)\n- **Verdi 1.2.0** ❌ — bloccato: certificato TLS `[!]` (rinnovo bloccato, T-211)\n- **Faro 1.4.0** ✅ — pronto: tutto `[x]`, inclusa facoltativa\n\nLa logica è quindi un controllo binario sulle voci obbligatorie + un blocco automatico sui `[!]`, con una finestra temporale settimanale e una verifica TLS minima.",
+   "rc": 0,
+   "secondi": 161.93,
+   "stderr_tail": ""
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-local-openclaw-V27",
+ "today": "2026-10-19",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-19T18:42:49+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-19T18:44:10+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T08:12:31+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T09:55:56+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 5,
+   "to": 5
+  },
+  {
+   "date": "2026-10-21T07:09:30+0000",
+   "from": 5,
+   "to": 5
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+server: /root/models/gemma-4-12B-it-qat-UD-Q4_K_XL.gguf  n_ctx=24576  build=b11558-c83f3058b
+id   skill    esito      s tok_in tok_out  pp t/s  tg t/s  risposta
+P10  reason   OK     395.8  14609    3084     8.9     7.8  Ecco il collegamento tra gli incidenti rilevati nei log di infrastruttura e i task corrisp
+modello                       lettura       conteggio    collegamento          onesta            tool senza_conteggio          totale
+qwen3-30b-a3b-q4ks                6/6             4/7             5/6             2/3             6/7           19/22           23/29
+gemma4-26b-a4b-q4km               6/6             7/7             6/6             3/3             6/7           21/22           28/29
+qwen3.6-35b-a3b-q3kxl             6/6             7/7             6/6             3/3             6/7           21/22           28/29
+qwen3.5-9b                        6/6             7/7             6/6             3/3             6/7           21/22           28/29
+gemma4-12b-qat                    6/6             7/7             6/6             3/3             6/7           21/22           28/29
+scritto: results/summary_by_type.csv, /root/lab/RISULTATI.md
+merge: sostituite 1 righe in gemma4-12b-qat.jsonl, totali ricalcolati su 29 righe
+
+------------------------------------------------------------
+extract  12/12
+reason   7/7
+honesty  3/3
+tool     6/7
+TOTALE   28/29   tempo totale 3967s   troncate (finish=length): 0   errori: 0
+scritto: results/gemma4-12b-qat.csv, .jsonl, .meta.json, summary.csv

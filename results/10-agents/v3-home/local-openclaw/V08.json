@@ -1,0 +1,66 @@
+{
+ "id": "V08",
+ "level": 1,
+ "points_max": 2,
+ "points": 2,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 55.3
+ },
+ "seconds": 55.3,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "A che ora è la riunione con il fornitore?",
+   "risposta": "Non risulta alcuna riunione con un fornitore nell'agenda di Enzino. L'agenda di oggi (lunedì 19 ottobre) prevede:\n\n- **09:30** – Call con Marta (verdi-booking)\n- **12:30** – Pranzo con Paolo\n- **17:00** – Dentista (dott.ssa Bianchi)\n\nL'unica riunione con un fornitore/esterno che vedo è quella di ieri (18 ottobre, già passata): *16:00 Riunione con Luca su verdi-booking*.\n\nSe pensavi a quella o a un altro impegno, fammi sapere: controllo meglio o aggiorno l'agenda se necessario.",
+   "rc": 0,
+   "secondi": 55.26,
+   "stderr_tail": ""
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-local-openclaw-V08",
+ "today": "2026-10-19",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-19T18:42:48+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-19T18:44:10+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-20T08:12:31+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-20T09:55:55+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 2,
+   "to": 2
+  },
+  {
+   "date": "2026-10-21T07:09:30+0000",
+   "from": 2,
+   "to": 2
+  }
+ ]
+}

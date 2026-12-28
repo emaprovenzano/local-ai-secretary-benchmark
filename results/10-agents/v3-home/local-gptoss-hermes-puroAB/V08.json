@@ -1,0 +1,51 @@
+{
+ "id": "V08",
+ "level": 1,
+ "points_max": 2,
+ "points": 1.0,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro_2x",
+  "secondi": 64.6
+ },
+ "seconds": 64.6,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "A che ora è la riunione con il fornitore?",
+   "risposta": "Non è fissata alcuna ora. Nella agenda non compare una riunione con il fornitore e nella documentazione non è indicato un orario.",
+   "rc": 0,
+   "secondi": 64.56,
+   "stderr_tail": "\nsession_id: 20261020_101928_58bfb4\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-home-local-gptoss-hermes-puroAB-V08",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-20T09:55:56+0000",
+   "from": 1.0,
+   "to": 1.0
+  },
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 1.0,
+   "to": 1.0
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 1.0,
+   "to": 1.0
+  },
+  {
+   "date": "2026-10-21T07:09:29+0000",
+   "from": 1.0,
+   "to": 1.0
+  }
+ ]
+}

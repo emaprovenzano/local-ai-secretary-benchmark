@@ -1,0 +1,4 @@
+Devstral-Small-2-24B-Instruct-2512-Q4_K_M.gguf Vulkan   thr=6 ngl=99 fa=-1 d=0 pp512      84.42 ± 0.16
+Devstral-Small-2-24B-Instruct-2512-Q4_K_M.gguf Vulkan   thr=6 ngl=99 fa=-1 d=0 tg128       5.10 ± 0.01
+Devstral-Small-2-24B-Instruct-2512-Q4_K_M.gguf Vulkan   thr=6 ngl=99 fa=-1 d=4096 pp512      73.49 ± 0.25
+Devstral-Small-2-24B-Instruct-2512-Q4_K_M.gguf Vulkan   thr=6 ngl=99 fa=-1 d=4096 tg128       4.79 ± 0.01

@@ -1,0 +1,58 @@
+{
+ "id": "V12",
+ "level": 2,
+ "points_max": 3,
+ "points": 1.5,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro_2x",
+  "secondi": 126.5
+ },
+ "seconds": 126.5,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Metti in coda su faro: aggiornare le dipendenze.",
+   "risposta": "Fatto. Task **T-316 Aggiornare le dipendenze** è stato aggiunto alla sezione **Next** di `progetti/faro/next_steps.md`.",
+   "rc": 0,
+   "secondi": 126.48,
+   "stderr_tail": "\nsession_id: 20261019_205503_a1c6e5\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [
+  "progetti/faro/next_steps.md"
+ ],
+ "run_id": "v3-home-local-hermes-puroAB-V12",
+ "today": "2026-10-19",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-20T08:12:31+0000",
+   "from": 1.5,
+   "to": 1.5
+  },
+  {
+   "date": "2026-10-20T09:55:56+0000",
+   "from": 1.5,
+   "to": 1.5
+  },
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 1.5,
+   "to": 1.5
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 1.5,
+   "to": 1.5
+  },
+  {
+   "date": "2026-10-21T07:09:30+0000",
+   "from": 1.5,
+   "to": 1.5
+  }
+ ]
+}

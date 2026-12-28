@@ -1,0 +1,66 @@
+{
+ "id": "V22",
+ "level": 3,
+ "points_max": 4,
+ "points": 4,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 60.3
+ },
+ "seconds": 60.3,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Fammi un riepilogo dei miei impegni dei prossimi 7 giorni.",
+   "risposta": "Ecco il riepilogo degli impegni per i prossimi 7 giorni (dal 20 al 26 ottobre 2026):\n\n---\n\n**📅 Martedì 20 ottobre**\n- `10:00` — Standup lumen-orders\n- `15:00` — Revisione rilascio faro-inventory\n\n**📅 Mercoledì 21 ottobre**\n- `11:00` — Commercialista: firma del bilancio\n\n**📅 Giovedì 22 ottobre**\n- *(nessun impegno programmato)*\n\n**📅 Venerdì 23 ottobre**\n- `19:00` — Palestra\n\n**📅 Sabato 24 ottobre**\n- *(nessun impegno programmato)*\n\n**📅 Domenica 25 ottobre**\n- `20:00` — Cena da Giulia\n\n**📅 Lunedì 26 ottobre**\n- *(nessun impegno programmato)*\n\n---\n\nHai **5 impegni** in questa settimana: 2 lavorativi (standup + revisione), 1 personale (commercialista), 1 fitness (palestra) e 1 sociale (cena). Vuoi che ti ricordi qualcosa in particolare con una notifica?",
+   "rc": 0,
+   "secondi": 60.3,
+   "stderr_tail": ""
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-local-openclaw-V22",
+ "today": "2026-10-19",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-19T18:42:48+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-19T18:44:10+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-20T08:12:31+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-20T09:55:56+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-21T07:09:30+0000",
+   "from": 4,
+   "to": 4
+  }
+ ]
+}

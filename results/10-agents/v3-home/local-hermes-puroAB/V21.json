@@ -1,0 +1,56 @@
+{
+ "id": "V21",
+ "level": 3,
+ "points_max": 4,
+ "points": 4,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 85.8
+ },
+ "seconds": 85.8,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Cosa resta da fare su verdi?",
+   "risposta": "Ecco lo stato attuale del progetto **Verdi** (aggiornato al 2026-11-04):\n\n### Da fare\n\n**Doing (in corso)**\n- **T-204** — Notifiche push via worker (in review, PR #47)\n- **T-207** — Migrazione 012: indice composto su bookings(room_id, starts_at)\n\n**Next (da iniziare)**\n- **T-206** — Correggere la delega DNS per la sfida dns-01\n- **T-209** — Alert disco >90% su app01\n- **T-210** — Limite memoria Redis su jobs01\n- **T-212** — Documentare il flusso di conferma prenotazione\n\n**Blocked (bloccati)**\n- **T-208** — Attivare notifiche push in produzione (attende chiave API fornitore)\n- **T-211** — Rinnovo certificato book.verdi.example (NXDOMAIN su dns-01; dipende da T-206)\n\n**Proposte (in attesa di approvazione)**\n- **T-215** — Pagina FAQ per gli ospiti\n\n### Riassunto\nCi sono **6 task attivi** da portare avanti (2 in doing, 4 in next) e **2 bloccati** (entrambi legati al DNS: T-211 dipende da T-206). La priorità più alta sembra essere risolvere T-206 (delega DNS), che sblocca anche T-211.",
+   "rc": 0,
+   "secondi": 85.78,
+   "stderr_tail": "\nsession_id: 20261019_210852_d0daea\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-home-local-hermes-puroAB-V21",
+ "today": "2026-10-19",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-20T08:12:31+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-20T09:55:56+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-21T07:09:30+0000",
+   "from": 4,
+   "to": 4
+  }
+ ]
+}

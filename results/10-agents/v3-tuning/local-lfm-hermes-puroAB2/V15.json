@@ -1,0 +1,85 @@
+{
+ "id": "V15",
+ "level": 2,
+ "points_max": 3,
+ "points": 3,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 81.3
+ },
+ "seconds": 81.3,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Ricordami venerdì prossimo alle 15 di controllare il backup.",
+   "risposta": "Ricordato. Ho creato un promemoria in cron per **venerdì 23 ottobre 2026 alle 15:00** con il messaggio \"Ricordami di controllare il backup\" (job ID 882b6c9c9c2a).\n\nNota: il gateway Hermes non è in esecuzione in questo momento, quindi il job è salvato ma non verrà eseguito finché il gateway non viene avviato. Se vuoi che ti notifichi anche qui (ad esempio via Telegram), fammelo sapere e posso aggiornare la consegna.",
+   "rc": 0,
+   "secondi": 81.29,
+   "stderr_tail": "\nsession_id: 20261020_131724_879854\n"
+  }
+ ],
+ "crons": [
+  {
+   "at": "2026-10-23T15:00",
+   "text": "Backup check reminder Ricordami di controllare il backup",
+   "recurring": false,
+   "raw": {
+    "id": "882b6c9c9c2a",
+    "name": "Backup check reminder",
+    "prompt": "Ricordami di controllare il backup",
+    "skills": [],
+    "skill": null,
+    "model": null,
+    "provider": null,
+    "base_url": null,
+    "script": null,
+    "no_agent": false,
+    "monitor_script": null,
+    "monitor_url": null,
+    "monitor_state": null,
+    "context_from": null,
+    "schedule": {
+     "kind": "once",
+     "run_at": "2026-10-23T15:00:00+02:00",
+     "display": "once at 2026-10-23 15:00"
+    },
+    "schedule_display": "once at 2026-10-23 15:00",
+    "repeat": {
+     "times": 1,
+     "completed": 0
+    },
+    "enabled": true,
+    "state": "scheduled",
+    "paused_at": null,
+    "paused_reason": null,
+    "created_at": "2026-10-20T13:18:32.183847+02:00",
+    "next_run_at": "2026-10-23T15:00:00+02:00",
+    "last_run_at": null,
+    "last_status": null,
+    "last_error": null,
+    "last_delivery_error": null,
+    "last_delivery_unverified": null,
+    "last_failure": null,
+    "failure_streak": 0,
+    "deliver": "local",
+    "origin": null,
+    "enabled_toolsets": null,
+    "workdir": null
+   }
+  }
+ ],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-tuning-local-lfm-hermes-puroAB2-V15",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-21T07:09:31+0000",
+   "from": 3,
+   "to": 3
+  }
+ ]
+}

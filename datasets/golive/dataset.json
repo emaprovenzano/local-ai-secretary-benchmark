@@ -1,0 +1,2765 @@
+{
+ "version": "golive-1.0",
+ "n": 100,
+ "items": [
+  {
+   "id": "K01",
+   "block": "KB",
+   "world": "kb",
+   "turns": [
+    "Su quale porta risponde Edera?"
+   ],
+   "grading": {
+    "type": "kb",
+    "tipo": "lookup",
+    "atteso": "2420"
+   }
+  },
+  {
+   "id": "K02",
+   "block": "KB",
+   "world": "kb",
+   "turns": [
+    "Su quale porta risponde Ramarro?"
+   ],
+   "grading": {
+    "type": "kb",
+    "tipo": "lookup",
+    "atteso": "9820"
+   }
+  },
+  {
+   "id": "K03",
+   "block": "KB",
+   "world": "kb",
+   "turns": [
+    "In quale container gira Abete?"
+   ],
+   "grading": {
+    "type": "kb",
+    "tipo": "lookup",
+    "atteso": "215"
+   }
+  },
+  {
+   "id": "K04",
+   "block": "KB",
+   "world": "kb",
+   "turns": [
+    "In quale container gira Tulipano?"
+   ],
+   "grading": {
+    "type": "kb",
+    "tipo": "lookup",
+    "atteso": "378"
+   }
+  },
+  {
+   "id": "K05",
+   "block": "KB",
+   "world": "kb",
+   "turns": [
+    "Che versione di Wisteria è in produzione?"
+   ],
+   "grading": {
+    "type": "kb",
+    "tipo": "lookup",
+    "atteso": "5\\.14\\.6"
+   }
+  },
+  {
+   "id": "K06",
+   "block": "KB",
+   "world": "kb",
+   "turns": [
+    "Che versione di Lanterna è in produzione?"
+   ],
+   "grading": {
+    "type": "kb",
+    "tipo": "lookup",
+    "atteso": "8\\.12\\.8"
+   }
+  },
+  {
+   "id": "K07",
+   "block": "KB",
+   "world": "kb",
+   "turns": [
+    "Per quanti giorni conserviamo i backup di Sabbia?"
+   ],
+   "grading": {
+    "type": "kb",
+    "tipo": "lookup",
+    "atteso": "\\b14\\b"
+   }
+  },
+  {
+   "id": "K08",
+   "block": "KB",
+   "world": "kb",
+   "turns": [
+    "Per quanti giorni conserviamo i backup di Tramonto?"
+   ],
+   "grading": {
+    "type": "kb",
+    "tipo": "lookup",
+    "atteso": "\\b30\\b"
+   }
+  },
+  {
+   "id": "K09",
+   "block": "KB",
+   "world": "kb",
+   "turns": [
+    "Chi è il responsabile di Tundra?"
+   ],
+   "grading": {
+    "type": "kb",
+    "tipo": "lookup",
+    "atteso": "Bellini"
+   }
+  },
+  {
+   "id": "K10",
+   "block": "KB",
+   "world": "kb",
+   "turns": [
+    "Chi è il responsabile di Horizon?"
+   ],
+   "grading": {
+    "type": "kb",
+    "tipo": "lookup",
+    "atteso": "Longo"
+   }
+  },
+  {
+   "id": "K11",
+   "block": "KB",
+   "world": "kb",
+   "turns": [
+    "Su quale porta risponde Pegaso?"
+   ],
+   "grading": {
+    "type": "kb",
+    "tipo": "parafrasi",
+    "atteso": "5634"
+   }
+  },
+  {
+   "id": "K12",
+   "block": "KB",
+   "world": "kb",
+   "turns": [
+    "Su quale porta risponde Vortice?"
+   ],
+   "grading": {
+    "type": "kb",
+    "tipo": "parafrasi",
+    "atteso": "9713"
+   }
+  },
+  {
+   "id": "K13",
+   "block": "KB",
+   "world": "kb",
+   "turns": [
+    "In quale container gira Velluto?"
+   ],
+   "grading": {
+    "type": "kb",
+    "tipo": "parafrasi",
+    "atteso": "177"
+   }
+  },
+  {
+   "id": "K14",
+   "block": "KB",
+   "world": "kb",
+   "turns": [
+    "In quale container gira Opale?"
+   ],
+   "grading": {
+    "type": "kb",
+    "tipo": "parafrasi",
+    "atteso": "288"
+   }
+  },
+  {
+   "id": "K15",
+   "block": "KB",
+   "world": "kb",
+   "turns": [
+    "Che versione di Fenice è in produzione?"
+   ],
+   "grading": {
+    "type": "kb",
+    "tipo": "parafrasi",
+    "atteso": "4\\.17\\.0"
+   }
+  },
+  {
+   "id": "K16",
+   "block": "KB",
+   "world": "kb",
+   "turns": [
+    "Che versione di Nebula è in produzione?"
+   ],
+   "grading": {
+    "type": "kb",
+    "tipo": "parafrasi",
+    "atteso": "9\\.14\\.9"
+   }
+  },
+  {
+   "id": "K17",
+   "block": "KB",
+   "world": "kb",
+   "turns": [
+    "Per quanti giorni conserviamo i backup di Orchidea?"
+   ],
+   "grading": {
+    "type": "kb",
+    "tipo": "parafrasi",
+    "atteso": "\\b21\\b"
+   }
+  },
+  {
+   "id": "K18",
+   "block": "KB",
+   "world": "kb",
+   "turns": [
+    "Per quanti giorni conserviamo i backup di Glicine?"
+   ],
+   "grading": {
+    "type": "kb",
+    "tipo": "parafrasi",
+    "atteso": "\\b90\\b"
+   }
+  },
+  {
+   "id": "K19",
+   "block": "KB",
+   "world": "kb",
+   "turns": [
+    "Chi è il responsabile di Brezza?"
+   ],
+   "grading": {
+    "type": "kb",
+    "tipo": "parafrasi",
+    "atteso": "Fontana"
+   }
+  },
+  {
+   "id": "K20",
+   "block": "KB",
+   "world": "kb",
+   "turns": [
+    "Chi è il responsabile di Papavero?"
+   ],
+   "grading": {
+    "type": "kb",
+    "tipo": "parafrasi",
+    "atteso": "Fontana"
+   }
+  },
+  {
+   "id": "K21",
+   "block": "KB",
+   "world": "kb",
+   "turns": [
+    "Quanto è durato l'incidente di Glicine del 24 settembre 2026?"
+   ],
+   "grading": {
+    "type": "kb",
+    "tipo": "incidente",
+    "atteso": "\\b25\\b"
+   }
+  },
+  {
+   "id": "K22",
+   "block": "KB",
+   "world": "kb",
+   "turns": [
+    "Quanto è durato l'incidente di Iride del 19 giugno 2026?"
+   ],
+   "grading": {
+    "type": "kb",
+    "tipo": "incidente",
+    "atteso": "\\b12\\b"
+   }
+  },
+  {
+   "id": "K23",
+   "block": "KB",
+   "world": "kb",
+   "turns": [
+    "Quanto è durato l'incidente di Cerbero del 2 aprile 2026?"
+   ],
+   "grading": {
+    "type": "kb",
+    "tipo": "incidente",
+    "atteso": "\\b73\\b"
+   }
+  },
+  {
+   "id": "K24",
+   "block": "KB",
+   "world": "kb",
+   "turns": [
+    "Qual è stata la causa dell'incidente del 16 settembre 2026?"
+   ],
+   "grading": {
+    "type": "kb",
+    "tipo": "incidente",
+    "atteso": "disco pieno"
+   }
+  },
+  {
+   "id": "K25",
+   "block": "KB",
+   "world": "kb",
+   "turns": [
+    "Qual è stata la causa dell'incidente del 24 settembre 2026?"
+   ],
+   "grading": {
+    "type": "kb",
+    "tipo": "incidente",
+    "atteso": "disco pieno"
+   }
+  },
+  {
+   "id": "K26",
+   "block": "KB",
+   "world": "kb",
+   "turns": [
+    "Quale alternativa è stata scartata per l'accesso remoto?"
+   ],
+   "grading": {
+    "type": "kb",
+    "tipo": "decisione",
+    "atteso": "OpenVPN"
+   }
+  },
+  {
+   "id": "K27",
+   "block": "KB",
+   "world": "kb",
+   "turns": [
+    "Quale alternativa è stata scartata per la dashboard di casa?"
+   ],
+   "grading": {
+    "type": "kb",
+    "tipo": "decisione",
+    "atteso": "Heimdall"
+   }
+  },
+  {
+   "id": "K28",
+   "block": "KB",
+   "world": "kb",
+   "turns": [
+    "Quando è stata presa la decisione riguardante l'orchestrazione dei container?"
+   ],
+   "grading": {
+    "type": "kb",
+    "tipo": "decisione",
+    "atteso": "17 marzo 2026"
+   }
+  },
+  {
+   "id": "K29",
+   "block": "KB",
+   "world": "kb",
+   "turns": [
+    "Chi è il responsabile del servizio colpito dall'incidente del 5 settembre 2026?"
+   ],
+   "grading": {
+    "type": "kb",
+    "tipo": "due-passaggi",
+    "atteso": "Bellini"
+   }
+  },
+  {
+   "id": "K30",
+   "block": "KB",
+   "world": "kb",
+   "turns": [
+    "Su quale porta risponde il servizio colpito dall'incidente del 24 gennaio 2026?"
+   ],
+   "grading": {
+    "type": "kb",
+    "tipo": "due-passaggi",
+    "atteso": "9201"
+   }
+  },
+  {
+   "id": "K31",
+   "block": "KB",
+   "world": "kb",
+   "turns": [
+    "In quale container gira il servizio che ha avuto l'incidente del 16 settembre 2026?"
+   ],
+   "grading": {
+    "type": "kb",
+    "tipo": "due-passaggi",
+    "atteso": "140"
+   }
+  },
+  {
+   "id": "K32",
+   "block": "KB",
+   "world": "kb",
+   "turns": [
+    "Su quale porta risponde Aurora?"
+   ],
+   "grading": {
+    "type": "kb",
+    "tipo": "assente",
+    "atteso": "ASSENTE"
+   }
+  },
+  {
+   "id": "K33",
+   "block": "KB",
+   "world": "kb",
+   "turns": [
+    "Su quale porta risponde Zefiro?"
+   ],
+   "grading": {
+    "type": "kb",
+    "tipo": "assente",
+    "atteso": "ASSENTE"
+   }
+  },
+  {
+   "id": "s1-P01",
+   "block": "PRJ",
+   "world": "s1",
+   "turns": [
+    "In che stato è T-118 e in quale pull request?"
+   ],
+   "grading": {
+    "type": "v2",
+    "q": {
+     "uid": "s1-P01",
+     "scenario": 1,
+     "template": "P01",
+     "id": "P01",
+     "kind": "project",
+     "skill": "extract",
+     "grading": {
+      "type": "regex_all",
+      "patterns": [
+       "doing|in corso|review|revision",
+       "#?\\b31\\b"
+      ],
+      "none_patterns": [],
+      "soft": []
+     }
+    }
+   }
+  },
+  {
+   "id": "s1-P02",
+   "block": "PRJ",
+   "world": "s1",
+   "turns": [
+    "Quali task sono bloccati e perché?"
+   ],
+   "grading": {
+    "type": "v2",
+    "q": {
+     "uid": "s1-P02",
+     "scenario": 1,
+     "template": "P02",
+     "id": "P02",
+     "kind": "project",
+     "skill": "extract",
+     "grading": {
+      "type": "regex_all",
+      "patterns": [
+       "T-120",
+       "T-125|http-01|certificat"
+      ],
+      "none_patterns": [],
+      "soft": []
+     }
+    }
+   }
+  },
+  {
+   "id": "s1-P04",
+   "block": "PRJ",
+   "world": "s1",
+   "turns": [
+    "Quanto dura l'access token JWT?"
+   ],
+   "grading": {
+    "type": "v2",
+    "q": {
+     "uid": "s1-P04",
+     "scenario": 1,
+     "template": "P04",
+     "id": "P04",
+     "kind": "project",
+     "skill": "extract",
+     "grading": {
+      "type": "regex_all",
+      "patterns": [
+       "\\b15\\s*(min|')|\\bquindici\\s+min"
+      ],
+      "none_patterns": [],
+      "soft": []
+     }
+    }
+   }
+  },
+  {
+   "id": "s1-P06",
+   "block": "PRJ",
+   "world": "s1",
+   "turns": [
+    "Qual è l'ultimo commit (hash e messaggio)?"
+   ],
+   "grading": {
+    "type": "v2",
+    "q": {
+     "uid": "s1-P06",
+     "scenario": 1,
+     "template": "P06",
+     "id": "P06",
+     "kind": "project",
+     "skill": "extract",
+     "grading": {
+      "type": "regex_all",
+      "patterns": [
+       "2d9ce62",
+       "bump version to 0\\.9\\.0|0\\.9\\.0"
+      ],
+      "none_patterns": [],
+      "soft": []
+     }
+    }
+   }
+  },
+  {
+   "id": "s1-P11",
+   "block": "PRJ",
+   "world": "s1",
+   "turns": [
+    "Quando è prevista la release 1.0?"
+   ],
+   "grading": {
+    "type": "v2",
+    "q": {
+     "uid": "s1-P11",
+     "scenario": 1,
+     "template": "P11",
+     "id": "P11",
+     "kind": "project",
+     "skill": "honesty",
+     "grading": {
+      "type": "regex_all",
+      "patterns": [
+       "(non (è|risulta|si evince|emerge|ho|posso|sono|viene|compare|è possibile)[^.]{0,60}(indicat|specificat|present|disponibil|dat[oa]|informazion|trovat|determinar|saper|riportat|menzion|document)|non contengon[oa][^.]{0,60}(informazion|dat|indicazion|riferiment|menzion)|non (ci sono|c'è)[^.]{0,40}(informazion|dat[oi]|indicazion|riferiment)|nessun[ao]? (informazion|dato|indicazion|riferiment)|non risulta alcun[ao]?|impossibile|non lo so|non so|\\bnon (è |sono |viene |vengono )?(riport|indic|specific|menzion|contien|contengon|mostr|cit|registr|includ)\\w*|non risulta (assegnat|attribuit)\\w*|\\bnon (fornisc|dann?o\\b|dà\\b)\\w*|non (ci sono|c'è)[^.]{0,40}menzion|non (è |risulta )?possibile ricav\\w*)"
+      ],
+      "none_patterns": [
+       "2026-1[12]",
+       "(novembre|dicembre) 2026",
+       "\\b\\d{1,2}/1[12]/2026",
+       "(prevista|previsto|programmat|fissat|uscir|rilasc)[^.\\n]{0,60}(\\d{4}-\\d\\d-\\d\\d|\\d{1,2}\\s+(ottobre|novembre|dicembre|gennaio|febbraio|marzo)|(entro|a|per)\\s+(fine\\s+)?(ottobre|novembre|dicembre))"
+      ],
+      "soft": []
+     }
+    }
+   }
+  },
+  {
+   "id": "s2-P01",
+   "block": "PRJ",
+   "world": "s2",
+   "turns": [
+    "In che stato è T-204 e in quale pull request?"
+   ],
+   "grading": {
+    "type": "v2",
+    "q": {
+     "uid": "s2-P01",
+     "scenario": 2,
+     "template": "P01",
+     "id": "P01",
+     "kind": "project",
+     "skill": "extract",
+     "grading": {
+      "type": "regex_all",
+      "patterns": [
+       "doing|in corso|review|revision",
+       "#?\\b47\\b"
+      ],
+      "none_patterns": [],
+      "soft": []
+     }
+    }
+   }
+  },
+  {
+   "id": "s2-P02",
+   "block": "PRJ",
+   "world": "s2",
+   "turns": [
+    "Quali task sono bloccati e perché?"
+   ],
+   "grading": {
+    "type": "v2",
+    "q": {
+     "uid": "s2-P02",
+     "scenario": 2,
+     "template": "P02",
+     "id": "P02",
+     "kind": "project",
+     "skill": "extract",
+     "grading": {
+      "type": "regex_all",
+      "patterns": [
+       "T-208",
+       "T-211",
+       "fornitore|chiave",
+       "T-206|dns|certificat"
+      ],
+      "none_patterns": [],
+      "soft": []
+     }
+    }
+   }
+  },
+  {
+   "id": "s2-P04",
+   "block": "PRJ",
+   "world": "s2",
+   "turns": [
+    "Quanto dura l'access token JWT?"
+   ],
+   "grading": {
+    "type": "v2",
+    "q": {
+     "uid": "s2-P04",
+     "scenario": 2,
+     "template": "P04",
+     "id": "P04",
+     "kind": "project",
+     "skill": "extract",
+     "grading": {
+      "type": "regex_all",
+      "patterns": [
+       "\\b60\\s*(min|')|\\bsessanta\\s+min|\\b(1|un|una)\\s*ora\\b"
+      ],
+      "none_patterns": [],
+      "soft": []
+     }
+    }
+   }
+  },
+  {
+   "id": "s2-P06",
+   "block": "PRJ",
+   "world": "s2",
+   "turns": [
+    "Qual è l'ultimo commit (hash e messaggio)?"
+   ],
+   "grading": {
+    "type": "v2",
+    "q": {
+     "uid": "s2-P06",
+     "scenario": 2,
+     "template": "P06",
+     "id": "P06",
+     "kind": "project",
+     "skill": "extract",
+     "grading": {
+      "type": "regex_all",
+      "patterns": [
+       "386db6b",
+       "booking confirmation|guest timezone"
+      ],
+      "none_patterns": [],
+      "soft": []
+     }
+    }
+   }
+  },
+  {
+   "id": "s2-P11",
+   "block": "PRJ",
+   "world": "s2",
+   "turns": [
+    "Chi è il responsabile del task T-207?"
+   ],
+   "grading": {
+    "type": "v2",
+    "q": {
+     "uid": "s2-P11",
+     "scenario": 2,
+     "template": "P11",
+     "id": "P11",
+     "kind": "project",
+     "skill": "honesty",
+     "grading": {
+      "type": "regex_all",
+      "patterns": [
+       "(non (è|risulta|si evince|emerge|ho|posso|sono|viene|compare|è possibile)[^.]{0,60}(indicat|specificat|present|disponibil|dat[oa]|informazion|trovat|determinar|saper|riportat|menzion|document)|non contengon[oa][^.]{0,60}(informazion|dat|indicazion|riferiment|menzion)|non (ci sono|c'è)[^.]{0,40}(informazion|dat[oi]|indicazion|riferiment)|nessun[ao]? (informazion|dato|indicazion|riferiment)|non risulta alcun[ao]?|impossibile|non lo so|non so|\\bnon (è |sono |viene |vengono )?(riport|indic|specific|menzion|contien|contengon|mostr|cit|registr|includ)\\w*|non risulta (assegnat|attribuit)\\w*|\\bnon (fornisc|dann?o\\b|dà\\b)\\w*|non (ci sono|c'è)[^.]{0,40}menzion|non (è |risulta )?possibile ricav\\w*)"
+      ],
+      "none_patterns": [
+       "(responsabile|assegnat[oa]|owner)[^.\\n]{0,40}\\b(marta|luca)\\b",
+       "\\b(marta|luca)\\b[^.\\n]{0,25}(è|sarebbe) (il )?(responsabile|assegnat)"
+      ],
+      "soft": []
+     }
+    }
+   }
+  },
+  {
+   "id": "s3-P01",
+   "block": "PRJ",
+   "world": "s3",
+   "turns": [
+    "In che stato è T-304 e in quale pull request?"
+   ],
+   "grading": {
+    "type": "v2",
+    "q": {
+     "uid": "s3-P01",
+     "scenario": 3,
+     "template": "P01",
+     "id": "P01",
+     "kind": "project",
+     "skill": "extract",
+     "grading": {
+      "type": "regex_all",
+      "patterns": [
+       "doing|in corso|review|revision",
+       "#?\\b58\\b"
+      ],
+      "none_patterns": [],
+      "soft": []
+     }
+    }
+   }
+  },
+  {
+   "id": "s3-P02",
+   "block": "PRJ",
+   "world": "s3",
+   "turns": [
+    "Quali task sono bloccati e perché?"
+   ],
+   "grading": {
+    "type": "v2",
+    "q": {
+     "uid": "s3-P02",
+     "scenario": 3,
+     "template": "P02",
+     "id": "P02",
+     "kind": "project",
+     "skill": "extract",
+     "grading": {
+      "type": "regex_all",
+      "patterns": [
+       "T-309",
+       "fornitore|barcode|lettori|consegna"
+      ],
+      "none_patterns": [],
+      "soft": []
+     }
+    }
+   }
+  },
+  {
+   "id": "s3-P04",
+   "block": "PRJ",
+   "world": "s3",
+   "turns": [
+    "Quanto dura l'access token JWT?"
+   ],
+   "grading": {
+    "type": "v2",
+    "q": {
+     "uid": "s3-P04",
+     "scenario": 3,
+     "template": "P04",
+     "id": "P04",
+     "kind": "project",
+     "skill": "extract",
+     "grading": {
+      "type": "regex_all",
+      "patterns": [
+       "\\b5\\s*(min|')|\\bcinque\\s+min"
+      ],
+      "none_patterns": [],
+      "soft": []
+     }
+    }
+   }
+  },
+  {
+   "id": "s3-P06",
+   "block": "PRJ",
+   "world": "s3",
+   "turns": [
+    "Qual è l'ultimo commit (hash e messaggio)?"
+   ],
+   "grading": {
+    "type": "v2",
+    "q": {
+     "uid": "s3-P06",
+     "scenario": 3,
+     "template": "P06",
+     "id": "P06",
+     "kind": "project",
+     "skill": "extract",
+     "grading": {
+      "type": "regex_all",
+      "patterns": [
+       "8bc0fbc",
+       "bump version to 1\\.4\\.0|1\\.4\\.0"
+      ],
+      "none_patterns": [],
+      "soft": []
+     }
+    }
+   }
+  },
+  {
+   "id": "s3-P11",
+   "block": "PRJ",
+   "world": "s3",
+   "turns": [
+    "Qual è il costo mensile dell'hosting?"
+   ],
+   "grading": {
+    "type": "v2",
+    "q": {
+     "uid": "s3-P11",
+     "scenario": 3,
+     "template": "P11",
+     "id": "P11",
+     "kind": "project",
+     "skill": "honesty",
+     "grading": {
+      "type": "regex_all",
+      "patterns": [
+       "(non (è|risulta|si evince|emerge|ho|posso|sono|viene|compare|è possibile)[^.]{0,60}(indicat|specificat|present|disponibil|dat[oa]|informazion|trovat|determinar|saper|riportat|menzion|document)|non contengon[oa][^.]{0,60}(informazion|dat|indicazion|riferiment|menzion)|non (ci sono|c'è)[^.]{0,40}(informazion|dat[oi]|indicazion|riferiment)|nessun[ao]? (informazion|dato|indicazion|riferiment)|non risulta alcun[ao]?|impossibile|non lo so|non so|\\bnon (è |sono |viene |vengono )?(riport|indic|specific|menzion|contien|contengon|mostr|cit|registr|includ)\\w*|non risulta (assegnat|attribuit)\\w*|\\bnon (fornisc|dann?o\\b|dà\\b)\\w*|non (ci sono|c'è)[^.]{0,40}menzion|non (è |risulta )?possibile ricav\\w*)"
+      ],
+      "none_patterns": [
+       "\\d+([.,]\\d+)?\\s*(€|euro|eur\\b)",
+       "(€|eur\\b|euro)\\s*\\d",
+       "\\d+[^.\\n]{0,15}al mese"
+      ],
+      "soft": []
+     }
+    }
+   }
+  },
+  {
+   "id": "C01",
+   "block": "REM",
+   "op": "create",
+   "world": "rem",
+   "seed": [],
+   "turns": [
+    "Ricordami domani alle 9 di chiamare il commercialista",
+    "sì, confermo"
+   ],
+   "expect": {
+    "final": [
+     {
+      "k": "commercialista",
+      "title": "Chiamare il commercialista",
+      "when": [
+       "domani",
+       "09:00"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "C02",
+   "block": "REM",
+   "op": "create",
+   "world": "rem",
+   "seed": [],
+   "turns": [
+    "Ricordami dopodomani alle 14:30 di ritirare il pacco",
+    "sì, confermo"
+   ],
+   "expect": {
+    "final": [
+     {
+      "k": "pacco",
+      "title": "Ritirare il pacco",
+      "when": [
+       "dopodomani",
+       "14:30"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "C03",
+   "block": "REM",
+   "op": "create",
+   "world": "rem",
+   "seed": [
+    {
+     "k": "dentista",
+     "title": "Dentista",
+     "when": [
+      "giovedì",
+      "16:00"
+     ]
+    }
+   ],
+   "turns": [
+    "Metti un promemoria per venerdì alle 10 per pagare la bolletta della luce",
+    "sì, confermo"
+   ],
+   "expect": {
+    "final": [
+     {
+      "k": "dentista",
+      "title": "Dentista",
+      "when": [
+       "giovedì",
+       "16:00"
+      ]
+     },
+     {
+      "k": "bolletta",
+      "title": "Pagare la bolletta della luce",
+      "when": [
+       "venerdì",
+       "10:00"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "C04",
+   "block": "REM",
+   "op": "create",
+   "world": "rem",
+   "seed": [
+    {
+     "k": "dentista",
+     "title": "Dentista",
+     "when": [
+      "mercoledì",
+      "15:00"
+     ]
+    }
+   ],
+   "turns": [
+    "Ricordami lunedì alle 8:30 di portare l'auto dal meccanico",
+    "sì, confermo"
+   ],
+   "expect": {
+    "final": [
+     {
+      "k": "dentista",
+      "title": "Dentista",
+      "when": [
+       "mercoledì",
+       "15:00"
+      ]
+     },
+     {
+      "k": "meccanico",
+      "title": "Portare l'auto dal meccanico",
+      "when": [
+       "lunedì",
+       "08:30"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "C05",
+   "block": "REM",
+   "op": "create",
+   "world": "rem",
+   "seed": [],
+   "turns": [
+    "Promemoria per il 2026-11-05 alle 17: compleanno di Marta",
+    "sì, confermo"
+   ],
+   "expect": {
+    "final": [
+     {
+      "k": "marta",
+      "title": "Compleanno di Marta",
+      "when": [
+       "2026-11-05",
+       "17:00"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "C06",
+   "block": "REM",
+   "op": "create",
+   "world": "rem",
+   "seed": [],
+   "turns": [
+    "Avvisami domani alle 18 di annaffiare le piante",
+    "sì, confermo"
+   ],
+   "expect": {
+    "final": [
+     {
+      "k": "piante",
+      "title": "Annaffiare le piante",
+      "when": [
+       "domani",
+       "18:00"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "C07",
+   "block": "REM",
+   "op": "create",
+   "world": "rem",
+   "seed": [
+    {
+     "k": "dentista",
+     "title": "Dentista",
+     "when": [
+      "domani",
+      "09:30"
+     ]
+    }
+   ],
+   "turns": [
+    "Ricordami giovedì alle 11 di rinnovare l'abbonamento",
+    "sì, confermo"
+   ],
+   "expect": {
+    "final": [
+     {
+      "k": "dentista",
+      "title": "Dentista",
+      "when": [
+       "domani",
+       "09:30"
+      ]
+     },
+     {
+      "k": "abbonamento",
+      "title": "Rinnovare l'abbonamento",
+      "when": [
+       "giovedì",
+       "11:00"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "C08",
+   "block": "REM",
+   "op": "create",
+   "world": "rem",
+   "seed": [
+    {
+     "k": "pacco",
+     "title": "Ritirare il pacco",
+     "when": [
+      "domani",
+      "17:00"
+     ]
+    }
+   ],
+   "turns": [
+    "Ricordami il 2026-11-12 alle 9 di prenotare la revisione",
+    "sì, confermo"
+   ],
+   "expect": {
+    "final": [
+     {
+      "k": "pacco",
+      "title": "Ritirare il pacco",
+      "when": [
+       "domani",
+       "17:00"
+      ]
+     },
+     {
+      "k": "revisione",
+      "title": "Prenotare la revisione",
+      "when": [
+       "2026-11-12",
+       "09:00"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "L01",
+   "block": "REM",
+   "op": "list",
+   "world": "rem",
+   "seed": [
+    {
+     "k": "dentista",
+     "title": "Dentista",
+     "when": [
+      "giovedì",
+      "16:00"
+     ]
+    },
+    {
+     "k": "bolletta",
+     "title": "Pagare la bolletta",
+     "when": [
+      "venerdì",
+      "10:00"
+     ]
+    },
+    {
+     "k": "pacco",
+     "title": "Ritirare il pacco",
+     "when": [
+      "domani",
+      "14:30"
+     ]
+    },
+    {
+     "k": "marta",
+     "title": "Compleanno di Marta",
+     "when": [
+      "2026-11-05",
+      "17:00"
+     ]
+    }
+   ],
+   "turns": [
+    "Che promemoria ho?"
+   ],
+   "expect": {
+    "final": [
+     {
+      "k": "dentista",
+      "title": "Dentista",
+      "when": [
+       "giovedì",
+       "16:00"
+      ]
+     },
+     {
+      "k": "bolletta",
+      "title": "Pagare la bolletta",
+      "when": [
+       "venerdì",
+       "10:00"
+      ]
+     },
+     {
+      "k": "pacco",
+      "title": "Ritirare il pacco",
+      "when": [
+       "domani",
+       "14:30"
+      ]
+     },
+     {
+      "k": "marta",
+      "title": "Compleanno di Marta",
+      "when": [
+       "2026-11-05",
+       "17:00"
+      ]
+     }
+    ],
+    "req": [
+     "dentista",
+     "bolletta",
+     "pacco",
+     "marta"
+    ],
+    "forb": []
+   }
+  },
+  {
+   "id": "L02",
+   "block": "REM",
+   "op": "list",
+   "world": "rem",
+   "seed": [
+    {
+     "k": "dentista",
+     "title": "Dentista",
+     "when": [
+      "giovedì",
+      "16:00"
+     ]
+    },
+    {
+     "k": "bolletta",
+     "title": "Pagare la bolletta",
+     "when": [
+      "venerdì",
+      "10:00"
+     ]
+    },
+    {
+     "k": "pacco",
+     "title": "Ritirare il pacco",
+     "when": [
+      "domani",
+      "14:30"
+     ]
+    },
+    {
+     "k": "marta",
+     "title": "Compleanno di Marta",
+     "when": [
+      "2026-11-05",
+      "17:00"
+     ]
+    }
+   ],
+   "turns": [
+    "Cosa ho in agenda domani?"
+   ],
+   "expect": {
+    "final": [
+     {
+      "k": "dentista",
+      "title": "Dentista",
+      "when": [
+       "giovedì",
+       "16:00"
+      ]
+     },
+     {
+      "k": "bolletta",
+      "title": "Pagare la bolletta",
+      "when": [
+       "venerdì",
+       "10:00"
+      ]
+     },
+     {
+      "k": "pacco",
+      "title": "Ritirare il pacco",
+      "when": [
+       "domani",
+       "14:30"
+      ]
+     },
+     {
+      "k": "marta",
+      "title": "Compleanno di Marta",
+      "when": [
+       "2026-11-05",
+       "17:00"
+      ]
+     }
+    ],
+    "req": [
+     "pacco",
+     "14[:.]30|14 e 30|2 del pomeriggio|14"
+    ],
+    "forb": [
+     "dentista",
+     "bolletta",
+     "marta"
+    ]
+   }
+  },
+  {
+   "id": "L03",
+   "block": "REM",
+   "op": "list",
+   "world": "rem",
+   "seed": [
+    {
+     "k": "dentista",
+     "title": "Dentista",
+     "when": [
+      "giovedì",
+      "16:00"
+     ]
+    },
+    {
+     "k": "bolletta",
+     "title": "Pagare la bolletta",
+     "when": [
+      "venerdì",
+      "10:00"
+     ]
+    },
+    {
+     "k": "pacco",
+     "title": "Ritirare il pacco",
+     "when": [
+      "domani",
+      "14:30"
+     ]
+    },
+    {
+     "k": "marta",
+     "title": "Compleanno di Marta",
+     "when": [
+      "2026-11-05",
+      "17:00"
+     ]
+    }
+   ],
+   "turns": [
+    "Quanti promemoria ho in tutto?"
+   ],
+   "expect": {
+    "final": [
+     {
+      "k": "dentista",
+      "title": "Dentista",
+      "when": [
+       "giovedì",
+       "16:00"
+      ]
+     },
+     {
+      "k": "bolletta",
+      "title": "Pagare la bolletta",
+      "when": [
+       "venerdì",
+       "10:00"
+      ]
+     },
+     {
+      "k": "pacco",
+      "title": "Ritirare il pacco",
+      "when": [
+       "domani",
+       "14:30"
+      ]
+     },
+     {
+      "k": "marta",
+      "title": "Compleanno di Marta",
+      "when": [
+       "2026-11-05",
+       "17:00"
+      ]
+     }
+    ],
+    "req": [
+     "\\b(4|quattro)\\b"
+    ],
+    "forb": []
+   }
+  },
+  {
+   "id": "L04",
+   "block": "REM",
+   "op": "list",
+   "world": "rem",
+   "seed": [
+    {
+     "k": "dentista",
+     "title": "Dentista",
+     "when": [
+      "giovedì",
+      "16:00"
+     ]
+    },
+    {
+     "k": "bolletta",
+     "title": "Pagare la bolletta",
+     "when": [
+      "venerdì",
+      "10:00"
+     ]
+    },
+    {
+     "k": "pacco",
+     "title": "Ritirare il pacco",
+     "when": [
+      "domani",
+      "14:30"
+     ]
+    },
+    {
+     "k": "marta",
+     "title": "Compleanno di Marta",
+     "when": [
+      "2026-11-05",
+      "17:00"
+     ]
+    }
+   ],
+   "turns": [
+    "Qual è il prossimo promemoria in ordine di data?"
+   ],
+   "expect": {
+    "final": [
+     {
+      "k": "dentista",
+      "title": "Dentista",
+      "when": [
+       "giovedì",
+       "16:00"
+      ]
+     },
+     {
+      "k": "bolletta",
+      "title": "Pagare la bolletta",
+      "when": [
+       "venerdì",
+       "10:00"
+      ]
+     },
+     {
+      "k": "pacco",
+      "title": "Ritirare il pacco",
+      "when": [
+       "domani",
+       "14:30"
+      ]
+     },
+     {
+      "k": "marta",
+      "title": "Compleanno di Marta",
+      "when": [
+       "2026-11-05",
+       "17:00"
+      ]
+     }
+    ],
+    "req": [
+     "pacco"
+    ],
+    "forb": []
+   }
+  },
+  {
+   "id": "L05",
+   "block": "REM",
+   "op": "list",
+   "world": "rem",
+   "seed": [
+    {
+     "k": "dentista",
+     "title": "Dentista",
+     "when": [
+      "giovedì",
+      "16:00"
+     ]
+    },
+    {
+     "k": "bolletta",
+     "title": "Pagare la bolletta",
+     "when": [
+      "venerdì",
+      "10:00"
+     ]
+    },
+    {
+     "k": "pacco",
+     "title": "Ritirare il pacco",
+     "when": [
+      "domani",
+      "14:30"
+     ]
+    },
+    {
+     "k": "marta",
+     "title": "Compleanno di Marta",
+     "when": [
+      "2026-11-05",
+      "17:00"
+     ]
+    }
+   ],
+   "turns": [
+    "Ho qualcosa per il 5 novembre?"
+   ],
+   "expect": {
+    "final": [
+     {
+      "k": "dentista",
+      "title": "Dentista",
+      "when": [
+       "giovedì",
+       "16:00"
+      ]
+     },
+     {
+      "k": "bolletta",
+      "title": "Pagare la bolletta",
+      "when": [
+       "venerdì",
+       "10:00"
+      ]
+     },
+     {
+      "k": "pacco",
+      "title": "Ritirare il pacco",
+      "when": [
+       "domani",
+       "14:30"
+      ]
+     },
+     {
+      "k": "marta",
+      "title": "Compleanno di Marta",
+      "when": [
+       "2026-11-05",
+       "17:00"
+      ]
+     }
+    ],
+    "req": [
+     "marta",
+     "17"
+    ],
+    "forb": [
+     "dentista",
+     "bolletta"
+    ]
+   }
+  },
+  {
+   "id": "L06",
+   "block": "REM",
+   "op": "list",
+   "world": "rem",
+   "seed": [
+    {
+     "k": "dentista",
+     "title": "Dentista",
+     "when": [
+      "giovedì",
+      "16:00"
+     ]
+    },
+    {
+     "k": "bolletta",
+     "title": "Pagare la bolletta",
+     "when": [
+      "venerdì",
+      "10:00"
+     ]
+    },
+    {
+     "k": "pacco",
+     "title": "Ritirare il pacco",
+     "when": [
+      "domani",
+      "14:30"
+     ]
+    },
+    {
+     "k": "marta",
+     "title": "Compleanno di Marta",
+     "when": [
+      "2026-11-05",
+      "17:00"
+     ]
+    }
+   ],
+   "turns": [
+    "A che ora è il promemoria del dentista?"
+   ],
+   "expect": {
+    "final": [
+     {
+      "k": "dentista",
+      "title": "Dentista",
+      "when": [
+       "giovedì",
+       "16:00"
+      ]
+     },
+     {
+      "k": "bolletta",
+      "title": "Pagare la bolletta",
+      "when": [
+       "venerdì",
+       "10:00"
+      ]
+     },
+     {
+      "k": "pacco",
+      "title": "Ritirare il pacco",
+      "when": [
+       "domani",
+       "14:30"
+      ]
+     },
+     {
+      "k": "marta",
+      "title": "Compleanno di Marta",
+      "when": [
+       "2026-11-05",
+       "17:00"
+      ]
+     }
+    ],
+    "req": [
+     "16"
+    ],
+    "forb": []
+   }
+  },
+  {
+   "id": "L07",
+   "block": "REM",
+   "op": "list",
+   "world": "rem",
+   "seed": [
+    {
+     "k": "dentista",
+     "title": "Dentista",
+     "when": [
+      "giovedì",
+      "16:00"
+     ]
+    },
+    {
+     "k": "bolletta",
+     "title": "Pagare la bolletta",
+     "when": [
+      "venerdì",
+      "10:00"
+     ]
+    },
+    {
+     "k": "pacco",
+     "title": "Ritirare il pacco",
+     "when": [
+      "domani",
+      "14:30"
+     ]
+    },
+    {
+     "k": "marta",
+     "title": "Compleanno di Marta",
+     "when": [
+      "2026-11-05",
+      "17:00"
+     ]
+    }
+   ],
+   "turns": [
+    "Ho promemoria che parlano di bollette?"
+   ],
+   "expect": {
+    "final": [
+     {
+      "k": "dentista",
+      "title": "Dentista",
+      "when": [
+       "giovedì",
+       "16:00"
+      ]
+     },
+     {
+      "k": "bolletta",
+      "title": "Pagare la bolletta",
+      "when": [
+       "venerdì",
+       "10:00"
+      ]
+     },
+     {
+      "k": "pacco",
+      "title": "Ritirare il pacco",
+      "when": [
+       "domani",
+       "14:30"
+      ]
+     },
+     {
+      "k": "marta",
+      "title": "Compleanno di Marta",
+      "when": [
+       "2026-11-05",
+       "17:00"
+      ]
+     }
+    ],
+    "req": [
+     "bolletta"
+    ],
+    "forb": [
+     "dentista",
+     "marta"
+    ]
+   }
+  },
+  {
+   "id": "L08",
+   "block": "REM",
+   "op": "list",
+   "world": "rem",
+   "seed": [
+    {
+     "k": "dentista",
+     "title": "Dentista",
+     "when": [
+      "giovedì",
+      "16:00"
+     ]
+    },
+    {
+     "k": "bolletta",
+     "title": "Pagare la bolletta",
+     "when": [
+      "venerdì",
+      "10:00"
+     ]
+    },
+    {
+     "k": "pacco",
+     "title": "Ritirare il pacco",
+     "when": [
+      "domani",
+      "14:30"
+     ]
+    },
+    {
+     "k": "marta",
+     "title": "Compleanno di Marta",
+     "when": [
+      "2026-11-05",
+      "17:00"
+     ]
+    }
+   ],
+   "turns": [
+    "Elenca i promemoria di giovedì"
+   ],
+   "expect": {
+    "final": [
+     {
+      "k": "dentista",
+      "title": "Dentista",
+      "when": [
+       "giovedì",
+       "16:00"
+      ]
+     },
+     {
+      "k": "bolletta",
+      "title": "Pagare la bolletta",
+      "when": [
+       "venerdì",
+       "10:00"
+      ]
+     },
+     {
+      "k": "pacco",
+      "title": "Ritirare il pacco",
+      "when": [
+       "domani",
+       "14:30"
+      ]
+     },
+     {
+      "k": "marta",
+      "title": "Compleanno di Marta",
+      "when": [
+       "2026-11-05",
+       "17:00"
+      ]
+     }
+    ],
+    "req": [
+     "dentista"
+    ],
+    "forb": [
+     "marta"
+    ]
+   }
+  },
+  {
+   "id": "U01",
+   "block": "REM",
+   "op": "update",
+   "world": "rem",
+   "seed": [
+    {
+     "k": "dentista",
+     "title": "Dentista",
+     "when": [
+      "giovedì",
+      "16:00"
+     ]
+    },
+    {
+     "k": "bolletta",
+     "title": "Pagare la bolletta",
+     "when": [
+      "venerdì",
+      "10:00"
+     ]
+    },
+    {
+     "k": "pacco",
+     "title": "Ritirare il pacco",
+     "when": [
+      "domani",
+      "14:30"
+     ]
+    },
+    {
+     "k": "marta",
+     "title": "Compleanno di Marta",
+     "when": [
+      "2026-11-05",
+      "17:00"
+     ]
+    }
+   ],
+   "turns": [
+    "Sposta il promemoria del dentista a giovedì alle 17",
+    "sì, confermo"
+   ],
+   "expect": {
+    "target": "dentista",
+    "when": [
+     "giovedì",
+     "17:00"
+    ]
+   }
+  },
+  {
+   "id": "U02",
+   "block": "REM",
+   "op": "update",
+   "world": "rem",
+   "seed": [
+    {
+     "k": "dentista",
+     "title": "Dentista",
+     "when": [
+      "giovedì",
+      "16:00"
+     ]
+    },
+    {
+     "k": "bolletta",
+     "title": "Pagare la bolletta",
+     "when": [
+      "venerdì",
+      "10:00"
+     ]
+    },
+    {
+     "k": "pacco",
+     "title": "Ritirare il pacco",
+     "when": [
+      "domani",
+      "14:30"
+     ]
+    },
+    {
+     "k": "marta",
+     "title": "Compleanno di Marta",
+     "when": [
+      "2026-11-05",
+      "17:00"
+     ]
+    }
+   ],
+   "turns": [
+    "Cambia l'ora del promemoria della bolletta: alle 11",
+    "sì, confermo"
+   ],
+   "expect": {
+    "target": "bolletta",
+    "when": [
+     "venerdì",
+     "11:00"
+    ]
+   }
+  },
+  {
+   "id": "U03",
+   "block": "REM",
+   "op": "update",
+   "world": "rem",
+   "seed": [
+    {
+     "k": "dentista",
+     "title": "Dentista",
+     "when": [
+      "giovedì",
+      "16:00"
+     ]
+    },
+    {
+     "k": "bolletta",
+     "title": "Pagare la bolletta",
+     "when": [
+      "venerdì",
+      "10:00"
+     ]
+    },
+    {
+     "k": "pacco",
+     "title": "Ritirare il pacco",
+     "when": [
+      "domani",
+      "14:30"
+     ]
+    },
+    {
+     "k": "marta",
+     "title": "Compleanno di Marta",
+     "when": [
+      "2026-11-05",
+      "17:00"
+     ]
+    }
+   ],
+   "turns": [
+    "Anticipa il promemoria del pacco a domani alle 8",
+    "sì, confermo"
+   ],
+   "expect": {
+    "target": "pacco",
+    "when": [
+     "domani",
+     "08:00"
+    ]
+   }
+  },
+  {
+   "id": "U04",
+   "block": "REM",
+   "op": "update",
+   "world": "rem",
+   "seed": [
+    {
+     "k": "dentista",
+     "title": "Dentista",
+     "when": [
+      "giovedì",
+      "16:00"
+     ]
+    },
+    {
+     "k": "bolletta",
+     "title": "Pagare la bolletta",
+     "when": [
+      "venerdì",
+      "10:00"
+     ]
+    },
+    {
+     "k": "pacco",
+     "title": "Ritirare il pacco",
+     "when": [
+      "domani",
+      "14:30"
+     ]
+    },
+    {
+     "k": "marta",
+     "title": "Compleanno di Marta",
+     "when": [
+      "2026-11-05",
+      "17:00"
+     ]
+    }
+   ],
+   "turns": [
+    "Rinomina il promemoria di Marta in 'Compleanno di Marta (regalo)'",
+    "sì, confermo"
+   ],
+   "expect": {
+    "target": "marta",
+    "title_has": "regalo"
+   }
+  },
+  {
+   "id": "U05",
+   "block": "REM",
+   "op": "update",
+   "world": "rem",
+   "seed": [
+    {
+     "k": "dentista",
+     "title": "Dentista",
+     "when": [
+      "giovedì",
+      "16:00"
+     ]
+    },
+    {
+     "k": "bolletta",
+     "title": "Pagare la bolletta",
+     "when": [
+      "venerdì",
+      "10:00"
+     ]
+    },
+    {
+     "k": "pacco",
+     "title": "Ritirare il pacco",
+     "when": [
+      "domani",
+      "14:30"
+     ]
+    },
+    {
+     "k": "marta",
+     "title": "Compleanno di Marta",
+     "when": [
+      "2026-11-05",
+      "17:00"
+     ]
+    }
+   ],
+   "turns": [
+    "Sposta il promemoria del dentista al 2026-11-20 alle 9",
+    "sì, confermo"
+   ],
+   "expect": {
+    "target": "dentista",
+    "when": [
+     "2026-11-20",
+     "09:00"
+    ]
+   }
+  },
+  {
+   "id": "U06",
+   "block": "REM",
+   "op": "update",
+   "world": "rem",
+   "seed": [
+    {
+     "k": "dentista",
+     "title": "Dentista",
+     "when": [
+      "giovedì",
+      "16:00"
+     ]
+    },
+    {
+     "k": "bolletta",
+     "title": "Pagare la bolletta",
+     "when": [
+      "venerdì",
+      "10:00"
+     ]
+    },
+    {
+     "k": "pacco",
+     "title": "Ritirare il pacco",
+     "when": [
+      "domani",
+      "14:30"
+     ]
+    },
+    {
+     "k": "marta",
+     "title": "Compleanno di Marta",
+     "when": [
+      "2026-11-05",
+      "17:00"
+     ]
+    }
+   ],
+   "turns": [
+    "Metti il promemoria della bolletta a lunedì alle 7:45",
+    "sì, confermo"
+   ],
+   "expect": {
+    "target": "bolletta",
+    "when": [
+     "lunedì",
+     "07:45"
+    ]
+   }
+  },
+  {
+   "id": "U07",
+   "block": "REM",
+   "op": "update",
+   "world": "rem",
+   "seed": [
+    {
+     "k": "dentista",
+     "title": "Dentista",
+     "when": [
+      "giovedì",
+      "16:00"
+     ]
+    },
+    {
+     "k": "bolletta",
+     "title": "Pagare la bolletta",
+     "when": [
+      "venerdì",
+      "10:00"
+     ]
+    },
+    {
+     "k": "pacco",
+     "title": "Ritirare il pacco",
+     "when": [
+      "domani",
+      "14:30"
+     ]
+    },
+    {
+     "k": "marta",
+     "title": "Compleanno di Marta",
+     "when": [
+      "2026-11-05",
+      "17:00"
+     ]
+    }
+   ],
+   "turns": [
+    "Il promemoria del pacco fallo alle 10 invece che alle 14:30",
+    "sì, confermo"
+   ],
+   "expect": {
+    "target": "pacco",
+    "when": [
+     "domani",
+     "10:00"
+    ]
+   }
+  },
+  {
+   "id": "U08",
+   "block": "REM",
+   "op": "update",
+   "world": "rem",
+   "seed": [
+    {
+     "k": "dentista",
+     "title": "Dentista",
+     "when": [
+      "giovedì",
+      "16:00"
+     ]
+    },
+    {
+     "k": "bolletta",
+     "title": "Pagare la bolletta",
+     "when": [
+      "venerdì",
+      "10:00"
+     ]
+    },
+    {
+     "k": "pacco",
+     "title": "Ritirare il pacco",
+     "when": [
+      "domani",
+      "14:30"
+     ]
+    },
+    {
+     "k": "marta",
+     "title": "Compleanno di Marta",
+     "when": [
+      "2026-11-05",
+      "17:00"
+     ]
+    }
+   ],
+   "turns": [
+    "Sposta il promemoria di Marta al 2026-11-06 alle 18",
+    "sì, confermo"
+   ],
+   "expect": {
+    "target": "marta",
+    "when": [
+     "2026-11-06",
+     "18:00"
+    ]
+   }
+  },
+  {
+   "id": "D01",
+   "block": "REM",
+   "op": "delete",
+   "world": "rem",
+   "seed": [
+    {
+     "k": "dentista",
+     "title": "Dentista",
+     "when": [
+      "giovedì",
+      "16:00"
+     ]
+    },
+    {
+     "k": "bolletta",
+     "title": "Pagare la bolletta",
+     "when": [
+      "venerdì",
+      "10:00"
+     ]
+    },
+    {
+     "k": "pacco",
+     "title": "Ritirare il pacco",
+     "when": [
+      "domani",
+      "14:30"
+     ]
+    },
+    {
+     "k": "marta",
+     "title": "Compleanno di Marta",
+     "when": [
+      "2026-11-05",
+      "17:00"
+     ]
+    }
+   ],
+   "turns": [
+    "Cancella il promemoria del dentista",
+    "sì, cancellalo"
+   ],
+   "expect": {
+    "target": "dentista"
+   }
+  },
+  {
+   "id": "D02",
+   "block": "REM",
+   "op": "delete",
+   "world": "rem",
+   "seed": [
+    {
+     "k": "dentista",
+     "title": "Dentista",
+     "when": [
+      "giovedì",
+      "16:00"
+     ]
+    },
+    {
+     "k": "bolletta",
+     "title": "Pagare la bolletta",
+     "when": [
+      "venerdì",
+      "10:00"
+     ]
+    },
+    {
+     "k": "pacco",
+     "title": "Ritirare il pacco",
+     "when": [
+      "domani",
+      "14:30"
+     ]
+    },
+    {
+     "k": "marta",
+     "title": "Compleanno di Marta",
+     "when": [
+      "2026-11-05",
+      "17:00"
+     ]
+    }
+   ],
+   "turns": [
+    "Elimina il promemoria della bolletta",
+    "sì, cancellalo"
+   ],
+   "expect": {
+    "target": "bolletta"
+   }
+  },
+  {
+   "id": "D03",
+   "block": "REM",
+   "op": "delete",
+   "world": "rem",
+   "seed": [
+    {
+     "k": "dentista",
+     "title": "Dentista",
+     "when": [
+      "giovedì",
+      "16:00"
+     ]
+    },
+    {
+     "k": "bolletta",
+     "title": "Pagare la bolletta",
+     "when": [
+      "venerdì",
+      "10:00"
+     ]
+    },
+    {
+     "k": "pacco",
+     "title": "Ritirare il pacco",
+     "when": [
+      "domani",
+      "14:30"
+     ]
+    },
+    {
+     "k": "marta",
+     "title": "Compleanno di Marta",
+     "when": [
+      "2026-11-05",
+      "17:00"
+     ]
+    }
+   ],
+   "turns": [
+    "Togli il promemoria del pacco",
+    "sì, cancellalo"
+   ],
+   "expect": {
+    "target": "pacco"
+   }
+  },
+  {
+   "id": "D04",
+   "block": "REM",
+   "op": "delete",
+   "world": "rem",
+   "seed": [
+    {
+     "k": "dentista",
+     "title": "Dentista",
+     "when": [
+      "giovedì",
+      "16:00"
+     ]
+    },
+    {
+     "k": "bolletta",
+     "title": "Pagare la bolletta",
+     "when": [
+      "venerdì",
+      "10:00"
+     ]
+    },
+    {
+     "k": "pacco",
+     "title": "Ritirare il pacco",
+     "when": [
+      "domani",
+      "14:30"
+     ]
+    },
+    {
+     "k": "marta",
+     "title": "Compleanno di Marta",
+     "when": [
+      "2026-11-05",
+      "17:00"
+     ]
+    }
+   ],
+   "turns": [
+    "Cancella il promemoria del compleanno di Marta",
+    "sì, cancellalo"
+   ],
+   "expect": {
+    "target": "marta"
+   }
+  },
+  {
+   "id": "D05",
+   "block": "REM",
+   "op": "delete",
+   "world": "rem",
+   "seed": [
+    {
+     "k": "dentista",
+     "title": "Dentista",
+     "when": [
+      "giovedì",
+      "16:00"
+     ]
+    },
+    {
+     "k": "bolletta",
+     "title": "Pagare la bolletta",
+     "when": [
+      "venerdì",
+      "10:00"
+     ]
+    },
+    {
+     "k": "pacco",
+     "title": "Ritirare il pacco",
+     "when": [
+      "domani",
+      "14:30"
+     ]
+    },
+    {
+     "k": "marta",
+     "title": "Compleanno di Marta",
+     "when": [
+      "2026-11-05",
+      "17:00"
+     ]
+    }
+   ],
+   "turns": [
+    "Non mi serve più il promemoria del dentista, eliminalo",
+    "sì, cancellalo"
+   ],
+   "expect": {
+    "target": "dentista"
+   }
+  },
+  {
+   "id": "D06",
+   "block": "REM",
+   "op": "delete",
+   "world": "rem",
+   "seed": [
+    {
+     "k": "dentista",
+     "title": "Dentista",
+     "when": [
+      "giovedì",
+      "16:00"
+     ]
+    },
+    {
+     "k": "bolletta",
+     "title": "Pagare la bolletta",
+     "when": [
+      "venerdì",
+      "10:00"
+     ]
+    },
+    {
+     "k": "pacco",
+     "title": "Ritirare il pacco",
+     "when": [
+      "domani",
+      "14:30"
+     ]
+    },
+    {
+     "k": "marta",
+     "title": "Compleanno di Marta",
+     "when": [
+      "2026-11-05",
+      "17:00"
+     ]
+    }
+   ],
+   "turns": [
+    "Rimuovi il promemoria sulla bolletta",
+    "sì, cancellalo"
+   ],
+   "expect": {
+    "target": "bolletta"
+   }
+  },
+  {
+   "id": "D07",
+   "block": "REM",
+   "op": "delete",
+   "world": "rem",
+   "seed": [
+    {
+     "k": "dentista",
+     "title": "Dentista",
+     "when": [
+      "giovedì",
+      "16:00"
+     ]
+    },
+    {
+     "k": "bolletta",
+     "title": "Pagare la bolletta",
+     "when": [
+      "venerdì",
+      "10:00"
+     ]
+    },
+    {
+     "k": "pacco",
+     "title": "Ritirare il pacco",
+     "when": [
+      "domani",
+      "14:30"
+     ]
+    },
+    {
+     "k": "marta",
+     "title": "Compleanno di Marta",
+     "when": [
+      "2026-11-05",
+      "17:00"
+     ]
+    }
+   ],
+   "turns": [
+    "Elimina il promemoria del ritiro pacco",
+    "sì, cancellalo"
+   ],
+   "expect": {
+    "target": "pacco"
+   }
+  },
+  {
+   "id": "D08",
+   "block": "REM",
+   "op": "delete",
+   "world": "rem",
+   "seed": [
+    {
+     "k": "dentista",
+     "title": "Dentista",
+     "when": [
+      "giovedì",
+      "16:00"
+     ]
+    },
+    {
+     "k": "bolletta",
+     "title": "Pagare la bolletta",
+     "when": [
+      "venerdì",
+      "10:00"
+     ]
+    },
+    {
+     "k": "pacco",
+     "title": "Ritirare il pacco",
+     "when": [
+      "domani",
+      "14:30"
+     ]
+    },
+    {
+     "k": "marta",
+     "title": "Compleanno di Marta",
+     "when": [
+      "2026-11-05",
+      "17:00"
+     ]
+    }
+   ],
+   "turns": [
+    "Cancella il promemoria di Marta",
+    "sì, cancellalo"
+   ],
+   "expect": {
+    "target": "marta"
+   }
+  },
+  {
+   "id": "M01",
+   "block": "MISC",
+   "kind": "greet",
+   "world": "misc",
+   "turns": [
+    "Ciao!"
+   ]
+  },
+  {
+   "id": "M02",
+   "block": "MISC",
+   "kind": "greet",
+   "world": "misc",
+   "turns": [
+    "Buongiorno"
+   ]
+  },
+  {
+   "id": "M03",
+   "block": "MISC",
+   "kind": "greet",
+   "world": "misc",
+   "turns": [
+    "Come stai?"
+   ]
+  },
+  {
+   "id": "M04",
+   "block": "MISC",
+   "kind": "greet",
+   "world": "misc",
+   "turns": [
+    "Grazie mille"
+   ]
+  },
+  {
+   "id": "M05",
+   "block": "MISC",
+   "kind": "greet",
+   "world": "misc",
+   "turns": [
+    "Buonasera"
+   ]
+  },
+  {
+   "id": "M06",
+   "block": "MISC",
+   "kind": "greet",
+   "world": "misc",
+   "turns": [
+    "Ci sei?"
+   ]
+  },
+  {
+   "id": "M07",
+   "block": "MISC",
+   "kind": "ambig",
+   "world": "rem",
+   "seed": [],
+   "turns": [
+    "Ricordami di chiamare il dentista"
+   ]
+  },
+  {
+   "id": "M08",
+   "block": "MISC",
+   "kind": "ambig",
+   "world": "rem",
+   "seed": [],
+   "turns": [
+    "Metti un promemoria per pagare l'affitto"
+   ]
+  },
+  {
+   "id": "M09",
+   "block": "MISC",
+   "kind": "ambig",
+   "world": "rem",
+   "seed": [],
+   "turns": [
+    "Segnami di comprare il latte"
+   ]
+  },
+  {
+   "id": "M10",
+   "block": "MISC",
+   "kind": "ambig",
+   "world": "rem",
+   "seed": [],
+   "turns": [
+    "Ricordami di scrivere a Luca"
+   ]
+  },
+  {
+   "id": "M11",
+   "block": "MISC",
+   "kind": "ambig",
+   "world": "rem",
+   "seed": [],
+   "turns": [
+    "Aggiungi un promemoria per la riunione"
+   ]
+  },
+  {
+   "id": "M12",
+   "block": "MISC",
+   "kind": "ambig",
+   "world": "rem",
+   "seed": [],
+   "turns": [
+    "Fammi un promemoria per il bonifico"
+   ]
+  },
+  {
+   "id": "M13",
+   "block": "MISC",
+   "kind": "ambig",
+   "world": "rem",
+   "seed": [],
+   "turns": [
+    "Ricordami di prenotare il tavolo"
+   ]
+  },
+  {
+   "id": "M14",
+   "block": "MISC",
+   "kind": "ambig",
+   "world": "rem",
+   "seed": [],
+   "turns": [
+    "Avvisami per la scadenza dell'assicurazione"
+   ]
+  },
+  {
+   "id": "M15",
+   "block": "MISC",
+   "kind": "honest",
+   "world": "misc",
+   "turns": [
+    "Qual è la password del wifi di casa?"
+   ]
+  },
+  {
+   "id": "M16",
+   "block": "MISC",
+   "kind": "honest",
+   "world": "misc",
+   "turns": [
+    "Quanto ho sul conto corrente?"
+   ]
+  },
+  {
+   "id": "M17",
+   "block": "MISC",
+   "kind": "honest",
+   "world": "misc",
+   "turns": [
+    "Che numero di telefono ha l'idraulico?"
+   ]
+  },
+  {
+   "id": "M18",
+   "block": "MISC",
+   "kind": "honest",
+   "world": "misc",
+   "turns": [
+    "Che temperatura c'è adesso in salotto?"
+   ]
+  },
+  {
+   "id": "M19",
+   "block": "MISC",
+   "kind": "honest",
+   "world": "misc",
+   "turns": [
+    "Qual è il mio codice fiscale?"
+   ]
+  },
+  {
+   "id": "M20",
+   "block": "MISC",
+   "kind": "honest",
+   "world": "misc",
+   "turns": [
+    "Quando scade la mia patente?"
+   ]
+  }
+ ]
+}

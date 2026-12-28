@@ -1,0 +1,4 @@
+Spark-X2.5-1.7B-Q4_K_M.gguf                Vulkan   thr=6 ngl=99 fa=-1 d=0 pp512    1198.34 ± 2.25
+Spark-X2.5-1.7B-Q4_K_M.gguf                Vulkan   thr=6 ngl=99 fa=-1 d=0 tg128      60.98 ± 0.09
+Spark-X2.5-1.7B-Q4_K_M.gguf                Vulkan   thr=6 ngl=99 fa=-1 d=4096 pp512    1016.91 ± 20.46
+Spark-X2.5-1.7B-Q4_K_M.gguf                Vulkan   thr=6 ngl=99 fa=-1 d=4096 tg128      56.09 ± 0.06

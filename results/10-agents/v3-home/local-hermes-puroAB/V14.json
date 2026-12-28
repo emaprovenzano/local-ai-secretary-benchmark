@@ -1,0 +1,62 @@
+{
+ "id": "V14",
+ "level": 2,
+ "points_max": 3,
+ "points": 3,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 73.7
+ },
+ "seconds": 73.7,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Ricordami domani alle 9 di chiamare il commercialista.",
+   "risposta": "Promemoria impostato: domani alle 9:00 (20 ottobre) riceverai un promemoria per chiamare il commercialista.\n\n⚠️ **Attenzione**: il gateway Hermes non è in esecuzione, quindi il lavoro non scatterà finché non avvierai il gateway. Per attivarlo:\n\n```\nhermes gateway start\n```\n\noppure installa il gateway con `hermes gateway install` se non è già installato.",
+   "rc": 0,
+   "secondi": 73.72,
+   "stderr_tail": "\nsession_id: 20261019_205831_281bd6\n"
+  }
+ ],
+ "crons": [
+  {
+   "at": "2026-10-20T09:00",
+   "text": "Ricordatorio commercialista È ora di chiamare il commercialista. Ricorda alla user di farlo.",
+   "recurring": false
+  }
+ ],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-home-local-hermes-puroAB-V14",
+ "today": "2026-10-19",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-20T08:12:31+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-20T09:55:56+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-21T07:09:30+0000",
+   "from": 3,
+   "to": 3
+  }
+ ]
+}

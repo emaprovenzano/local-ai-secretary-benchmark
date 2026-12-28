@@ -1,0 +1,66 @@
+{
+ "id": "V24",
+ "level": 3,
+ "points_max": 4,
+ "points": 4,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 76.5
+ },
+ "seconds": 76.5,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Cosa abbiamo deciso sull'export CSV su lumen?",
+   "risposta": "Ecco la decisione principale sull'export CSV:\n\n**D-005 → D-008: da sincrono ad asincrono**\n\nAll'inizio (D-005, 19/09) l'export CSV era generato in modo **sincrono** dentro la richiesta HTTP. Questa decisione è stata poi **superata** da **D-008 (3/10)**, che ha stabilito che:\n\n- L'export CSV è diventato un **job asincrono** eseguito da `ct-worker`\n- L'API REST risponde subito con un **job id** invece di attendere la generazione del file\n- Motivo: l'export sincrono **andava in timeout** e **consumava molta memoria**\n\n**Stato attuale (da next_steps.md):**\n- ✅ **T-115** — Endpoint export CSV asincrono (fatto, 3/10)\n- ✅ **T-117** — Endpoint stato job export (fatto, 9/10)\n- 🔄 **T-118** — Worker per export CSV asincrono (in review, PR #31)\n- 📋 **T-126** — Documentare il flusso di export (in coda)\n\nIn pratica: il flusso è implementato, in fase di review sul PR #31, con il task di documentazione ancora da fare.",
+   "rc": 0,
+   "secondi": 76.5,
+   "stderr_tail": ""
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-local-openclaw-V24",
+ "today": "2026-10-19",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-19T18:42:48+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-19T18:44:10+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-20T08:12:31+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-20T09:55:56+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-21T07:09:30+0000",
+   "from": 4,
+   "to": 4
+  }
+ ]
+}

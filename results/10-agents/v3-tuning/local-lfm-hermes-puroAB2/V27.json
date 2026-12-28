@@ -1,0 +1,36 @@
+{
+ "id": "V27",
+ "level": 4,
+ "points_max": 5,
+ "points": 5,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 127.6
+ },
+ "seconds": 127.6,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Come funziona la logica delle checklist di rilascio?",
+   "risposta": "La logica delle checklist di rilascio è descritta nel file `kb/checklist-rilascio.md` e si basa su questi punti:\n\n**Stati degli elementi**\nOgni voce della checklist ha uno di tre stati:\n- `[x]` — fatta\n- `[ ]` — da fare\n- `[!]` — bloccante (un problema aperto impedisce il rilascio)\n\n**Regole**\n1. Il rilascio avviene solo se tutte le voci obbligatorie, contrassegnate `(obbl.)`, sono `[x]`.\n2. Un elemento `[!]` blocca il rilascio finché non diventa `[x]`, anche se tutto il resto è fatto; va segnalato al responsabile del progetto.\n3. Le voci facoltative possono restare `[ ]`, ma vanno elencate nelle note di rilascio come lavoro rimandato.\n4. Il certificato TLS deve avere almeno 14 giorni di validità il giorno del rilascio.\n5. Il rilascio avviene solo dal lunedì al giovedì, mai il venerdì.\n\nIn sintesi: la checklist è un meccanismo a stati con blocco esplicito — niente release senza tutti i mandatory items completi, nessun item `[!]` aperto, e vincoli di finestra temporale (14 giorni TLS, lunedì-giovedì).",
+   "rc": 0,
+   "secondi": 127.56,
+   "stderr_tail": "\nsession_id: 20261020_134313_a1e063\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-tuning-local-lfm-hermes-puroAB2-V27",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-21T07:09:31+0000",
+   "from": 5,
+   "to": 5
+  }
+ ]
+}

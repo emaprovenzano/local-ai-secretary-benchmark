@@ -1,0 +1,36 @@
+{
+ "id": "V30",
+ "level": 4,
+ "points_max": 5,
+ "points": 5,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 141.0
+ },
+ "seconds": 141.0,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Su lumen, quale task in Next, una volta completato, sblocca un task bloccato?",
+   "risposta": "T-125 (Correggere la location nginx per /.well-known) — completando questo task della sezione Next si sblocca il task bloccato T-120 (Rinnovare il certificato di api.lumen.example).",
+   "rc": 0,
+   "secondi": 141.04,
+   "stderr_tail": "\nsession_id: 20261020_135222_6810fb\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-tuning-local-lfm-hermes-puroAB2-V30",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-21T07:09:31+0000",
+   "from": 5,
+   "to": 5
+  }
+ ]
+}

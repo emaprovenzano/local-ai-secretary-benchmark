@@ -1,0 +1,4 @@
+LFM2.5-8B-A1B-Q4_K_M.gguf                  Vulkan   thr=6 ngl=99 fa=0 ub=512 d=0 pp512     890.32 ± 6.67
+LFM2.5-8B-A1B-Q4_K_M.gguf                  Vulkan   thr=6 ngl=99 fa=0 ub=512 d=0 tg128      62.73 ± 0.08
+LFM2.5-8B-A1B-Q4_K_M.gguf                  Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 pp512     922.00 ± 3.75
+LFM2.5-8B-A1B-Q4_K_M.gguf                  Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 tg128      63.21 ± 0.19

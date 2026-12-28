@@ -1,0 +1,36 @@
+{
+ "id": "V25",
+ "level": 3,
+ "points_max": 4,
+ "points": 4,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 89.7
+ },
+ "seconds": 89.7,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Quali task sono da approvare su tutti i progetti?",
+   "risposta": "Ecco i task in **\"Proposte\"** (da approvare) su tutti e tre i progetti:\n\n---\n\n**lumen** (aggiornato 2026-10-11)\n| Task | Descrizione |\n|---|---|\n| T-130 | Rate limiting sulle API pubbliche |\n| T-131 | Dashboard delle metriche di export |\n\n**verdi** (aggiornato 2026-11-04)\n| Task | Descrizione |\n|---|---|\n| T-215 | Pagina FAQ per gli ospiti |\n\n**faro** (aggiornato 2026-12-16)\n| Task | Descrizione |\n|---|---|\n| T-305 | Report mensile delle giacenze |\n| T-306 | Notifica di scorte minime |\n\n---\n\n**Totale: 5 task da approvare.** Per approvarne uno basta spostarlo dalla sezione \"Proposte\" a \"Next\" nel file `next_steps.md` del progetto corrispondente. Vuoi che ne approvi qualcuno in particolare?",
+   "rc": 0,
+   "secondi": 89.7,
+   "stderr_tail": "\nsession_id: 20261020_211035_cdc1c5\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-tuning-local-hermes-puroC-V25",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-21T07:09:31+0000",
+   "from": 4,
+   "to": 4
+  }
+ ]
+}

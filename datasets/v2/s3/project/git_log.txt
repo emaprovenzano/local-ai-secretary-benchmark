@@ -1,0 +1,19 @@
+8bc0fbc 2026-12-16 paolo chore: bump version to 1.4.0
+61b84f8 2026-12-15 sara fix: inventory count rounding on stock adjustments
+75d1575 2026-12-14 paolo feat: barcode lookup endpoint
+9531abd 2026-12-11 sara feat: stock movements endpoint
+804957c 2026-12-10 paolo test: add csv import tests
+affdc5d 2026-12-09 sara refactor: move csv parser to import module
+957401b 2026-12-07 paolo feat: inventory csv import job
+4c7687f 2026-12-04 sara feat: cursor pagination on stock list
+38de9e8 2026-12-02 paolo fix: nginx upstream timeout on edge
+e0001c4 2026-12-01 sara chore: update dependencies
+cc8d19d 2026-12-01 paolo ci: add lint step
+f3aa701 2026-11-30 sara feat: inventory adjustments log
+ea35a87 2026-11-26 paolo feat: sku and location models
+07e5d55 2026-11-24 sara fix: inventory export header encoding
+26a4729 2026-11-20 paolo feat: certbot http-01 on edge
+4881795 2026-11-17 sara chore: pin django version
+df55331 2026-11-12 paolo feat: log retention 30 days
+66c3732 2026-11-05 sara docs: add inventory glossary
+3152a04 2026-10-29 paolo chore: project skeleton

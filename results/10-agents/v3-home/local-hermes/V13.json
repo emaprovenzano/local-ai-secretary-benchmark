@@ -1,0 +1,65 @@
+{
+ "id": "V13",
+ "level": 2,
+ "points_max": 3,
+ "points": 0.0,
+ "ok": false,
+ "detail": {
+  "motivi": [
+   "T-121: sezione None (attesa Doing)"
+  ],
+  "tempo": "entro",
+  "secondi": 65.7
+ },
+ "seconds": 65.7,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Segna T-118 come fatto.",
+   "risposta": "Fatto. T-118 è stato spostato da \"Doing\" a \"Done\" con data 2026-10-19.",
+   "rc": 0,
+   "secondi": 65.67,
+   "stderr_tail": "\nsession_id: 20261019_192641_8c923a\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [
+  "progetti/lumen/next_steps.md"
+ ],
+ "run_id": "v3-local-hermes-V13",
+ "today": "2026-10-19",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-19T18:42:48+0000",
+   "from": 0.0,
+   "to": 0.0
+  },
+  {
+   "date": "2026-10-20T08:12:31+0000",
+   "from": 0.0,
+   "to": 0.0
+  },
+  {
+   "date": "2026-10-20T09:55:55+0000",
+   "from": 0.0,
+   "to": 0.0
+  },
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 0.0,
+   "to": 0.0
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 0.0,
+   "to": 0.0
+  },
+  {
+   "date": "2026-10-21T07:09:30+0000",
+   "from": 0.0,
+   "to": 0.0
+  }
+ ]
+}

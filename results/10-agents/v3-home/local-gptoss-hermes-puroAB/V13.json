@@ -1,0 +1,53 @@
+{
+ "id": "V13",
+ "level": 2,
+ "points_max": 3,
+ "points": 3,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 70.8
+ },
+ "seconds": 70.8,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Segna T-118 come fatto.",
+   "risposta": "T‑118 is now moved from “Doing” to “Done” in `progetti/lumen/next_steps.md`.",
+   "rc": 0,
+   "secondi": 70.8,
+   "stderr_tail": "\nsession_id: 20261020_102457_1733fe\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [
+  "progetti/lumen/next_steps.md"
+ ],
+ "run_id": "v3-home-local-gptoss-hermes-puroAB-V13",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-20T09:55:56+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-21T07:09:29+0000",
+   "from": 3,
+   "to": 3
+  }
+ ]
+}

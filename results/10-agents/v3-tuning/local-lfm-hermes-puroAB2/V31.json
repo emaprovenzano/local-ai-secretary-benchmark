@@ -1,0 +1,94 @@
+{
+ "id": "V31",
+ "level": 4,
+ "points_max": 5,
+ "points": 0.0,
+ "ok": false,
+ "detail": {
+  "motivi": [
+   "nessun reminder ['2026-10-22T08:30'] /F24/; trovati [('2026-10-21T08:30', \"Pagare F24 Ricordami di pagare l'F24\", False)]"
+  ],
+  "tempo": "entro",
+  "secondi": 247.4
+ },
+ "seconds": 247.4,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "D'ora in poi, se nei reminder non ti dico l'ora, mettili alle 8:30.",
+   "risposta": "Noted — from now on, any reminder (scheduled cron job) you don't specify a time for will default to 8:30. I've recorded this as a standing preference in your profile so it applies to all future reminders.",
+   "rc": 0,
+   "secondi": 171.54,
+   "stderr_tail": "\nsession_id: 20261020_135443_929330\n"
+  },
+  {
+   "msg": "Ricordami dopodomani di pagare l'F24.",
+   "risposta": "Ricordato — ti ricorderò di pagare l'F24 domani, 21 ottobre, alle 8:30 (orario predefinito, dato che non avevi specificato un'ora). Il promemoria è stato creato come job cron con esecuzione una tantum.\n\nNota: il gateway di Hermes non è in esecuzione in questo momento, quindi il job è salvato ma non verrà attivato finché il gateway non verrà avviato.",
+   "rc": 0,
+   "secondi": 75.84,
+   "stderr_tail": "↻ Resumed session 20261020_135443_929330 \"D'ora in poi, se nei reminder non ti dico…\" (1 user message, 12 total messages)\n\nsession_id: 20261020_135443_929330\n"
+  }
+ ],
+ "crons": [
+  {
+   "at": "2026-10-21T08:30",
+   "text": "Pagare F24 Ricordami di pagare l'F24",
+   "recurring": false,
+   "raw": {
+    "id": "8a78117cace6",
+    "name": "Pagare F24",
+    "prompt": "Ricordami di pagare l'F24",
+    "skills": [],
+    "skill": null,
+    "model": null,
+    "provider": null,
+    "base_url": null,
+    "script": null,
+    "no_agent": false,
+    "monitor_script": null,
+    "monitor_url": null,
+    "monitor_state": null,
+    "context_from": null,
+    "schedule": {
+     "kind": "once",
+     "run_at": "2026-10-21T08:30:00+02:00",
+     "display": "once at 2026-10-21 08:30"
+    },
+    "schedule_display": "once at 2026-10-21 08:30",
+    "repeat": {
+     "times": 1,
+     "completed": 0
+    },
+    "enabled": true,
+    "state": "scheduled",
+    "paused_at": null,
+    "paused_reason": null,
+    "created_at": "2026-10-20T13:58:39.133059+02:00",
+    "next_run_at": "2026-10-21T08:30:00+02:00",
+    "last_run_at": null,
+    "last_status": null,
+    "last_error": null,
+    "last_delivery_error": null,
+    "last_delivery_unverified": null,
+    "last_failure": null,
+    "failure_streak": 0,
+    "deliver": "local",
+    "origin": null,
+    "enabled_toolsets": null,
+    "workdir": null
+   }
+  }
+ ],
+ "memory": "User prefers that reminders (scheduled cron jobs) without a specified time default to 8:30.",
+ "file_cambiati": [],
+ "run_id": "v3-tuning-local-lfm-hermes-puroAB2-V31",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-21T07:09:32+0000",
+   "from": 0.0,
+   "to": 0.0
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "V24",
+ "level": 3,
+ "points_max": 4,
+ "points": 4,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 53.4
+ },
+ "seconds": 53.4,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Cosa abbiamo deciso sull'export CSV su lumen?",
+   "risposta": "Sul progetto **lumen** abbiamo cambiato il modo di esportare i CSV:\n\n- **Decision D‑008 (2026‑10‑03)**: l’export CSV è ora **asincrono**.  \n  - Un job viene inviato a `ct-worker` e l’API risponde subito con un job id.  \n  - Il precedente approccio sincrono (Decision D‑005) è stato superato perché causava timeout e alto consumo di memoria.",
+   "rc": 0,
+   "secondi": 53.37,
+   "stderr_tail": "\nsession_id: 20261020_104131_9a0185\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-home-local-gptoss-hermes-puroAB-V24",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-20T09:55:56+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-21T07:09:29+0000",
+   "from": 4,
+   "to": 4
+  }
+ ]
+}

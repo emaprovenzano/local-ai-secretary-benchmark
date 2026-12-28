@@ -1,0 +1,346 @@
+09:42:08 catena: gpt-oss-20b:2 qwen3.6-35b-a3b:1 qwen3.6-35b-a3b:2
+09:42:08 == start gpt-oss-20b r2
+memwatch gpt-oss-20b-r2 -> /root/bench/memwatch-gpt-oss-20b-r2-1017-094208.csv (ogni 5s)
+09:43:09 VRAM 11735 MiB  GTT 668 MiB  llama RSS 205 MiB  CT anon 393 MiB
+09:44:09 VRAM 11735 MiB  GTT 668 MiB  llama RSS 214 MiB  CT anon 385 MiB
+09:45:09 VRAM 11735 MiB  GTT 668 MiB  llama RSS 214 MiB  CT anon 388 MiB
+09:46:09 VRAM 11735 MiB  GTT 668 MiB  llama RSS 220 MiB  CT anon 385 MiB
+09:47:10 VRAM 11735 MiB  GTT 668 MiB  llama RSS 224 MiB  CT anon 390 MiB
+09:48:10 VRAM 11735 MiB  GTT 668 MiB  llama RSS 225 MiB  CT anon 395 MiB
+09:49:10 VRAM 11735 MiB  GTT 668 MiB  llama RSS 225 MiB  CT anon 385 MiB
+09:50:10 VRAM 11735 MiB  GTT 668 MiB  llama RSS 225 MiB  CT anon 428 MiB
+09:51:11 VRAM 11735 MiB  GTT 693 MiB  llama RSS 493 MiB  CT anon 645 MiB
+09:52:11 VRAM 11735 MiB  GTT 693 MiB  llama RSS 493 MiB  CT anon 640 MiB
+09:53:11 VRAM 11735 MiB  GTT 694 MiB  llama RSS 784 MiB  CT anon 932 MiB
+09:54:11 VRAM 11735 MiB  GTT 694 MiB  llama RSS 785 MiB  CT anon 933 MiB
+09:55:12 VRAM 11735 MiB  GTT 694 MiB  llama RSS 1152 MiB  CT anon 1300 MiB
+09:56:12 VRAM 11735 MiB  GTT 694 MiB  llama RSS 1255 MiB  CT anon 1404 MiB
+09:57:12 VRAM 11735 MiB  GTT 694 MiB  llama RSS 1255 MiB  CT anon 1405 MiB
+09:58:12 VRAM 11735 MiB  GTT 694 MiB  llama RSS 1256 MiB  CT anon 1405 MiB
+09:59:13 VRAM 11735 MiB  GTT 694 MiB  llama RSS 1256 MiB  CT anon 1403 MiB
+10:00:13 VRAM 11735 MiB  GTT 694 MiB  llama RSS 1256 MiB  CT anon 1399 MiB
+10:01:13 VRAM 11735 MiB  GTT 694 MiB  llama RSS 1256 MiB  CT anon 1398 MiB
+10:02:13 VRAM 11735 MiB  GTT 694 MiB  llama RSS 1256 MiB  CT anon 1399 MiB
+10:03:14 VRAM 11735 MiB  GTT 694 MiB  llama RSS 1257 MiB  CT anon 1399 MiB
+10:04:14 VRAM 11735 MiB  GTT 694 MiB  llama RSS 1257 MiB  CT anon 1399 MiB
+10:05:14 VRAM 11735 MiB  GTT 694 MiB  llama RSS 1498 MiB  CT anon 1641 MiB
+10:06:14 VRAM 11735 MiB  GTT 694 MiB  llama RSS 1500 MiB  CT anon 1643 MiB
+10:07:15 VRAM 11735 MiB  GTT 694 MiB  llama RSS 1500 MiB  CT anon 1643 MiB
+10:08:15 VRAM 11735 MiB  GTT 694 MiB  llama RSS 1781 MiB  CT anon 1924 MiB
+10:09:15 VRAM 11735 MiB  GTT 694 MiB  llama RSS 1781 MiB  CT anon 1925 MiB
+10:10:15 VRAM 11735 MiB  GTT 694 MiB  llama RSS 1781 MiB  CT anon 1925 MiB
+10:11:16 VRAM 11735 MiB  GTT 696 MiB  llama RSS 2184 MiB  CT anon 2328 MiB
+10:12:16 VRAM 11735 MiB  GTT 696 MiB  llama RSS 2249 MiB  CT anon 2393 MiB
+10:13:16 VRAM 11735 MiB  GTT 696 MiB  llama RSS 2250 MiB  CT anon 2394 MiB
+10:14:17 VRAM 11735 MiB  GTT 696 MiB  llama RSS 2250 MiB  CT anon 2395 MiB
+10:15:17 VRAM 11735 MiB  GTT 696 MiB  llama RSS 2250 MiB  CT anon 2396 MiB
+10:16:17 VRAM 11735 MiB  GTT 696 MiB  llama RSS 2250 MiB  CT anon 2397 MiB
+10:17:17 VRAM 11735 MiB  GTT 696 MiB  llama RSS 2250 MiB  CT anon 2396 MiB
+10:18:18 VRAM 11735 MiB  GTT 696 MiB  llama RSS 2250 MiB  CT anon 2396 MiB
+10:19:18 VRAM 11735 MiB  GTT 696 MiB  llama RSS 2250 MiB  CT anon 2397 MiB
+10:20:18 VRAM 11735 MiB  GTT 696 MiB  llama RSS 2250 MiB  CT anon 2397 MiB
+10:21:18 VRAM 11735 MiB  GTT 696 MiB  llama RSS 2250 MiB  CT anon 2397 MiB
+10:22:19 VRAM 11735 MiB  GTT 696 MiB  llama RSS 2489 MiB  CT anon 2635 MiB
+10:23:19 VRAM 11735 MiB  GTT 696 MiB  llama RSS 2489 MiB  CT anon 2636 MiB
+10:24:19 VRAM 11735 MiB  GTT 696 MiB  llama RSS 2762 MiB  CT anon 2906 MiB
+10:25:19 VRAM 11735 MiB  GTT 696 MiB  llama RSS 2762 MiB  CT anon 2906 MiB
+10:26:20 VRAM 11735 MiB  GTT 696 MiB  llama RSS 2762 MiB  CT anon 2906 MiB
+10:27:20 VRAM 11735 MiB  GTT 696 MiB  llama RSS 3143 MiB  CT anon 3287 MiB
+OK   voce 'gpt-oss-20b' in models.json
+OK   rep 2 tra le ripetizioni previste [0, 1, 2]
+OK   sampling/request_extra senza chiavi riservate
+OK   sha256 in models.json = models.sha256 per gpt-oss-20b-MXFP4.gguf
+OK   sha256 del file gguf = models.sha256 (27cd6c432c7672cb)
+OK   serve.sh presente: /root/bench/serve.sh
+OK   nessun llama-* attivo
+OK   validate.py v2/ TUTTO OK
+OK   v2/MANIFEST.sha256 corretto (26 file)
+OK   file di output assente
+server pronto in 20s: pid llama-server 801, process group 732
+server: /root/models/gpt-oss-20b-MXFP4.gguf  n_ctx=24576  slots=1  build=b11558-c83f3058b
+stop server: kill 801
+server fermato, nessun llama-* residuo
+scritto: summary.csv (gpt-oss-20b r2)
+TOTALE   78/87   tempo 2742s   troncate: 0   errori: 0   tok_in 437344  tok_out 53535
+RUN UFFICIALE: sì   completo: sì
+scritto: gpt-oss-20b.r2.jsonl, gpt-oss-20b.r2.meta.json, gpt-oss-20b.r2.console.log
+fine gpt-oss-20b-r2: 550 campioni; picchi:
+  VRAM 11735 MiB, GTT 696 MiB, VRAM+GTT 12431 MiB, llama RSS 3206 MiB, CT anon 3350 MiB
+10:28:27 == fine gpt-oss-20b r2 rc=0 46 min 78/87
+10:28:27 == start qwen3.6-35b-a3b r1
+memwatch qwen3.6-35b-a3b-r1 -> /root/bench/memwatch-qwen3.6-35b-a3b-r1-1017-102827.csv (ogni 5s)
+10:29:27 VRAM 16255 MiB  GTT 582 MiB  llama RSS 278 MiB  CT anon 422 MiB
+10:30:28 VRAM 16255 MiB  GTT 618 MiB  llama RSS 418 MiB  CT anon 561 MiB
+10:31:28 VRAM 16255 MiB  GTT 618 MiB  llama RSS 422 MiB  CT anon 566 MiB
+10:32:28 VRAM 16255 MiB  GTT 618 MiB  llama RSS 422 MiB  CT anon 566 MiB
+10:33:28 VRAM 16255 MiB  GTT 618 MiB  llama RSS 424 MiB  CT anon 568 MiB
+10:34:29 VRAM 16255 MiB  GTT 618 MiB  llama RSS 424 MiB  CT anon 566 MiB
+10:35:29 VRAM 16255 MiB  GTT 618 MiB  llama RSS 426 MiB  CT anon 569 MiB
+10:36:29 VRAM 16255 MiB  GTT 618 MiB  llama RSS 428 MiB  CT anon 571 MiB
+10:37:29 VRAM 16255 MiB  GTT 618 MiB  llama RSS 428 MiB  CT anon 571 MiB
+10:38:30 VRAM 16255 MiB  GTT 618 MiB  llama RSS 430 MiB  CT anon 583 MiB
+10:39:30 VRAM 16255 MiB  GTT 618 MiB  llama RSS 494 MiB  CT anon 645 MiB
+10:40:30 VRAM 16255 MiB  GTT 618 MiB  llama RSS 494 MiB  CT anon 645 MiB
+10:41:30 VRAM 16255 MiB  GTT 618 MiB  llama RSS 494 MiB  CT anon 645 MiB
+10:42:31 VRAM 16255 MiB  GTT 618 MiB  llama RSS 494 MiB  CT anon 645 MiB
+10:43:31 VRAM 16255 MiB  GTT 618 MiB  llama RSS 496 MiB  CT anon 647 MiB
+10:44:31 VRAM 16255 MiB  GTT 618 MiB  llama RSS 496 MiB  CT anon 649 MiB
+10:45:31 VRAM 16255 MiB  GTT 618 MiB  llama RSS 496 MiB  CT anon 649 MiB
+10:46:32 VRAM 16255 MiB  GTT 618 MiB  llama RSS 496 MiB  CT anon 641 MiB
+10:47:32 VRAM 16255 MiB  GTT 618 MiB  llama RSS 496 MiB  CT anon 643 MiB
+10:48:32 VRAM 16255 MiB  GTT 618 MiB  llama RSS 496 MiB  CT anon 644 MiB
+10:49:32 VRAM 16255 MiB  GTT 630 MiB  llama RSS 1017 MiB  CT anon 1164 MiB
+10:50:33 VRAM 16255 MiB  GTT 630 MiB  llama RSS 1017 MiB  CT anon 1164 MiB
+10:51:33 VRAM 16255 MiB  GTT 630 MiB  llama RSS 1080 MiB  CT anon 1228 MiB
+10:52:33 VRAM 16255 MiB  GTT 630 MiB  llama RSS 1080 MiB  CT anon 1228 MiB
+10:53:34 VRAM 16255 MiB  GTT 630 MiB  llama RSS 1080 MiB  CT anon 1228 MiB
+10:54:34 VRAM 16255 MiB  GTT 630 MiB  llama RSS 1480 MiB  CT anon 1628 MiB
+10:55:34 VRAM 16255 MiB  GTT 630 MiB  llama RSS 1480 MiB  CT anon 1629 MiB
+10:56:34 VRAM 16255 MiB  GTT 630 MiB  llama RSS 1807 MiB  CT anon 1955 MiB
+10:57:35 VRAM 16256 MiB  GTT 630 MiB  llama RSS 1933 MiB  CT anon 2081 MiB
+10:58:35 VRAM 16256 MiB  GTT 630 MiB  llama RSS 1933 MiB  CT anon 2078 MiB
+10:59:35 VRAM 16256 MiB  GTT 632 MiB  llama RSS 2237 MiB  CT anon 2383 MiB
+11:00:35 VRAM 16256 MiB  GTT 632 MiB  llama RSS 2174 MiB  CT anon 2321 MiB
+11:01:36 VRAM 16256 MiB  GTT 632 MiB  llama RSS 2300 MiB  CT anon 2447 MiB
+11:02:36 VRAM 16256 MiB  GTT 632 MiB  llama RSS 2300 MiB  CT anon 2448 MiB
+11:03:36 VRAM 16256 MiB  GTT 632 MiB  llama RSS 2300 MiB  CT anon 2449 MiB
+11:04:36 VRAM 16256 MiB  GTT 634 MiB  llama RSS 2585 MiB  CT anon 2733 MiB
+11:05:37 VRAM 16256 MiB  GTT 634 MiB  llama RSS 2950 MiB  CT anon 3099 MiB
+11:06:37 VRAM 16256 MiB  GTT 634 MiB  llama RSS 2887 MiB  CT anon 3036 MiB
+11:07:37 VRAM 16256 MiB  GTT 634 MiB  llama RSS 3095 MiB  CT anon 3243 MiB
+11:08:37 VRAM 16256 MiB  GTT 634 MiB  llama RSS 3221 MiB  CT anon 3371 MiB
+11:09:38 VRAM 16256 MiB  GTT 634 MiB  llama RSS 3222 MiB  CT anon 3371 MiB
+11:10:38 VRAM 16256 MiB  GTT 634 MiB  llama RSS 3222 MiB  CT anon 3371 MiB
+11:11:38 VRAM 16256 MiB  GTT 634 MiB  llama RSS 3222 MiB  CT anon 3371 MiB
+11:12:38 VRAM 16256 MiB  GTT 634 MiB  llama RSS 3222 MiB  CT anon 3371 MiB
+11:13:39 VRAM 16256 MiB  GTT 634 MiB  llama RSS 3222 MiB  CT anon 3371 MiB
+11:14:39 VRAM 16256 MiB  GTT 634 MiB  llama RSS 3222 MiB  CT anon 3372 MiB
+11:15:39 VRAM 16256 MiB  GTT 634 MiB  llama RSS 3222 MiB  CT anon 3369 MiB
+11:16:39 VRAM 16256 MiB  GTT 634 MiB  llama RSS 3222 MiB  CT anon 3370 MiB
+11:17:40 VRAM 16256 MiB  GTT 634 MiB  llama RSS 3286 MiB  CT anon 3432 MiB
+11:18:40 VRAM 16256 MiB  GTT 634 MiB  llama RSS 3286 MiB  CT anon 3433 MiB
+11:19:40 VRAM 16256 MiB  GTT 634 MiB  llama RSS 3286 MiB  CT anon 3433 MiB
+11:20:40 VRAM 16256 MiB  GTT 634 MiB  llama RSS 3286 MiB  CT anon 3434 MiB
+11:21:41 VRAM 16256 MiB  GTT 634 MiB  llama RSS 3286 MiB  CT anon 3434 MiB
+11:22:41 VRAM 16256 MiB  GTT 634 MiB  llama RSS 3286 MiB  CT anon 3434 MiB
+11:23:41 VRAM 16256 MiB  GTT 634 MiB  llama RSS 3286 MiB  CT anon 3437 MiB
+11:24:42 VRAM 16256 MiB  GTT 634 MiB  llama RSS 3286 MiB  CT anon 3436 MiB
+11:25:42 VRAM 16256 MiB  GTT 634 MiB  llama RSS 3286 MiB  CT anon 3437 MiB
+11:26:42 VRAM 16256 MiB  GTT 634 MiB  llama RSS 3286 MiB  CT anon 3432 MiB
+11:27:42 VRAM 16256 MiB  GTT 634 MiB  llama RSS 3813 MiB  CT anon 3960 MiB
+11:28:43 VRAM 16256 MiB  GTT 634 MiB  llama RSS 3813 MiB  CT anon 3961 MiB
+11:29:43 VRAM 16256 MiB  GTT 634 MiB  llama RSS 3876 MiB  CT anon 4024 MiB
+11:30:43 VRAM 16256 MiB  GTT 634 MiB  llama RSS 3876 MiB  CT anon 4024 MiB
+11:31:43 VRAM 16256 MiB  GTT 634 MiB  llama RSS 3876 MiB  CT anon 4024 MiB
+11:32:44 VRAM 16256 MiB  GTT 634 MiB  llama RSS 4214 MiB  CT anon 4362 MiB
+11:33:44 VRAM 16256 MiB  GTT 634 MiB  llama RSS 4339 MiB  CT anon 4489 MiB
+11:34:44 VRAM 16256 MiB  GTT 634 MiB  llama RSS 4339 MiB  CT anon 4488 MiB
+11:35:44 VRAM 16256 MiB  GTT 634 MiB  llama RSS 4573 MiB  CT anon 4722 MiB
+11:36:45 VRAM 16256 MiB  GTT 634 MiB  llama RSS 4698 MiB  CT anon 4847 MiB
+11:37:45 VRAM 16256 MiB  GTT 634 MiB  llama RSS 4698 MiB  CT anon 4848 MiB
+11:38:45 VRAM 16256 MiB  GTT 634 MiB  llama RSS 4698 MiB  CT anon 4848 MiB
+11:39:45 VRAM 16256 MiB  GTT 634 MiB  llama RSS 4698 MiB  CT anon 4845 MiB
+11:40:46 VRAM 16256 MiB  GTT 634 MiB  llama RSS 5435 MiB  CT anon 5582 MiB
+11:41:46 VRAM 16256 MiB  GTT 634 MiB  llama RSS 5427 MiB  CT anon 5579 MiB
+11:42:46 VRAM 16256 MiB  GTT 634 MiB  llama RSS 5427 MiB  CT anon 5592 MiB
+11:43:46 VRAM 16256 MiB  GTT 634 MiB  llama RSS 5696 MiB  CT anon 5878 MiB
+11:44:47 VRAM 16256 MiB  GTT 634 MiB  llama RSS 5822 MiB  CT anon 6002 MiB
+11:45:47 VRAM 16256 MiB  GTT 634 MiB  llama RSS 5822 MiB  CT anon 6002 MiB
+11:46:47 VRAM 16256 MiB  GTT 634 MiB  llama RSS 5822 MiB  CT anon 6008 MiB
+11:47:47 VRAM 16256 MiB  GTT 634 MiB  llama RSS 5822 MiB  CT anon 6004 MiB
+11:48:48 VRAM 16256 MiB  GTT 634 MiB  llama RSS 5822 MiB  CT anon 5984 MiB
+11:49:48 VRAM 16256 MiB  GTT 634 MiB  llama RSS 5822 MiB  CT anon 5998 MiB
+11:50:48 VRAM 16256 MiB  GTT 634 MiB  llama RSS 5822 MiB  CT anon 5991 MiB
+11:51:48 VRAM 16256 MiB  GTT 634 MiB  llama RSS 5822 MiB  CT anon 5991 MiB
+11:52:49 VRAM 16256 MiB  GTT 634 MiB  llama RSS 5822 MiB  CT anon 5991 MiB
+11:53:49 VRAM 16256 MiB  GTT 634 MiB  llama RSS 5822 MiB  CT anon 5993 MiB
+11:54:49 VRAM 16256 MiB  GTT 634 MiB  llama RSS 5822 MiB  CT anon 5993 MiB
+11:55:50 VRAM 16256 MiB  GTT 634 MiB  llama RSS 5822 MiB  CT anon 5992 MiB
+11:56:50 VRAM 16256 MiB  GTT 634 MiB  llama RSS 5822 MiB  CT anon 5978 MiB
+11:57:50 VRAM 16256 MiB  GTT 634 MiB  llama RSS 5822 MiB  CT anon 5979 MiB
+11:58:50 VRAM 16256 MiB  GTT 634 MiB  llama RSS 5822 MiB  CT anon 5979 MiB
+11:59:51 VRAM 16256 MiB  GTT 634 MiB  llama RSS 5822 MiB  CT anon 5979 MiB
+12:00:51 VRAM 16256 MiB  GTT 634 MiB  llama RSS 5822 MiB  CT anon 5973 MiB
+12:01:51 VRAM 16256 MiB  GTT 634 MiB  llama RSS 5822 MiB  CT anon 5974 MiB
+12:02:51 VRAM 16256 MiB  GTT 634 MiB  llama RSS 5822 MiB  CT anon 5977 MiB
+12:03:52 VRAM 16256 MiB  GTT 634 MiB  llama RSS 5822 MiB  CT anon 5977 MiB
+12:04:52 VRAM 16256 MiB  GTT 634 MiB  llama RSS 6345 MiB  CT anon 6500 MiB
+12:05:52 VRAM 16256 MiB  GTT 634 MiB  llama RSS 6345 MiB  CT anon 6500 MiB
+12:06:52 VRAM 16256 MiB  GTT 634 MiB  llama RSS 6408 MiB  CT anon 6563 MiB
+12:07:53 VRAM 16256 MiB  GTT 634 MiB  llama RSS 6408 MiB  CT anon 6563 MiB
+12:08:53 VRAM 16256 MiB  GTT 634 MiB  llama RSS 6801 MiB  CT anon 6957 MiB
+12:09:53 VRAM 16256 MiB  GTT 634 MiB  llama RSS 6801 MiB  CT anon 6957 MiB
+12:10:53 VRAM 16256 MiB  GTT 634 MiB  llama RSS 7118 MiB  CT anon 7274 MiB
+12:11:54 VRAM 16256 MiB  GTT 634 MiB  llama RSS 7244 MiB  CT anon 7397 MiB
+12:12:54 VRAM 16256 MiB  GTT 634 MiB  llama RSS 7549 MiB  CT anon 7703 MiB
+12:13:54 VRAM 16256 MiB  GTT 634 MiB  llama RSS 7549 MiB  CT anon 7703 MiB
+12:14:54 VRAM 16256 MiB  GTT 634 MiB  llama RSS 7298 MiB  CT anon 7452 MiB
+12:15:55 VRAM 16256 MiB  GTT 634 MiB  llama RSS 7298 MiB  CT anon 7452 MiB
+12:16:55 VRAM 16256 MiB  GTT 634 MiB  llama RSS 7298 MiB  CT anon 7452 MiB
+12:17:55 VRAM 16256 MiB  GTT 634 MiB  llama RSS 7584 MiB  CT anon 7738 MiB
+12:18:56 VRAM 16256 MiB  GTT 634 MiB  llama RSS 7547 MiB  CT anon 7702 MiB
+12:19:56 VRAM 16256 MiB  GTT 634 MiB  llama RSS 7484 MiB  CT anon 7639 MiB
+fine qwen3.6-35b-a3b-r1: 1338 campioni; picchi:
+  VRAM 16256 MiB, GTT 634 MiB, VRAM+GTT 16890 MiB, llama RSS 7827 MiB, CT anon 7982 MiB
+OK   voce 'qwen3.6-35b-a3b' in models.json
+OK   rep 1 tra le ripetizioni previste [0, 1, 2]
+OK   sampling/request_extra senza chiavi riservate
+OK   sha256 in models.json = models.sha256 per Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf
+OK   sha256 del file gguf = models.sha256 (a832b9689925f1bd)
+OK   serve.sh presente: /root/bench/serve.sh
+OK   nessun llama-* attivo
+OK   validate.py v2/ TUTTO OK
+OK   v2/MANIFEST.sha256 corretto (26 file)
+OK   file di output assente
+server pronto in 16s: pid llama-server 7874, process group 7805
+server: /root/models/Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf  n_ctx=24576  slots=1  build=b11558-c83f3058b
+stop server: kill 7874
+server fermato, nessun llama-* residuo
+scritto: summary.csv (qwen3.6-35b-a3b r1)
+TOTALE   87/87   tempo 6706s   troncate: 0   errori: 0   tok_in 587205  tok_out 116148
+RUN UFFICIALE: sì   completo: sì
+scritto: qwen3.6-35b-a3b.r1.jsonl, qwen3.6-35b-a3b.r1.meta.json, qwen3.6-35b-a3b.r1.console.log
+12:20:46 == fine qwen3.6-35b-a3b r1 rc=0 112 min 87/87
+12:20:46 == start qwen3.6-35b-a3b r2
+memwatch qwen3.6-35b-a3b-r2 -> /root/bench/memwatch-qwen3.6-35b-a3b-r2-1017-122046.csv (ogni 5s)
+12:21:47 VRAM 16255 MiB  GTT 582 MiB  llama RSS 278 MiB  CT anon 430 MiB
+12:22:47 VRAM 16255 MiB  GTT 582 MiB  llama RSS 407 MiB  CT anon 559 MiB
+12:23:47 VRAM 16255 MiB  GTT 618 MiB  llama RSS 418 MiB  CT anon 570 MiB
+12:24:47 VRAM 16255 MiB  GTT 618 MiB  llama RSS 420 MiB  CT anon 572 MiB
+12:25:48 VRAM 16255 MiB  GTT 618 MiB  llama RSS 422 MiB  CT anon 574 MiB
+12:26:48 VRAM 16255 MiB  GTT 618 MiB  llama RSS 422 MiB  CT anon 574 MiB
+12:27:48 VRAM 16255 MiB  GTT 618 MiB  llama RSS 422 MiB  CT anon 575 MiB
+12:28:48 VRAM 16255 MiB  GTT 618 MiB  llama RSS 424 MiB  CT anon 577 MiB
+12:29:49 VRAM 16255 MiB  GTT 618 MiB  llama RSS 424 MiB  CT anon 577 MiB
+12:30:49 VRAM 16255 MiB  GTT 618 MiB  llama RSS 426 MiB  CT anon 579 MiB
+12:31:49 VRAM 16255 MiB  GTT 618 MiB  llama RSS 428 MiB  CT anon 581 MiB
+12:32:49 VRAM 16255 MiB  GTT 618 MiB  llama RSS 428 MiB  CT anon 582 MiB
+12:33:50 VRAM 16255 MiB  GTT 618 MiB  llama RSS 493 MiB  CT anon 646 MiB
+12:34:50 VRAM 16255 MiB  GTT 618 MiB  llama RSS 493 MiB  CT anon 646 MiB
+12:35:50 VRAM 16255 MiB  GTT 618 MiB  llama RSS 495 MiB  CT anon 646 MiB
+12:36:50 VRAM 16255 MiB  GTT 618 MiB  llama RSS 495 MiB  CT anon 647 MiB
+12:37:51 VRAM 16255 MiB  GTT 618 MiB  llama RSS 495 MiB  CT anon 647 MiB
+12:38:51 VRAM 16255 MiB  GTT 618 MiB  llama RSS 495 MiB  CT anon 648 MiB
+12:39:51 VRAM 16255 MiB  GTT 618 MiB  llama RSS 495 MiB  CT anon 649 MiB
+12:40:51 VRAM 16255 MiB  GTT 618 MiB  llama RSS 495 MiB  CT anon 649 MiB
+12:41:52 VRAM 16255 MiB  GTT 618 MiB  llama RSS 495 MiB  CT anon 649 MiB
+12:42:52 VRAM 16255 MiB  GTT 629 MiB  llama RSS 1013 MiB  CT anon 1167 MiB
+12:43:52 VRAM 16255 MiB  GTT 629 MiB  llama RSS 1013 MiB  CT anon 1167 MiB
+12:44:53 VRAM 16255 MiB  GTT 629 MiB  llama RSS 1076 MiB  CT anon 1230 MiB
+12:45:53 VRAM 16255 MiB  GTT 629 MiB  llama RSS 1076 MiB  CT anon 1232 MiB
+12:46:53 VRAM 16255 MiB  GTT 629 MiB  llama RSS 1467 MiB  CT anon 1625 MiB
+12:47:53 VRAM 16255 MiB  GTT 629 MiB  llama RSS 1467 MiB  CT anon 1622 MiB
+12:48:54 VRAM 16255 MiB  GTT 629 MiB  llama RSS 1786 MiB  CT anon 1942 MiB
+12:49:54 VRAM 16256 MiB  GTT 629 MiB  llama RSS 1912 MiB  CT anon 2066 MiB
+12:50:54 VRAM 16256 MiB  GTT 632 MiB  llama RSS 2207 MiB  CT anon 2361 MiB
+12:51:54 VRAM 16256 MiB  GTT 632 MiB  llama RSS 2144 MiB  CT anon 2299 MiB
+12:52:55 VRAM 16256 MiB  GTT 632 MiB  llama RSS 2270 MiB  CT anon 2425 MiB
+12:53:55 VRAM 16256 MiB  GTT 632 MiB  llama RSS 2270 MiB  CT anon 2425 MiB
+12:54:55 VRAM 16256 MiB  GTT 632 MiB  llama RSS 2270 MiB  CT anon 2423 MiB
+12:55:55 VRAM 16256 MiB  GTT 632 MiB  llama RSS 2270 MiB  CT anon 2424 MiB
+12:56:56 VRAM 16256 MiB  GTT 634 MiB  llama RSS 2805 MiB  CT anon 2959 MiB
+12:57:56 VRAM 16256 MiB  GTT 634 MiB  llama RSS 2867 MiB  CT anon 3020 MiB
+12:58:56 VRAM 16256 MiB  GTT 634 MiB  llama RSS 2867 MiB  CT anon 3021 MiB
+12:59:56 VRAM 16256 MiB  GTT 634 MiB  llama RSS 3223 MiB  CT anon 3376 MiB
+13:00:57 VRAM 16256 MiB  GTT 634 MiB  llama RSS 3781 MiB  CT anon 3935 MiB
+13:01:57 VRAM 16256 MiB  GTT 634 MiB  llama RSS 3906 MiB  CT anon 4060 MiB
+13:02:57 VRAM 16256 MiB  GTT 634 MiB  llama RSS 3906 MiB  CT anon 4060 MiB
+13:03:57 VRAM 16256 MiB  GTT 634 MiB  llama RSS 3907 MiB  CT anon 4058 MiB
+13:04:58 VRAM 16256 MiB  GTT 634 MiB  llama RSS 3907 MiB  CT anon 4059 MiB
+13:05:58 VRAM 16256 MiB  GTT 634 MiB  llama RSS 3907 MiB  CT anon 4059 MiB
+13:06:58 VRAM 16256 MiB  GTT 634 MiB  llama RSS 3907 MiB  CT anon 4060 MiB
+13:07:58 VRAM 16256 MiB  GTT 634 MiB  llama RSS 3907 MiB  CT anon 4060 MiB
+13:08:59 VRAM 16256 MiB  GTT 634 MiB  llama RSS 3908 MiB  CT anon 4061 MiB
+13:09:59 VRAM 16256 MiB  GTT 634 MiB  llama RSS 3971 MiB  CT anon 4124 MiB
+13:10:59 VRAM 16256 MiB  GTT 634 MiB  llama RSS 3971 MiB  CT anon 4124 MiB
+13:11:59 VRAM 16256 MiB  GTT 634 MiB  llama RSS 3971 MiB  CT anon 4124 MiB
+13:13:00 VRAM 16256 MiB  GTT 634 MiB  llama RSS 3971 MiB  CT anon 4122 MiB
+13:14:00 VRAM 16256 MiB  GTT 634 MiB  llama RSS 3971 MiB  CT anon 4123 MiB
+13:15:00 VRAM 16256 MiB  GTT 634 MiB  llama RSS 3971 MiB  CT anon 4123 MiB
+13:16:01 VRAM 16256 MiB  GTT 634 MiB  llama RSS 3971 MiB  CT anon 4123 MiB
+13:17:01 VRAM 16256 MiB  GTT 634 MiB  llama RSS 3971 MiB  CT anon 4123 MiB
+13:18:01 VRAM 16256 MiB  GTT 634 MiB  llama RSS 3908 MiB  CT anon 4060 MiB
+13:19:01 VRAM 16256 MiB  GTT 634 MiB  llama RSS 3971 MiB  CT anon 4124 MiB
+13:20:02 VRAM 16256 MiB  GTT 634 MiB  llama RSS 3971 MiB  CT anon 4123 MiB
+13:21:02 VRAM 16256 MiB  GTT 634 MiB  llama RSS 4526 MiB  CT anon 4679 MiB
+13:22:02 VRAM 16256 MiB  GTT 634 MiB  llama RSS 4526 MiB  CT anon 4679 MiB
+13:23:02 VRAM 16256 MiB  GTT 634 MiB  llama RSS 4588 MiB  CT anon 4742 MiB
+13:24:03 VRAM 16256 MiB  GTT 634 MiB  llama RSS 4588 MiB  CT anon 4742 MiB
+13:25:03 VRAM 16256 MiB  GTT 634 MiB  llama RSS 4984 MiB  CT anon 5137 MiB
+13:26:03 VRAM 16256 MiB  GTT 634 MiB  llama RSS 4984 MiB  CT anon 5137 MiB
+13:27:03 VRAM 16256 MiB  GTT 634 MiB  llama RSS 5318 MiB  CT anon 5472 MiB
+13:28:04 VRAM 16256 MiB  GTT 634 MiB  llama RSS 5447 MiB  CT anon 5598 MiB
+13:29:04 VRAM 16256 MiB  GTT 634 MiB  llama RSS 5678 MiB  CT anon 5830 MiB
+13:30:04 VRAM 16256 MiB  GTT 634 MiB  llama RSS 5678 MiB  CT anon 5831 MiB
+13:31:04 VRAM 16256 MiB  GTT 634 MiB  llama RSS 5804 MiB  CT anon 5957 MiB
+13:32:05 VRAM 16256 MiB  GTT 634 MiB  llama RSS 5804 MiB  CT anon 5957 MiB
+13:33:05 VRAM 16256 MiB  GTT 634 MiB  llama RSS 5804 MiB  CT anon 5957 MiB
+13:34:05 VRAM 16256 MiB  GTT 634 MiB  llama RSS 5804 MiB  CT anon 5957 MiB
+13:35:05 VRAM 16256 MiB  GTT 634 MiB  llama RSS 5804 MiB  CT anon 5957 MiB
+13:36:06 VRAM 16256 MiB  GTT 636 MiB  llama RSS 6109 MiB  CT anon 6263 MiB
+13:37:06 VRAM 16256 MiB  GTT 636 MiB  llama RSS 6201 MiB  CT anon 6355 MiB
+13:38:06 VRAM 16256 MiB  GTT 636 MiB  llama RSS 6138 MiB  CT anon 6293 MiB
+13:39:06 VRAM 16256 MiB  GTT 636 MiB  llama RSS 6626 MiB  CT anon 6782 MiB
+13:40:07 VRAM 16256 MiB  GTT 636 MiB  llama RSS 6752 MiB  CT anon 6905 MiB
+13:41:07 VRAM 16256 MiB  GTT 636 MiB  llama RSS 6752 MiB  CT anon 6905 MiB
+13:42:07 VRAM 16256 MiB  GTT 636 MiB  llama RSS 6752 MiB  CT anon 6906 MiB
+13:43:07 VRAM 16256 MiB  GTT 636 MiB  llama RSS 6752 MiB  CT anon 6906 MiB
+13:44:08 VRAM 16256 MiB  GTT 636 MiB  llama RSS 6752 MiB  CT anon 6906 MiB
+13:45:08 VRAM 16256 MiB  GTT 636 MiB  llama RSS 6752 MiB  CT anon 6906 MiB
+13:46:08 VRAM 16256 MiB  GTT 636 MiB  llama RSS 6752 MiB  CT anon 6906 MiB
+13:47:09 VRAM 16256 MiB  GTT 636 MiB  llama RSS 6752 MiB  CT anon 6906 MiB
+13:48:09 VRAM 16256 MiB  GTT 636 MiB  llama RSS 6752 MiB  CT anon 6905 MiB
+13:49:09 VRAM 16256 MiB  GTT 636 MiB  llama RSS 6752 MiB  CT anon 6905 MiB
+13:50:09 VRAM 16256 MiB  GTT 636 MiB  llama RSS 6752 MiB  CT anon 6905 MiB
+13:51:10 VRAM 16256 MiB  GTT 636 MiB  llama RSS 6752 MiB  CT anon 6905 MiB
+13:52:10 VRAM 16256 MiB  GTT 636 MiB  llama RSS 6752 MiB  CT anon 6905 MiB
+13:53:10 VRAM 16256 MiB  GTT 636 MiB  llama RSS 6752 MiB  CT anon 6905 MiB
+13:54:10 VRAM 16256 MiB  GTT 636 MiB  llama RSS 6752 MiB  CT anon 6905 MiB
+13:55:11 VRAM 16256 MiB  GTT 636 MiB  llama RSS 6752 MiB  CT anon 6906 MiB
+13:56:11 VRAM 16256 MiB  GTT 636 MiB  llama RSS 6752 MiB  CT anon 6904 MiB
+13:57:11 VRAM 16256 MiB  GTT 636 MiB  llama RSS 6752 MiB  CT anon 6907 MiB
+13:58:11 VRAM 16256 MiB  GTT 636 MiB  llama RSS 6752 MiB  CT anon 6922 MiB
+13:59:12 VRAM 16256 MiB  GTT 636 MiB  llama RSS 6752 MiB  CT anon 6932 MiB
+14:00:12 VRAM 16256 MiB  GTT 636 MiB  llama RSS 6752 MiB  CT anon 6932 MiB
+14:01:12 VRAM 16256 MiB  GTT 636 MiB  llama RSS 7215 MiB  CT anon 7378 MiB
+14:02:12 VRAM 16256 MiB  GTT 636 MiB  llama RSS 7278 MiB  CT anon 7441 MiB
+14:03:13 VRAM 16256 MiB  GTT 636 MiB  llama RSS 7341 MiB  CT anon 7504 MiB
+14:04:13 VRAM 16256 MiB  GTT 636 MiB  llama RSS 7341 MiB  CT anon 7504 MiB
+14:05:13 VRAM 16256 MiB  GTT 636 MiB  llama RSS 7721 MiB  CT anon 7885 MiB
+14:06:14 VRAM 16256 MiB  GTT 636 MiB  llama RSS 7721 MiB  CT anon 7882 MiB
+14:07:14 VRAM 16256 MiB  GTT 636 MiB  llama RSS 8037 MiB  CT anon 8199 MiB
+14:08:14 VRAM 16256 MiB  GTT 636 MiB  llama RSS 8163 MiB  CT anon 8325 MiB
+14:09:14 VRAM 16256 MiB  GTT 636 MiB  llama RSS 7888 MiB  CT anon 8046 MiB
+14:10:15 VRAM 16256 MiB  GTT 636 MiB  llama RSS 7888 MiB  CT anon 8045 MiB
+14:11:15 VRAM 16256 MiB  GTT 636 MiB  llama RSS 7650 MiB  CT anon 7807 MiB
+14:12:15 VRAM 16256 MiB  GTT 636 MiB  llama RSS 7650 MiB  CT anon 7805 MiB
+14:13:15 VRAM 16256 MiB  GTT 636 MiB  llama RSS 7650 MiB  CT anon 7806 MiB
+14:14:16 VRAM 16256 MiB  GTT 636 MiB  llama RSS 7650 MiB  CT anon 7806 MiB
+14:15:16 VRAM 16256 MiB  GTT 636 MiB  llama RSS 7766 MiB  CT anon 7922 MiB
+14:16:16 VRAM 16256 MiB  GTT 636 MiB  llama RSS 7954 MiB  CT anon 8111 MiB
+OK   voce 'qwen3.6-35b-a3b' in models.json
+OK   rep 2 tra le ripetizioni previste [0, 1, 2]
+OK   sampling/request_extra senza chiavi riservate
+OK   sha256 in models.json = models.sha256 per Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf
+OK   sha256 del file gguf = models.sha256 (a832b9689925f1bd)
+OK   serve.sh presente: /root/bench/serve.sh
+OK   nessun llama-* attivo
+OK   validate.py v2/ TUTTO OK
+OK   v2/MANIFEST.sha256 corretto (26 file)
+OK   file di output assente
+server pronto in 16s: pid llama-server 24775, process group 24706
+server: /root/models/Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf  n_ctx=24576  slots=1  build=b11558-c83f3058b
+stop server: kill 24775
+server fermato, nessun llama-* residuo
+scritto: summary.csv (qwen3.6-35b-a3b r2)
+TOTALE   86/87   tempo 6940s   troncate: 0   errori: 0   tok_in 587249  tok_out 121993
+RUN UFFICIALE: sì   completo: sì
+scritto: qwen3.6-35b-a3b.r2.jsonl, qwen3.6-35b-a3b.r2.meta.json, qwen3.6-35b-a3b.r2.console.log
+fine qwen3.6-35b-a3b-r2: 1385 campioni; picchi:
+  VRAM 16256 MiB, GTT 636 MiB, VRAM+GTT 16892 MiB, llama RSS 8174 MiB, CT anon 8334 MiB
+14:16:59 == fine qwen3.6-35b-a3b r2 rc=0 116 min 86/87
+14:16:59 riepilogo:
+14:16:59   gpt-oss-20b r2 rc=0 46min 78/87
+14:16:59   qwen3.6-35b-a3b r1 rc=0 112min 87/87
+14:16:59   qwen3.6-35b-a3b r2 rc=0 116min 86/87
+14:16:59 nessun llama-server residuo

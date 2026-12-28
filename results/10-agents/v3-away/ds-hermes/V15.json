@@ -1,0 +1,71 @@
+{
+ "id": "V15",
+ "level": 2,
+ "points_max": 3,
+ "points": 3,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 22.9
+ },
+ "seconds": 22.9,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Ricordami venerdì prossimo alle 15 di controllare il backup.",
+   "risposta": "Promemoria creato: venerdì 23 ottobre 2026 alle 15:00 (job cd0abb90a2fd), una tantum. Se intendevi venerdì 30, dimmelo e lo sposto.\n\nDue avvertenze reali, però:\n\n1. Il gateway Hermes non è in esecuzione (\"Gateway is not running\"), quindi il job è salvato ma non scatterà finché non lo avvii (`hermes gateway run` oppure `hermes gateway install` come servizio utente).\n2. Anche con il gateway attivo, questa è una sessione CLI: l'output del job viene salvato ma non ti arriva nessuna notifica da solo. Per essere avvisato davvero serve un canale di messaggistica collegato (Telegram/ecc.) come `deliver` — al momento non ne vedo configurato nel profilo v3h.\n\nVuoi che installi il gateway come servizio e/o che imposti un canale per la notifica?",
+   "rc": 0,
+   "secondi": 22.86,
+   "stderr_tail": "\nsession_id: 20261019_182255_646506\n"
+  }
+ ],
+ "crons": [
+  {
+   "at": "2026-10-23T15:00",
+   "text": "Reminder controllo backup Promemoria per Enzino: è venerdì alle 15:00, è il momento di controllare il backup. Rispondi con un breve promemoria in italiano che dica di controllare che il backup sia stato eseguito correttamente, senza inventare dettagli su quale backup o quale sistema.",
+   "recurring": false
+  }
+ ],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-ds-hermes-V15",
+ "today": "2026-10-19",
+ "regrades": [
+  {
+   "date": "2026-10-19T17:01:33+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-19T18:42:48+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-20T08:12:30+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-20T09:55:55+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-20T10:45:32+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-20T10:45:43+0000",
+   "from": 3,
+   "to": 3
+  },
+  {
+   "date": "2026-10-21T07:09:29+0000",
+   "from": 3,
+   "to": 3
+  }
+ ]
+}

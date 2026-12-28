@@ -1,0 +1,4 @@
+Llama-xLAM-2-8B-fc-r-Q4_K_M.gguf           Vulkan   thr=6 ngl=99 fa=0 ub=512 d=0 pp512     259.00 ± 0.59
+Llama-xLAM-2-8B-fc-r-Q4_K_M.gguf           Vulkan   thr=6 ngl=99 fa=0 ub=512 d=0 tg128      15.31 ± 0.01
+Llama-xLAM-2-8B-fc-r-Q4_K_M.gguf           Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 pp512     268.76 ± 0.48
+Llama-xLAM-2-8B-fc-r-Q4_K_M.gguf           Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 tg128      15.54 ± 0.01

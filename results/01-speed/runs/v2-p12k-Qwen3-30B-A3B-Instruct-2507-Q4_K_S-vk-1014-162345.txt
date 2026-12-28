@@ -1,0 +1,1 @@
+Qwen3-30B-A3B-Instruct-2507-Q4_K_S.gguf    Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 pp12288   198.96 ± 0.43

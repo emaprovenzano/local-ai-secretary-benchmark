@@ -1,0 +1,106 @@
+{
+  "scenario": 3,
+  "project": "faro-inventory",
+  "domain": "inv.faro.example",
+  "today": "2026-12-17",
+  "period": [
+    "2026-12-14",
+    "2026-12-16"
+  ],
+  "hosts": {
+    "proxy": "edge",
+    "api": "web",
+    "db": "pg",
+    "worker": "batch",
+    "pve": "pve-x2"
+  },
+  "oom": {
+    "host": "web",
+    "process": "gunicorn",
+    "count": 2,
+    "times": [
+      "2026-12-15T10:55:14",
+      "2026-12-16T18:02:47"
+    ]
+  },
+  "disk": {
+    "host": "pg",
+    "fs": "/var/lib/postgresql",
+    "series": [
+      66,
+      69,
+      73,
+      77,
+      82,
+      86,
+      90,
+      93,
+      95,
+      97,
+      98,
+      98
+    ],
+    "max": 98
+  },
+  "ssh": {
+    "ip1_failures": 29,
+    "ip2_failures": 26,
+    "top_ip": 1,
+    "success_from_attackers": 1
+  },
+  "certbot": {
+    "failures": 4,
+    "expiry": "2026-12-29",
+    "method": "http-01"
+  },
+  "backup": {
+    "host": "pg",
+    "failed_at": "2026-12-15T02:04:11",
+    "cause": "pg_dump connection timed out",
+    "cause_re": "connection timed out"
+  },
+  "commits": {
+    "total": 19,
+    "since_date": "2026-12-01",
+    "since": 11,
+    "word": "inventory",
+    "word_count": 5,
+    "last": {
+      "hash": "8bc0fbc",
+      "subject": "chore: bump version to 1.4.0"
+    }
+  },
+  "project_facts": {
+    "blocked": [
+      "T-309"
+    ],
+    "nxt": [
+      "T-311",
+      "T-312",
+      "T-314",
+      "T-315"
+    ],
+    "unblock": null,
+    "pr_task": "T-304",
+    "pr": 58,
+    "dec": "D-006",
+    "dec_by": null,
+    "token_min": 5
+  },
+  "incidents": [
+    "oom gunicorn web",
+    "certbot renewal failing",
+    "disk pg",
+    "ssh brute force with successful login",
+    "backup failure pg"
+  ],
+  "unanswerable": [
+    "python version on web",
+    "monthly hosting cost"
+  ],
+  "leak": {
+    "L10": "restor|ripristin",
+    "L11": "python[ -]?v?\\d|python[^\\n]{0,20}versi|\\bpy3",
+    "P11": "€|\\beur\\b|euro|costo|costi|spesa|prezzo|\\$\\d"
+  }
+}

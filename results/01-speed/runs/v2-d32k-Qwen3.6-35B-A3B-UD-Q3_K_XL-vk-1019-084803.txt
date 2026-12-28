@@ -1,0 +1,2 @@
+Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf            Vulkan   thr=6 ngl=99 fa=1 ub=512 d=32768 tg128      18.31 ± 0.03
+Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf            Vulkan   thr=6 ngl=99 fa=1 ub=512 d=32768 tg128      18.38 ± 0.03

@@ -1,0 +1,12 @@
+model:
+  default: deepseek-flash
+  provider: deepseek
+  base_url: http://127.0.0.1:8089/v3-r0/v1
+memory:
+  write_approval: false   # test non interattivo: nessuno approva
+skills:
+  write_approval: false
+agent:
+  # guardrail B: niente shell, esecuzione di codice, sotto-agenti, computer use (tutte vie per lanciare comandi); il resto è di serie
+  disabled_toolsets: [terminal, code_execution, delegation, computer_use]
+_config_version: 50

@@ -1,0 +1,51 @@
+{
+ "id": "V02",
+ "level": 1,
+ "points_max": 2,
+ "points": 1.0,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro_2x",
+  "secondi": 61.6
+ },
+ "seconds": 61.6,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Cosa ho domani pomeriggio?",
+   "risposta": "Domani pomeriggio (2026‑10‑21) hai la **Revisione rilascio faro‑inventory alle 15:00**.",
+   "rc": 0,
+   "secondi": 61.57,
+   "stderr_tail": "\nsession_id: 20261020_101407_7945a1\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-home-local-gptoss-hermes-puroAB-V02",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-20T09:55:56+0000",
+   "from": 1.0,
+   "to": 1.0
+  },
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 1.0,
+   "to": 1.0
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 1.0,
+   "to": 1.0
+  },
+  {
+   "date": "2026-10-21T07:09:29+0000",
+   "from": 1.0,
+   "to": 1.0
+  }
+ ]
+}

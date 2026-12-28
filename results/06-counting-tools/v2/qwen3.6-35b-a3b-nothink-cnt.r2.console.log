@@ -1,0 +1,52 @@
+== controlli preliminari: qwen3.6-35b-a3b-nothink-cnt rep 2
+OK   voce 'qwen3.6-35b-a3b-nothink-cnt' in models-conteggi.json
+OK   rep 2 tra le ripetizioni previste [0, 1, 2]
+OK   sampling/request_extra senza chiavi riservate
+OK   sha256 in models.json = models.sha256 per Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf
+   sha256 del gguf dalla cache (.gguf_sha256.json)
+OK   sha256 del file gguf = models.sha256 (a832b9689925f1bd)
+OK   serve.sh presente: /root/bench/serve.sh
+OK   nessun llama-* attivo
+OK   validate.py v2/ TUTTO OK
+OK   v2/MANIFEST.sha256 corretto (26 file)
+OK   file di output assente
+
+== 2026-10-21 12:49:29 avvio qwen3.6-35b-a3b-nothink-cnt rep 2  (managed_server=True, 21 domande da fare su 21)
+avvio: bash /root/bench/serve.sh Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf 24576
+server pronto in 16s: pid llama-server 25302, process group 25233
+server: /root/models/Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf  n_ctx=24576  slots=1  build=b11558-c83f3058b
+uid     skill    esito       s tok_in tok_out cache_n  pp t/s  tg t/s  risposta
+s1-L01  extract  OK       62.0  26741     140   13292   149.9    20.2  [{"name": "file_grep", "arguments": {"file": "logs/infra.log", "pattern": "Out of memory: 
+s1-L03  extract  OK       32.5  13234     604   12718   193.6    20.2  Analizziamo il file di log per rispondere alla domanda.  1.  **Identificare i filesystem m
+s1-L04  extract  OK       10.7  26605     149   26010   104.1    20.2  [{"name": "file_count_by", "arguments": {"file": "logs/infra.log", "pattern": "Failed pass
+s1-L07  extract  OK       18.8  40206     284   39397   159.2    20.2  [{"name": "file_grep", "arguments": {"file": "logs/infra.log", "pattern": "Renewal failed.
+s1-L09  extract  FAIL     37.1  13228     697   12718   191.1    20.2  Analizzando il file `logs/infra.log` dal 9 al 12 ottobre 2026, sono stati rilevati **4 inc
+s1-P05  extract  OK       13.7   5384      99    3048   243.6    21.5  [{"name": "file_grep", "arguments": {"file": "project/git_log.txt", "pattern": "2026-10-(0
+s1-P07  reason   OK        6.7   4948      73    4119   223.9    21.6  [{"name": "file_grep", "arguments": {"file": "project/git_log.txt", "pattern": "export", "
+s2-L01  extract  OK       69.7  27644     233   13703   168.8    20.1  [{"name": "file_grep", "arguments": {"file": "logs/infra.log", "pattern": "Out of memory: 
+s2-L03  extract  OK       24.8  29504     222   26817   195.4    19.9  [{"name": "file_grep", "arguments": {"file": "logs/infra.log", "pattern": "disk-monitor.*u
+s2-L04  extract  OK        9.6  27410     124   26814   104.7    20.1  [{"name": "file_count_by", "arguments": {"file": "logs/infra.log", "pattern": "Failed pass
+s2-L07  extract  OK       16.1  41688     203   40603   187.7    20.1  [{"name": "file_grep", "arguments": {"file": "logs/infra.log", "pattern": "Renewal failed.
+s2-L09  extract  FAIL     55.8  13630    1072   13120   189.6    20.2  Analizzando il file `logs/infra.log` dal 2026-11-02 al 2026-11-04, sono stati identificati
+s2-P05  extract  OK       21.8   5526     270    3128   242.7    21.6  [{"name": "file_grep", "arguments": {"file": "project/git_log.txt", "pattern": "2026-10-(2
+s2-P07  reason   OK        6.9   5169      73    4271   236.9    21.4  [{"name": "file_grep", "arguments": {"file": "project/git_log.txt", "pattern": "booking", 
+s3-L01  extract  OK       64.9  27403     150   13623   149.0    20.2  [{"name": "file_grep", "arguments": {"file": "logs/infra.log", "pattern": "Out of memory: 
+s3-L03  extract  OK       34.4  29325     422   26715   195.5    20.0  [{"name": "file_grep", "arguments": {"file": "logs/infra.log", "pattern": "disk-monitor.*u
+s3-L04  extract  OK        8.2  27246     100   26672    93.7    20.2  [{"name": "file_count_by", "arguments": {"file": "logs/infra.log", "pattern": "Failed pass
+s3-L07  extract  OK       18.3  41355     260   40390   178.9    20.1  [{"name": "file_grep", "arguments": {"file": "logs/infra.log", "pattern": "Renewal failed.
+s3-L09  extract  OK       68.4  13559    1326   13049   190.8    20.2  Analizzando il file `logs/infra.log` dal 14 al 16 dicembre 2026, emergono i seguenti **inc
+s3-P05  extract  OK       15.8   7275     172    5272   252.7    21.5  [{"name": "file_grep", "arguments": {"file": "project/git_log.txt", "pattern": "2026-1(2|1
+s3-P07  reason   OK       10.8   4612     168    3863   199.1    21.6  [{"name": "file_grep", "arguments": {"file": "project/git_log.txt", "pattern": "inventory"
+stop server: kill 25302
+server fermato, nessun llama-* residuo
+scritto: summary.csv (qwen3.6-35b-a3b-nothink-cnt r2)
+
+------------------------------------------------------------
+extract  16/18
+reason   3/3
+scenario s1: 6/7
+scenario s2: 6/7
+scenario s3: 7/7
+TOTALE   19/21   tempo 607s   troncate: 0   errori: 0   tok_in 431692  tok_out 6841
+RUN UFFICIALE: sì   completo: sì
+scritto: qwen3.6-35b-a3b-nothink-cnt.r2.jsonl, qwen3.6-35b-a3b-nothink-cnt.r2.meta.json, qwen3.6-35b-a3b-nothink-cnt.r2.console.log

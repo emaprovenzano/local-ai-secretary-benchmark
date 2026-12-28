@@ -1,0 +1,46 @@
+{
+ "id": "V22",
+ "level": 3,
+ "points_max": 4,
+ "points": 4,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 61.3
+ },
+ "seconds": 61.3,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Fammi un riepilogo dei miei impegni dei prossimi 7 giorni.",
+   "risposta": "Ecco i tuoi impegni dei prossimi 7 giorni (da oggi, martedì 20 ottobre, a lunedì 26 ottobre):\n\n**Martedì 20 ottobre**\n- 09:30 — Call con Marta (verdi-booking)\n- 12:30 — Pranzo con Paolo\n- 17:00 — Dentista (dott.ssa Bianchi)\n\n**Mercoledì 21 ottobre**\n- 10:00 — Standup lumen-orders\n- 15:00 — Revisione rilascio faro-inventory\n\n**Giovedì 22 ottobre**\n- 11:00 — Commercialista: firma del bilancio\n\n**Sabato 24 ottobre**\n- 19:00 — Palestra\n\n**Lunedì 26 ottobre**\n- 20:00 — Cena da Giulia\n\nNiente di trascinato da venerdì 23 (domenica libera). Hai la settimana abbastanza piena, specialmente mercoledì. Serve che metta in agenda un reminder per qualcosa?",
+   "rc": 0,
+   "secondi": 61.29,
+   "stderr_tail": "\nsession_id: 20261020_122214_1ca062\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-tuning-local-hermes-puroAB2-V22",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-21T07:09:31+0000",
+   "from": 4,
+   "to": 4
+  }
+ ]
+}

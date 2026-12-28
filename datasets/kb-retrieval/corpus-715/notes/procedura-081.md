@@ -1,0 +1,3 @@
+# Procedura 081 — aggiornamento di Velluto
+
+Questa procedura descrive il aggiornamento del servizio Velluto. 1. Avvisare i referenti. 2. Eseguire una copia di sicurezza. 3. Procedere con l'operazione. 4. Verificare i log. È stato concordato di rivedere la questione alla prossima occasione. Alcune attività minori sono rimandate al mese successivo. Il carico medio è rimasto stabile durante tutta la prova. Non sono emerse anomalie durante la verifica successiva.

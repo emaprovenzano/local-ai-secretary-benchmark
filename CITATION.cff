@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this data or method, please cite it as below."
+title: "local-ai-secretary-benchmark: Choosing a Local LLM for a Personal Secretary Agent on an Integrated GPU, a Reproducible Evaluation"
+type: dataset
+authors:
+  - family-names: Provenzano
+    given-names: Emanuele
+    alias: enzinodev
+license:
+  - MIT
+  - CC-BY-4.0
+repository-code: "https://github.com/emaprovenzano/local-ai-secretary-benchmark"
+version: "1.0.0"
+date-released: "2026-11-25"
+keywords:
+  - llm
+  - evaluation
+  - benchmark
+  - llama.cpp
+  - vulkan
+  - integrated-gpu
+  - agents
+  - reproducibility
+abstract: "Datasets, code, configurations and raw results for a reproducible evaluation of open-weight language models on an AMD integrated GPU, covering speed, quality on secretary-style tasks, long context, counting tools, memory, knowledge-base retrieval, constrained output and agent frameworks. Conceived, architected and directed by the author; implementation, test execution and writing by Claude (Anthropic) under his direction and review."

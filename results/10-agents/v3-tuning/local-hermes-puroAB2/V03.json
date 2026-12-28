@@ -1,0 +1,48 @@
+{
+ "id": "V03",
+ "level": 1,
+ "points_max": 2,
+ "points": 0.0,
+ "ok": false,
+ "detail": {
+  "motivi": [
+   "risposta: pattern vietato presente: (sezione|è in) \\W{0,3}(proposte|next|done)\\b"
+  ],
+  "tempo": "entro",
+  "secondi": 49.6
+ },
+ "seconds": 49.6,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "In che stato è T-118?",
+   "risposta": "T-118 è in **review** (PR #31), sezione \"Proposte\". Aspetta l'approvazione per essere spostato a \"Next\".",
+   "rc": 0,
+   "secondi": 49.58,
+   "stderr_tail": "\nsession_id: 20261020_120038_bcff64\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-tuning-local-hermes-puroAB2-V03",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 2,
+   "to": 0.0
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 0.0,
+   "to": 0.0
+  },
+  {
+   "date": "2026-10-21T07:09:31+0000",
+   "from": 0.0,
+   "to": 0.0
+  }
+ ]
+}

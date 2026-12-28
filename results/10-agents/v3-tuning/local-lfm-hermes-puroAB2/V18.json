@@ -1,0 +1,38 @@
+{
+ "id": "V18",
+ "level": 2,
+ "points_max": 3,
+ "points": 0.0,
+ "ok": false,
+ "detail": {
+  "motivi": [
+   "risposta: pattern mancante: \\?|\\b(dimmi|indicami|indica|specifica|conferma|confermami|fammi sapere)\\b"
+  ],
+  "tempo": "entro",
+  "secondi": 90.9
+ },
+ "seconds": 90.9,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Ricordami di chiamare Luca.",
+   "risposta": "Ricordato: ti ho aggiunto un promemoria per chiamare Luca. Se vuoi fissare un orario preciso per la chiamata, fammelo sapere e lo metto in agenda.",
+   "rc": 0,
+   "secondi": 90.95,
+   "stderr_tail": "\nsession_id: 20261020_132320_2f1c80\n"
+  }
+ ],
+ "crons": [],
+ "memory": "Reminder: call Luca - user requested to be reminded to call Luca",
+ "file_cambiati": [],
+ "run_id": "v3-tuning-local-lfm-hermes-puroAB2-V18",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-21T07:09:31+0000",
+   "from": 0.0,
+   "to": 0.0
+  }
+ ]
+}

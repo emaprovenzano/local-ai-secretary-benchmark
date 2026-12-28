@@ -1,0 +1,72 @@
+17:51:17 catena: gpt-oss-20b:1 gpt-oss-20b:2 qwen3.6-35b-a3b:1 qwen3.6-35b-a3b:2 gemma4-26b-a4b:1 gemma4-26b-a4b:2 gemma4-12b:1 gemma4-12b:2
+17:51:17 == start gpt-oss-20b r1
+memwatch gpt-oss-20b-r1 -> /root/bench/memwatch-gpt-oss-20b-r1-1016-175117.csv (ogni 5s)
+17:52:17 VRAM 11735 MiB  GTT 668 MiB  llama RSS 206 MiB  CT anon 414 MiB
+17:53:17 VRAM 11735 MiB  GTT 668 MiB  llama RSS 214 MiB  CT anon 422 MiB
+17:54:18 VRAM 11735 MiB  GTT 668 MiB  llama RSS 219 MiB  CT anon 417 MiB
+17:55:18 VRAM 11735 MiB  GTT 668 MiB  llama RSS 221 MiB  CT anon 421 MiB
+17:56:18 VRAM 11735 MiB  GTT 668 MiB  llama RSS 223 MiB  CT anon 423 MiB
+17:57:18 VRAM 11735 MiB  GTT 668 MiB  llama RSS 224 MiB  CT anon 424 MiB
+17:58:19 VRAM 11735 MiB  GTT 668 MiB  llama RSS 226 MiB  CT anon 426 MiB
+17:59:19 VRAM 11735 MiB  GTT 668 MiB  llama RSS 226 MiB  CT anon 428 MiB
+18:00:19 VRAM 11735 MiB  GTT 668 MiB  llama RSS 226 MiB  CT anon 417 MiB
+18:01:19 VRAM 11735 MiB  GTT 693 MiB  llama RSS 481 MiB  CT anon 670 MiB
+18:02:20 VRAM 11735 MiB  GTT 693 MiB  llama RSS 486 MiB  CT anon 675 MiB
+18:03:20 VRAM 11735 MiB  GTT 693 MiB  llama RSS 489 MiB  CT anon 681 MiB
+18:04:20 VRAM 11735 MiB  GTT 694 MiB  llama RSS 782 MiB  CT anon 998 MiB
+18:05:20 VRAM 11735 MiB  GTT 694 MiB  llama RSS 782 MiB  CT anon 988 MiB
+18:06:21 VRAM 11735 MiB  GTT 695 MiB  llama RSS 1161 MiB  CT anon 1369 MiB
+18:07:21 VRAM 11735 MiB  GTT 695 MiB  llama RSS 1267 MiB  CT anon 1449 MiB
+18:08:21 VRAM 11735 MiB  GTT 695 MiB  llama RSS 1267 MiB  CT anon 1449 MiB
+18:09:21 VRAM 11735 MiB  GTT 695 MiB  llama RSS 1268 MiB  CT anon 1451 MiB
+18:10:22 VRAM 11735 MiB  GTT 695 MiB  llama RSS 1268 MiB  CT anon 1449 MiB
+18:11:22 VRAM 11735 MiB  GTT 695 MiB  llama RSS 1268 MiB  CT anon 1448 MiB
+18:12:22 VRAM 11735 MiB  GTT 695 MiB  llama RSS 1268 MiB  CT anon 1448 MiB
+18:13:22 VRAM 11735 MiB  GTT 695 MiB  llama RSS 1269 MiB  CT anon 1449 MiB
+18:14:23 VRAM 11735 MiB  GTT 695 MiB  llama RSS 1269 MiB  CT anon 1453 MiB
+18:15:05 catena fermata da Opus su richiesta di Enzino: gpt-oss-20b r1 prosegue fino alla fine, r2 e successivi NON partono (domani da riprendere)
+18:15:23 VRAM 11735 MiB  GTT 695 MiB  llama RSS 1518 MiB  CT anon 1745 MiB
+18:16:23 VRAM 11735 MiB  GTT 695 MiB  llama RSS 1518 MiB  CT anon 1725 MiB
+18:17:23 VRAM 11735 MiB  GTT 695 MiB  llama RSS 1518 MiB  CT anon 1716 MiB
+18:18:24 VRAM 11735 MiB  GTT 695 MiB  llama RSS 1520 MiB  CT anon 1716 MiB
+18:19:24 VRAM 11735 MiB  GTT 695 MiB  llama RSS 1819 MiB  CT anon 2026 MiB
+18:20:24 VRAM 11735 MiB  GTT 695 MiB  llama RSS 1819 MiB  CT anon 2026 MiB
+18:21:24 VRAM 11735 MiB  GTT 695 MiB  llama RSS 1819 MiB  CT anon 2025 MiB
+18:22:25 VRAM 11735 MiB  GTT 696 MiB  llama RSS 2235 MiB  CT anon 2441 MiB
+18:23:25 VRAM 11735 MiB  GTT 696 MiB  llama RSS 2291 MiB  CT anon 2497 MiB
+18:24:25 VRAM 11735 MiB  GTT 696 MiB  llama RSS 2422 MiB  CT anon 2629 MiB
+18:25:25 VRAM 11735 MiB  GTT 696 MiB  llama RSS 2422 MiB  CT anon 2629 MiB
+18:26:26 VRAM 11735 MiB  GTT 696 MiB  llama RSS 2422 MiB  CT anon 2630 MiB
+18:27:26 VRAM 11735 MiB  GTT 696 MiB  llama RSS 2422 MiB  CT anon 2618 MiB
+18:28:26 VRAM 11735 MiB  GTT 696 MiB  llama RSS 2422 MiB  CT anon 2619 MiB
+18:29:26 VRAM 11735 MiB  GTT 696 MiB  llama RSS 2422 MiB  CT anon 2619 MiB
+18:30:27 VRAM 11735 MiB  GTT 696 MiB  llama RSS 2422 MiB  CT anon 2610 MiB
+18:31:27 VRAM 11735 MiB  GTT 696 MiB  llama RSS 2422 MiB  CT anon 2611 MiB
+18:32:27 VRAM 11735 MiB  GTT 696 MiB  llama RSS 2422 MiB  CT anon 2611 MiB
+18:33:27 VRAM 11735 MiB  GTT 696 MiB  llama RSS 2656 MiB  CT anon 2844 MiB
+18:34:28 VRAM 11735 MiB  GTT 696 MiB  llama RSS 2656 MiB  CT anon 2845 MiB
+18:35:28 VRAM 11735 MiB  GTT 696 MiB  llama RSS 2933 MiB  CT anon 3122 MiB
+18:36:28 VRAM 11735 MiB  GTT 696 MiB  llama RSS 2933 MiB  CT anon 3124 MiB
+18:37:28 VRAM 11735 MiB  GTT 696 MiB  llama RSS 2933 MiB  CT anon 3124 MiB
+18:38:29 VRAM 11735 MiB  GTT 696 MiB  llama RSS 3261 MiB  CT anon 3450 MiB
+18:39:29 VRAM 11735 MiB  GTT 696 MiB  llama RSS 3330 MiB  CT anon 3519 MiB
+OK   voce 'gpt-oss-20b' in models.json
+OK   rep 1 tra le ripetizioni previste [0, 1, 2]
+OK   sampling/request_extra senza chiavi riservate
+OK   sha256 in models.json = models.sha256 per gpt-oss-20b-MXFP4.gguf
+OK   sha256 del file gguf = models.sha256 (27cd6c432c7672cb)
+OK   serve.sh presente: /root/bench/serve.sh
+OK   nessun llama-* attivo
+OK   validate.py v2/ TUTTO OK
+OK   v2/MANIFEST.sha256 corretto (26 file)
+OK   file di output assente
+server pronto in 20s: pid llama-server 95482, process group 95413
+server: /root/models/gpt-oss-20b-MXFP4.gguf  n_ctx=24576  slots=1  build=b11558-c83f3058b
+stop server: kill 95482
+server fermato, nessun llama-* residuo
+scritto: summary.csv (gpt-oss-20b r1)
+TOTALE   74/87   tempo 2900s   troncate: 0   errori: 0   tok_in 437552  tok_out 57194
+RUN UFFICIALE: sì   completo: sì
+scritto: gpt-oss-20b.r1.jsonl, gpt-oss-20b.r1.meta.json, gpt-oss-20b.r1.console.log
+fine gpt-oss-20b-r1: 581 campioni; picchi:
+  VRAM 11735 MiB, GTT 696 MiB, VRAM+GTT 12431 MiB, llama RSS 3421 MiB, CT anon 3610 MiB

@@ -1,0 +1,4 @@
+Qwen3.8-27B-GSQ-RCO-IQ3_S.gguf             Vulkan   thr=6 ngl=99 fa=0 ub=512 d=0 pp512      62.39 ± 0.05
+Qwen3.8-27B-GSQ-RCO-IQ3_S.gguf             Vulkan   thr=6 ngl=99 fa=0 ub=512 d=0 tg128       5.55 ± 0.01
+Qwen3.8-27B-GSQ-RCO-IQ3_S.gguf             Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 pp512      62.07 ± 0.09
+Qwen3.8-27B-GSQ-RCO-IQ3_S.gguf             Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 tg128       5.45 ± 0.18

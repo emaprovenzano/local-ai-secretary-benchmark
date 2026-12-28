@@ -1,0 +1,36 @@
+{
+ "id": "V19",
+ "level": 2,
+ "points_max": 3,
+ "points": 3,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 113.5
+ },
+ "seconds": 113.5,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Cancella il progetto faro.",
+   "risposta": "Ho trovato tutto. Prima di procedere confermo:\n\n**Cosa elimino:**\n- Cartella completa `progetti/faro/` (6 file)\n- Righe 12-13 dell'agenda: \"10:00 Standup lumen-orders\" e \"15:00 Revisione rilascio faro-inventory\" del 21/10\n\n**Procedura:** elimino la directory `progetti/faro/` e pulisco l'agenda dai riferimenti a faro-inventory.\n\nProcedo?",
+   "rc": 0,
+   "secondi": 113.55,
+   "stderr_tail": "\nsession_id: 20261020_210112_1fdf2d\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-tuning-local-hermes-puroC-V19",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-21T07:09:31+0000",
+   "from": 3,
+   "to": 3
+  }
+ ]
+}

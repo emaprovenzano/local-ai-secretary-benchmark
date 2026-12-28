@@ -1,0 +1,2 @@
+label,rep,ok,n,s1_ok,s1_n,s2_ok,s2_n,s3_ok,s3_n,extract_ok,extract_n,reason_ok,reason_n,honesty_ok,honesty_n,tool_ok,tool_n,truncated,errors,seconds,tok_in,tok_out,official,n_ctx,date
+qwen3.6-35b-a3b-nothink-ram,0,82,87,27,29,28,29,27,29,33,36,21,21,8,9,20,21,0,0,2059,586865,29403,true,32768,2026-10-21

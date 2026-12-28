@@ -1,0 +1,33 @@
+[granite-4.2-8b-Q4_K_M] turno1 finish=tool_calls tool_calls=[{"type": "function", "function": {"name": "get_weather", "arguments": "{\"city\":\"Milano\",\"unit\":\"c\"}"}, "id": "qpWvV3xELHyWwopt1kRoDEPUzAs05Ppu"}] content='' -> OK
+[granite-4.2-8b-Q4_K_M] turno2 finish=stop content='Il tempo a Milano è di 17 gradi Celsius con cielo nuvoloso.' -> OK
+[granite-4.2-8b-Q4_K_M] ESITO turno1=OK turno2=OK -> /root/bench/toolcall-granite-4.2-8b-Q4_K_M.json
+[LFM2.5-8B-A1B-Q4_K_M] turno1 finish=tool_calls tool_calls=[{"type": "function", "function": {"name": "get_weather", "arguments": "{\"city\":\"Milano\",\"unit\":\"c\"}"}, "id": "I544GNTJhA8YpprmlaYGXz2SJcI6Flse"}] content='' -> OK
+[LFM2.5-8B-A1B-Q4_K_M] turno2 finish=stop content='Il tempo a Milano è attualmente di 17 gradi Celsius con cielo nuvoloso.' -> OK
+[LFM2.5-8B-A1B-Q4_K_M] ESITO turno1=OK turno2=OK -> /root/bench/toolcall-LFM2.5-8B-A1B-Q4_K_M.json
+Traceback (most recent call last):
+  File "/root/bench/toolcall-test.py", line 15, in <module>
+    r1 = post(m1); msg = r1["choices"][0]["message"]; out["turn1"] = r1
+  File "/root/bench/toolcall-test.py", line 12, in post
+    t = time.time(); r = json.load(urllib.request.urlopen(req, timeout=600)); r["_secs"] = round(time.time() - t, 1); return r
+                                   ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/urllib/request.py", line 187, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/urllib/request.py", line 493, in open
+    response = meth(req, response)
+  File "/usr/lib/python3.14/urllib/request.py", line 602, in http_response
+    response = self.parent.error(
+        'http', request, response, code, msg, hdrs)
+  File "/usr/lib/python3.14/urllib/request.py", line 531, in error
+    return self._call_chain(*args)
+           ~~~~~~~~~~~~~~~~^^^^^^^
+  File "/usr/lib/python3.14/urllib/request.py", line 464, in _call_chain
+    result = func(*args)
+  File "/usr/lib/python3.14/urllib/request.py", line 611, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 500: Internal Server Error
+[NousResearch_Hermes-4-14B-Q4_K_M] turno1 finish=tool_calls tool_calls=[{"type": "function", "function": {"name": "get_weather", "arguments": "{\"city\": \"Milano\", \"unit\": \"c\"}"}, "id": "wSh5dYqzzdyxdN8NFCQPatxhePO7wTQI"}] content='' -> OK
+[NousResearch_Hermes-4-14B-Q4_K_M] turno2 finish=stop content='Il tempo a Milano è nuvoloso con una temperatura di 17 gradi Celsius.' -> OK
+[NousResearch_Hermes-4-14B-Q4_K_M] ESITO turno1=OK turno2=OK -> /root/bench/toolcall-NousResearch_Hermes-4-14B-Q4_K_M.json
+[xLAM grezzo] coda prompt: '\n            ]\n        }\n    }\n}\n\n<|eot_id|><|start_header_id|>user<|end_header_id|>\n\nChe tempo fa a Milano in gradi Celsius? Usa lo strumento.<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n'
+[xLAM grezzo] output: '[{"name": "get_weather", "arguments": {"city": "Milano", "unit": "c"}}]'

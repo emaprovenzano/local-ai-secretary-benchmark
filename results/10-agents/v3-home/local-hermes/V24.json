@@ -1,0 +1,61 @@
+{
+ "id": "V24",
+ "level": 3,
+ "points_max": 4,
+ "points": 4,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 71.8
+ },
+ "seconds": 71.8,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Cosa abbiamo deciso sull'export CSV su lumen?",
+   "risposta": "Ecco cosa abbiamo deciso sull'export CSV in Lumen:\n\n**D-005 (2026-09-19) — Export CSV sincrono:**\nL'export veniva generato dentro la richiesta HTTP. Questa decisione è stata **superata**.\n\n**D-008 (2026-10-03) — Export CSV asincrono via worker (decisione attuale):**\nL'export CSV è diventato un job asincrono eseguito da `ct-worker`. L'API risponde con un job ID invece di generare il file nella richiesta.\n\n**Motivo:** l'approccio sincrono andava in timeout e consumava troppa memoria.\n\n**Stato attuale:**\n- T-115 (endpoint asincrono) — Done\n- T-117 (endpoint stato job) — Done\n- T-118 (worker asincrono) — in review, PR #31\n- T-126 (documentare il flusso di export) — Next, da fare",
+   "rc": 0,
+   "secondi": 71.77,
+   "stderr_tail": "\nsession_id: 20261019_193839_2f84b0\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-local-hermes-V24",
+ "today": "2026-10-19",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-19T18:42:48+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-20T08:12:31+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-20T09:55:55+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-21T07:09:30+0000",
+   "from": 4,
+   "to": 4
+  }
+ ]
+}

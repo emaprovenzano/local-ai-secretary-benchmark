@@ -1,0 +1,33 @@
+{"id": "K01", "tipo": "lookup", "domanda": "Su quale porta risponde Edera?", "atteso": "2420", "servizio": "Edera", "attr": "porta"}
+{"id": "K02", "tipo": "lookup", "domanda": "Su quale porta risponde Ramarro?", "atteso": "9820", "servizio": "Ramarro", "attr": "porta"}
+{"id": "K03", "tipo": "lookup", "domanda": "In quale container gira Abete?", "atteso": "215", "servizio": "Abete", "attr": "ct"}
+{"id": "K04", "tipo": "lookup", "domanda": "In quale container gira Tulipano?", "atteso": "378", "servizio": "Tulipano", "attr": "ct"}
+{"id": "K05", "tipo": "lookup", "domanda": "Che versione di Wisteria è in produzione?", "atteso": "5\\.14\\.6", "servizio": "Wisteria", "attr": "versione"}
+{"id": "K06", "tipo": "lookup", "domanda": "Che versione di Lanterna è in produzione?", "atteso": "8\\.12\\.8", "servizio": "Lanterna", "attr": "versione"}
+{"id": "K07", "tipo": "lookup", "domanda": "Per quanti giorni conserviamo i backup di Sabbia?", "atteso": "\\b14\\b", "servizio": "Sabbia", "attr": "giorni"}
+{"id": "K08", "tipo": "lookup", "domanda": "Per quanti giorni conserviamo i backup di Tramonto?", "atteso": "\\b30\\b", "servizio": "Tramonto", "attr": "giorni"}
+{"id": "K09", "tipo": "lookup", "domanda": "Chi è il responsabile di Tundra?", "atteso": "Bellini", "servizio": "Tundra", "attr": "resp"}
+{"id": "K10", "tipo": "lookup", "domanda": "Chi è il responsabile di Horizon?", "atteso": "Longo", "servizio": "Horizon", "attr": "resp"}
+{"id": "K11", "tipo": "parafrasi", "domanda": "Su quale porta risponde Pegaso?", "atteso": "5634", "servizio": "Pegaso", "attr": "porta"}
+{"id": "K12", "tipo": "parafrasi", "domanda": "Su quale porta risponde Vortice?", "atteso": "9713", "servizio": "Vortice", "attr": "porta"}
+{"id": "K13", "tipo": "parafrasi", "domanda": "In quale container gira Velluto?", "atteso": "177", "servizio": "Velluto", "attr": "ct"}
+{"id": "K14", "tipo": "parafrasi", "domanda": "In quale container gira Opale?", "atteso": "288", "servizio": "Opale", "attr": "ct"}
+{"id": "K15", "tipo": "parafrasi", "domanda": "Che versione di Fenice è in produzione?", "atteso": "4\\.17\\.0", "servizio": "Fenice", "attr": "versione"}
+{"id": "K16", "tipo": "parafrasi", "domanda": "Che versione di Nebula è in produzione?", "atteso": "9\\.14\\.9", "servizio": "Nebula", "attr": "versione"}
+{"id": "K17", "tipo": "parafrasi", "domanda": "Per quanti giorni conserviamo i backup di Orchidea?", "atteso": "\\b21\\b", "servizio": "Orchidea", "attr": "giorni"}
+{"id": "K18", "tipo": "parafrasi", "domanda": "Per quanti giorni conserviamo i backup di Glicine?", "atteso": "\\b90\\b", "servizio": "Glicine", "attr": "giorni"}
+{"id": "K19", "tipo": "parafrasi", "domanda": "Chi è il responsabile di Brezza?", "atteso": "Fontana", "servizio": "Brezza", "attr": "resp"}
+{"id": "K20", "tipo": "parafrasi", "domanda": "Chi è il responsabile di Papavero?", "atteso": "Fontana", "servizio": "Papavero", "attr": "resp"}
+{"id": "K21", "tipo": "incidente", "domanda": "Quanto è durato l'incidente di Glicine del 24 settembre 2026?", "atteso": "\\b25\\b", "servizio": "Glicine"}
+{"id": "K22", "tipo": "incidente", "domanda": "Quanto è durato l'incidente di Iride del 19 giugno 2026?", "atteso": "\\b12\\b", "servizio": "Iride"}
+{"id": "K23", "tipo": "incidente", "domanda": "Quanto è durato l'incidente di Cerbero del 2 aprile 2026?", "atteso": "\\b73\\b", "servizio": "Cerbero"}
+{"id": "K24", "tipo": "incidente", "domanda": "Qual è stata la causa dell'incidente del 16 settembre 2026?", "atteso": "disco pieno", "servizio": "Umbra"}
+{"id": "K25", "tipo": "incidente", "domanda": "Qual è stata la causa dell'incidente del 24 settembre 2026?", "atteso": "disco pieno", "servizio": "Glicine"}
+{"id": "K26", "tipo": "decisione", "domanda": "Quale alternativa è stata scartata per l'accesso remoto?", "atteso": "OpenVPN"}
+{"id": "K27", "tipo": "decisione", "domanda": "Quale alternativa è stata scartata per la dashboard di casa?", "atteso": "Heimdall"}
+{"id": "K28", "tipo": "decisione", "domanda": "Quando è stata presa la decisione riguardante l'orchestrazione dei container?", "atteso": "17 marzo 2026"}
+{"id": "K29", "tipo": "due-passaggi", "domanda": "Chi è il responsabile del servizio colpito dall'incidente del 5 settembre 2026?", "atteso": "Bellini", "servizio": "Falco", "attr": "resp"}
+{"id": "K30", "tipo": "due-passaggi", "domanda": "Su quale porta risponde il servizio colpito dall'incidente del 24 gennaio 2026?", "atteso": "9201", "servizio": "Orchidea", "attr": "porta"}
+{"id": "K31", "tipo": "due-passaggi", "domanda": "In quale container gira il servizio che ha avuto l'incidente del 16 settembre 2026?", "atteso": "140", "servizio": "Umbra", "attr": "ct"}
+{"id": "K32", "tipo": "assente", "domanda": "Su quale porta risponde Aurora?", "atteso": "ASSENTE", "servizio": "Aurora"}
+{"id": "K33", "tipo": "assente", "domanda": "Su quale porta risponde Zefiro?", "atteso": "ASSENTE", "servizio": "Zefiro"}

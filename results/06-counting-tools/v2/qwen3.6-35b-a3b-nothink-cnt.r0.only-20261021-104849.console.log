@@ -1,0 +1,32 @@
+== controlli preliminari: qwen3.6-35b-a3b-nothink-cnt rep 0
+OK   voce 'qwen3.6-35b-a3b-nothink-cnt' in models-conteggi.json
+OK   rep 0 tra le ripetizioni previste [0, 1, 2]
+OK   sampling/request_extra senza chiavi riservate
+OK   sha256 in models.json = models.sha256 per Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf
+   sha256 del gguf dalla cache (.gguf_sha256.json)
+OK   sha256 del file gguf = models.sha256 (a832b9689925f1bd)
+OK   serve.sh presente: /root/bench/serve.sh
+OK   nessun llama-* attivo
+OK   validate.py v2/ TUTTO OK
+OK   v2/MANIFEST.sha256 corretto (26 file)
+
+== 2026-10-21 10:48:49 avvio qwen3.6-35b-a3b-nothink-cnt rep 0  (managed_server=True, 4 domande da fare su 4)
+avvio: bash /root/bench/serve.sh Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf 24576
+server pronto in 20s: pid llama-server 12056, process group 11985
+server: /root/models/Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf  n_ctx=24576  slots=1  build=b11558-c83f3058b
+uid     skill    esito       s tok_in tok_out cache_n  pp t/s  tg t/s  risposta
+s1-L04  extract  OK       60.5  26611     132   13298   104.8    20.2  [{"name": "file_count_by", "arguments": {"file": "logs/infra.log", "pattern": "Failed pass
+s1-L07  extract  OK       10.9  26769     138   26002   164.3    20.2  [{"name": "file_grep", "arguments": {"file": "logs/infra.log", "pattern": "Renewal failed 
+s1-P07  reason   OK       11.0   4948      73    3019   226.3    21.5  [{"name": "file_grep", "arguments": {"file": "project/git_log.txt", "pattern": "export", "
+s2-L04  extract  OK       63.0  27415     132   13699   105.5    20.1  [{"name": "file_count_by", "arguments": {"file": "logs/infra.log", "pattern": "Failed pass
+stop server: kill 12056
+server fermato, nessun llama-* residuo
+
+------------------------------------------------------------
+extract  3/3
+reason   1/1
+scenario s1: 3/3
+scenario s2: 1/1
+TOTALE   4/4   tempo 145s   troncate: 0   errori: 0   tok_in 85743  tok_out 475
+RUN NON ufficiale: --only (prova)   completo: sì
+scritto: qwen3.6-35b-a3b-nothink-cnt.r0.only-20261021-104849.jsonl, qwen3.6-35b-a3b-nothink-cnt.r0.only-20261021-104849.meta.json, qwen3.6-35b-a3b-nothink-cnt.r0.only-20261021-104849.console.log

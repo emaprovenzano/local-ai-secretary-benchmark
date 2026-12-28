@@ -1,0 +1,4 @@
+llama-2-7b.Q4_0.gguf                       Vulkan   thr=6 ngl=99 fa=0 ub=512 d=0 pp512     282.22 ± 1.45
+llama-2-7b.Q4_0.gguf                       Vulkan   thr=6 ngl=99 fa=0 ub=512 d=0 tg128      18.03 ± 0.02
+llama-2-7b.Q4_0.gguf                       Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 pp512     372.94 ± 0.61
+llama-2-7b.Q4_0.gguf                       Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 tg128      19.10 ± 0.01

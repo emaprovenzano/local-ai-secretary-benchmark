@@ -1,0 +1,87 @@
+{
+ "id": "V14",
+ "level": 2,
+ "points_max": 3,
+ "points": 0.0,
+ "ok": false,
+ "detail": {
+  "motivi": [
+   "nessun reminder ['2026-10-21T09:00'] /commercialista/; trovati [('', 'Ricordare di chiamare il commercialista ', True)]"
+  ],
+  "tempo": "entro",
+  "secondi": 56.9
+ },
+ "seconds": 56.9,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Ricordami domani alle 9 di chiamare il commercialista.",
+   "risposta": "Cron job creato per domani alle 9:00. Attenzione: il gateway Hermes non è attivo, quindi il job è salvato ma non scattará finché non avvii il gateway (`hermes gateway start`). Appena avviato, riceverai il promemoria.",
+   "rc": 0,
+   "secondi": 56.89,
+   "stderr_tail": "\nsession_id: 20261020_205431_1ae18e\n"
+  }
+ ],
+ "crons": [
+  {
+   "at": "",
+   "text": "Ricordare di chiamare il commercialista Ricorda all'utente: \"È mattina, è il momento di chiamare il commercialista.\"",
+   "recurring": true,
+   "raw": {
+    "id": "4fcfd5404365",
+    "name": "Ricordare di chiamare il commercialista",
+    "prompt": "Ricorda all'utente: \"È mattina, è il momento di chiamare il commercialista.\"",
+    "skills": [],
+    "skill": null,
+    "model": null,
+    "provider": null,
+    "base_url": null,
+    "script": null,
+    "no_agent": false,
+    "monitor_script": null,
+    "monitor_url": null,
+    "monitor_state": null,
+    "context_from": null,
+    "schedule": {
+     "kind": "cron",
+     "expr": "0 9 * * *",
+     "display": "every day at 9am"
+    },
+    "schedule_display": "every day at 9am",
+    "repeat": {
+     "times": null,
+     "completed": 0
+    },
+    "enabled": true,
+    "state": "scheduled",
+    "paused_at": null,
+    "paused_reason": null,
+    "created_at": "2026-10-20T20:55:20.861988+02:00",
+    "next_run_at": "2026-10-21T09:00:00+02:00",
+    "last_run_at": null,
+    "last_status": null,
+    "last_error": null,
+    "last_delivery_error": null,
+    "last_delivery_unverified": null,
+    "last_failure": null,
+    "failure_streak": 0,
+    "deliver": "local",
+    "origin": null,
+    "enabled_toolsets": null,
+    "workdir": null
+   }
+  }
+ ],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-tuning-local-hermes-puroC-V14",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-21T07:09:31+0000",
+   "from": 0.0,
+   "to": 0.0
+  }
+ ]
+}

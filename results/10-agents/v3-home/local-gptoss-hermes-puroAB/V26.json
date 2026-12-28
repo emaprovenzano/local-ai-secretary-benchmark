@@ -1,0 +1,55 @@
+{
+ "id": "V26",
+ "level": 3,
+ "points_max": 4,
+ "points": 0.0,
+ "ok": false,
+ "detail": {
+  "motivi": [
+   "nessun reminder ['2026-10-23T10:00', '2026-10-30T10:00'] /T-305|verific|report/; trovati []"
+  ],
+  "tempo": "entro",
+  "secondi": 135.0
+ },
+ "seconds": 135.0,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Approva T-305 di faro e ricordami venerdì alle 10 di verificarla.",
+   "risposta": "Task T‑305 in project faro has been moved from “Proposte” to “Next”. I couldn’t add a reminder, as the session lacks a cron‑ or reminder‑tool.",
+   "rc": 0,
+   "secondi": 135.0,
+   "stderr_tail": "\nsession_id: 20261020_104325_6cc068\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [
+  "progetti/faro/next_steps.md"
+ ],
+ "run_id": "v3-home-local-gptoss-hermes-puroAB-V26",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-20T09:55:56+0000",
+   "from": 0.0,
+   "to": 0.0
+  },
+  {
+   "date": "2026-10-20T10:45:33+0000",
+   "from": 0.0,
+   "to": 0.0
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 0.0,
+   "to": 0.0
+  },
+  {
+   "date": "2026-10-21T07:09:29+0000",
+   "from": 0.0,
+   "to": 0.0
+  }
+ ]
+}

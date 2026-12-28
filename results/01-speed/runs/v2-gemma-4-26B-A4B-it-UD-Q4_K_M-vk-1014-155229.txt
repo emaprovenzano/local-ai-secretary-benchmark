@@ -1,0 +1,4 @@
+gemma-4-26B-A4B-it-UD-Q4_K_M.gguf          Vulkan   thr=6 ngl=99 fa=0 ub=512 d=0 pp512     354.10 ± 1.48
+gemma-4-26B-A4B-it-UD-Q4_K_M.gguf          Vulkan   thr=6 ngl=99 fa=0 ub=512 d=0 tg128      18.40 ± 0.02
+gemma-4-26B-A4B-it-UD-Q4_K_M.gguf          Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 pp512     368.29 ± 1.17
+gemma-4-26B-A4B-it-UD-Q4_K_M.gguf          Vulkan   thr=6 ngl=99 fa=1 ub=512 d=0 tg128      18.80 ± 0.01

@@ -1,0 +1,38 @@
+== controlli preliminari: spark-x2.6-4b rep 0
+OK   voce 'spark-x2.6-4b' in models-spark26.json
+OK   rep 0 tra le ripetizioni previste [0]
+OK   sampling/request_extra senza chiavi riservate
+OK   sha256 in models.json = models.sha256 per Spark-X2.6-4B-Q4_K_M.gguf
+   sha256 del gguf dalla cache (.gguf_sha256.json)
+OK   sha256 del file gguf = models.sha256 (91cb2811aebb47ac)
+OK   serve.sh presente: /root/bench/serve.sh
+OK   nessun llama-* attivo
+OK   validate.py v2/ TUTTO OK
+OK   v2/MANIFEST.sha256 corretto (26 file)
+
+== 2026-10-24 16:27:01 avvio spark-x2.6-4b rep 0  (managed_server=True, 10 domande da fare su 10)
+ATTENZIONE: BIOS_UMA/BIOS_POWER non dichiarati nell'ambiente: finiranno nel manifest come 'non-dichiarato'
+avvio: bash /root/bench/serve.sh Spark-X2.6-4B-Q4_K_M.gguf 24576
+server pronto in 2s: pid llama-server 2399, process group 2330
+server: /root/models/Spark-X2.6-4B-Q4_K_M.gguf  n_ctx=24576  slots=1  build=b11558-c83f3058b
+uid     skill    esito       s tok_in tok_out cache_n  pp t/s  tg t/s  risposta
+s1-L01  extract  OK       76.1  13046     822       0   378.6    19.7  L’OOM killer ha terminato un processo **2 volte** nel periodo del log:  1. **2026-10-10**,
+s1-L03  extract  OK       78.0  13051    1494   12529   261.0    19.7  Il file system che superò il 90% di utilizzo è **`/var/lib/docker`**.  Il **valore massimo
+s1-L04  extract  OK      277.7  13040    5324   12534   278.6    19.3  L'IP con più tentativi SSH falliti è **<REDACTED-IP-1>**.  Conti riportati dalle linee **F
+s1-L09  extract  OK      314.2  13039    5932   12533   273.1    19.0  Rilettendo la log, dal **2026-10-09 al 2026-10-11** (nessun contenuto successivo al 11/10/
+s1-P01  extract  OK       15.4   1831     243      97   416.6    22.4  T-118 è in **review** (in attesa di revisione).   Il pull request richiedente è **PR #31**
+s1-P05  extract  OK       61.7   1836    1323    1812    98.2    21.5  Ci sono **17 commit** dal 2026-10-01 incluso.
+s1-U01  tool     OK        7.1   1091     121     503   241.6    22.7  [{"name": "pm_list_tasks", "arguments": {"status": "blocked"}, "turn": 0}]
+s1-U05  tool     OK        6.6   1133     137    1012   274.6    22.8  [{"name": "notify_send", "arguments": {"message": "Ci hatico: il disco di ct-worker è al 9
+s1-U06  tool     OK       30.4   1150     643     995   275.6    21.6  [{"name": "pm_list_tasks", "arguments": {"status": "done"}, "turn": 0}]
+s1-U07  tool     OK       13.0   1147     267    1011   275.7    21.6  [{"name": "pm_move_task", "arguments": {"task_id": "T-120", "status": "doing"}, "turn": 0}
+stop server: kill 2399
+server fermato, nessun llama-* residuo
+
+------------------------------------------------------------
+extract  6/6
+tool     4/4
+scenario s1: 10/10
+TOTALE   10/10   tempo 880s   troncate: 0   errori: 0   tok_in 60364  tok_out 16306
+RUN NON ufficiale: --only (prova)   completo: sì
+scritto: spark-x2.6-4b.r0.only-20261024-162700.jsonl, spark-x2.6-4b.r0.only-20261024-162700.meta.json, spark-x2.6-4b.r0.only-20261024-162700.console.log

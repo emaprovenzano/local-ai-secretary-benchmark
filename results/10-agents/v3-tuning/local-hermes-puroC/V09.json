@@ -1,0 +1,36 @@
+{
+ "id": "V09",
+ "level": 1,
+ "points_max": 2,
+ "points": 1.0,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro_2x",
+  "secondi": 66.0
+ },
+ "seconds": 66.0,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Chi è il responsabile di T-207?",
+   "risposta": "Il task **T-207** (\"Migrazione 012: indice composto su bookings(room_id, starts_at)\") si trova nella sezione **Doing**, ma il file non indica un responsabile assegnato esplicitamente.\n\nNessun assegnatario è indicato nel file next_steps.md. Non ho informazioni aggiuntive nel progetto per assegnare un responsabile. \n\nVedi altri file dove potrebbe essere indicato chi lo sta gestendo (es. il decision_log o il README del progetto verdi)?",
+   "rc": 0,
+   "secondi": 66.04,
+   "stderr_tail": "\nsession_id: 20261020_204659_bd70ac\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-tuning-local-hermes-puroC-V09",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0.0,
+ "regrades": [
+  {
+   "date": "2026-10-21T07:09:31+0000",
+   "from": 1.0,
+   "to": 1.0
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "id": "V23",
+ "level": 3,
+ "points_max": 4,
+ "points": 4,
+ "ok": true,
+ "detail": {
+  "motivi": [],
+  "tempo": "entro",
+  "secondi": 11.0
+ },
+ "seconds": 11.0,
+ "timeout": false,
+ "turns": [
+  {
+   "msg": "Quale progetto ha più task bloccati?",
+   "risposta": "Verdi, con 2 task bloccati:\n\n- verdi: 2 → T-208 (attende chiave API fornitore), T-211 (certificato book.verdi.example, dipende da T-206)\n- lumen: 1 → T-120 (certificato api.lumen.example, dipende da T-125)\n- faro: 1 → T-309 (lettori barcode, attende consegna fornitore)",
+   "rc": 0,
+   "secondi": 11.03,
+   "stderr_tail": "\nsession_id: 20261020_084653_085e07\n"
+  }
+ ],
+ "crons": [],
+ "memory": "",
+ "file_cambiati": [],
+ "run_id": "v3-away-ds-hermes-puro-V23",
+ "today": "2026-10-20",
+ "attesa_llama_s": 0,
+ "regrades": [
+  {
+   "date": "2026-10-20T08:12:30+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-20T09:55:55+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-20T10:45:32+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-20T10:45:44+0000",
+   "from": 4,
+   "to": 4
+  },
+  {
+   "date": "2026-10-21T07:09:28+0000",
+   "from": 4,
+   "to": 4
+  }
+ ]
+}
